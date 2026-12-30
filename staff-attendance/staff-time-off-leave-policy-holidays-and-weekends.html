@@ -186,7 +186,7 @@ page.<br />
 <li><strong>"Leave not showing":</strong> the <strong>Time Off
 Period</strong> filter or the filters on the tab are hiding it.</li>
 <li>"She came back a day early" or "I approved the wrong days": click the three-dot menu (⋮) on the row of the leave, click <strong>Edit</strong>, correct the dates and approve the leave again.</li>
-<li>"Give one teacher extra vacation days" or "change the balance of one person": this can't be done for one person alone. The days come from the time off policy of the role, so a change counts for everyone with this role. To record more days off than the balance has, tick <strong>Allow Negative Time Off Balance</strong> for the role. Then <strong>Time off left</strong> goes below zero for this person.</li>
+<li>"Give one teacher extra vacation days" or "change the balance of one person": this can't be done for one person alone. The exception is a person who joins in the middle of the year: fill in their <strong>Joining Date</strong>, and leave types with a <strong>Default Time Off</strong> of 0 are pro-rated from that month. The days come from the time off policy of the role, so a change counts for everyone with this role. To record more days off than the balance has, tick <strong>Allow Negative Time Off Balance</strong> for the role. Then <strong>Time off left</strong> goes below zero for this person.</li>
 <li>"I need to change my leave request" from a teacher: this is staff time off. If the teacher's role can't edit leaves, an Admin changes or deletes it on the <strong>Staff Time Off</strong> tab. A child's leave is changed on the <strong>Student Leaves</strong> tab.</li>
 </ul>
 <h2 id="how-staff-time-off-connects-to-other-parts-of-illumine">How
@@ -358,7 +358,7 @@ Off</strong> is given at the start, and the rest builds up month by
 month with <strong>Monthly Increment</strong> until the yearly total.
 Example: in the demo account a leave type with a total of 6 and a
 default of 0 showed 5 allocated on 12/22/2026, and a type with a total
-of 12 and a default of 12 showed all 12.</p>
+of 12 and a default of 12 showed all 12. For a person with a <strong>Joining Date</strong> in this session year, the months are counted from the joining month.</p>
 <h2 id="n39-the-days-left-do-not-match-an-approved-vacation">The vacation days left don't match an approved vacation</h2>
 <p>When a long vacation is approved and the person still has more days left than you expect, check these four things on the <strong>Time Off</strong> tab of the staff profile:</p>
 <ul>
@@ -494,6 +494,28 @@ again.</p>
 <li><strong>Who may see hours, pay rates and time off of others:</strong> <strong>Access Control</strong> in <strong>Settings</strong>.</li>
 </ul>
 <p>Fixed for every school: the names of the tabs, the columns and the statuses, and the way <strong>Monthly Increment</strong> is worked out.</p>
+<h2 id="pro-rate-leave-for-staff-who-join-mid-year">Pro-rate leave for a staff member who joins in the middle of the year (joining date)</h2>
+<p>Illumine pro-rates staff leave by itself from the <strong>Joining Date</strong> on the staff profile, when the leave type has <strong>Default Time Off</strong> set to 0. The person then gets the <strong>Monthly Increment</strong> from the month they join, and not from the start of the session year. There is no pro-rate button. Two settings decide it:</p>
+<ul>
+<li><strong>Joining Date is filled in:</strong> the days build up from the joining month, that month included. With an empty <strong>Joining Date</strong>, Illumine counts from the start of the session year, so a new person gets as many days as everybody else.</li>
+<li><strong>Default Time Off is 0:</strong> days in <strong>Default Time Off</strong> are given in full at the start, whatever the joining date is. When the default is as high as the total, a person who joins in December gets the whole year at once.</li>
+</ul>
+<p>Example: a leave type has a total of 6 days, a default of 0 and a monthly increment of 0.46. On December 30, a person who joined last year had 5 days, a person who joined in April had 4, one who joined in July had 2, and one who joined in December had 0. Only whole days are shown, so 2.8 days shows as 2.</p>
+<p>First, set the joining date of the person:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> in the left menu (<strong>Campus Management</strong> in a school with the Montessori framework).</li>
+<li>Click <strong>Staff</strong>, and click the person's name.</li>
+<li>Click the pencil icon (✎) next to <strong>Staff Information</strong>.</li>
+<li>Fill in <strong>Joining Date</strong> and click <strong>Save</strong>.</li>
+</ol>
+<p>Then check the leave type:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> and click <strong>Staff Time Off Management</strong>.</li>
+<li>In the block of the person's role, or in <strong>All Roles</strong> when the role has no block of its own, look at <strong>Default Time Off</strong>.</li>
+<li>If it is not 0, click the three-dot menu (⋮) on the row, click <strong>Edit</strong>, type 0 in <strong>Default Time Off</strong> and click the green tick. This changes the days of everyone in this block: they too get their days month by month, and not all at the start.</li>
+<li>Reload the page, open the person's profile and click <strong>Time Off</strong>. <strong>Allocated</strong> shows the days earned so far.</li>
+</ol>
+<p>To give all pro-rated days at once, for example 9 days to a teacher who joins in April, and to leave the others as they are, make a role for this person with its own policy: type 9 in <strong>Total Time Off</strong> and 9 in <strong>Default Time Off</strong>. "How to add a leave type or a policy for one role" has the steps. When the next session year starts, give the person the normal role again.</p>
 <h2>Part-time staff get fewer days off than full-time staff</h2>
 <p>Leave is set for each role, not for the hours of one person. To give part-time staff fewer or half as many days, they need a role of their own with its own policy:</p>
 <ol>
