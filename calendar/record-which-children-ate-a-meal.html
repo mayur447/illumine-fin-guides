@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: record which children ate a meal</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a22-calendar-record-which-children-ate-a-meal">Calendar: record which children ate a meal</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Record Meals Served tab, meals from check-out, the Food Program of a child, and the meal reports<br /> See also: Calendar: claim meals and set reimbursement rates; Calendar: plan, change and clear the menu in Meal Planner</p>
+<p>Use this article to record who was served each meal, by hand or automatically at check-out, and to get the counts as a report. It is for school staff on the Illumine website at US schools, also for schools that report meals to CACFP, the Child and Adult Care Food Program.</p>
+<h2 id="a22-customer-questions-about-recording-meals">Customer questions about recording meals</h2>
+<p>School staff ask these questions about recording meals:</p>
+<ul>
+<li>"How do I record which children had lunch?"</li>
+<li>"Why is a child not in the list?"</li>
+<li>"I can't tick the snack."</li>
+<li>"Meals are marked by themselves, why?"</li>
+<li>"Where is the meal count report?"</li>
+</ul>
+<h2 id="a22-short-answer-about-recording-meals">Short answer about recording meals</h2>
+<p>To record meals, go to <strong>Calendar</strong>, click <strong>Meal Planner</strong>, click <strong>Record Meals Served</strong>, tick the meals next to each child and click <strong>Mark as Served</strong>. A meal can be ticked when a menu is planned for the room on that day. When <strong>Mark meals served when a child checks out</strong> is on, Illumine ticks the planned meals by itself at check-out.</p>
+<h2 id="a22-who-can-use-meal-records-and-where">Who can use meal records and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with the permission <strong>Manage meals served</strong>. Without it, the tab <strong>Record Meals Served</strong> is not there.</li>
+</ul>
+<h2 id="a22-how-meal-records-work">How meal records work</h2>
+<p><strong>Record Meals Served</strong> has one line per child and one column per meal, grouped by room. The list starts with children who are checked in; a child who was checked in and has left is still in this list on that day. A child who is in two rooms is on both lists, and a meal counts once: after a tick in one room, the same meal is locked in the other.</p>
+<h2 id="a22-how-recording-a-meal-works-from-start-to-finish">How recording a meal works from start to finish</h2>
+<p>A meal record follows this chain:</p>
+<ol type="1">
+<li><strong>The menu is planned.</strong> Without food for the meal, the column says "No menu planned" and has no boxes.</li>
+<li><strong>The child is checked in.</strong> The list shows checked-in children at the start. An absent child is listed under <strong>All</strong> with the tag <strong>Absent</strong> and can't be ticked.</li>
+<li><strong>Staff tick the meals, or the check-out does it.</strong> With the switch on, a check-out records each meal planned for the child's rooms that day.</li>
+<li><strong>Staff click Mark as Served.</strong> Until then, a red line says "Unsaved changes". Leaving the tab loses the ticks without a question.</li>
+<li><strong>The record is saved.</strong> The message is "Saved". The meal can now be claimed on the <strong>Claims</strong> tab.</li>
+<li><strong>Staff can correct it.</strong> Untick the meal and save again, as long as it isn't claimed.</li>
+</ol>
+<h2 id="a22-how-schools-describe-meal-record-problems-and-what-each-one-means">How schools describe meal record problems, and what each one means</h2>
+<p>Schools use their own words for meal records:</p>
+<ul>
+<li><strong>"The child isn't in the list":</strong> the child is not checked in. Change <strong>Checked-in</strong> to <strong>All</strong>.</li>
+<li><strong>"I can't tick the box":</strong> no menu is planned, the child is absent, the meal is ticked in another room, or it is already claimed.</li>
+<li><strong>"My ticks are gone":</strong> <strong>Mark as Served</strong> was not clicked before leaving the tab.</li>
+<li><strong>"Lunch was marked and she didn't eat":</strong> the check-out recorded it. Untick it and click <strong>Mark as Served</strong>.</li>
+<li><strong>"The food posts don't count":</strong> a <strong>Food</strong> post tells parents what a child ate. It doesn't tick a meal here.</li>
+<li><strong>"The report is empty":</strong> the report <strong>Meal Tracking Monthly Summary</strong> reads posts at the start. Choose <strong>Meal Planner (new)</strong> as its data source.</li>
+</ul>
+<h2 id="a22-how-meal-records-connect-to-other-parts-of-illumine">How meal records connect to other parts of Illumine</h2>
+<p>These rules show how meal records work with other features:</p>
+<ul>
+<li><strong>Depends on Meal Planner:</strong> a meal needs a planned menu for the child's room and day.</li>
+<li><strong>Depends on attendance:</strong> the list follows the check-ins of <strong>Student Attendance</strong>, and a check-out can record the meals.</li>
+<li><strong>Controls claims:</strong> a meal can be claimed on the <strong>Claims</strong> tab after it is recorded here.</li>
+<li><strong>Is separate from Food posts:</strong> a <strong>Food</strong> post under <strong>Parent Communication</strong> informs families, and a meal record counts the meal for the school.</li>
+<li><strong>Works with the child's profile:</strong> the <strong>Food Program</strong> chosen here is the <strong>Food Program Designation</strong> on the profile.</li>
+<li><strong>Read more:</strong> "Center Management: change child details, health, allergies and emergency contacts" shows where the Food Program Designation of a child is.</li>
+</ul>
+<h2 id="a22-how-to-record-meals-by-hand">How to mark which children ate breakfast, lunch or a snack</h2>
+<p>Staff mark who ate a meal on the tab <strong>Record Meals Served</strong> in <strong>Meal Planner</strong>: tick the meal next to each child and click <strong>Mark as Served</strong>. This is the record for meal counts and the food program (CACFP). A <strong>Food</strong> post under <strong>Activities</strong> is different: it tells the parents what the child ate, and it doesn't count for the food program. To mark who ate:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Record Meals Served</strong>.</li>
+<li>Use the arrow to go to an earlier day if needed.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/0ssvfj.png" alt="Record Meals Served with rooms, children, their food program, boxes per meal and No menu planned" /></p>
+<p>Screenshot: This shows the <strong>Record Meals Served</strong> tab, reached by clicking <strong>Record Meals Served</strong> in <strong>Meal Planner</strong>.</p>
+<ul>
+<li><strong>Date with arrows:</strong> the day. The arrow to the right is gray on today, because future meals can't be recorded.</li>
+<li><strong>Search:</strong> finds a child.</li>
+<li><strong>Checked-in:</strong> the filter for children: <strong>Checked-in</strong>, <strong>Not Checked-in</strong> or <strong>All</strong>.</li>
+<li><strong>View Menu:</strong> tick it to see the foods of each meal under the room name.</li>
+<li><strong>Meal names:</strong> the school's own meals, from <strong>Meal Type</strong> in the <strong>Food</strong> activity settings.</li>
+<li><strong>Box under a meal name:</strong> ticks that meal for each child in the list.</li>
+<li><strong>Food Program:</strong> the child's group for the food program. Click it to change it; the change is saved at once for the child.</li>
+<li><strong>Box next to a child:</strong> the child was served this meal.</li>
+<li><strong>Pale tick:</strong> the meal is recorded in the child's other room.</li>
+<li><strong>"No menu planned" and a dash:</strong> the meal has no menu on that day.</li>
+</ul>
+<ol start="5" type="1">
+<li>Tick the meals.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/73z2aa.png" alt="Ticked breakfast and lunch for one child, with Unsaved changes, Cancel and Mark as Served" /></p>
+<p>Screenshot: This shows ticks that are not saved yet on <strong>Record Meals Served</strong>, reached by ticking meals next to a child.</p>
+<ul>
+<li><strong>Dark tick:</strong> the box you ticked.</li>
+<li><strong>Pale ticks in other rooms:</strong> the same meal of the same child, locked there.</li>
+<li><strong>"Unsaved changes":</strong> the ticks are not saved yet.</li>
+<li><strong>Cancel:</strong> removes the ticks you just made.</li>
+<li><strong>Mark as Served:</strong> saves them.</li>
+</ul>
+<ol start="6" type="1">
+<li>Click <strong>Mark as Served</strong>. The message "Saved" shows.</li>
+</ol>
+<h2 id="a22-how-to-let-the-check-out-record-meals">How to let the check-out record meals</h2>
+<p>To switch the automatic record on or off:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click the gear icon at the top right of <strong>Meal Planner</strong>. It shows for roles with <strong>Manage claims</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/rkwhzo.png" alt="Meal Planner settings with the switch for meals at check-out, meal type categories and Reimbursement rates" /></p>
+<p>Screenshot: This shows the settings of <strong>Meal Planner</strong>, reached by clicking the gear icon.</p>
+<ul>
+<li><strong>Mark meals served when a child checks out:</strong> when on, a check-out records each meal planned for the child's rooms that day.</li>
+<li><strong>Meal type categories:</strong> which rate a meal gets: <strong>Breakfast</strong>, <strong>Lunch/Supper</strong>, <strong>Snack</strong> or <strong>No rate</strong>.</li>
+<li><strong>Reimbursement rates:</strong> opens the amounts for claims.</li>
+<li><strong>Save:</strong> gray until something is changed.</li>
+</ul>
+<ol start="4" type="1">
+<li>Switch <strong>Mark meals served when a child checks out</strong> on or off.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>With the switch on, a child who left before lunch also gets the lunch recorded, so correct such days by hand.</p>
+<h2 id="a22-how-to-set-the-food-program-of-a-child">How to set the Food Program of a child</h2>
+<p>The <strong>Food Program</strong> of a child is <strong>Free</strong>, <strong>Reduced</strong>, <strong>Paid</strong>, <strong>Not Claimable</strong> or <strong>No food program</strong>. To change it:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Record Meals Served</strong>.</li>
+<li>Click the <strong>Food Program</strong> next to the child and choose the group. The change is saved at once, without a message.</li>
+</ol>
+<p>The same choice is called <strong>Food Program Designation</strong> on the child's profile.</p>
+<h2 id="a22-how-to-get-the-meal-reports">How to get the meal reports</h2>
+<p>The meal reports are under <strong>Reports</strong> in the group <strong>Meal Tracking</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Reports</strong>.</li>
+<li>Type "meal" in <strong>Search Reports</strong>.</li>
+<li>Click the report.</li>
+<li>Choose the dates, the rooms and the meals. An empty room list means all rooms.</li>
+<li>Click <strong>Generate Report</strong>. The messages "Report request submitted" and "Report generated" show.</li>
+<li>Click <strong>View</strong> or <strong>Download</strong> under <strong>Reports generated today</strong>.</li>
+</ol>
+<p>The table below shows what each meal report is for:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Report</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Meal Counts Report</strong></td>
+<td>The number of children per meal and age group for each day, from <strong>Record Meals Served</strong>. <strong>Export empty PDF</strong> gives a blank form for paper</td>
+</tr>
+<tr class="even">
+<td><strong>Meals Served &amp; Claimed Summary</strong></td>
+<td>Meals served, claimed and not claimed per food program group or room, with the estimated amount when rates are set</td>
+</tr>
+<tr class="odd">
+<td><strong>Claimed Meal Count</strong></td>
+<td>One line per day with the claimed meals and a total</td>
+</tr>
+<tr class="even">
+<td><strong>Meal Tracking Monthly Summary</strong></td>
+<td>A month summary from posts (<strong>Activities (existing)</strong>, chosen at the start) or from <strong>Meal Planner (new)</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="a22-meal-record-settings-what-the-school-chooses-and-what-is-fixed">Meal record settings: what the school chooses and what is fixed</h2>
+<p>The table below shows what the school decides about meal records:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Recording at check-out</td>
+<td>Yes, with the switch in the settings of <strong>Meal Planner</strong></td>
+</tr>
+<tr class="even">
+<td>Food Program of a child</td>
+<td>Yes, per child</td>
+</tr>
+<tr class="odd">
+<td>The five choices <strong>Free</strong>, <strong>Reduced</strong>, <strong>Paid</strong>, <strong>Not Claimable</strong> and <strong>No food program</strong></td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Recording a future day</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a22-meal-record-limits-and-workarounds">Meal record limits and workarounds</h2>
+<ul>
+<li>A meal without a planned menu can't be recorded. Plan the menu for that day first; this also works for an earlier day.</li>
+<li>Ticks are lost when you leave the tab before <strong>Mark as Served</strong>. Save after each room.</li>
+<li>A claimed meal can't be unticked. Unclaim it on the <strong>Claims</strong> tab first.</li>
+</ul>
+<h2 id="a22-when-recording-meals-doesnt-work-as-expected">When recording meals doesn't work as expected</h2>
+<h3 id="a22-claimed-unclaim-it-in-the-claims-tab-before-unticking">"Claimed. Unclaim it in the Claims tab before unticking."</h3>
+<p>The message "Claimed. Unclaim it in the Claims tab before unticking." shows on a meal that is already claimed. To remove it:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong> and click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Claims</strong> and go to the same day.</li>
+<li>Click <strong>Claimed</strong> next to the child's meal, so that it says <strong>Claim</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Click <strong>Record Meals Served</strong>, untick the meal and click <strong>Mark as Served</strong>.</li>
+</ol>
+<h2 id="a22-questions-about-recording-meals-this-article-does-not-answer">Questions about recording meals this article does not answer</h2>
+<ul>
+<li>What can staff do with the menu in the staff app? "Calendar: where each Calendar page is in the staff app" explains it.</li>
+<li>Which records must be kept for CACFP? Ask your sponsor or state agency.</li>
+</ul>
+</body>
+</html>

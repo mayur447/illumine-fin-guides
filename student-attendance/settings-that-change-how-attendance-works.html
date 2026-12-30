@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: settings that change how attendance works</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-settings-that-change-how-attendance-works">Attendance:
+settings that change how attendance works</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: Every switch and field on the Attendance page in the Settings
+menu, what it changes on the website, and the check-in and check-out
+form switches<br />
+See also: Attendance: how to check students in, check them out and mark
+them absent on the website; Attendance: staff check-in, check-out and
+absence on the website; Attendance: how to find and use the Attendance
+QR code; Parents and the school website: switch parts of the parent app on or off</p>
+<p>Use this article to find the Attendance setting that explains why a
+check-in dialog asks for something, hides something or behaves
+differently, and to change it safely. It is for Admin users in the US
+region.</p>
+<h2 id="customer-questions-about-attendance-settings">Customer questions
+about attendance settings</h2>
+<p>School staff ask these questions about attendance settings:</p>
+<ul>
+<li>"Why does check-in ask for a temperature?"<br />
+</li>
+<li>"How do I make temperature required, or hide it?"<br />
+</li>
+<li>"Why is the time locked to the current time?"<br />
+</li>
+<li>"Why do staff get a Late tag when I didn't tick it?"<br />
+</li>
+<li>"How do I turn off the Not Scheduled count?"<br />
+</li>
+<li>"Where do I change the leave types, kiosk code or location?"<br />
+</li>
+<li>"Where do I make the check-in form compulsory?"<br />
+</li>
+<li>"How do I turn on automatic check-out?"</li>
+</ul>
+<h2 id="short-answer-about-attendance-settings">Short answer about
+attendance settings</h2>
+<p>Attendance settings are on the <strong>Attendance</strong> page in
+the <strong>Settings</strong> menu (the page is titled <strong>Platform
+Settings</strong>). The page has general settings, <strong>Kiosk
+Mode</strong>, geofencing, three columns of switches for students, staff
+and shared access, and a <strong>Check-in / Check-out Form</strong>
+section. After changing anything the Admin clicks <strong>Save</strong>
+(a red "Unsaved changes" label shows until then) and sees "Successfully
+Saved Attendance &amp; Leave settings".</p>
+<h2 id="who-can-use-attendance-settings-and-where">Who can use
+attendance settings and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Admin users who can open
+<strong>Settings</strong> on the US website. A change applies to the
+whole school.</li>
+<li><strong>Does not apply to:</strong> The steps that staff and parents
+see in the Illumine app or at the kiosk. The switches for them are on
+this page, and the app steps are covered in "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" and "Parent App: check a child in or out, and the check-in form".</li>
+</ul>
+<h2 id="how-attendance-settings-work">How attendance settings work</h2>
+<p>Each switch changes a dialog, a tile or a rule for everyone at the
+school. The website only shows the effect of some of them; the rest act
+in the app, the kiosk or in the background. The table in this article
+says "Website" for an effect that shows on the website and "App" for an
+effect that shows in the Illumine app or at the kiosk.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/36-settings-attendance.png"
+alt="Settings Attendance page top with general settings, kiosk mode and geofencing" /></p>
+<p>Screenshot: This shows the top of the attendance settings page, reached
+from <strong>Attendance</strong> in the <strong>Settings</strong>
+menu.</p>
+<ul>
+<li><strong>Student Leave Type list with Add Value and Add:</strong> the
+same list as the <strong>Settings</strong> button on the <strong>Student
+Leaves</strong> tab and <strong>Mark Absent</strong>; x removes a
+type.<br />
+</li>
+<li><strong>Default Temperature Unit:</strong> <strong>for example Fahrenheit (°F)</strong>; the unit shown in temperature
+fields.<br />
+</li>
+<li><strong>Late Threshold (in minutes):</strong> for example 5.
+It decides when a staff check-in or check-out gets an automatic
+<strong>Late</strong> tag; it does not tag students on the
+website.<br />
+</li>
+<li><strong>Kiosk Mode and Geo Fencing:</strong> see "Attendance: how to
+find and use the Attendance QR code".<br />
+</li>
+<li><strong>Cancel and Save:</strong> at the bottom of the page.</li>
+</ul>
+<h3
+id="attendance-access-control-switches-for-students-and-staff">Attendance
+Access Control switches for students and staff</h3>
+<p>The attendance settings page has three columns of switches below the
+general settings.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/37-settings-access-control.png"
+alt="Attendance Access Control switches for students and staff" /></p>
+<p>Screenshot: This shows the access-control switches section of the
+attendance settings, reached by scrolling the
+<strong>Attendance</strong> page in the <strong>Settings</strong>
+menu.</p>
+<ul>
+<li><strong>Student column, Staff column and Enable/Disable Access
+column:</strong> the switches explained under "What each attendance
+switch does".<br />
+</li>
+<li><strong>Switch state:</strong> blue means on and grey means off; example states are in the table under "What each attendance
+switch does".</li>
+</ul>
+<h2
+id="how-changing-an-attendance-setting-works-from-start-to-finish">How
+changing an attendance setting works from start to finish</h2>
+<p>Changing an attendance setting always follows this chain.</p>
+<ol>
+<li><strong>An Admin opens the Attendance page in the Settings
+menu.</strong> The page shows the current state of every switch.</li>
+<li><strong>The Admin changes a switch or field.</strong> The label
+"Unsaved changes" appears; nothing has changed for anyone.</li>
+<li><strong>The Admin clicks Save.</strong> The toast "Successfully Saved
+Attendance &amp; Leave settings" appears and the setting is live for the
+school.</li>
+<li><strong>Staff see it the next time they open the dialog or
+page.</strong> Example: with temperature mandatory, the <strong>Check
+In</strong> dialog shows a required <strong>Temperature (°F)</strong>
+field.</li>
+<li><strong>Switching it off again reverses it.</strong> Records already
+saved keep the data that was entered.</li>
+</ol>
+<h2
+id="how-schools-describe-attendance-setting-problems-and-what-each-one-means">How
+schools describe attendance setting problems, and what each one
+means</h2>
+<p>Schools use their own words for settings.</p>
+<ul>
+<li><strong>"It's asking me for temperature":</strong> <strong>Make
+Student Check-in temperature mandatory</strong> or the check-out version
+is on, with <strong>Hide temperature field while taking
+attendance</strong> off.<br />
+</li>
+<li><strong>"I can't pick a time":</strong> <strong>Override selected
+attendance time with current time</strong> is on for students or
+staff.<br />
+</li>
+<li><strong>"Staff got a Late tag I didn't choose":</strong>
+<strong>Disable automatic late-marking for staff</strong> is off, so the
+system marks late by itself.<br />
+</li>
+<li><strong>"Not Scheduled disappeared":</strong> <strong>Enable Program
+Based Attendance</strong> was turned off.<br />
+</li>
+<li><strong>"Parents don't get alerts":</strong> <strong>Disable Student attendance notification for parents</strong> is on. Switch it off and click <strong>Save</strong>. After that, staff see the box <strong>Send Notification to parent</strong> in the check-in and check-out dialogs, and it has to stay ticked. If one parent only gets nothing, the parent has switched <strong>Attendance</strong> off in the parent app's notification settings, or the phone blocks notifications.</li>
+<li><strong>"Form pops up at check-in":</strong> the check-in or
+check-out form is mandatory. It shows in the app or at the kiosk.<br />
+</li>
+<li><strong>"All our times are an hour off":</strong> check the
+<strong>Timezone</strong> on the <strong>School Details</strong> page
+first.</li>
+<li>"Parents must fill in a form at pickup" or "make the check-out questions required": switch on <strong>Make Student Check-out form mandatory</strong> in the attendance settings. The section "How to require the check-in and check-out form" has the switches. The form shows in the Illumine app and at the kiosk, not on the website.</li>
+</ul>
+<h2
+id="how-the-attendance-settings-page-connects-to-other-parts-of-illumine">How
+the Attendance settings page connects to other parts of Illumine</h2>
+<p>These rules show how attendance settings work with other
+features.</p>
+<ul>
+<li><strong>Depends on:</strong> Rooms, programs and staff roles that
+exist elsewhere in the account; <strong>Enable form for room(s)</strong>
+lists the school's rooms.<br />
+</li>
+<li><strong>Controls:</strong> The check-in and check-out dialogs, the
+tiles on <strong>Student Attendance</strong> and the late tag on
+<strong>Staff Attendance</strong>.<br />
+</li>
+<li><strong>When it changes:</strong> Turning <strong>Enable Program
+Based Attendance</strong> on or off changes the tiles immediately after
+<strong>Save</strong>; saved records do not change.<br />
+</li>
+<li><strong>Where the line is:</strong> The same <strong>Student Leave
+Type</strong> list appears here, in the <strong>Settings</strong> button
+on the <strong>Student Leaves</strong> tab and in <strong>Mark
+Absent</strong>; it is one list. It is edited here or with the
+<strong>Settings</strong> button on <strong>Student Leaves</strong>, and
+<strong>Mark Absent</strong> only shows it.</li>
+<li><strong>Read more:</strong> "Parents and the school website: switch parts of the parent app on or off" explains the switches that change what parents see in the app.</li>
+</ul>
+<h2 id="what-each-attendance-switch-does">What each attendance switch
+does</h2>
+<p>The table lists each attendance switch, an example state (each school sets its own), and what it does. "Website"
+means the effect shows on the website. "App" means the switch is set
+here and its effect shows in the Illumine app or at the kiosk, which "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" and "Parent App: check a child in or out, and the check-in form" cover. "Background" means
+Illumine does it by itself later.</p>
+<table>
+<colgroup>
+<col style="width: 37%" />
+<col style="width: 5%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Switch</th>
+<th>Example state</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Disable Student attendance notification for parents</td>
+<td>On</td>
+<td>App: parent notifications for attendance. Website: with it off, the check-in and check-out dialogs have a ticked box Send Notification to parent; with it on, the box is not there</td>
+</tr>
+<tr class="even">
+<td>Auto-send daily activity report post student check-out</td>
+<td>On</td>
+<td>App: the daily report after check-out</td>
+</tr>
+<tr class="odd">
+<td>Enable attendance signature for Student</td>
+<td>Off</td>
+<td>No field on the website dialogs; App: the signature is asked in the
+app</td>
+</tr>
+<tr class="even">
+<td>Override selected attendance time with current time for student</td>
+<td>Off</td>
+<td>Website: the dialogs show a fixed current time with no hour or
+minute selectors, and <strong>Edit</strong> loses the pencil icon
+(✎)</td>
+</tr>
+<tr class="odd">
+<td>Make Student Check-in temperature mandatory</td>
+<td>Off</td>
+<td>Website: a required <strong>Temperature (°F)</strong> field</td>
+</tr>
+<tr class="even">
+<td>Make Student Check-out temperature mandatory</td>
+<td>Off</td>
+<td>Website: the same field at check-out</td>
+</tr>
+<tr class="odd">
+<td>Enable Program Based Attendance</td>
+<td>On</td>
+<td>Website: the <strong>Not Scheduled</strong> tile exists; off, it is
+gone and all children show <strong>Pending</strong></td>
+</tr>
+<tr class="even">
+<td>Enable automatic student check-out</td>
+<td>Off</td>
+<td>Background: at the time that the school chooses in the box next to the switch, for example
+5:30 PM, checks out students who are still checked in</td>
+</tr>
+<tr class="odd">
+<td>Disable automatic late-marking for staff</td>
+<td>Off</td>
+<td>Website: off, the first check-in of the day gets a
+<strong>Late</strong> tag when it is later than the start plus the
+threshold, and a check-out gets one when it is later than the end plus
+the threshold (a check-in at 10:32 AM with an 8:00 AM start got it); on,
+no tag was added at 10:46 AM</td>
+</tr>
+<tr class="even">
+<td>Enable attendance signature for staff</td>
+<td>Off</td>
+<td>App: staff sign on the screen when they check in or out; the website
+dialogs have no signature</td>
+</tr>
+<tr class="odd">
+<td>Override selected attendance time with current time for staff</td>
+<td>Off</td>
+<td>Website: the staff dialog shows a fixed time</td>
+</tr>
+<tr class="even">
+<td>Enable automatic staff check-out</td>
+<td>Off</td>
+<td>Background: at the time that the school chooses in the box next to the switch, checks out
+staff who are still checked in</td>
+</tr>
+<tr class="odd">
+<td>Enable Room Mode PIN</td>
+<td>Off</td>
+<td>App: in room mode on a shared tablet, staff tap their name and type
+their PIN</td>
+</tr>
+<tr class="even">
+<td>Enable Room Mode Password</td>
+<td>Off</td>
+<td>App: room mode asks for one shared password</td>
+</tr>
+<tr class="odd">
+<td>Enable Room Focus</td>
+<td>Off</td>
+<td>App: the tablet shows the list of one room at a time, for a tablet
+that stays in one classroom</td>
+</tr>
+<tr class="even">
+<td>Disable Photo for attendance</td>
+<td>On</td>
+<td>App: on, no photo is taken at check-in or check-out; off, the app takes a photo; no change on
+the website. The <strong>Attendance</strong> settings have no option named "mandatory photo" or "photo required"</td>
+</tr>
+<tr class="odd">
+<td>Disable room change</td>
+<td>On</td>
+<td>Website: off, the student check-in dialog has a required
+<strong>Room</strong> field and <strong>Edit Attendance</strong> has a
+pencil icon (✎) beside the room; on, the room is saved by itself. App:
+moving a child between rooms</td>
+</tr>
+<tr class="even">
+<td>Display all rooms during room transition</td>
+<td>On</td>
+<td>App: which rooms are offered when a child is moved to another
+room</td>
+</tr>
+<tr class="odd">
+<td>Allow bluetooth thermometer</td>
+<td>Off</td>
+<td>App: lets the app read a temperature from a bluetooth
+thermometer</td>
+</tr>
+<tr class="even">
+<td>Enable automatic update to absent for staff and students who are
+marked pending or absent</td>
+<td>Off</td>
+<td>Background: once a day after the school day, people with no check-in
+are marked absent</td>
+</tr>
+<tr class="odd">
+<td>Hide temperature field while taking attendance</td>
+<td>On</td>
+<td>Website: with it off, the student temperature field appears in the
+dialogs (optional unless mandatory), and the staff field appears
+too</td>
+</tr>
+</tbody>
+</table>
+<h2 id="how-to-make-temperature-required-at-check-in">How to make
+temperature required at check-in</h2>
+<p>Two switches in the attendance settings add a required temperature
+field to the student check-in and check-out dialogs.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/39-student-temp-dialog.png"
+alt="The student check-in dialog with a required Temperature field" /></p>
+<p>Screenshot: This shows the student <strong>Record Attendance</strong>
+dialog with temperature required, after <strong>Make Student Check-in
+temperature mandatory</strong> was switched on.</p>
+<ul>
+<li><strong>Temperature field:</strong> required, in °F; any number is
+accepted, with no range check (for example 5 was accepted).<br />
+</li>
+<li><strong>Fixed time:</strong> the dialog in this picture shows the
+current time with no selectors because <strong>Override selected
+attendance time with current time for student</strong> was also on when
+the picture was taken.<br />
+</li>
+<li><strong>Row result:</strong> after saving, a thermometer icon
+appears next to <strong>By</strong> with a hover text such as "5 F" (not
+in this picture).<br />
+</li>
+<li><strong>Edit Attendance:</strong> does not show temperature.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Switch off <strong>Hide temperature field while taking
+attendance</strong>.</li>
+<li>Switch on <strong>Make Student Check-in temperature
+mandatory</strong>, <strong>Make Student Check-out temperature
+mandatory</strong>, or both.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Go to <strong>Attendance</strong>, click <strong>Student
+Attendance</strong> and click <strong>Check In</strong> on a child's row
+to see the result. The dialog shows "Temperature (°F)" with a star.
+Leaving it empty shows "Please enter all the details to continue" and
+"Please enter temperature".</li>
+</ol>
+<h2 id="how-to-require-the-check-in-and-check-out-form">How to require
+the check-in and check-out form</h2>
+<p>The <strong>Check-in / Check-out Form</strong> section holds four
+switches and a room list.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/38-settings-forms.png"
+alt="The Check-in and Check-out Form section of attendance settings" /></p>
+<p>Screenshot: This shows the <strong>Check-in / Check-out Form</strong>
+section of the <strong>Attendance</strong> page in the
+<strong>Settings</strong> menu.</p>
+<ul>
+<li><strong>Make Student Check-in form mandatory and Make Student
+Check-out form mandatory:</strong> for example both off.<br />
+</li>
+<li><strong>Enable form for room(s):</strong> "Students in selected
+room(s) will see the check-in/checkout form. Leave empty to enable it
+for all rooms."<br />
+</li>
+<li><strong>Make Staff Check-in form mandatory and Make Staff Check-out
+form mandatory:</strong> for example both on.<br />
+</li>
+<li><strong>Where the forms show:</strong> in the Illumine app and at
+the kiosk. They add no step on the website. Example: in the demo account, with
+all four switches on, the check-in and check-out dialogs on the website
+showed no form and saved as usual.<br />
+</li>
+<li><strong>Where form answers are read:</strong> in the
+<strong>Check-In/Check-Out Form Records</strong> report.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Scroll to <strong>Check-in / Check-out Form</strong>.</li>
+<li>Switch on the forms that should be required, for students, for staff
+or for both.</li>
+<li>Choose rooms in <strong>Enable form for room(s)</strong>, or leave
+it empty for all rooms.</li>
+<li>Click <strong>Save</strong>. The message "Successfully Saved
+Attendance &amp; Leave settings" shows.</li>
+</ol>
+<h2 id="can-a-parent-be-made-to-fill-in-a-form-before-check-in-or-check-out">Can a parent be made to fill in a form before check-in or check-out?</h2>
+<p>Yes, with the check-in form and the check-out form of the school. With <strong>Make Student Check-in form mandatory</strong> or <strong>Make Student Check-out form mandatory</strong> switched on, the form is asked in the app or at the kiosk when a child is checked in or out. The school writes its questions. It has these limits:</p>
+<ul>
+<li><strong>It is for all children</strong> of the chosen rooms. It can't be asked for one child or one parent only.</li>
+<li><strong>It has no signature question.</strong> The types are Number, Text, Yes/No Checkbox, Dropdown, Date and Parent Note. A Yes/No question such as "I have read today's incident report" can stand for a confirmation. A signature at check-in and check-out is a separate switch, <strong>Enable attendance signature for Student</strong>.</li>
+<li><strong>It is not a form from the Forms menu,</strong> for example a permission slip or an incident report that a parent has to sign. Share such a form with the family, send a reminder, and let staff ask for the signature at pickup when it is needed on the same day.</li>
+<li><strong>The website does not ask for it.</strong> When staff check the child in or out on the website, no form shows.</li>
+</ul>
+<h2 id="n33-pickup-person-check-out-form">How an authorized pickup person fills in the check-out form</h2>
+<p>An authorized pickup person fills in the check-out form at the kiosk, the school's tablet, or in the parent app. The kiosk needs no app and no sign-in:</p>
+<ol type="1">
+<li>The pickup person types their own 4-digit <strong>Kiosk PIN</strong> on the tablet.</li>
+<li>They choose the child and <strong>Check Out</strong>.</li>
+<li>They answer the questions of the check-out form.</li>
+<li>They tap <strong>Done</strong>.</li>
+</ol>
+<p>The form is asked while <strong>Make Student Check-out form mandatory</strong> is on, on <strong>Attendance</strong> in <strong>Settings</strong>. The person has to be under <strong>Additional Authorized Pickup</strong> on the child's <strong>Profile</strong> tab, where staff also find the PIN. When staff check the child out on the website, no form is asked. The answers are in the report <strong>Check-In/Check-Out Form Records</strong>.</p>
+<h2 id="pickup-person-health-check-on-phone">Can an authorized pickup person fill in the health check (check-in form) or the check-out form on their own phone?</h2>
+<p>Yes. An authorized pickup person, such as a grandparent or nanny, can fill in the daily check-in form with the health questions, and the check-out form, in the parent app on their own phone. This works from version 627 of the parent app for iPhone. The person signs in with the email or phone number on the pickup card, and then:</p>
+<ol type="1">
+<li>Tap <strong>Home</strong>.</li>
+<li>Tap the page icon next to the child's name. It opens the <strong>Check-in form</strong> with the health questions.</li>
+<li>Answer the questions and tap <strong>Save</strong>. The check-in form is then sent.</li>
+<li>At pickup, when the school also uses a check-out form, tap the page icon again. It now opens the <strong>Check Out Form</strong>. Answer the questions and tap <strong>Save</strong>.</li>
+</ol>
+<p>Parents get the check-out form the same way. When the app still shows the <strong>Check-in form</strong> at pickup, nobody has sent today's check-in form in the app for this child yet. A check-in recorded by staff does not count as the form. Send the check-in form, then tap the page icon again.</p>
+<p>Saving the form does not check the child in or out. The person still scans the school's code, or staff record the check-out. The answers show on the <strong>Timeline</strong> tab of the child's profile, with the name of the pickup person.</p>
+<h2 id="where-to-read-check-in-and-check-out-form-answers">Where to see the answers of a check-in form or check-out form that a parent, grandparent or pickup person filled in</h2>
+<p>The answers of the daily check-in form and check-out form are on the child's <strong>Timeline</strong> tab, and not on the <strong>Forms</strong> tab or the <strong>Forms</strong> page. To read the answers for one child:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> and click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Timeline</strong> tab.</li>
+<li>Look under the date for <strong>Check in Form</strong> or <strong>Checkout Form</strong>. It shows the name of the person who filled it in, the time, each question and the answer.</li>
+</ol>
+<p>For many children at once, use the report <strong>Check-In/Check-Out Form Records</strong>: go to <strong>Reports</strong>, and choose it with the attendance reports. It has one column for each question.</p>
+<h2 id="how-to-add-a-question-to-the-check-in-or-check-out-form">How to add a question to the check-in or check-out form</h2>
+<p>The questions of the check-in and check-out forms are written by the school. They are on <strong>Forms</strong> in <strong>Settings</strong>, and the switches that make the forms mandatory are on <strong>Attendance</strong> in <strong>Settings</strong>. To add a question:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Forms</strong>.</li>
+<li>Click <strong>Check-in form</strong> or <strong>Checkout Form</strong> for children, or <strong>Staff check-in form</strong> or <strong>Staff checkout form</strong> for staff.</li>
+<li>Click <strong>Add Form Item</strong>.</li>
+<li>Choose a <strong>Type</strong>. The checkout form for children offers Number, Text, Yes/No Checkbox, Dropdown, Date and Parent Note.</li>
+<li>Type the question in <strong>Field Name</strong>, and tick <strong>Mandatory</strong> when this question can't be left empty.</li>
+<li>Click <strong>Submit</strong>. The message "Form item saved" shows, and the question is in the list with its type.</li>
+</ol>
+<p>Example: a Yes/No question "Any fever, cough or rash in the last 24 hours?"; each school writes its own questions. A form with no question shows an empty page with <strong>Add Form Item</strong>.</p>
+<p><strong>Mandatory</strong> on a question and the switch that makes a form mandatory are two different settings. <strong>Mandatory</strong> means that this one question needs an answer. The switches, such as <strong>Make Student Check-in form mandatory</strong>, decide whether the form is asked at all when someone checks in or out. "How to require the check-in and check-out form" has those steps.</p>
+<p>The form is asked in the app or at the kiosk, not in the check-in windows on the website. The answers are in the report <strong>Check-In/Check-Out Form Records</strong>, with one column for each question.</p>
+<h2 id="time-zone-and-school-timings-behind-attendance-times">Time zone
+and school timings behind attendance times</h2>
+<p>A school's time zone is on the <strong>School Details</strong> page
+in the <strong>Settings</strong> menu, not on the
+<strong>Attendance</strong> page.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/46-school-details-timezone-edit.png"
+alt="The School Info dialog with School Name and Timezone" /></p>
+<p>Screenshot: This shows the dialog that opens from the pencil icon beside
+<strong>School Info</strong> on the <strong>School Details</strong> page
+in the <strong>Settings</strong> menu; its title reads <strong>User
+Info</strong>.</p>
+<ul>
+<li><strong>Timezone:</strong> a drop-down; Example:
+<strong>Asia/Kolkata</strong> in the demo account. Each school has its
+own.<br />
+</li>
+<li><strong>School Name:</strong> the display name shown in the
+header.<br />
+</li>
+<li><strong>Cancel and Submit:</strong> <strong>Cancel</strong> closes
+without saving; <strong>Submit</strong> saves.<br />
+</li>
+<li><strong>Other values on the page:</strong> <strong>Working
+Days</strong>, <strong>School Timings</strong> and <strong>Session
+Year</strong> are listed further down the <strong>School
+Details</strong> page (Example: Monday to Friday, 8:00 am to 1:00 pm and
+01/01/2026 to 01/01/2027).<br />
+</li>
+<li><strong>When times look one hour off:</strong> the
+<strong>Timezone</strong> is the first value to check.</li>
+</ul>
+<h2
+id="what-changing-the-timezone-does-to-check-ins-that-are-already-saved">What
+changing the Timezone does to check-ins that are already saved</h2>
+<p>Changing the <strong>Timezone</strong> does not rewrite attendance
+records that are already saved. It changes the clock time that Illumine
+shows for them. Every saved check-in and check-out time is shown in the
+new time zone, so each time moves by the difference between the two time
+zones.</p>
+<ul>
+<li>Example: with <strong>Asia/Kolkata</strong>, a child's check-in
+showed 08:30 AM and the check-out showed 12:00 AM. After the Timezone
+was changed to <strong>America/New_York</strong>, the same record showed
+a check-in of 10:00 PM and a check-out of 01:30 PM. That is 10 hours 30
+minutes earlier, the difference between the two time zones.</li>
+<li>The record stays on the same date. The check-in of 12/21/2026 was
+still listed under 12/21/2026 after the change, although its new clock
+time, 10:00 PM, belongs to the evening before.</li>
+<li>The counts on the cards for that day did not change. Example: Check
+Out stayed at 43.</li>
+<li>The change applies at once. <strong>Submit</strong> shows the
+message "Saved", and there is no confirmation step.</li>
+<li>Other times on <strong>School Details</strong> move in the same way.
+Example: <strong>School Timings</strong> changed from 8:00 am - 1:00 pm
+to 9:30 pm - 2:30 am, and <strong>Session Year</strong> changed from
+01/01/2026 - 01/01/2027 to 12/31/2025 - 12/31/2026.</li>
+<li>Changing the Timezone back brings the old times back. After the school was set to <strong>Asia/Kolkata</strong> again, the same record
+showed 08:30 AM and 12:00 AM again, and School Timings showed 8:00 am -
+1:00 pm.</li>
+<li><strong>Times recorded live while the Timezone was wrong</strong> (a
+check-in made at the moment the child arrived) show the correct time
+once the correct Timezone is set.</li>
+<li><strong>Times typed by hand while the Timezone was wrong</strong>
+also move by the same difference, so they show a wrong time afterwards.
+Look at a few records that staff typed or edited, and correct them with
+<strong>Edit</strong>.</li>
+<li>After a school corrects its Timezone, it checks <strong>School
+Timings</strong> and <strong>Session Year</strong> on <strong>School
+Details</strong>, because those values are shown in the new time zone
+too.</li>
+</ul>
+<p>How to change the Timezone of a school:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>School Details</strong>.</li>
+<li>Click the pencil icon (✎) beside <strong>School Info</strong>. A
+dialog titled <strong>User Info</strong> opens.</li>
+<li>Click the <strong>Timezone</strong> drop-down and type the name of
+the time zone. Example: America/New_York.</li>
+<li>Click the time zone in the list.</li>
+<li>Click <strong>Submit</strong>. The message "Saved" shows.</li>
+</ol>
+<h2 id="how-to-let-staff-choose-the-room-at-check-in">How to let staff
+choose the room at check-in</h2>
+<p>Use this when a child or a group changes rooms during the day and the
+school wants the right room on each check-in.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/54-check-in-room.png"
+alt="The student check-in dialog with a required Room field" /></p>
+<p>Screenshot: This shows the student <strong>Record Attendance</strong>
+dialog on the website when <strong>Disable room change</strong> is
+switched off.</p>
+<ul>
+<li><strong>Check-in time and Mark late check-in:</strong> the same as
+in the usual dialog.<br />
+</li>
+<li><strong>Room, with a star:</strong> a required list of the school's
+rooms. It opens empty, also for a child with one room.<br />
+</li>
+<li><strong>Notes, Tap to dictate and Notify Staff:</strong> the same as
+in the usual dialog.<br />
+</li>
+<li><strong>Cancel and Check-in:</strong> <strong>Check-in</strong> with
+no room chosen shows "Please enter all the details to continue" and
+"Please select room".</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Switch off <strong>Disable room change</strong> under
+<strong>Enable/Disable Access</strong>.</li>
+<li>Click <strong>Save</strong>. The message "Successfully Saved
+Attendance &amp; Leave settings" shows.</li>
+</ol>
+<p>After the change every student check-in on the website needs a room.
+Switch it on again to let Illumine save the child's own room without
+asking.</p>
+<h2 id="what-late-threshold-does">What Late Threshold does</h2>
+<p><strong>Late Threshold (in minutes)</strong> is the number of minutes
+that staff can check in after their start, or check out after their end,
+without a <strong>Late</strong> tag. The start and end are the
+<strong>Shift Start Time</strong> and <strong>Shift End Time</strong> on
+the staff profile. When the profile has no shift, the <strong>School
+Timings</strong> are used.</p>
+<ul>
+<li>Example: in the demo account the school opens at 8:00 AM and the
+threshold is 5. A first staff check-in at 8:04 AM or 8:05 AM got no tag,
+and one at 8:06 AM got <strong>Late</strong>, all with the late box
+unticked.</li>
+<li>Example with a shift: a staff member with a shift start of 9:00 AM
+in the same school got no tag at 8:30 AM and 9:04 AM, and got
+<strong>Late</strong> at 9:06 AM.</li>
+<li>Example for check-out: the school closes at 1:00 PM. A staff
+check-out at 1:04 PM got no tag, and one at 1:06 PM got
+<strong>Late</strong>.</li>
+<li>It works only while <strong>Disable automatic late-marking for
+staff</strong> is switched off.</li>
+<li>It counts for the first check-in of the day. A second check-in on
+the same day got no automatic tag.</li>
+<li>It does not tag students on the website; for students the
+<strong>Late</strong> tag comes from the box in the dialog.</li>
+</ul>
+<h2 id="attendance-settings-limits-and-workarounds">Attendance settings
+limits and workarounds</h2>
+<ul>
+<li>Switch states belong to the whole school; there is no per-user
+setting.</li>
+<li>Settings marked "App" are changed here, and their effect is seen in
+the app or at the kiosk.</li>
+<li>Changes need <strong>Save</strong>; leaving the page loses
+them.</li>
+</ul>
+<h2 id="when-attendance-settings-dont-work-as-expected">When attendance
+settings don't work as expected</h2>
+<h3 id="i-switched-a-setting-on-but-nothing-changed">"I switched a
+setting on but nothing changed"</h3>
+<p><strong>Save</strong> was not clicked, or the effect shows only in
+the app. Look for the toast "Successfully Saved Attendance &amp; Leave
+settings".</p>
+<h3 id="the-temperature-field-is-not-there">"The temperature field is
+not there"</h3>
+<p><strong>Hide temperature field while taking attendance</strong> is
+on. Switch it off and save.</p>
+<h2 id="n51-automatic-check-out-at-a-set-time">Check out all children or staff automatically at a set time, for example 5:30 PM</h2>
+<p>Yes, Illumine can check out everyone who is still checked in at a time that your school chooses. There is one switch for children and one for staff, and each has its own time. It counts for the whole center, not for one room.</p>
+<ol>
+<li>Go to <strong>Settings</strong> and click <strong>Attendance</strong>.</li>
+<li>Under <strong>Attendance Access Control</strong>, switch on <strong>Enable automatic student check-out</strong>. For staff, switch on <strong>Enable automatic staff check-out</strong>.</li>
+<li>A box with a time, for example 1:00 PM, shows next to the switch. Click it and choose the hour, the minutes and PM, for example 5:30 PM.</li>
+<li>Click <strong>Save</strong>. While "Unsaved changes" shows next to the button, nothing is saved yet.</li>
+</ol>
+<p>From then on, "Anyone still checked in at this time will be automatically checked out by the system", as the i icon next to the box says. The box may not offer times before your school closes. Example: for a school with the closing time 1:00 PM in <strong>School Timings</strong>, the list starts at 1:00 PM.</p>
+<p>The saved check-out time is the time in the box, not the real pickup time. A child who stays later than this time is also checked out, so choose a time after your last pickup, and correct a wrong time with the pencil icon (✎) on the child's row. Children who were checked out by hand before are not changed.</p>
+<h2
+id="what-the-automatic-check-out-and-automatic-absent-switches-do">What
+the automatic check-out and automatic absent switches do</h2>
+<p>Three switches make Illumine record attendance by itself, in the
+background.</p>
+<ul>
+<li><strong>Enable automatic student check-out and Enable automatic
+staff check-out:</strong> check out everyone who is still checked in at the time that the school chooses, for example 5:30 PM. Each switch has its own time box. The steps are in "Check out all children or staff automatically at a set time". Both are for example off.</li>
+<li><strong>Enable automatic update to absent for staff and students who
+are marked pending or absent:</strong> once a day, after the school day
+ends in the school's time zone, people who were not checked in are
+marked absent. The time of the run cannot be chosen. It is for example off, so children with no check-in stay
+<strong>Pending</strong>.</li>
+<li><strong>Old days do not change:</strong> Example: in the demo account,
+switching the automatic absent setting on and saving did not change a
+past day that was still <strong>Pending</strong> (Monday 12/14/2026
+stayed at Pending 33).</li>
+</ul>
+<h2>How to stop a role from recording attendance by hand</h2>
+<p>Illumine has no single switch that turns off attendance by hand. What a role may record is set with permissions in <strong>Access Control</strong>, separately for children and for staff:</p>
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>For children, click <strong>Student Attendance</strong> and untick <strong>Record student attendance</strong> and <strong>Update student attendance details</strong>.</li>
+<li>For staff, click <strong>Staff Attendance</strong> and untick <strong>Record staff attendance</strong> and <strong>Update staff attendance</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p><strong>What changes:</strong> the page <strong>Student Attendance</strong> or <strong>Staff Attendance</strong> leaves the menu for everyone with that role. These permissions are for staff roles only. The switches for parents are on the page <strong>Attendance</strong> in <strong>Settings</strong>. Keep the ticks for at least one role, so that someone can still correct a mistake.</p>
+<h2 id="n173471-which-switch-lets-staff-choose-the-room-of-a-checkin">Which switch lets staff choose the room of a check-in</h2>
+<p>The switch is <strong>Disable room change</strong> under <strong>Enable/Disable Access</strong> on <strong>Attendance</strong> in <strong>Settings</strong>. Its name says what it stops: switched on, nobody can choose a room, and switched off, staff can.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th><strong>Disable room change</strong> on</th>
+<th><strong>Disable room change</strong> off</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Check-in on the website and in the staff app</td>
+<td>No <strong>Room</strong> field. The person is checked in to their own room</td>
+<td>The <strong>Room</strong> field shows, for every child and every staff member</td>
+</tr>
+<tr class="even">
+<td><strong>Edit</strong> of a saved record</td>
+<td>The room is plain text</td>
+<td>A pencil icon (✎) next to the room</td>
+</tr>
+<tr class="odd">
+<td><strong>Move</strong> in the staff app</td>
+<td>The sheet has no <strong>Room</strong> field</td>
+<td>The sheet asks for the new room</td>
+</tr>
+</tbody>
+</table>
+<p>Switch it off when teachers or children change rooms from day to day. Switch it on when each person stays in one room, because check-in is then one step shorter.</p>
+<h2
+id="questions-about-attendance-settings-this-article-does-not-answer">Questions
+about attendance settings this article does not answer</h2>
+<ul>
+<li>What staff see in the app and at the kiosk for each switch marked
+"App". See "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" and "Attendance: set up and use the kiosk and shared tablets, and fix a kiosk that is stuck".</li>
+<li>Which times parents see in the app after the <strong>Timezone</strong> is changed. Compare one check-in on the website with the same line on the parent's <strong>Attendance</strong> page after a change.</li>
+<li>Whether reports that were already generated change after the
+<strong>Timezone</strong> is changed; generate the report again to be
+sure of the times.</li>
+</ul>
+</body>
+</html>

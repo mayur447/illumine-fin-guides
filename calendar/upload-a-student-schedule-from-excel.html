@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: upload a Student Schedule from Excel</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a12-calendar-upload-a-student-schedule-from-excel">Calendar: upload a Student Schedule from Excel</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Add Schedule using excel: the file, its columns, Multiple day and Specified date range, and the messages<br /> See also: Calendar: plan the day of a room on Student Schedule; Calendar: every Calendar message and what it means</p>
+<p>Use this article to load the daily plan of one or more rooms into <strong>Student Schedule</strong> from one file. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a12-customer-questions-about-uploading-a-student-schedule">Customer questions about uploading a Student Schedule</h2>
+<p>School staff ask these questions about uploading a <strong>Student Schedule</strong>:</p>
+<ul>
+<li>"Can I upload the classroom schedule from Excel?"</li>
+<li>"Accent marks show as strange symbols after the upload."</li>
+<li>"Do I need a row for each day?"</li>
+<li>"Which date format does the file need?"</li>
+</ul>
+<h2 id="a12-short-answer-about-uploading-a-student-schedule">Short answer about uploading a Student Schedule</h2>
+<p>To upload a <strong>Student Schedule</strong>, click <strong>Add Schedule using excel</strong>, click <strong>Download Format</strong>, fill in one row per activity, upload the file and click <strong>Save</strong>. A window called <strong>Additional Details</strong> then asks whether the rows repeat on their weekday between two dates (<strong>Multiple day</strong>) or belong to the dates in the file (<strong>Specified date range</strong>), and for which rooms.</p>
+<h2 id="a12-who-can-use-the-student-schedule-upload-and-where">Who can use the Student Schedule upload and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with the permission <strong>Add or edit student schedule details</strong>.</li>
+</ul>
+<h2 id="a12-how-the-student-schedule-upload-works">How the Student Schedule upload works</h2>
+<p>The file for <strong>Student Schedule</strong> has no room column, because the room is chosen after the upload. One file can go to several rooms at once. With <strong>Multiple day</strong>, the <strong>day</strong> column decides on which weekday a row repeats. With <strong>Specified date range</strong>, the <strong>date</strong> column decides.</p>
+<h2 id="a12-how-the-student-schedule-upload-works-from-start-to-finish">How the Student Schedule upload works from start to finish</h2>
+<p>Uploading a <strong>Student Schedule</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff download the format and fill it in.</strong> One row is one activity with a start and an end time.</li>
+<li><strong>Staff upload it and read Data Preview.</strong> Nothing is saved yet.</li>
+<li><strong>Staff click Save and choose how the rows repeat.</strong> For one normal week, <strong>Multiple day</strong> needs one row per weekday and activity, and repeats them until the end date.</li>
+<li><strong>Staff choose the rooms.</strong> Each chosen room gets a copy of the plan.</li>
+<li><strong>Illumine saves the rows.</strong> The message is "Schedule uploaded", and families see the plan.</li>
+<li><strong>The rows are normal items afterwards.</strong> Staff change or delete them on the page like items added by hand.</li>
+</ol>
+<h2 id="a12-how-schools-describe-student-schedule-upload-problems-and-what-each-one-means">How schools describe Student Schedule upload problems, and what each one means</h2>
+<p>Schools use their own words for upload problems on <strong>Student Schedule</strong>:</p>
+<ul>
+<li><strong>"The é shows as a strange sign":</strong> the file was not saved as UTF-8. Save it in Excel as "CSV UTF-8" and upload it again.</li>
+<li><strong>"It went to the wrong room":</strong> the room is chosen in <strong>Additional Details</strong>. Delete the items in the wrong room and upload the file again.</li>
+<li><strong>"The type looks odd":</strong> a type in the file that the school doesn't have is saved with the word from the file. Use the exact names of the activity types.</li>
+<li><strong>"It repeats on the wrong day":</strong> look at the <strong>day</strong> column. <strong>Multiple day</strong> uses it.</li>
+<li><strong>"Please enter name":</strong> the first list or the dates are missing in <strong>Additional Details</strong>.</li>
+<li><strong>"I uploaded it twice":</strong> each item is there twice. <strong>Delete Schedule for Multiple Days</strong> removes both copies, so upload the file once more afterwards. To keep one copy, delete the extra item of each day with its trash icon.</li>
+</ul>
+<h2 id="a12-how-the-student-schedule-upload-connects-to-other-parts-of-illumine">How the Student Schedule upload connects to other parts of Illumine</h2>
+<p>These rules show how the <strong>Student Schedule</strong> upload works with other features:</p>
+<ul>
+<li><strong>Depends on the activity types:</strong> the <strong>category</strong> column should hold the names of the activity types of the school, as in the <strong>Type</strong> list of <strong>Add Schedule</strong>.</li>
+<li><strong>Depends on rooms:</strong> the rooms in <strong>Additional Details</strong> come from the <strong>Rooms</strong> page.</li>
+<li><strong>Is separate from the menu import:</strong> a file with meals for <strong>Meal Planner</strong> has its own format and its own <strong>Import</strong> button.</li>
+<li><strong>Is separate from the shift import:</strong> shifts of staff are imported on <strong>Staff Schedule</strong> with another file.</li>
+</ul>
+<h2 id="a12-how-to-upload-a-student-schedule">How to upload a Student Schedule</h2>
+<p>To upload a <strong>Student Schedule</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Click <strong>Add Schedule using excel</strong>.</li>
+<li>Click <strong>Download Format</strong> and open "Bulk Onboarding Schedule Format.csv".</li>
+<li>Fill in the rows and save the file.</li>
+<li>Drop the file in the box.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/rpono1.png" alt="Bulk upload page for a Student Schedule with Download Format, the upload box and instructions" /></p>
+<p>Screenshot: This shows the <strong>Bulk upload / Schedule</strong> page, reached by clicking <strong>Add Schedule using excel</strong> on <strong>Student Schedule</strong>.</p>
+<ul>
+<li><strong>Download Format:</strong> downloads the empty file.</li>
+<li><strong>Drop or Browse file here to upload:</strong> the box for the filled file.</li>
+<li><strong>Instructions to upload:</strong> for a <strong>multiple day</strong> schedule, fill in the columns except the date; for a <strong>specific date range</strong>, fill in the date too. The column <strong>centerIds</strong> stays empty in both cases.</li>
+<li><strong>Date format in the instructions:</strong> the page asks for YYYY-MM-DD and the file's header says MM/DD/YYYY. Both are accepted. In a US school the header must not say DD/MM/YYYY. If it does, the page was not loaded completely: wait a few seconds, click <strong>Download Format</strong> again and use the new file.</li>
+</ul>
+<ol start="7" type="1">
+<li>Check the rows in <strong>Data Preview</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/ca4q20.png" alt="Data Preview of a schedule file with date, day, times, title, category and description" /></p>
+<p>Screenshot: This shows the <strong>Data Preview</strong> of a schedule file, reached by choosing a file on the <strong>Bulk upload / Schedule</strong> page.</p>
+<ul>
+<li><strong>date and day:</strong> the date of the row and its weekday.</li>
+<li><strong>startTime and endTime:</strong> for example "10:00 AM" and "10:30 AM".</li>
+<li><strong>title, category and description:</strong> the title, the type of activity and the text for families.</li>
+<li><strong>centerIds with a red mark:</strong> an empty cell. Leave it empty for the open center.</li>
+<li><strong>Cancel:</strong> removes the file.</li>
+<li><strong>Save:</strong> opens <strong>Additional Details</strong>.</li>
+</ul>
+<ol start="8" type="1">
+<li>Click <strong>Save</strong>.</li>
+<li>Choose <strong>Multiple day</strong> or <strong>Specified date range</strong>, the dates and the rooms.</li>
+<li>Click <strong>Submit</strong>. The message "Schedule uploaded" shows.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/bubdrc.png" alt="Additional Details window with Multiple day, a start date, an end date and the room list" /></p>
+<p>Screenshot: This shows the <strong>Additional Details</strong> window, reached by clicking <strong>Save</strong> on the <strong>Data Preview</strong> of a schedule file.</p>
+<ul>
+<li><strong>First list:</strong> <strong>Multiple day</strong> repeats each row on its weekday between two dates. <strong>Specified date range</strong> uses the dates in the file.</li>
+<li><strong>Dates:</strong> the first and last day of the repeat, for <strong>Multiple day</strong>.</li>
+<li><strong>Room:</strong> one or more rooms that get the plan. Required.</li>
+<li><strong>Cancel:</strong> returns to the preview and saves nothing.</li>
+<li><strong>Submit:</strong> saves the plan.</li>
+</ul>
+<h2 id="a12-columns-of-the-student-schedule-file">Columns of the Student Schedule file</h2>
+<p>The table below shows what to write in each column of the <strong>Student Schedule</strong> file:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>date</strong></td>
+<td>The day of the activity, for <strong>Specified date range</strong>; empty for <strong>Multiple day</strong></td>
+</tr>
+<tr class="even">
+<td><strong>day</strong></td>
+<td>The weekday, such as Monday</td>
+</tr>
+<tr class="odd">
+<td><strong>startTime</strong> and <strong>endTime</strong></td>
+<td>Times such as 10:00 AM</td>
+</tr>
+<tr class="even">
+<td><strong>title</strong></td>
+<td>The name that staff and families see</td>
+</tr>
+<tr class="odd">
+<td><strong>category</strong></td>
+<td>The type of activity, such as Circle Time</td>
+</tr>
+<tr class="even">
+<td><strong>description</strong></td>
+<td>Details for families</td>
+</tr>
+<tr class="odd">
+<td><strong>centerIds</strong></td>
+<td>Empty for the open center</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a12-student-schedule-upload-limits-and-workarounds">Student Schedule upload limits and workarounds</h2>
+<ul>
+<li>The upload has no undo. Test it with one room and one day first.</li>
+<li>The file has no column for the room or for staff. Choose the rooms in <strong>Additional Details</strong>, and add staff afterwards with the pencil icon.</li>
+<li>An unknown type is not refused. Read the <strong>category</strong> column before you click <strong>Save</strong>.</li>
+</ul>
+<h2 id="a12-when-the-student-schedule-upload-doesnt-work-as-expected">When the Student Schedule upload doesn't work as expected</h2>
+<h3 id="a12-i-cant-submit-the-additional-details-window">"I can't submit the Additional Details window"</h3>
+<p>The <strong>Additional Details</strong> window asks for what is missing. "Please enter name" means that the first list or the dates are empty, and "Please select rooms" means that no room is chosen.</p>
+<h3>"The file was validated and saved, but nothing shows on Student Schedule"</h3>
+<p>The plan was saved for other days or another room than the ones you are looking at. The preview checks that each row can be read. It doesn't know which week you meant. Check these in order:</p>
+<ol>
+<li>The month in the <strong>date</strong> column. With <strong>Specified date range</strong>, the date in the file decides the day. A file that was copied from last month often still has the old month, and a date with the day first, such as 07/12/2026 for December 7, is read as July 12. Write December 7 as 12/07/2026.</li>
+<li>The first and last day. With <strong>Multiple day</strong>, the rows repeat only between the two dates in <strong>Additional Details</strong>.</li>
+<li>The room. Choose the room on <strong>Student Schedule</strong> that you ticked in <strong>Additional Details</strong>.</li>
+</ol>
+<p>To see whether the plan went to another month, open <strong>Student Schedule</strong> on the wrong date, for example the same day of last month. Delete the items there, correct the dates in the file and upload it again.</p>
+
+<h2 id="a12-questions-about-the-student-schedule-upload-this-article-does-not-answer">Questions about the Student Schedule upload this article does not answer</h2>
+<ul>
+<li>How many rows can one file have? The page gives no limit.</li>
+</ul>
+</body>
+</html>

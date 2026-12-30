@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Changing billing settings, late fees, payment modes and switching billing off</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-changing-billing-settings-late-fees-payment-modes-and-switching-billing-off">Tuition
+&amp; Billing: Changing billing settings, late fees, payment modes and
+switching billing off</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-23</p>
+<p>Owns: the <strong>Billing Settings</strong> page
+(<strong>Billing</strong> in <strong>Settings</strong>), its
+<strong>Switch On / Off Billing</strong> tab, the <strong>Update tuition
+plans</strong> dialog, and the Billing permissions in <strong>Access
+Control</strong> in <strong>Settings</strong></p>
+<p>See also: Tuition &amp; Billing: What each page in the Tuition &amp;
+Billing menu is for; Tuition &amp; Billing: Automatic payment reminder
+emails; Tuition &amp; Billing: Changing how the invoice PDF looks;
+Tuition &amp; Billing: Recording a payment and checking payments</p>
+<p>Use this article to change school-wide billing settings: the late
+fee, the payment modes staff can pick, invoice numbering, the emails
+copied on billing emails, the invoice PDF switches, and switching
+billing off for every program. It also lists the Billing permissions a
+school gives to each role. This billing settings article is for school
+staff who use the Illumine website in a US school.</p>
+<h2 id="customer-questions-about-billing-settings">Customer questions
+about billing settings</h2>
+<p>School staff ask these questions about billing settings:</p>
+<ul>
+<li><p>“How do I set up a late fee?”</p></li>
+<li><p>“How do I add a new payment method like Zelle to the
+list?”</p></li>
+<li><p>“Can I change the invoice number prefix or start numbering from a
+different number?”</p></li>
+<li><p>“How do I stop billing for the summer?”</p></li>
+<li><p>“Can I add another email to get copies of billing
+emails?”</p></li>
+<li><p>“How do I remove our bank details from invoices?”</p></li>
+<li><p>“Which permission lets a teacher record payments but not void
+invoices?”</p></li>
+</ul>
+<h2 id="short-answer-about-billing-settings">Short answer about billing
+settings</h2>
+<p>School-wide billing settings are on <strong>Billing</strong> in
+<strong>Settings</strong>, on the page called <strong>Billing
+Settings</strong>, and staff change them with the <strong>Edit</strong>
+button. The page holds the late fee rules, the list of payment modes
+(<strong>Billing Modes</strong>), the number prefixes and counters for
+invoices, receipts, credit and debit notes, the admin and cc emails, and
+five invoice display switches (listed under <strong>Invoice</strong>).
+Billing is switched off for every program at once on the <strong>Switch
+On / Off Billing</strong> tab, and what each role may do in billing is
+set in <strong>Access Control</strong> in <strong>Settings</strong>
+under the <strong>Billing</strong> group.</p>
+<h2 id="who-can-use-billing-settings-and-where">Who can use billing
+settings and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> school staff on the Illumine website
+(us.illumine.app) in a US school, under <strong>Billing</strong> in
+<strong>Settings</strong>. In <strong>Access Control</strong> in
+<strong>Settings</strong>, the permission <strong>Switch on / off
+billing</strong> (group <strong>Program Based Billing</strong>) covers
+switching billing on or off. Example: in the demo account the
+<strong>Teacher</strong> role has every Billing permission ticked; this
+is the demo school’s own choice, not a default, and each school sets its
+own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> parents; the parent app has
+no billing settings. Online payments are not switched on here: the page
+shows “Contact support to configure online payments”.</p></li>
+<li><p><strong>Center or Campus wording for billing settings:</strong>
+in a US school whose lesson <strong>Framework</strong> is set to
+Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For billing
+settings, only those words change: the pages, buttons and steps are the
+same, so a school that sees “Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-billing-settings-work">How billing settings work</h2>
+<p><strong>Billing Settings</strong> is one page of school-wide values
+that every invoice, receipt and reminder in the school uses. The page
+opens read-only. <strong>Edit</strong> turns the same fields into
+inputs, with <strong>Cancel</strong> and <strong>Save</strong>. The left
+card, <strong>General</strong>, holds money and numbering values; the
+right card, <strong>Invoice</strong>, holds invoice numbering, emails
+and five switches. Values copied onto a tuition plan (proration,
+auto-email, auto-settle) are pushed to plans only with <strong>Update
+tuition plans</strong>.</p>
+<h2 id="how-changing-billing-settings-works-from-start-to-finish">How
+changing billing settings works from start to finish</h2>
+<p>Changing a school-wide billing setting follows this chain.</p>
+<ol type="1">
+<li><p><strong>Staff open Settings, then Billing.</strong> The
+<strong>Billing Settings</strong> tab shows the current values
+read-only, with <strong>Update tuition plans</strong>, <strong>Edit
+payment reminder email</strong> and <strong>Edit</strong> at the
+top.</p></li>
+<li><p><strong>Staff click Edit and change a value.</strong> The fields
+become inputs; nothing changes until <strong>Save</strong> is clicked,
+and <strong>Cancel</strong> leaves without changes.</p></li>
+<li><p><strong>Saving applies the value school-wide.</strong> Example: a
+mode added to <strong>Billing Modes</strong> is what appears in the
+<strong>Record Payment</strong> list, because that list comes from
+<strong>Billing Modes</strong>.</p></li>
+<li><p><strong>Tuition plan settings do not follow by
+themselves.</strong> Plan-level billing choices stay as they are on each
+plan until staff use <strong>Update tuition plans</strong> and tick
+<strong>I understand this will overwrite these settings on every tuition
+plan in the school except installment plans.</strong></p></li>
+<li><p><strong>Switching billing off is separate.</strong> It is done on
+the <strong>Switch On / Off Billing</strong> tab and affects every
+program in the school.</p></li>
+</ol>
+<h2
+id="how-schools-describe-billing-settings-problems-and-what-each-one-means">How
+schools describe billing settings problems, and what each one means</h2>
+<p>Schools use their own words for billing settings.</p>
+<ul>
+<li><p><strong>“Zelle isn’t in the payment list”:</strong> the payment
+modes come from <strong>Billing Modes</strong> in
+<strong>Billing</strong> in <strong>Settings</strong>; staff add the
+mode there with <strong>Edit</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Settings</strong>.</p></li>
+<li><p>Click <strong>Billing</strong>.</p></li>
+<li><p>Click <strong>Edit</strong>.</p></li>
+<li><p>Add the mode under <strong>Billing Modes</strong>.</p></li>
+<li><p>Click <strong>Save</strong> at the bottom of the page.</p></li>
+</ol></li>
+<li><p><strong>“Where do I set a late fee?”:</strong> the late fee rules
+are <strong>Late Payment Value</strong>, <strong>Late payment
+method</strong> and <strong>Late fee grace period (days)</strong>, up to
+<strong>Maximum late fee cap</strong>. Example: in the demo account it
+is 20 per day after 5 grace days, capped at 100; each school sets its
+own values.</p></li>
+<li><p><strong>“Our invoices start with INV, can we change it?” or “Can
+invoices start at 1000?”:</strong> <strong>Invoice Number
+Prefix</strong> and <strong>Invoice Counter</strong> set the invoice
+number; the next invoice gets the counter plus one, so a counter of 999
+makes the next invoice number 1000. Receipts use <strong>Invoice Receipt
+Prefix</strong>.</p></li>
+<li><p><strong>“I want copies of the billing emails”:</strong> add the
+address to <strong>Emails to cc on billing emails</strong>.</p></li>
+<li><p><strong>“Pause billing for summer for everyone”:</strong> use
+<strong>Switch On / Off Billing</strong>, then <strong>Switch off
+Billing across all Programs</strong> (go to <strong>Settings</strong>,
+click <strong>Billing</strong>, click <strong>Switch On / Off
+Billing</strong>, then <strong>Switch off Billing across all
+Programs</strong>); past dates are not invoiced when billing comes back
+on. Billing for one program only is switched off on that program’s
+<strong>Tuition Plans</strong> tab (the <strong>Tuition Plans</strong>
+tab of [program] in <strong>Program</strong>), not here.</p></li>
+<li><p><strong>“It keeps asking for a billing period on every
+invoice”:</strong> the switch <strong>Make billing period mandatory for
+invoice creation</strong> is on.</p></li>
+<li><p><strong>“Take our bank details off the invoice”:</strong> the
+switch for this is <strong>Remove bank details from the invoice</strong>
+on <strong>Billing</strong> in <strong>Settings</strong>: go to
+<strong>Settings</strong>, click <strong>Billing</strong>, click
+<strong>Edit</strong> (the switches can only be changed after
+<strong>Edit</strong>), switch on <strong>Remove bank details from the
+invoice</strong>, and click <strong>Save</strong> at the bottom of the
+page.</p></li>
+<li><p><strong>“The reminder email wording is wrong”:</strong>
+<strong>Edit payment reminder email</strong> opens the
+template.</p></li>
+<li><p><strong>“A director left. How do I remove their billing access?”,
+“A staff member quit” or “What happens to the records of a staff member
+who left?”:</strong> for a person who has left, set the staff member to
+<strong>Inactive</strong>; this removes their staff access to the
+Illumine website and keeps every record they made. The steps and what
+happens are in “When a staff member leaves or should lose billing
+access” in this article.</p></li>
+<li><p><strong>“A staff member is staying but should not see billing” or
+“Remove billing access for one person only”:</strong> give that person a
+role without the <strong>Billing</strong> permissions on their staff
+profile; don’t untick the permissions on a role that other staff share.
+The steps are in “When a staff member leaves or should lose billing
+access” in this article.</p></li>
+<li><p><strong>“A teacher should see invoices but not record
+payments”:</strong> on <strong>Access Control</strong> in
+<strong>Settings</strong>, choose the role, keep <strong>View billing
+module</strong> ticked and untick <strong>Record payment</strong>, then
+<strong>Save</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Settings</strong>.</p></li>
+<li><p>Click <strong>Access Control</strong>.</p></li>
+<li><p>Choose the role.</p></li>
+<li><p>Keep <strong>View billing module</strong> ticked and untick
+<strong>Record payment</strong> in the <strong>Billing</strong>
+section.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
+</ol>
+<p><strong>View as this role</strong> shows what that role
+sees.</p></li>
+<li>“Stop sending me the payment emails”, “I get every parent’s bill” or “our old director still gets the invoices” (said by staff): the address is in <strong>Emails to cc on billing emails</strong>. Only this list sends copies to staff, and families keep getting their own emails:
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Take the address out of <strong>Emails to cc on billing emails</strong>, and save.</li>
+</ol></li>
+</ul>
+<h2 id="when-a-staff-member-leaves-or-should-lose-billing-access">When a
+staff member leaves or should lose billing access</h2>
+<p>When a staff member leaves, or should no longer see billing, the
+school chooses between setting the person to <strong>Inactive</strong>
+and changing the person’s role. Which one fits depends on whether the
+person is still working at the school.</p>
+<p>Which option to use for a staff member’s billing access:</p>
+<ul>
+<li><p><strong>The person has left the school:</strong> set the staff
+member to <strong>Inactive</strong>. This is the main answer for a
+director, teacher or other staff member who has left.</p></li>
+<li><p><strong>The person is staying but should not see or change
+billing:</strong> give that one person a different role that has no
+<strong>Billing</strong> permissions.</p></li>
+<li><p><strong>Avoid unticking the Billing permissions on a shared
+role</strong> in <strong>Access Control</strong> to remove one person’s
+access: the change applies to everyone who has that role, for example
+every other director.</p></li>
+</ul>
+<p>How to set a staff member who left to Inactive:</p>
+<ol type="1">
+<li><p>Go to <strong>Center Management</strong> (called <strong>Campus
+Management</strong> when the school has the Montessori framework turned
+on).</p></li>
+<li><p>Click <strong>Staff</strong>.</p></li>
+<li><p>Find the person and click the <strong>Active</strong> status tag
+on their row.</p></li>
+<li><p>Choose <strong>Inactive</strong>.</p></li>
+</ol>
+<p>What happens when a staff member is set to
+<strong>Inactive</strong>:</p>
+<ul>
+<li><p><strong>The change is immediate.</strong> No confirmation dialog
+shows; the person leaves the active staff list and shows “Staff
+deactivated on [date]” when the <strong>Status</strong> filter on
+<strong>Staff</strong> is set to <strong>Inactive</strong>.</p></li>
+<li><p><strong>The person loses staff access.</strong> A staff member
+set to <strong>Inactive</strong> can no longer sign in to Illumine as
+staff, so nothing else needs to be done to block their login. Example: in the demo account, a staff member whose email was also a parent’s email had a
+choice to go in as staff or as parent before being set to
+<strong>Inactive</strong>; after being set to <strong>Inactive</strong>,
+signing in with that email went straight to the parent view, and staff
+pages such as the program list sent the person back to the parent
+<strong>Timeline</strong>.</p></li>
+<li><p><strong>A person who is also a parent keeps parent
+access</strong> to their own child, because the parent record is
+separate from the staff record.</p></li>
+<li><p><strong>Records are kept.</strong> Invoices, payments, credits
+and approvals the person made or approved keep the person’s name.
+Example: in the demo account a $1 credit approved by a TEST staff member
+still showed “Approved by: [staff name]” after the staff member was set
+to <strong>Inactive</strong>. Inactive staff are no longer offered in
+<strong>Approved By</strong> lists.</p></li>
+<li><p><strong>It can be undone.</strong> Setting the
+<strong>Status</strong> filter to <strong>Inactive</strong>, clicking
+the person’s <strong>Inactive</strong> tag and choosing
+<strong>Active</strong> brings the person back to the active
+list.</p></li>
+</ul>
+<p>How to remove billing access from one staff member who is
+staying:</p>
+<ol type="1">
+<li><p>Go to <strong>Center Management</strong> (called <strong>Campus
+Management</strong> when the school has the Montessori framework turned
+on).</p></li>
+<li><p>Click <strong>Staff</strong>.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the person’s
+row.</p></li>
+<li><p>Click <strong>Edit</strong>.</p></li>
+<li><p>Under <strong>Employment</strong>, change <strong>Role</strong>
+to a role without the <strong>Billing</strong> permissions.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
+</ol>
+<p>Changing a person’s role does not change invoices or payments already
+in the system. The permissions each role has are set on <strong>Access
+Control</strong> in <strong>Settings</strong>, as “Billing permissions
+in Access Control” in this article explains.</p>
+<p>Example: a school’s director leaves at the end of the month. The
+school sets the director to <strong>Inactive</strong> on
+<strong>Staff</strong>, so the director can no longer open the school’s
+billing on the website, while the invoices and payments the director
+recorded still show the director’s name.</p>
+<h2 id="how-billing-settings-connect-to-other-parts-of-illumine">How
+billing settings connect to other parts of Illumine</h2>
+<p>These rules show how <strong>Billing Settings</strong> works with the
+other billing pages.</p>
+<ul>
+<li><p><strong>Billing Modes</strong> in <strong>Billing</strong> in
+<strong>Settings</strong> decides which modes appear in <strong>Record
+Payment</strong>, <strong>Add Credit Balance</strong> and refunds.
+For example: each school makes its own list, for example Cash, Check and Bank Transfer.</p></li>
+<li><p>The late fee values in <strong>Billing</strong> in
+<strong>Settings</strong> feed the {{lateFee}} tag of the payment
+reminder email, and the tag is empty when the school has not set a late
+fee.</p></li>
+<li><p><strong>Switch off Billing across all Programs</strong> stops
+invoices for every program, and switching back on continues from each
+active plan’s next invoice date without creating invoices for the dates
+in between.</p></li>
+<li><p><strong>Update tuition plans</strong> overwrites the five plan
+switches (auto-settle with credit, email invoices, prorate first,
+prorate last, invoice late joiners), which are different from the five
+invoice display switches on this page, on every tuition plan in the
+school except installment plans, so a plan set differently on purpose is
+changed too.</p></li>
+<li><p><strong>Make billing period mandatory for invoice
+creation</strong> decides whether <strong>Create Invoice</strong> and
+<strong>Issue Debit Note</strong> refuse to save without a billing
+period.</p></li>
+<li><p>What each role can do on the Tuition &amp; Billing pages is set
+in the <strong>Billing</strong> section of <strong>Access
+Control</strong> in <strong>Settings</strong>, not on the billing pages
+themselves.</p></li>
+</ul>
+<h2 id="how-to-read-and-change-the-billing-settings-page">How to read
+and change the Billing Settings page</h2>
+<p>The <strong>Billing Settings</strong> page is opened from
+<strong>Billing</strong> in <strong>Settings</strong>.</p>
+<p><img alt="The Billing Settings tab with the General and Invoice cards, reached from Billing in Settings ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/37-billing-settings.png" /></p>
+<p>Screenshot: This shows the <strong>Billing Settings</strong> tab with
+the <strong>General</strong> and <strong>Invoice</strong> cards, reached
+from <strong>Billing</strong> in <strong>Settings</strong>.</p>
+<ul>
+<li><p><strong>Update tuition plans:</strong> for applying the five plan
+switches to every tuition plan at once. It opens a dialog with “Bulk
+apply the settings to every tuition plan in the school.” and checkboxes
+<strong>Auto-settle invoices with available credit</strong>,
+<strong>Email invoices to parents automatically</strong>,
+<strong>Prorate first invoice based on student’s start date (holidays
+don’t count toward proration)</strong>, <strong>Prorate last invoice
+based on student’s end date (holidays don’t count toward
+proration)</strong> and <strong>Immediately invoice students who join
+after the invoices have already gone out</strong>, plus the required
+acknowledgement <strong>I understand this will overwrite these settings
+on every tuition plan in the school except installment plans.</strong>
+and <strong>Cancel</strong> / <strong>Confirm</strong>. It skips
+installment plans.</p></li>
+<li><p><strong>Edit payment reminder email:</strong> for changing the
+wording of the payment reminder email. It opens the <strong>Payment
+reminder email</strong> page with <strong>Email Subject</strong>,
+<strong>Email Body</strong>, the tags {{schoolName}}, {{studentName}},
+{{invoiceNumber}}, {{dueDate}}, {{pendingAmount}} and {{lateFee}},
+<strong>RESTORE DEFAULT EMAIL</strong>, <strong>Cancel</strong> and
+<strong>Save</strong>. The page says to use each tag, and that the late
+charge tag is used only if the school has set a late fee.</p></li>
+<li><p><strong>Edit:</strong> turns every field on the page into an
+input, with <strong>Cancel</strong> and <strong>Save</strong> at the
+bottom. Nothing is saved until <strong>Save</strong>, which shows
+“Successfully saved billing settings”.</p></li>
+<li><p><strong>Currency Code:</strong> the school’s currency. Example:
+in the demo account it is USD (“$ US dollar” in edit mode).</p></li>
+<li><p><strong>Late Payment Value</strong>, <strong>Late Payment
+Type</strong>, <strong>Late payment method</strong>, <strong>Late fee
+grace period (days)</strong> and <strong>Maximum late fee cap:</strong>
+the late fee values: the amount, its type (<strong>Percent</strong> or
+<strong>Number</strong>), how it is counted (<strong>Per day</strong> or
+<strong>Fixed</strong>), the days of grace and the most it can reach.
+Reminder emails show it to parents, for example “Late Fee : $ 20 per day
+after due date”, with the note “Late fees are only applicable on overdue
+invoices and will be displayed on the payment screen.” Example: in the
+demo account the values are 20, number, per day, 5 and 100; each school
+sets its own. A change to these values does not rewrite late fee lines
+already on invoices at once. Example: in the demo account raising
+<strong>Maximum late fee cap</strong> from 100 to 200 left an overdue
+invoice’s <strong>Late fee</strong> line at $100 straight after saving.</p></li>
+<li><p><strong>Billing Modes:</strong> the list of payment modes staff
+can pick when recording money. Adding a mode here makes it appear in the
+mode lists.</p></li>
+<li><p><strong>Credit Balance Prefix</strong>, <strong>Credit Note
+Prefix</strong>, <strong>Credit note document title</strong>,
+<strong>Debit Number Prefix</strong>, <strong>Debit Receipt
+Prefix</strong>, <strong>Receipt Counter:</strong> the letters and
+running number used on credit entries, credit notes, debit notes and
+receipts. Example: in the demo account CB, CN, CD, DN, DR and 31; each
+school sets its own.</p></li>
+<li><p><strong>Enable tuition plan linking based on registration
+date:</strong> a Yes/No choice (Example: No in the demo account).
+Setting it to Yes saves with “Successfully saved billing settings”; the
+plan page looks the same either way, and the plan’s own range is set in
+<strong>Registration Date Based Assignment</strong> under
+<strong>Advanced Settings</strong>.</p></li>
+<li><p><strong>Accounting integration:</strong> the accounting product
+connected. Example: in the demo account it shows QuickBooks.</p></li>
+<li><p><strong>Online Payment Setup:</strong> shows “Contact support to
+configure online payments”.</p></li>
+<li><p><strong>Invoice Number Prefix</strong>, <strong>Invoice Receipt
+Prefix</strong>, <strong>Invoice Counter:</strong> the letters of
+invoice and receipt numbers, and the invoice running number. The counter
+holds the number of the latest invoice, and the next invoice gets the
+counter plus one. Changing them affects only invoices created
+afterwards; existing invoices keep their numbers. Example: in the demo
+account saving prefix TST and counter 200 gave the next hand-made
+invoice the number TST-201, the counter then showed 201, and INV-82 kept
+its number; the settings were then set back to INV and 82.</p></li>
+<li><p><strong>Admin Email:</strong> the school address used on billing
+emails.</p></li>
+<li><p><strong>Emails to cc on billing emails:</strong> extra addresses,
+separated by commas, that get copies of billing emails. Example: in the
+demo account both addresses were copied on every payment reminder
+email. The first address in this list also
+gets the replies of parents to invoice emails.</p></li>
+<li><p><strong>Make billing period mandatory for invoice
+creation:</strong> when on, a hand-made invoice cannot be saved without
+a billing period (“Please select start date/end date”).</p></li>
+<li><p><strong>Remove bank details from the invoice:</strong> leaves the
+school’s bank details off invoices. Example: in the demo account it is
+off, and the demo school’s invoice PDF has no bank details section, so
+switching it on showed no change there; a school with bank details on
+its invoices would see them removed.</p></li>
+<li><p><strong>Invoice Level Tax:</strong> puts one tax on the whole
+invoice instead of one per line. With it on, <strong>Create
+Invoice</strong> shows <strong>Add Discount</strong> (no tax) under each
+line and one <strong>Tax</strong> box in the totals. Invoices already created keep the tax they were saved
+with. Example: in the demo account it is off.</p></li>
+<li><p><strong>Enable QR Code on Invoice PDFs:</strong> its tooltip says
+it adds “a QR code to each invoice PDF that links directly to the
+digital version of the invoice. This makes it easy for parents to view
+and pay invoices online.”</p></li>
+<li><p><strong>Disable comments on invoices:</strong> removes the
+comments area from invoice pages. Example: in the demo account, with it
+on, an invoice page that showed “0 Comment” no longer showed it; with it
+off (the demo setting) the comments area is back.</p></li>
+</ul>
+<p>Example: in the demo account <strong>Make billing period mandatory
+for invoice creation</strong> and <strong>Enable QR Code on Invoice
+PDFs</strong> are on and the other three switches are off; each school
+sets its own.</p>
+<h2>Force all parents to use AutoPay, or stop parents from turning AutoPay off</h2>
+<p>A school can stop parents from turning AutoPay off, but it cannot switch AutoPay on for a parent who has no saved card or bank account. Each parent adds a payment method first. When a card or bank account is saved, staff can switch AutoPay on for that parent, one child at a time, on <strong>Payment Methods</strong> of the child's <strong>Billing</strong> tab. Ask the parent first, because open bills can then be charged. To lock AutoPay for parents who have it on:</p>
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong> at the top of the page <strong>Billing Settings</strong>.</li>
+<li>Under <strong>Online Payment Setup</strong>, switch on <strong>Do not allow parent to disable auto pay</strong>.</li>
+<li>Click <strong>Save</strong>. Without <strong>Save</strong> nothing changes.</li>
+</ol>
+<p>With <strong>Do not allow parent to disable auto pay</strong> on, a parent can't turn AutoPay off and can't delete the default payment method. School staff can still turn AutoPay off for one parent on the tab <strong>Payment Methods</strong> of the child's billing, with the switch <strong>Auto Charge</strong> in the box with that parent's name. <strong>Do not allow parent to disable auto pay</strong> shows only in a school with online payments.</p>
+<p>To see who still has no card or bank account, open <strong>Billing Dashboard</strong> under <strong>Tuition &amp; Billing</strong> and look at <strong>Missing payment method</strong> under <strong>Payments Health</strong>.</p>
+<h2 id="remove-qr-code-from-invoices">Remove the QR code from invoices, or put it back</h2>
+<p>The QR code on an invoice PDF opens the digital version of the invoice, where parents can view it and pay online. One switch removes the QR code from the invoices of the whole school:</p>
+<ol>
+<li>Click <strong>Settings</strong> in the left menu, and then <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong> on the <strong>Billing Settings</strong> tab.</li>
+<li>Switch off <strong>Enable QR Code on Invoice PDFs</strong>. Switch it on to put the QR code back.</li>
+<li>Click <strong>Save</strong> at the bottom of the page. The message is “Successfully saved billing settings”. Without <strong>Save</strong>, nothing changes.</li>
+</ol>
+<p>An invoice that already exists keeps its old PDF. To rebuild the PDF, open the invoice, click <strong>Actions</strong>, and then <strong>Refresh Pdf</strong>.</p>
+<h2 id="how-to-switch-billing-off-for-every-program">How to switch
+billing off for every program</h2>
+<p>Switching billing off for every program is done on the <strong>Switch
+On / Off Billing</strong> tab of <strong>Billing</strong> in
+<strong>Settings</strong>.</p>
+<p><img alt="The Switch On / Off Billing tab, reached from Switch On / Off Billing on Billing in Settings ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/38-switch-billing.png" /></p>
+<p>Screenshot: This shows the <strong>Switch On / Off Billing</strong>
+tab, reached from <strong>Switch On / Off Billing</strong> on
+<strong>Billing</strong> in <strong>Settings</strong>.</p>
+<ul>
+<li><p><strong>Status box:</strong> “Billing is switched on for this
+school. Invoices are being created for every active plan.”</p></li>
+<li><p><strong>PLEASE NOTE 1:</strong> “No invoices will be issued for
+any program while billing is off.”</p></li>
+<li><p><strong>PLEASE NOTE 2:</strong> “Invoices for past dates will not
+be generated when Billing is switched back ON.”</p></li>
+<li><p><strong>PLEASE NOTE 3:</strong> “Switching billing back on
+continues from each active plan’s next invoice date.”</p></li>
+<li><p><strong>PLEASE NOTE 4:</strong> “This change will affect every
+program in the school.”</p></li>
+<li><p><strong>Switch off Billing across all Programs:</strong> stops
+invoices for every program. It asks “Switch off billing? Billing will be
+turned off for all programs. No new invoices will be generated until
+billing is switched back on.” with <strong>Cancel</strong> and
+<strong>Switch off billing</strong>; confirming shows “Billing setting
+updated”.</p></li>
+<li><p><strong>While billing is off:</strong> the tab says “Billing is
+switched off for this school. No invoices are being created for any
+program. Billing is Off since [date].” and shows <strong>Switch on
+Billing</strong>. The <strong>Upcoming Invoices</strong> tab of
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong> is
+empty (Amount USD 0.00), and every program’s <strong>Tuition
+Plans</strong> tab shows “Billing is switched off across all programs,
+so invoices will not be generated.”</p></li>
+<li><p><strong>Switch on Billing:</strong> asks “Switch on billing?” and
+explains “Past invoices will not be generated. Billing will resume from
+the next scheduled invoice date.”, “This change applies to all programs
+in the school.” and “All tuition plans return to the status they had
+before billing was switched off.” with <strong>Cancel</strong> and
+<strong>Switch On Billing</strong>; confirming shows “Billing setting
+updated” and the upcoming invoices come back. Example: in the demo
+account billing was switched off and back on within minutes, and
+<strong>Upcoming Invoices</strong> returned to the same 46
+invoices.</p></li>
+<li><p><strong>HISTORY</strong> (right side): each switch with who did
+it and when, for example “Billing switched Off / Mayur · 12/18/2026,
+7:07 PM” and “Billing switched On”.</p></li>
+</ul>
+<h2 id="billing-permissions-in-access-control">Billing permissions in
+Access Control</h2>
+<p>The Billing permissions for each role are set in <strong>Access
+Control</strong> in <strong>Settings</strong> under the group
+<strong>Billing</strong>, after choosing the role in <strong>Select
+Role</strong>. Each permission is a checkbox; <strong>Cancel</strong>
+and <strong>Save</strong> apply to the whole page.</p>
+<ul>
+<li><p><strong>Billing:</strong> <strong>View billing module</strong>,
+<strong>View billing dashboard</strong>.</p></li>
+<li><p><strong>Payment:</strong> <strong>Add credit balance</strong>,
+<strong>Add deposit</strong>, <strong>Transfer credit balance to
+sibling</strong>, <strong>Refund deposit</strong>, <strong>Delete parent
+payment methods</strong>, <strong>Record payment</strong>, <strong>Void
+credit balance</strong>, <strong>Configure parent’s bank account
+details</strong>, <strong>Update payment record</strong>, <strong>Add
+payment refund</strong>, <strong>Void deposit</strong>, <strong>Send
+reminders</strong>, <strong>Refund credit balance</strong>, <strong>Void
+payments and refunds</strong>.</p></li>
+<li><p><strong>Invoice:</strong> <strong>Add a credit note</strong>,
+<strong>Customize invoice PDF template</strong>, <strong>Add debit
+notes</strong>, <strong>Add/update financial aid configuration for
+students</strong>, <strong>Void an invoice or debit note</strong>,
+<strong>Create invoice</strong>, <strong>Apply charges to
+invoice</strong>, <strong>Edit invoice</strong>.</p></li>
+<li><p><strong>Discount &amp; Taxes:</strong> <strong>Add
+taxes</strong>, <strong>Add or update discount</strong>, <strong>Apply
+discount inTuition plan or invoice</strong> (written this way on
+screen).</p></li>
+<li><p><strong>Subsidy:</strong> <strong>Transfer or write off
+balance</strong>, <strong>Apply subsidy remittance</strong>,
+<strong>View subsidy remittance</strong>, <strong>Manage subsidy
+providers</strong>.</p></li>
+<li><p><strong>Quickbooks:</strong> <strong>Update Quickbooks
+configuration</strong>.</p></li>
+<li><p><strong>Tuition Plan:</strong> <strong>Delete tuition
+plan</strong>, <strong>Add or update charges</strong>, <strong>View
+tuition plans</strong>, <strong>Create and update tuition
+plan</strong>.</p></li>
+<li><p><strong>Program Based Billing:</strong> <strong>Manage tuition
+plan assignment to programs</strong>, <strong>Pause or resume student
+billing</strong>, <strong>Switch on / off billing</strong>.</p></li>
+<li><p><strong>Transaction Reports:</strong> <strong>View
+reports</strong>.</p></li>
+</ul>
+<p>What a role sees when a Billing permission is removed (seen with the <strong>Teacher</strong> role with <strong>View as this
+role</strong>, which shows a bar “You are viewing the app as [role]. Any
+changes you make are still saved under your own access.” and
+<strong>Exit view</strong>; saving a role shows “Successfully updated
+permission lists &amp; user roles”):</p>
+<ul>
+<li><p><strong>Without View billing module:</strong> the whole
+<strong>Tuition &amp; Billing</strong> menu is hidden from the left
+menu.</p></li>
+<li><p><strong>Without View billing dashboard:</strong> <strong>Billing
+Dashboard</strong> and <strong>Billing Agent</strong> are both hidden
+from the <strong>Tuition &amp; Billing</strong> menu; the other pages
+stay.</p></li>
+<li><p><strong>Without Record payment:</strong> the <strong>Record
+Payment</strong> button and the <strong>Record Payment</strong> item in
+an invoice’s <strong>Actions</strong> menu are hidden; the invoice can
+still be opened, edited and voided if those permissions are
+ticked.</p></li>
+</ul>
+<p>Example: in the demo account the roles include Finance Admin, Center
+Head, Principal, Teacher, Super Admin, Administrator, Office Manager and
+Billing Coordinator, and the <strong>Teacher</strong> role has every
+Billing permission ticked; each school names its own roles in
+<strong>User Roles</strong> in <strong>Settings</strong>. The <strong>AI
+features</strong> group (Student assessment with AI, Generate AI
+lessons, Post activity with AI, Manage face recognition, Generate AI
+activities) has no permission for the Billing Agent.</p>
+<h2
+id="billing-settings-what-the-school-chooses-and-what-is-fixed">Billing
+settings: what the school chooses and what is fixed</h2>
+<p>The table below shows which billing settings each school chooses; the
+demo values are examples.</p>
+<table>
+<thead>
+<tr><th>Setting</th><th>Example: demo account value</th><th>What it
+changes</th><th>Can the school change it?</th></tr>
+</thead>
+<tbody>
+<tr><td>Billing Modes</td><td>For example Cash, Check and Bank Transfer</td><td>The payment modes staff can pick</td><td>Yes, with
+<strong>Edit</strong></td></tr>
+<tr><td>Late fee (value, method, grace days, cap)</td><td>20,
+per day, 5 days, cap 100</td><td>The late fee values and the {{lateFee}} tag</td><td>Yes, with <strong>Edit</strong></td></tr>
+<tr><td>Invoice Number Prefix and Invoice Counter</td><td>INV,
+82</td><td>The invoice numbers</td><td>Yes, with <strong>Edit</strong></td></tr>
+<tr><td>Emails to cc on billing emails</td><td>Two addresses</td><td>Who gets copies of billing emails</td><td>Yes, with <strong>Edit</strong></td></tr>
+<tr><td>Five invoice display switches</td><td>Two on, three
+off</td><td>Billing period rule, bank details, tax, QR code, comments</td><td>Yes,
+with the switches</td></tr>
+<tr><td>Billing on or off</td><td>On</td><td>Whether any program
+creates invoices</td><td>Yes, on <strong>Switch On / Off Billing</strong></td></tr>
+<tr><td>Online payments</td><td>Not set up</td><td>Card and bank
+payments by parents</td><td>Started from the <strong>Set Up Online
+Payments</strong> banner on <strong>Invoices</strong> in <strong>Tuition
+&amp; Billing</strong> and finished with Illumine support; this page
+shows “Contact support to configure online payments” until then</td></tr>
+</tbody>
+</table>
+<h2>Which address gets the replies to invoice emails (reply-to), and how to change it</h2>
+<p>Invoice emails and payment receipts come from noreply@myillumine.com with the name of the school. When a parent clicks Reply, the answer goes to the <strong>first address</strong> in <strong>Emails to cc on billing emails</strong>. The <strong>Admin Email</strong> does not get these replies. A reply to a refund email goes nowhere, because that email has no reply-to address of the school. To change the reply-to address of invoice and receipt emails:</p>
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>In <strong>Emails to cc on billing emails</strong>, type the address that should get the replies first. Put a comma between two addresses.</li>
+<li>Save.</li>
+</ol>
+<p>Each address in this list also gets a copy of the billing emails. Payment reminders are different: each reminder rule has its own <strong>Reply To</strong>.</p>
+<h2 id="billing-settings-limits-and-workarounds">Billing settings limits
+and workarounds</h2>
+<ul>
+<li><p><strong>Switching billing off stops only invoices made by tuition
+plans:</strong> late fees, payment reminders and AutoPay keep running on
+invoices that already exist, so a school that wants those to stop
+changes them separately (reminder rules on <strong>Payment
+Reminders</strong> in <strong>Tuition &amp; Billing</strong>, late fees
+on <strong>Billing</strong> in <strong>Settings</strong>).</p></li>
+<li><p><strong>Switching billing off affects every program at
+once</strong>, and switching it back on does not create invoices for the
+dates that were skipped.</p></li>
+<li><p><strong>Update tuition plans overwrites its five plan checkboxes
+(auto-settle with credit, email invoices automatically, prorate first
+invoice, prorate last invoice, invoice late joiners at once) on every
+plan</strong> except installment plans; a school that wants one plan
+different changes that plan afterwards with the <strong>Tuition
+Plans</strong> tab of [program] in <strong>Program</strong>, then the
+plan’s three-dot menu (⋮), then <strong>Edit</strong> (go to
+<strong>Program</strong>, click the program’s name, click the
+<strong>Tuition Plans</strong> tab, click the three-dot menu (⋮) on the
+plan’s card, then <strong>Edit</strong>).</p></li>
+<li><p><strong>Online payments are not switched on from this
+page</strong>; it shows “Contact support to configure online payments”,
+and setup starts from the <strong>Set Up Online Payments</strong> banner
+on <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>,
+as Tuition &amp; Billing: Online payments setup and QuickBooks
+connection explains.</p></li>
+<li><p><strong>A new prefix or counter applies only to invoices created
+afterwards</strong>; existing invoices keep their numbers, so set the
+counter before the first invoice of a new numbering.</p></li>
+<li><p><strong>The Payment reminder email has a RESTORE DEFAULT EMAIL
+button</strong>, so a wording change can be undone.</p></li>
+</ul>
+<h2 id="when-billing-settings-dont-work-as-expected">When billing
+settings don’t work as expected</h2>
+<h3 id="a-new-payment-mode-doesnt-show-when-recording-a-payment">“A new
+payment mode doesn’t show when recording a payment”</h3>
+<p>A payment mode that does not show is missing from <strong>Billing
+Modes</strong>. The cause is that the mode lists come from
+<strong>Billing Modes</strong>. To fix it, add the mode on
+<strong>Billing Modes</strong> under <strong>Edit</strong> on
+<strong>Billing</strong> in <strong>Settings</strong> and click
+<strong>Save</strong>.</p>
+<h3 id="create-invoice-says-please-select-start-dateend-date">“Create
+Invoice says Please select start date/end date”</h3>
+<p>An invoice that asks for a billing period is caused by <strong>Make
+billing period mandatory for invoice creation</strong> being on. To fix
+it, pick the billing period, or switch that setting off on
+<strong>Billing</strong> in <strong>Settings</strong>.</p>
+<h2 id="what-disable-comments-on-invoices-changes-for-parents">What Disable comments on invoices changes for parents</h2>
+<p>With <strong>Disable comments on invoices</strong> off, the page of an invoice in the Illumine parent app ends with <strong>Comments</strong>, where the parent can ask the school about the bill. With <strong>Disable comments on invoices</strong> switched on, <strong>Comments</strong> is gone from the invoice, and the parent has to use <strong>Message</strong> or call. Switching the setting off again brings <strong>Comments</strong> back. The parent's list of invoices, the notes and the receipt are the same in both cases.</p>
+<h2 id="payment-proof-from-parents">How parents send proof of a payment, such as a bank receipt or screenshot</h2>
+<p>Yes, parents can upload a payment proof in the comments of the invoice in the parent app. The school then sees at once which bill the proof belongs to:</p>
+<ol>
+<li>Tap <strong>Profile</strong>.</li>
+<li>Tap <strong>Invoices</strong>, and then <strong>Bills</strong>.</li>
+<li>Open the invoice.</li>
+<li>Tap <strong>Comments</strong> at the bottom.</li>
+<li>Type in <strong>Add a comment</strong>, tap + to attach the file, and tap send.</li>
+</ol>
+<p>When <strong>Comments</strong> is not on the invoice, the school switched on <strong>Disable comments on invoices</strong> on <strong>Billing</strong> in <strong>Settings</strong>. The parent can then send the proof in a message to the school:</p>
+<ol>
+<li>Tap <strong>Connect</strong>.</li>
+<li>Tap <strong>Message</strong>, and open the chat with the staff.</li>
+<li>Tap the plus icon under <strong>Write a message</strong>.</li>
+<li>Choose <strong>Photo</strong> or <strong>Document</strong>, and send it with the invoice number.</li>
+</ol>
+<p>A parent can attach a file to a comment on an invoice with the plus icon (+). School staff can add only a picture to their own comment on the website, with <strong>Upload Image</strong> under the comment box. To give a family a PDF, such as an official receipt of your company, send it in the chat of the family in <strong>Parent Messages</strong> with the picture icon <strong>Upload Attachment</strong>. Proof from a parent does not mark the invoice as paid. Staff do that with <strong>Record Payment</strong> on the invoice.</p>
+<h2 id="n18-find-payment-slip">Find a payment slip or comment from a parent when you don't know which invoice it is on</h2>
+<p>A payment slip that a parent attached sits in the comments of one invoice. The <strong>Invoices</strong> list has no column or filter for comments, so narrow the list first and then go through the invoices one after the other:</p>
+<ol type="1">
+<li>Click the bell (🔔) at the top of the website and look for a notification about the comment. A notification is there only if you were tagged in the comment and have it switched on.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong> in the left menu.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set the filters to unpaid invoices, because an invoice with a new slip usually has no payment recorded yet. Choose the dates of the bills you sent lately.</li>
+<li>Click the first invoice number.</li>
+<li>Click <strong>[number] Comment</strong> on the invoice page. The number shows how many comments the invoice has, and the slip is in the comment.</li>
+<li>Click the right arrow (&gt;) at the top for the next invoice.</li>
+</ol>
+<p>When you find the slip, record the payment with <strong>Record Payment</strong>, because a slip does not mark the invoice as paid.</p>
+<h2 id="notifications-for-comments-on-invoices">Why staff get no notification for a parent's comment on an invoice, and what to do</h2>
+<p>Staff notifications for comments on invoices go to staff who are tagged in the comments with @. A staff member who is not tagged should not wait for a notification, and should look at the comments on the invoice. The school has three ways to handle comments on invoices:</p>
+<ul>
+<li><strong>Switch the notification on for yourself.</strong> Each staff member does this alone, and it works for comments where that person is tagged:
+<ol type="1">
+<li>Click your round picture at the top right of the website.</li>
+<li>Click <strong>Notification Preferences</strong>.</li>
+<li>Go to the part <strong>Comments</strong>.</li>
+<li>Find the line "New comments on posts you are tagged in", which names Invoices with the other places.</li>
+<li>Switch on <strong>Push</strong> for the phone, and <strong>In-App</strong> for the bell (🔔) on the website.</li>
+</ol></li>
+<li><strong>Look at the comments on an invoice, and tag a colleague:</strong>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong> in the left menu.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the invoice number.</li>
+<li>Click <strong>[number] Comment</strong>.</li>
+<li>Read the parent's comment and write the reply. Type @ and the name of a colleague to tag that person. Tick <strong>Staff Only</strong> if the parent should not see it.</li>
+</ol></li>
+<li><strong>Stop parents from commenting on invoices.</strong> Use this when nobody can follow the comments:
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Switch on <strong>Disable comments on invoices</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<strong>Comments</strong> is then gone from the invoice pages for staff and parents, and parents write a message to the school instead.</li>
+</ul>
+<h2
+id="questions-about-billing-settings-this-article-does-not-answer">Questions
+about billing settings this article does not answer</h2>
+<ul>
+<li><p>When <strong>Enable tuition plan linking based on registration
+date</strong> is Yes, are children linked to plans by their registration
+date without staff adding them?</p></li>
+</ul>
+</body>
+</html>

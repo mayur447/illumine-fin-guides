@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Changing how the invoice PDF looks</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="tuition-billing-changing-how-the-invoice-pdf-looks">Tuition
+&amp; Billing: Changing how the invoice PDF looks</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-23</p>
+<p>Owns: the <strong>Customize Invoice PDF</strong> page (fields shown,
+heading, extra fields, billing address, item code, tax summary, payment
+QR, colors and fonts)</p>
+<p>See also: Tuition &amp; Billing: Editing, cloning or voiding an
+invoice; Tuition &amp; Billing: Tuition plans, charges, discounts, tax
+rates and financial aid providers</p>
+<p>Use this article to change what the invoice PDF shows and how it
+looks: which fields appear, the heading text, extra information, the
+payment QR code, and the colors and text sizes. This invoice PDF design
+article is for school staff who use the Illumine website in a US
+school.</p>
+<h2 id="customer-questions-about-the-invoice-pdf">Customer questions
+about the invoice PDF</h2>
+<p>School staff ask these questions about the invoice PDF:</p>
+<ul>
+<li><p>“How do I customize invoice details?”</p></li>
+<li><p>“Can the invoice show the tuition plan name?”</p></li>
+<li><p>“Can we change INVOICE to say STATEMENT?”</p></li>
+<li><p>“Can I put our own payment QR code on the invoice?”</p></li>
+<li><p>“Can I add our tax ID to the invoice?”</p></li>
+</ul>
+<h2 id="short-answer-about-the-invoice-pdf">Short answer about the
+invoice PDF</h2>
+<p>The invoice PDF is changed on <strong>Customize Invoice PDF</strong>,
+opened with the gear icon on the right of the tabs on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>. The
+left side has the settings and the right side shows a sample invoice
+that changes as settings change. Click <strong>Save Changes</strong> to
+keep the changes or <strong>Reset to default</strong> to go back to the
+standard look. The sample notes “Invoice will be created using language
+selected in the school settings”.</p>
+<h2 id="who-can-use-the-invoice-pdf-settings-and-where">Who can use the
+invoice PDF settings and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the invoice PDF design feature, for
+school staff on the Illumine website (us.illumine.app) in a US school,
+from <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>, then the gear icon. The same page also opens from a
+tuition plan’s <strong>Tuition Plan Detail</strong>, then
+<strong>Preview Invoice</strong>, then <strong>Recurring
+invoice</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Customize invoice PDF
+template</strong>. Example: in the demo account the
+<strong>Teacher</strong> role has every Billing permission ticked,
+including those for the invoice PDF design; this is the demo school’s
+own choice, not a default, and each school sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> the invoice amounts and
+lines, which come from the invoice itself.</p></li>
+<li><p><strong>Center or Campus wording for the invoice PDF
+settings:</strong> in a US school whose lesson
+<strong>Framework</strong> is set to Montessori (<strong>Lesson
+Settings</strong> in <strong>Settings</strong>), Illumine says “Campus”
+everywhere it otherwise says “Center” (for example <strong>Campus
+Management</strong> for <strong>Center Management</strong> and
+<strong>Multi-Campus Dashboard</strong> for <strong>Multi-Center
+Dashboard</strong>), including campus pickers, messages and report
+titles. For the invoice PDF settings, only those words change: the
+pages, buttons and steps are the same, so a school that sees “Campus”
+follows the same steps.</p></li>
+</ul>
+<h2 id="how-the-invoice-pdf-settings-work">How the invoice PDF settings
+work</h2>
+<p><strong>Customize Invoice PDF</strong> controls the layout of invoice
+PDFs, not their content. The sample on the right uses made-up data (for
+example “Demo Child” and “{Primary parent name}”) so the school can see
+the layout before saving.</p>
+<h2 id="how-changing-the-invoice-pdf-works-from-start-to-finish">How
+changing the invoice PDF works from start to finish</h2>
+<p>Changing the invoice PDF follows this chain:</p>
+<ol type="1">
+<li><p><strong>Staff open Customize Invoice PDF</strong> from the gear
+icon on <strong>Invoices</strong>.</p></li>
+<li><p><strong>Staff change settings</strong> and watch the sample on
+the right. Nothing is saved yet.</p></li>
+<li><p><strong>Staff click Save Changes.</strong></p></li>
+<li><p><strong>Invoice PDFs are files.</strong> An invoice’s PDF is
+rebuilt with <strong>Refresh Invoice PDF</strong> (one invoice from its
+three-dot menu (⋮), or several with the bulk <strong>Actions</strong>
+menu), which is the way to rebuild a PDF made before a change.</p></li>
+</ol>
+<h2
+id="how-schools-describe-invoice-pdf-problems-and-what-each-one-means">How
+schools describe invoice PDF problems, and what each one means</h2>
+<p>Schools use their own words for the invoice PDF. The list below maps
+them to the setting:</p>
+<ul>
+<li><p><strong>“Show the plan name on the invoice”:</strong> tick
+<strong>Tuition Plan</strong> under <strong>Select fields to
+display</strong>.</p></li>
+<li><p><strong>“Show what the charge is for”:</strong> tick <strong>Show
+line item description</strong> so each line shows its
+description.</p></li>
+<li><p><strong>“Show the discount amount”:</strong> tick <strong>Show
+discount value</strong> so the discount amount shows on the
+PDF.</p></li>
+<li><p><strong>“Change the word INVOICE”:</strong> type the new heading
+in <strong>Invoice heading</strong>, then <strong>Modify
+Text</strong>.</p></li>
+<li><p><strong>“Add our tax ID”:</strong> <strong>Extra
+Information</strong>, then <strong>Field Name</strong> and <strong>Field
+Value</strong>.</p></li>
+<li><p><strong>“Use our own QR code”:</strong> upload the school’s image
+with <strong>Payment QR</strong>, then <strong>Upload QR
+Image</strong>.</p></li>
+<li><p><strong>“We don’t charge tax. Remove the tax column, the tax summary or
+Amount (Excl. Tax)”:</strong> the sample always shows tax, but a real invoice without tax
+leaves most of it out. “The invoice PDF of a school that charges no tax” explains
+it.</p></li>
+<li><p><strong>“Put the director’s signature on the invoice”:</strong> use the picture under
+<strong>Payment QR</strong>. “How to put a signature or another picture on the invoice
+PDF” has the steps.</p></li>
+<li><p><strong>“An invoice still looks the old way”:</strong> rebuild
+its PDF with <strong>Refresh Invoice PDF</strong>, as Tuition &amp;
+Billing: Editing, cloning or voiding an invoice explains.</p></li>
+</ul>
+<h2 id="how-the-invoice-pdf-connects-to-other-parts-of-illumine">How the
+invoice PDF connects to other parts of Illumine</h2>
+<p>The rules below show how the invoice PDF works with other
+features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> the language of the invoice PDF
+follows the language chosen in the school settings, as the note on the
+sample says.</p></li>
+<li><p><strong>Controls:</strong> the fields chosen here decide what
+parents see on invoice PDFs opened with <strong>View Invoice</strong>
+and sent with <strong>Email Invoice/Receipt</strong>.</p></li>
+<li><p><strong>When it changes:</strong> invoice PDFs are saved files
+that are rebuilt with <strong>Refresh Invoice PDF</strong>, the same
+option used after a payment changes the amount due.</p></li>
+<li><p><strong>Where the line is:</strong> this page changes the look;
+amounts, lines and dates are changed on the invoice with
+<strong>Edit</strong>.</p></li>
+</ul>
+<h2
+id="what-happens-to-invoices-already-created-after-a-design-change">What
+happens to invoices already created after a design change</h2>
+<p>The invoice PDF design is one design for the whole school; the
+<strong>Customize Invoice PDF</strong> page has no choice per plan or
+per invoice. <strong>Save Changes</strong> shows “Registration process
+saved” (the wording on screen). Invoices already created keep their old
+PDF until it is rebuilt with <strong>Refresh Pdf</strong> in the
+invoice’s <strong>Actions</strong> menu (“Refresh pdf requested. Please
+check in a while.”). Example: in the demo account, after the heading was
+changed to a test heading, an existing paid invoice still showed
+“INVOICE” under <strong>View Invoice</strong>; after <strong>Refresh
+Pdf</strong> it showed the new heading and a “Paid” mark. New invoices
+use the saved design.</p>
+<h2 id="how-to-change-the-logo-the-bank-details-and-the-invoice-number-on-the-pdf">How to change the logo, the bank details and the invoice number on the PDF</h2>
+<p>The logo and the bank details on an invoice come from <strong>School Details</strong>, and the invoice number comes from <strong>Billing</strong> in <strong>Settings</strong>. They are not on the <strong>Customize Invoice PDF</strong> page.</p>
+<p>To change the logo:</p>
+<ol>
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>School Details</strong>.</li>
+<li>Click the logo at the top. Under it, the page says "Click to upload school logo".</li>
+<li>Choose the picture.</li>
+</ol>
+<p>To add or change the bank details:</p>
+<ol>
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>School Details</strong>.</li>
+<li>Click the pencil icon next to <strong>School Address</strong>.</li>
+<li>Type the text under <strong>Bank Account Details</strong>. It is a free text box, so write it the way families should read it.</li>
+<li>Click <strong>Submit</strong>. The message "Saved" shows.</li>
+</ol>
+<p>The text prints at the bottom left of the invoice under <strong>Payment Details</strong>. If the box is empty, the PDF has no payment details. To hide the text without deleting it, switch on <strong>Remove bank details from the invoice</strong> on <strong>Billing</strong> in <strong>Settings</strong>.</p>
+<p>An invoice that already exists keeps its old PDF. To rebuild it, open the invoice, click <strong>Actions</strong> and click <strong>Refresh Pdf</strong>.</p>
+<p>To change how invoices are numbered, go to <strong>Settings</strong>, click <strong>Billing</strong>, click <strong>Edit</strong>, and change <strong>Invoice Number Prefix</strong> or <strong>Invoice Counter</strong>. Only new invoices use the new number.</p>
+<h2 id="how-to-change-the-invoice-pdf">How to change the invoice
+PDF</h2>
+<p>To change the invoice PDF, open <strong>Customize Invoice
+PDF</strong> with the gear icon on the right of the tabs on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>;
+each control and the steps are listed in this section.</p>
+<p><img alt="The Customize Invoice PDF page opened from the gear icon on Invoices in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/32-customize-invoice-pdf.png" /></p>
+<p>Screenshot: This shows the <strong>Customize Invoice PDF</strong>
+page opened from the gear icon on <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong>.</p>
+<ul>
+<li><p><strong>Save Changes:</strong> keeps the changes made on this
+page.</p></li>
+<li><p><strong>Reset to default:</strong> puts every setting back to the
+standard look.</p></li>
+<li><p><strong>Select fields to display:</strong> <strong>Student
+Name</strong>, <strong>Invoice Number</strong>, <strong>Class
+Name</strong>, <strong>Date Issued</strong>, <strong>Parent One
+Name</strong>, <strong>Due Date</strong>, <strong>Parent Two
+Name</strong>, <strong>Billing Period</strong> (ticked by default), and
+<strong>Tuition Plan</strong>, <strong>Show line item
+description</strong>, <strong>Show discount value</strong> (not ticked
+by default).</p></li>
+<li><p><strong>Invoice heading, then Modify Text:</strong> the title at
+the top, default <strong>INVOICE</strong>.</p></li>
+<li><p><strong>Additional Fields:</strong> <strong>Additional field
+one</strong> and <strong>Additional field two</strong>, each a list to
+pick extra information (Example: in the demo account both lists were
+empty).</p></li>
+<li><p><strong>Extra Information:</strong> a <strong>Field Name</strong>
+and <strong>Field Value</strong> of the school’s choice.</p></li>
+<li><p><strong>Sample invoice:</strong> shows the layout with sample
+data and the note “Invoice will be created using language selected in
+the school settings”.</p></li>
+</ul>
+<p>The steps are:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>Click the gear icon on the right of the tabs.</p></li>
+<li><p>Change the settings on the left and check the sample on the
+right.</p></li>
+<li><p>Click <strong>Save Changes</strong>, or <strong>Reset to
+default</strong> to undo all changes.</p></li>
+</ol>
+<p>Further down the settings:</p>
+<ul>
+<li><p><strong>Billing Address:</strong> <strong>Billing Name</strong>
+(default “Primary parent name”) and <strong>Billing Address</strong>
+(default “primary address”). With these two default choices, nothing is printed under <strong>Bill to</strong> on a real invoice. “Bill to on the invoice PDF” explains how to print a name and an address.</p></li>
+<li><p><strong>Add item code, then Modify Text:</strong> the label for
+item codes on lines.</p></li>
+<li><p><strong>Tax Summary Table:</strong> the table header color
+(default #E8E8E8).</p></li>
+<li><p><strong>Payment QR:</strong> <strong>Modify Text</strong>,
+<strong>Upload QR Image</strong>, <strong>Update Image</strong>,
+<strong>Remove Image</strong>.</p></li>
+<li><p><strong>Text:</strong> <strong>Text Color 1</strong> (default
+#000000), <strong>Text Color 2</strong> (default #5E6470), <strong>Font
+Size</strong>.</p></li>
+<li><p><strong>Colors:</strong> <strong>Background</strong> (default
+#FFFFFF), <strong>Header &amp; Footer</strong> (default #F6F7FA),
+<strong>Table column header</strong> (default #ECFCFF).</p></li>
+</ul>
+<h2 id="n66-bill-to-on-the-invoice-pdf">Bill to on the invoice PDF: how Billing Name and Billing Address are filled</h2>
+<p><strong>Billing Name</strong> and <strong>Billing Address</strong> on <strong>Customize Invoice PDF</strong> are filled from your school's own fields on the child's profile. Together they make the block <strong>Bill to</strong> on the invoice.</p>
+<ul>
+<li><strong>The default choices print nothing:</strong> “Primary parent name” and “primary address” show in the sample, but a real invoice then has no block <strong>Bill to</strong>. This is also so when the child has an address and a primary payer.</li>
+<li><strong>Where the values come from:</strong> the two lists offer only the fields that your school added to the student profile. The built-in <strong>Address</strong> of the child, and fields of a parent, are not in the lists.</li>
+</ul>
+<p>To print a name and an address under <strong>Bill to</strong>:</p>
+<ol>
+<li>Add two text fields to the student profile, for example “Billing name” and “Billing address”. The steps are in “Parents and the school website: add your own fields to the profile of a child, a parent or a staff member”.</li>
+<li>Fill in both fields on the profile of each child: click the child's name on <strong>Students</strong>, click the pencil icon (✎) next to <strong>Student Information</strong>, type the values and click <strong>Save</strong>.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the gear icon on the right of the tabs.</li>
+<li>Tick <strong>Billing Address</strong>.</li>
+<li>In <strong>Billing Name</strong>, choose your field for the name.</li>
+<li>In <strong>Billing Address</strong>, choose your field for the address.</li>
+<li>Click <strong>Save Changes</strong>. The message can say “Registration process saved”. The invoice layout is saved.</li>
+</ol>
+<p>New invoices use the new layout. For an invoice that exists already, open the invoice, click <strong>Actions</strong> and click <strong>Refresh Pdf</strong>. To change a printed name or address later, change it in your field on the child's profile and refresh the PDF again.</p>
+<p>If the two lists say “No data”, the page was loaded again on its own. Go back to <strong>Invoices</strong> and click the gear icon again.</p>
+<h2>The invoice PDF of a school that charges no tax: tax column, tax summary and “Amount (Excl. Tax)”</h2>
+<p>The sample on <strong>Customize Invoice PDF</strong> always shows made-up charges with tax, so it looks as if your invoices show tax too. On the PDF of a real invoice without tax:</p>
+<ul>
+<li><strong>Amount (Excl. Tax):</strong> the column is only called <strong>Amount</strong>.</li>
+<li><strong>Tax Summary:</strong> the table is left out.</li>
+<li><strong>Tax column:</strong> the column stays, with a dash (-) on each line. There is no option on <strong>Customize Invoice PDF</strong> to take this column off.</li>
+</ul>
+<p>To make sure that the tax summary is never printed:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the gear icon on the right of the tabs. The page <strong>Customize Invoice PDF</strong> opens.</li>
+<li>Untick <strong>Tax Summary Table</strong>.</li>
+<li>Click <strong>Save Changes</strong>.</li>
+</ol>
+<p>New invoices get the change. For an invoice that exists, click the three-dot menu (⋮) on its row and click <strong>Refresh Invoice PDF</strong>.</p>
+<p>If a real invoice shows a tax percentage, a tax rate is set on a charge. Take the tax rate off the charge, because hiding the table does not change what the family pays.</p>
+<h2 id="n27-show-used-credit">Show the credit that was used (offset credit) on an invoice</h2>
+<p><strong>Customize Invoice PDF</strong> has no option that adds a line for used credit. You see the credit in Illumine: click the invoice number on <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>. <strong>Payment records</strong> has a line with the <strong>Mode</strong> Credit Balance and the amount, and <strong>Total paid amount</strong> and <strong>Amount Due</strong> are changed by it. The charges of the invoice stay as they were, because credit counts as a payment and not as a discount. To tell the family how much credit was used, write it in the note of the invoice, or send the receipt of the payment.</p>
+<p>A payment report counts used credit as a payment with this mode, so the total of the charges and the total of the money that came in are not the same.</p>
+<h2>How to put a signature or another picture on the invoice PDF, for example the director’s signature</h2>
+<p>Illumine has no signature field on invoices. The picture under <strong>Payment QR</strong> is your own picture with your own text above it, so you can use a picture of the signature there. The picture takes the place of the payment QR code and is printed on every invoice of the center, not only on one family’s invoice.</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the gear icon on the right of the tabs. The page <strong>Customize Invoice PDF</strong> opens.</li>
+<li>Tick <strong>Payment QR</strong>.</li>
+<li>In <strong>Modify Text</strong>, replace “Scan QR to pay” with your own text, for example “Director’s signature”.</li>
+<li>Under <strong>Upload QR Image</strong>, add the picture of the signature. When there is a picture already, click <strong>Update Image</strong>.</li>
+<li>Check the bottom right of the sample, and click <strong>Save Changes</strong>.</li>
+</ol>
+<p>New invoices get the change. For an invoice that exists, click the three-dot menu (⋮) on its row and click <strong>Refresh Invoice PDF</strong>.</p>
+<p>For one family only, click <strong>View Invoice</strong> in the three-dot menu (⋮) of the invoice, print the PDF and sign it by hand. A typed line, such as “Director: [name]”, goes in <strong>Extra Information</strong> on the same page.</p>
+<h2 id="how-a-change-to-the-school-address-shows-on-invoice-pdfs">How a change to the school address shows on invoice PDFs</h2>
+<p>The school address in the header of an invoice PDF comes from <strong>School Details</strong> in <strong>Settings</strong>, not from the settings on <strong>Customize Invoice PDF</strong>. When the address in <strong>School Details</strong> is changed, an invoice that was already created keeps the old address in its PDF until the PDF is rebuilt with <strong>Refresh Pdf</strong>. Saving an edit on the invoice itself also rebuilds its PDF, but a change made elsewhere, such as the school address, does not. Example: in the demo account, after the address in <strong>School Details</strong> was changed, <strong>View Invoice</strong> on an existing invoice still showed the old address, and it showed the new address after <strong>Refresh Pdf</strong>; each school has its own address.</p>
+<p>To rebuild one invoice’s PDF so that it shows the current school address, follow these steps:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to <strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail page.</p></li>
+<li><p>Click <strong>Actions</strong>, then <strong>Refresh Pdf</strong>. The message “Refresh pdf requested. Please check in a while.” shows.</p></li>
+<li><p>Wait about 10 seconds, then click <strong>Actions</strong>, then <strong>View Invoice</strong> to check the address. If the old address still shows, repeat step 5 and wait again.</p></li>
+</ol>
+<h2 id="g2-invoice-terms">Where to add terms and conditions, a payment policy or another fixed text to invoices</h2>
+<p>Illumine has no field with the name "terms and conditions" for invoices. Terms, a late payment policy or payment instructions are added in one of these places, depending on which invoices should show the text:</p>
+<ul>
+<li><strong>Every invoice of a tuition plan</strong>: <strong>Invoice Notes</strong> on the plan page. Go to <strong>Program</strong>, click <strong>Program</strong>, click the name of the program, open the <strong>Tuition Plans</strong> tab, click the three-dot menu (⋮) on the plan card, click <strong>Edit</strong>, open <strong>Advanced Settings</strong>, type the text in <strong>Invoice Notes</strong> and click <strong>Save Changes</strong>. Each tuition plan has its own <strong>Invoice Notes</strong>.</li>
+<li><strong>Every invoice PDF of the school</strong>: <strong>Extra Information</strong> on <strong>Customize Invoice PDF</strong>. Go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>, click the gear icon on the right of the tabs, type a title in <strong>Field Name</strong> (for example "Terms") and the text in <strong>Field Value</strong>, and click <strong>Save Changes</strong>. This place suits a short text.</li>
+<li><strong>One invoice</strong>: <strong>Parent Notes (Visible to parents)</strong> on <strong>Create Invoice</strong> or when you edit the invoice. <strong>School Notes</strong> are not visible to parents.</li>
+</ul>
+<p>Long terms that parents must agree to belong in a form with a signature, not on the invoice. Invoices that already exist keep their old PDF until staff click <strong>Refresh Pdf</strong> in the <strong>Actions</strong> menu of the invoice.</p>
+<h2 id="g2-receipt-contents">What a payment receipt shows, with the billing period (service dates) and the EIN</h2>
+<p>A payment receipt in Illumine shows the billing period of each invoice, so the dates of service are on the receipt. The receipt can be used for an FSA, a dependent care program or an employer that asks for service dates. A receipt shows:</p>
+<ul>
+<li>the name, address and logo of the school, and the tax number as <strong>EIN</strong> when the school has entered it under <strong>EIN Number</strong> on <strong>School Details</strong> in <strong>Settings</strong></li>
+<li><strong>Received From</strong>: the parent who paid and the name of the child</li>
+<li><strong>Date</strong> of the payment, <strong>Payment Method</strong> and <strong>Reference No</strong></li>
+<li>one line for each invoice that the payment covered, with <strong>Invoice Number</strong>, <strong>Invoice Date</strong>, <strong>Due Date</strong>, <strong>Billing Period</strong>, <strong>Original Amount</strong>, <strong>Balance</strong> and <strong>Payment</strong></li>
+<li>a line <strong>Credit Balance Added</strong> when the family paid more than it owed</li>
+<li><strong>Total</strong>, the amount of the payment</li>
+</ul>
+<p>Some receipts have another layout: <strong>Student Name</strong>, <strong>Class Name</strong>, <strong>Parent one</strong>, <strong>Parent two</strong>, <strong>Invoice Number</strong>, <strong>Date Issued</strong>, <strong>Due Date</strong> and <strong>Billing Period</strong>, and one line for the payment with <strong>Mode</strong>, <strong>Date</strong>, <strong>Ref. No</strong> and <strong>Amount</strong>. The billing period and the EIN are on both layouts.</p>
+<p>A payment receipt lists invoices, not the single charges. When a family needs an itemized document with every charge, give it the invoice as well: the invoice lists each charge and also shows the billing period. For the whole year in one document, use the <strong>Customer Statement</strong> or the <strong>Tax Statement PDF</strong> on <strong>Reports</strong>.</p>
+<h3>Can a school change the text or the look of a payment receipt?</h3>
+<p>A school can change some parts of a payment receipt, but there is no page for the design or the wording of the receipt, as there is for the invoice. These parts of a receipt follow the school's settings:</p>
+<ul>
+<li><strong>School name, address, logo and EIN on the receipt:</strong> <strong>School Details</strong> in <strong>Settings</strong>. A receipt made before the EIN was entered gets the EIN after <strong>Refresh Invoice PDF</strong>.</li>
+<li><strong>The letters in front of the receipt number, and the number itself:</strong> go to <strong>Settings</strong>, click <strong>Billing</strong>, click <strong>Edit</strong>, change <strong>Invoice Receipt Prefix</strong> or <strong>Receipt Counter</strong>, and click <strong>Save</strong>.</li>
+<li><strong>The text of the email that brings the receipt:</strong> go to <strong>Settings</strong>, click <strong>Email Templates</strong>, click <strong>Edit</strong> next to <strong>Receipt email</strong>, change the text, and click <strong>Save</strong>.</li>
+</ul>
+<p>The headings and lines of the receipt are the same for every school. A text of your own, such as a note or your terms, can go on the invoice, under <strong>Extra Information</strong> on <strong>Customize Invoice PDF</strong>.</p>
+<h3 id="n28-ein-missing-on-receipt-bill">The EIN is missing on a payment receipt: how staff add it to a receipt made earlier</h3>
+<p>A payment receipt is a saved file. It keeps the school details it was made with, so a receipt made before the school entered its EIN has no EIN. Check first that the number is there: go to <strong>Settings</strong>, click <strong>School Details</strong>, and look under <strong>EIN Number</strong>. "Settings: How do I change our school's name, logo, address, time zone, EIN or school year?" has the steps to enter it. Then rebuild the receipt:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>. If the child isn't active, set <strong>Student Status</strong> to <strong>All</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the row of the invoice.</li>
+<li>Click <strong>Refresh Invoice PDF</strong>.</li>
+<li>Wait about half a minute, click the three-dot menu (⋮) again and click <strong>View Receipt</strong>. If the window <strong>Select receipt to view</strong> opens, click the receipt number. The EIN is under the school's address.</li>
+</ol>
+<ul>
+<li><strong>From the page of the invoice:</strong> click <strong>Actions</strong> and then <strong>Refresh Pdf</strong>. It does the same.</li>
+<li><strong>What the parent sees:</strong> the same receipt in the parent app has the EIN too. The parent opens the receipt again from the list of paid bills. A copy that the parent downloaded before doesn't change.</li>
+<li><strong>What doesn't change:</strong> the receipt number, the amount and the payment stay the same.</li>
+<li><strong>Each invoice needs its own refresh.</strong> For the whole year in one paper, make a new <strong>Tax Statement PDF</strong> on <strong>Reports</strong> instead.</li>
+</ul>
+<h3 id="old-parent-name-on-receipt-bill">A receipt still shows a parent’s old name (name change or spelling mistake)</h3>
+<p>A payment receipt is a saved file, so it keeps the parent’s name from the day it was made. Staff can correct the name and rebuild the same receipt. First change the parent’s name on the child’s profile:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Students</strong>, and click the child’s name.</li>
+<li>On the <strong>Profile</strong> tab, go to <strong>Parents</strong>, click the three-dot menu (⋮) on the parent’s card and click <strong>Edit</strong>.</li>
+<li>Correct <strong>Name</strong> and click <strong>Save</strong>. With <strong>Apply this change to sibling profiles</strong> ticked, brothers and sisters get the new name too.</li>
+</ol>
+<p>Then rebuild the receipt:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>. If the child isn’t active, set <strong>Student Status</strong> to <strong>All</strong>.</li>
+<li>Click the invoice number of the invoice that was paid.</li>
+<li>Click <strong>Actions</strong>, then <strong>Refresh Pdf</strong>. The message “Refresh pdf requested. Please check in a while.” shows.</li>
+<li>Wait about half a minute, click <strong>Actions</strong>, then <strong>View Receipt</strong>, and click the receipt number. The receipt shows the new name.</li>
+</ol>
+<ul>
+<li><strong>What stays the same:</strong> the receipt number, the date and the amount.</li>
+<li><strong>Each invoice needs its own refresh.</strong> A copy that the parent downloaded before doesn’t change, so the parent opens or gets the receipt again.</li>
+<li><strong>The invoice page changes at once:</strong> <strong>Payers</strong> and <strong>Payment records</strong> show the new name as soon as it is saved, but the receipt changes only after <strong>Refresh Pdf</strong>.</li>
+</ul>
+<h3 id="g2-receipt-open">How staff open a receipt when an invoice was paid in several payments</h3>
+<p>Each payment has its own receipt. To open the right one:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the row of the paid invoice.</li>
+<li>Click <strong>View Receipt</strong>. With one payment, the receipt opens.</li>
+<li>With several payments, the window <strong>Select receipt to view</strong> opens with <strong>Payer</strong> and <strong>Receipt number</strong>. Click a receipt number.</li>
+<li>Click <strong>Download</strong> to save the receipt as a PDF.</li>
+</ol>
+<h2>A yearly statement of everything a parent paid, for taxes: steps for the school</h2>
+<p>These steps are for school staff. A parent who asks for "my tax statement" can't open <strong>Reports</strong>. The parent taps <strong>Profile</strong>, <strong>Invoices</strong> and then <strong>Tax Statement</strong> in the parent app, at schools with online payments, or asks the school office for the PDF.</p>
+<p>School staff can make a year-end statement with all payments of a child, for example when a mom needs it for her taxes:</p>
+<ol>
+<li>Click <strong>Reports</strong> in the left menu.</li>
+<li>Click the tab <strong>Billing</strong>, and go to the group <strong>Payment and Deposits</strong>.</li>
+<li>Click <strong>Tax Statement PDF</strong>.</li>
+<li>Set <strong>Statement Period</strong> to the whole year, for example January 1 to December 31.</li>
+<li>Tick the child under <strong>Select Students (Max 30)</strong>.</li>
+<li>Click <strong>Generate Report</strong>. The PDF goes to your download folder.</li>
+</ol>
+<p>Send the PDF to the parent, or tell the parent to make the statement in the parent app. The school's EIN is on the statement when it is filled in under <strong>Settings</strong>.</p>
+<h2 id="invoice-pdf-limits-and-workarounds">Invoice PDF limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Reset to default</strong> undoes every change on the page
+at once, not one setting.</p></li>
+<li><p>The PDF language follows the school settings, not this
+page.</p></li>
+</ul>
+<h2 id="when-the-invoice-pdf-doesnt-look-right">When the invoice PDF
+doesn’t look right</h2>
+<h3
+id="i-changed-the-invoice-design-but-the-parents-invoice-looks-the-same">“I
+changed the invoice design but the parent’s invoice looks the same”</h3>
+<p>When an invoice still looks the same after saving, rebuild its PDF to
+pick up the new design: click <strong>Refresh Invoice PDF</strong> in
+the invoice’s three-dot menu (⋮); the message “PDF refresh requested.
+Please check back in a while.” shows.</p>
+<h2
+id="questions-about-the-invoice-pdf-this-article-does-not-answer">Questions
+about the invoice PDF this article does not answer</h2>
+<ul>
+<li><p>What fills the <strong>Additional field one</strong> and
+<strong>Additional field two</strong> lists? </p></li>
+<li><p>What does the default payment QR code link to?</p></li>
+</ul>
+</body>
+</html>

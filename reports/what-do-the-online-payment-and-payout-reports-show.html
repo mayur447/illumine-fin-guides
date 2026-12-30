@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reports: What do the online payment and payout reports show?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="online">Reports: What do the online payment and payout reports show?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: Online Payments Report, Online Payouts Report, Failed Payment Report, Payment Chargebacks Report, Online Payment Dispute Report, Plaid Bank Accounts Report, ACH Pull / Reserve Report</p>
+<p>See also: Reports: What is in the payment, deposit, credit and refund reports?; Reports: Which report do I need?</p>
+<p>Use this article to match online payments with the money on your bank account, and to find failed or disputed payments. It is for schools in the US that take online payments in Illumine, on the Illumine website.</p>
+<h2>Customer questions about online payment reports</h2>
+<p>School staff ask these questions about online payments:</p>
+<ul>
+<li>How do we see payouts and transactions?</li>
+<li>I need a report of the actual bank deposit with student names and fees.</li>
+<li>Which payments failed this week?</li>
+<li>What is the linking fee for bank accounts?</li>
+</ul>
+<h2>Short answer about online payment reports</h2>
+<p>Schools with online payments have seven extra reports in the tab <strong>Billing</strong> on the <strong>Reports</strong> page, in the group <strong>Payment and Deposits</strong>. <strong>Online Payouts Report</strong> shows what was paid out to your bank, with the children and invoices in it. <strong>Online Payments Report</strong> shows each payment of a parent with its fees. The others show failed payments, chargebacks, disputes, linked bank accounts, and debits from your bank account.</p>
+<h2>Who can use online payment reports and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff whose role has the permission <strong>Access billing reports</strong>, in a school that takes online payments.</li>
+<li><strong>Does not apply to:</strong> a school without online payments. The seven reports are not in the tab <strong>Billing</strong> there.</li>
+</ul>
+<h2>How an online payment works in reports from start to finish</h2>
+<p>An online payment always follows this chain:</p>
+<ol>
+<li><strong>A parent pays</strong> by card or bank account. The payment is in <strong>Online Payments Report</strong>, and in <strong>Payment Report</strong> like every payment.</li>
+<li><strong>If the payment fails,</strong> it is in <strong>Failed Payment Report</strong> and the invoice stays open.</li>
+<li><strong>The payment provider pays several payments out together.</strong> The payout is in <strong>Online Payouts Report</strong>.</li>
+<li><strong>If the parent's bank takes the money back,</strong> it is in <strong>Payment Chargebacks Report</strong> or <strong>Online Payment Dispute Report</strong>.</li>
+<li><strong>If your payment balance falls below zero,</strong> Illumine can debit your bank account. This is in <strong>ACH Pull / Reserve Report</strong>.</li>
+</ol>
+<h2>How schools describe online payment reports, and which one it is</h2>
+<p>Schools use their own words for these reports:</p>
+<ul>
+<li><strong>"Bank deposit report", "settlement" or "payout":</strong> <strong>Online Payouts Report</strong>.</li>
+<li><strong>"Adyen report" or "transactions":</strong> <strong>Online Payments Report</strong>.</li>
+<li><strong>"Declined card" or "bounced payment":</strong> <strong>Failed Payment Report</strong>.</li>
+<li><strong>"The parent disputed the charge":</strong> <strong>Online Payment Dispute Report</strong> and <strong>Payment Chargebacks Report</strong>.</li>
+<li><strong>"Illumine took money from our account":</strong> <strong>ACH Pull / Reserve Report</strong>.</li>
+</ul>
+<h2>What each online payment report shows</h2>
+<p>The table shows the seven reports of a school with online payments:</p>
+<table>
+<thead>
+<tr>
+<th>Report</th>
+<th>Which date</th>
+<th>What is in it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Online Payments Report</strong></td>
+<td>Payment Date</td>
+<td>Each payment with reference, method, amount, child, parent, invoice numbers, processing fees, commission and amount paid</td>
+</tr>
+<tr>
+<td><strong>Online Payouts Report</strong></td>
+<td>Payout Date</td>
+<td>Each movement and payout with booking date, status, reference, payout date, invoice numbers, child, parent and amounts</td>
+</tr>
+<tr>
+<td><strong>Failed Payment Report</strong></td>
+<td>Payment Attempt Date</td>
+<td>Online payments that did not go through</td>
+</tr>
+<tr>
+<td><strong>Payment Chargebacks Report</strong></td>
+<td>Event date</td>
+<td>Chargebacks with child, payer, reason, fee, charged amount, whether you can defend it and until when</td>
+</tr>
+<tr>
+<td><strong>Online Payment Dispute Report</strong></td>
+<td>Dispute Date</td>
+<td>Disputes with amount, reason, payment date, end date, child and parent</td>
+</tr>
+<tr>
+<td><strong>Plaid Bank Accounts Report</strong></td>
+<td>Date Added</td>
+<td>Bank accounts that parents linked, with bank, last 4 digits, who linked it, the one-time linking fee and its status</td>
+</tr>
+<tr>
+<td><strong>ACH Pull / Reserve Report</strong></td>
+<td>Debit Date</td>
+<td>Debits from your bank account to cover a negative payment balance, with shortfall, fee, dates and the amount that was applied or kept in reserve</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Online payment reports in the tab Billing of a school with online payments" src="https://mayur447.github.io/illumine-fin-guides/reports/screenshots/online-reports.png" /></p>
+<p>Screenshot: This shows a part of the group <strong>Payment and Deposits</strong> in a school that takes online payments. The other cards of the group are above.</p>
+<ul>
+<li><strong>Report cards:</strong> a click opens the form with the dates and the centers. <strong>Refund Report</strong>, <strong>Tax Statement PDF</strong> and <strong>Annual Cash &amp; Accounts Summary</strong> are there in every school. The others need online payments.</li>
+<li><strong>Plaid Bank Accounts Report:</strong> can be shown twice. Both cards are the same report.</li>
+<li><strong>Bank information of families as a column in another report:</strong> this is not possible. A report can only show the columns in its own <strong>Select Columns</strong> list, and a school can't add a column to that list. The bank accounts that families linked are in <strong>Plaid Bank Accounts Report</strong>, with the name of the bank and the last 4 digits. The full account number is not shown.</li>
+<li><strong>Star:</strong> saves a report as a favorite. This is useful for <strong>Online Payouts Report</strong>.</li>
+</ul>
+<p>Every one of these reports takes a period of up to one year, starts with the last 7 days, and gives an Excel file.</p>
+<h2>How to match a bank deposit with payments</h2>
+<p>To see which payments are in a deposit on your bank account:</p>
+<ol>
+<li>Click <strong>Reports</strong> in the left menu, and click the tab <strong>Billing</strong>.</li>
+<li>Click <strong>Online Payouts Report</strong>.</li>
+<li>Set the payout dates to a few days around the deposit, and click <strong>Generate Report</strong>.</li>
+<li>Click <strong>Download</strong> and find the payout with the amount of the deposit.</li>
+<li>Look at the lines with the same payout date for the children, the parents and the invoice numbers.</li>
+<li>For the fees of each payment, make <strong>Online Payments Report</strong> for the days before the payout, and compare the invoice numbers or the reference.</li>
+</ol>
+<p>A payout usually has several payments and is lower than their sum, because fees and refunds are taken off.</p>
+<h2>How online payment reports connect to other parts of Illumine</h2>
+<p>These rules show how these reports work with other features:</p>
+<ul>
+<li><strong>Depends on online payments:</strong> the reports appear when online payments are set up for your school.</li>
+<li><strong>Works with invoices:</strong> the invoice numbers in the reports are the ones in <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>Works with Transaction Reports:</strong> schools with online payments also have <strong>Payouts</strong> and <strong>Transaction Reports</strong> in the menu <strong>Tuition &amp; Billing</strong>. The Tuition &amp; Billing Guide explains these pages.</li>
+<li><strong>Does not answer a dispute:</strong> the report shows the dispute and its last day. It is not the place to send an answer.</li>
+<li><strong>Where the line is:</strong> cash and checks are not in these reports. They are in <strong>Payment Report</strong>.</li>
+</ul>
+<h2>When an online payment report does not show what you expect</h2>
+<p>These are the usual reasons:</p>
+<ul>
+<li><strong>The report is missing in the tab Billing:</strong> your school has no online payments, or your role lacks <strong>Access billing reports</strong>.</li>
+<li><strong>Yesterday's payment is not in the payout:</strong> the payout comes later than the payment. Look at the payment in <strong>Online Payments Report</strong> first.</li>
+<li><strong>The report is empty:</strong> nothing happened in the last 7 days. Choose a longer period.</li>
+</ul>
+<h2>Questions about online payment reports this article does not answer</h2>
+<ul>
+<li>On which day will a payment reach our bank? This depends on the payment method and the payout setup of your school. The Illumine support team can tell you your schedule.</li>
+</ul>
+</body>
+</html>

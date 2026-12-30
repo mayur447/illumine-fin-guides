@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: import shifts from Excel</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a16-calendar-import-shifts-from-excel">Calendar: import shifts from Excel</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Import from Excel on Staff Schedule: the template, its columns, the review, and each message for a skipped row<br /> See also: Calendar: add shifts, repeating shifts and breaks on Staff Schedule; Calendar: every Calendar message and what it means</p>
+<p>Use this article to load the shifts of many staff members at once, and to correct rows that were skipped. It is for school staff who plan shifts on the Illumine website at US schools.</p>
+<h2 id="a16-customer-questions-about-importing-shifts">Customer questions about importing shifts</h2>
+<p>School staff ask these questions about importing shifts:</p>
+<ul>
+<li>"Can I upload the staff schedule?"</li>
+<li>"It says could not parse the start date."</li>
+<li>"Some rows were skipped."</li>
+<li>"I exported the week, can I import it again for next week?"</li>
+</ul>
+<h2 id="a16-short-answer-about-importing-shifts">Short answer about importing shifts</h2>
+<p>To import shifts, go to <strong>Staff Schedule</strong>, click <strong>Actions</strong>, click <strong>Import from Excel</strong>, download the template, fill it in and upload it. Dates in the file must be DD/MM/YYYY, and names of staff and rooms must be the same as in Illumine. The last step shows which rows will be imported and why others are skipped, before anything is saved.</p>
+<h2 id="a16-who-can-use-the-shift-import-and-where">Who can use the shift import and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with <strong>Add, update or delete other staff members schedule</strong>.</li>
+<li><strong>Files:</strong> .xlsx and .xls up to 5 MB.</li>
+</ul>
+<h2 id="a16-how-the-shift-import-works">How the shift import works</h2>
+<p>One row of the import file is one shift or one repeating shift of one person. Illumine turns the row into one shift per day. A row with an unknown name or a wrong date is skipped, and the other rows can still be imported.</p>
+<h2 id="a16-how-the-shift-import-works-from-start-to-finish">How the shift import works from start to finish</h2>
+<p>Importing shifts follows this chain:</p>
+<ol type="1">
+<li><strong>Staff download the template.</strong> The message is "Template downloaded". The sheet <strong>Reference</strong> holds valid names, and the sheet <strong>Help</strong> explains the columns.</li>
+<li><strong>Staff fill in one row per person and pattern.</strong> An empty <strong>End Date</strong> means one day.</li>
+<li><strong>Staff upload the file.</strong> Illumine checks each row and saves nothing yet.</li>
+<li><strong>Staff read the review.</strong> It counts the shifts and lists the skipped rows with their reason.</li>
+<li><strong>Staff click the import button.</strong> The good rows become shifts. The message counts them, for example "Imported 3 shifts · 2 conflicts flagged".</li>
+<li><strong>Conflicts are saved too.</strong> An overlap is named and not stopped, so check those days.</li>
+<li><strong>Skipped rows are fixed and imported again.</strong> Put only the corrected rows in the new file, because rows that were already imported would be there twice.</li>
+</ol>
+<h2 id="a16-how-schools-describe-shift-import-problems-and-what-each-one-means">How schools describe shift import problems, and what each one means</h2>
+<p>Schools use their own words for problems with the shift import:</p>
+<ul>
+<li><strong>"It says unknown staff":</strong> the name in the file is not the same as in Illumine. Copy it from the sheet <strong>Reference</strong>.</li>
+<li><strong>"My date is right and it refuses it":</strong> the file needs the day first. Example: March 15, 2027 is 15/03/2027.</li>
+<li><strong>"I used last week's export":</strong> the export writes the month first and one row per day. Use the template.</li>
+<li><strong>"The schedule is for the whole year":</strong> one row can cover at most 6 months. Use two rows.</li>
+<li><strong>"Our tea break isn't in the file":</strong> the file has columns for <strong>Lunch</strong>, <strong>AM Break</strong> and <strong>PM Break</strong>. Add other breaks by hand.</li>
+<li><strong>"Now they have two shifts":</strong> the file was imported twice. <strong>Delete in date range</strong> removes both copies, because they have the same pattern, so import the file once more afterwards. To keep one copy, delete the extra shift of each day with <strong>Delete Schedule</strong>.</li>
+</ul>
+<h2 id="a16-how-the-shift-import-connects-to-other-parts-of-illumine">How the shift import connects to other parts of Illumine</h2>
+<p>These rules show how the shift import works with other features:</p>
+<ul>
+<li><strong>Depends on staff names:</strong> the names are those of active staff on the <strong>Staff</strong> page of <strong>Center Management</strong> (called <strong>Campus Management</strong> with the Montessori framework).</li>
+<li><strong>Depends on room and program names:</strong> both must be spelled as on the <strong>Rooms</strong> page and in <strong>Program</strong>.</li>
+<li><strong>Is separate from attendance:</strong> imported shifts are a plan and record no worked hours.</li>
+<li><strong>Does not read holidays or leave:</strong> a row that covers a staff holiday puts shifts on that day.</li>
+</ul>
+<h2 id="a16-how-to-import-shifts">How to import shifts</h2>
+<p>To import shifts:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>Actions</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/spxh3i.png" alt="Actions menu on Staff Schedule with Download Excel template, Import from Excel, Refresh calendar data and Manage breaks" /></p>
+<p>Screenshot: This shows the <strong>Actions</strong> menu, reached by clicking <strong>Actions</strong> on the <strong>Staff Schedule</strong> page.</p>
+<ul>
+<li><strong>Download Excel template:</strong> downloads "staff-schedule-template.xlsx".</li>
+<li><strong>Import from Excel:</strong> opens the import in three steps.</li>
+<li><strong>Refresh calendar data:</strong> loads the connected Google Calendar data again.</li>
+<li><strong>Manage breaks:</strong> changes the kinds of breaks.</li>
+</ul>
+<ol start="4" type="1">
+<li>Click <strong>Import from Excel</strong>.</li>
+<li>Download the template in the first step, fill it in and save it.</li>
+<li>Upload the filled file in the second step.</li>
+<li>Read the third step, <strong>Review &amp; import</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/bnftk1.png" alt="Review and import step with counts, four skipped rows with reasons, and one row ready to import" /></p>
+<p>Screenshot: This shows the step <strong>Review &amp; import</strong> of <strong>Import Staff Schedule from Excel</strong>, reached by uploading a filled template.</p>
+<ul>
+<li><strong>Green tag:</strong> how many rows are good and how many shifts they make.</li>
+<li><strong>Red tag:</strong> how many rows are skipped.</li>
+<li><strong>Yellow box:</strong> each skipped row with its number, names and reason.</li>
+<li><strong>Table:</strong> the rows that will be imported, with days, time, dates and breaks.</li>
+<li><strong>Back:</strong> returns to the upload. <strong>Cancel</strong> closes the import and saves nothing.</li>
+<li><strong>Import button:</strong> saves the shifts. It names the number, for example "Import 3 shifts".</li>
+</ul>
+<ol start="8" type="1">
+<li>Click the import button. The message counts the imported shifts and conflicts.</li>
+</ol>
+<h2 id="a16-columns-of-the-shift-import-file">Columns of the shift import file</h2>
+<p>The table below shows what to write in the columns of the shift template:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Staff Name</strong> and <strong>Classroom</strong></td>
+<td>The exact names from the sheet <strong>Reference</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Program</strong></td>
+<td>The exact name, or empty</td>
+</tr>
+<tr class="odd">
+<td><strong>Start Date</strong></td>
+<td>DD/MM/YYYY</td>
+</tr>
+<tr class="even">
+<td><strong>End Date</strong></td>
+<td>DD/MM/YYYY, at most 6 months later; empty for one day</td>
+</tr>
+<tr class="odd">
+<td><strong>Days of Week</strong></td>
+<td>Mon,Tue and so on, or All, Weekdays or Weekend</td>
+</tr>
+<tr class="even">
+<td><strong>Start Time</strong> and <strong>End Time</strong></td>
+<td>9:00 AM or 09:00</td>
+</tr>
+<tr class="odd">
+<td><strong>Lunch</strong>, <strong>AM Break</strong> and <strong>PM Break</strong>, start and end</td>
+<td>Times inside the shift, or empty</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a16-shift-import-limits-and-workarounds">Shift import limits and workarounds</h2>
+<ul>
+<li>The file can be at most 5 MB.</li>
+<li>A row can cover at most 6 months. Split a longer period into two rows.</li>
+<li>The file has no column for <strong>Shift Name</strong> or for breaks that the school made. Add them with <strong>Edit Schedule</strong>.</li>
+</ul>
+<h2 id="a16-when-the-shift-import-skips-rows">When the shift import skips rows</h2>
+<h3 id="a16-rows-were-skipped-in-the-shift-import">"Rows were skipped in the shift import"</h3>
+<p>A skipped row in the shift import has one of these reasons:</p>
+<ul>
+<li>'Unknown staff "[name]"': no active staff member has this name. Copy the name from <strong>Reference</strong>.</li>
+<li>'Unknown classroom "[name]"': no room has this name. Copy it from <strong>Reference</strong>.</li>
+<li>'Could not parse Start Date "[date]" (expected DD/MM/YYYY)': the date is not written with the day first.</li>
+<li>"Date range too long — a repeating shift can span at most 6 months. Split it into separate rows.": use two rows.</li>
+</ul>
+<h2 id="a16-questions-about-importing-shifts-this-article-does-not-answer">Questions about importing shifts this article does not answer</h2>
+<ul>
+<li>Can an import be undone in one click? No undo was offered after an import; delete the shifts over a date range.</li>
+</ul>
+</body>
+</html>

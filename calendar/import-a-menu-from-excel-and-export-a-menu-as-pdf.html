@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: import a menu from Excel, and export a menu as PDF</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a20-calendar-import-a-menu-from-excel-and-export-a-menu-as-pdf">Calendar: import a menu from Excel, and export a menu as PDF</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Import Meal Plan and Export Meal Plan PDF in Meal Planner: the template, its columns, the review, and import errors<br /> See also: Calendar: build the Food Library with foods, allergens and combos; Calendar: plan, change and clear the menu in Meal Planner</p>
+<p>Use this article to load a menu from Excel, to fix a file that Illumine refuses or fills only in part, and to print a menu. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a20-customer-questions-about-importing-and-exporting-menus">Customer questions about importing and exporting menus</h2>
+<p>School staff ask these questions about menu files:</p>
+<ul>
+<li>"The menu file keeps saying to upload the correct format."</li>
+<li>"I can't upload the menu."</li>
+<li>"The menu is not uploading past a date."</li>
+<li>"Some foods are missing after the import."</li>
+<li>"How do I print the menu for the wall?"</li>
+</ul>
+<h2 id="a20-short-answer-about-importing-and-exporting-menus">Short answer about importing and exporting menus</h2>
+<p>To import a menu, click <strong>Import</strong> in <strong>Meal Planner</strong>, choose the rooms and up to 1 month, download the CACFP template, write foods from your <strong>Food Library</strong> in it, and upload the .xlsx file. A CSV file is refused, and a food that isn't in the library is skipped. <strong>Export</strong> makes a PDF of the menu for printing.</p>
+<h2 id="a20-who-can-use-menu-import-and-export-and-where">Who can use menu import and export and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website who open <strong>Meal Planner</strong>. No separate permission is needed.</li>
+<li><strong>Files:</strong> .xlsx for the import, PDF for the export.</li>
+</ul>
+<h2 id="a20-how-menu-import-and-export-work">How menu import and export work</h2>
+<p>The import reads an Excel template with a sheet for the menu and a sheet with the foods of your library. <strong>CACFP</strong> is the Child and Adult Care Food Program, a US program that pays centers back for meals. The template works for each school, also without that program.</p>
+<h3>What to give the kitchen each day: the menu and the allergy list</h3>
+<p>The kitchen needs two files, because the menu doesn't know which child has an allergy. The menu is the PDF from <strong>Export</strong> in <strong>Meal Planner</strong>, with your own foods from the Food Library. The allergy list comes from the children's profiles:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> with the Montessori framework).</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click <strong>Actions</strong> next to <strong>+ Add Student</strong>.</li>
+<li>Click <strong>Student Allergy Data</strong>.</li>
+</ol>
+<p>Illumine doesn't send these files to the kitchen by itself. Make the menu file for each week, and make the allergy list again when a child joins or an allergy changes. A cook with a staff login can also open <strong>Meal Planner</strong> and see the menu there.</p>
+
+<h2 id="a20-how-a-menu-import-works-from-start-to-finish">How a menu import works from start to finish</h2>
+<p>Importing a menu follows this chain:</p>
+<ol type="1">
+<li><strong>Staff choose the rooms and the dates.</strong> The range can be at most 1 month, and it decides which days the template has.</li>
+<li><strong>Staff download the template.</strong> It is made for this range, so an old file for another month doesn't fit.</li>
+<li><strong>Staff write the foods.</strong> Each food must be spelled as in the <strong>Food Library</strong>; capital letters don't matter. Commas separate the foods.</li>
+<li><strong>Staff upload the file.</strong> Illumine compares it with the library and saves nothing yet.</li>
+<li><strong>Staff read the review.</strong> It counts the days, the foods that match and the foods that will be skipped.</li>
+<li><strong>Staff decide about existing meals and apply.</strong> With the overwrite switch on, planned meals on these days are replaced. With it off, the foods are added to planned meals, and the full result shows after the page is opened again.</li>
+<li><strong>The menu is on the calendar.</strong> Skipped foods are missing until staff add them to the library and to the meal.</li>
+</ol>
+<h2 id="a20-how-schools-describe-menu-file-problems-and-what-each-one-means">How schools describe menu file problems, and what each one means</h2>
+<p>Schools use their own words for menu files:</p>
+<ul>
+<li><strong>"It wants the correct format":</strong> the file is a CSV or another type. Save it as .xlsx.</li>
+<li><strong>"Half of the foods didn't come":</strong> they are not in the <strong>Food Library</strong> under this name. Read <strong>Missing food items</strong> in the review.</li>
+<li><strong>"It stops at the end of the month":</strong> one import covers at most 1 month. Import the next month with a new template.</li>
+<li><strong>"The brunch is missing":</strong> a meal name that Illumine doesn't know is left out without a message. Use the meal names of the template, which are the school's meals. A new meal is added under <strong>Meal Type</strong> in the <strong>Food</strong> activity settings.</li>
+<li><strong>"The whole menu is there twice":</strong> the overwrite switch was off, so the import added its foods to planned meals. Clear the week and import again with the switch on.</li>
+<li><strong>"I want to keep the meals I already planned":</strong> the switch to keep existing meals adds the imported foods to them. Import the menu first, and then set the foods of those meals again by hand.</li>
+<li><strong>"It won't go past the page where I choose the classrooms":</strong> <strong>Next</strong> is gray while no room is chosen in <strong>Apply to classrooms</strong>. Choose at least one room. In the <strong>Student Schedule</strong> upload, the window <strong>Additional Details</strong> needs a room, the frequency and the dates.</li>
+<li><strong>"Weekend meals are missing":</strong> the menu has Monday to Friday.</li>
+</ul>
+<h2 id="a20-how-menu-files-connect-to-other-parts-of-illumine">How menu files connect to other parts of Illumine</h2>
+<p>These rules show how menu import and export work with other features:</p>
+<ul>
+<li><strong>Depends on the Food Library:</strong> the import matches foods by name, so add new foods to the library first.</li>
+<li><strong>Is separate from the food import:</strong> <strong>Import</strong> on the <strong>Food Library</strong> tab loads foods, and <strong>Import</strong> on the <strong>Calendar</strong> tab loads menus.</li>
+<li><strong>Controls what parents see:</strong> imported meals show in the parent app like meals planned by hand.</li>
+<li><strong>Is separate from Student Schedule:</strong> the file of <strong>Add Schedule using excel</strong> doesn't work here.</li>
+</ul>
+<h2 id="a20-how-to-import-a-menu">How to import a menu</h2>
+<p>To import a menu:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Import</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/op7ney.png" alt="Import Meal Plan step 1 with rooms, a date range of at most 1 month and Download CACFP template" /></p>
+<p>Screenshot: This shows the first step of <strong>Import Meal Plan</strong>, reached by clicking <strong>Import</strong> on the <strong>Calendar</strong> tab of <strong>Meal Planner</strong>.</p>
+<ul>
+<li><strong>Download, Upload and Apply:</strong> the three steps.</li>
+<li><strong>Apply to classrooms:</strong> the rooms that get the menu. The open room is chosen.</li>
+<li><strong>Date range:</strong> the first and last day, written as YYYY-MM-DD, at most 1 month.</li>
+<li><strong>Download CACFP template:</strong> downloads "CACFP_Meal_Planner.xlsx" for these dates.</li>
+<li><strong>Cancel:</strong> closes the window. <strong>Next:</strong> goes to the upload.</li>
+</ul>
+<ol start="4" type="1">
+<li>Choose the rooms and the dates.</li>
+<li>Click <strong>Download CACFP template</strong> and fill in the sheet <strong>Meal Plan</strong>.</li>
+<li>Click <strong>Next</strong> and choose the filled file.</li>
+<li>Read <strong>Review &amp; Apply</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/ilgrxr.png" alt="Import review with 3 days, 4 matched foods, 2 skipped foods and the overwrite switch" /></p>
+<p>Screenshot: This shows the last step of <strong>Import Meal Plan</strong>, reached by uploading a filled template.</p>
+<ul>
+<li><strong>Count line:</strong> the days in the file, the foods that match and the foods that are skipped.</li>
+<li><strong>Missing food items:</strong> the names that are not in your library. Example: "Dragon Soup".</li>
+<li><strong>Overwrite existing meals on these days:</strong> on at the start, and planned meals are replaced. Switched off, it says "Keep existing meals — fill only empty slots", but a planned meal then gets the new foods added to it.</li>
+<li><strong>Back:</strong> returns to the upload, for a corrected file.</li>
+<li><strong>Apply button:</strong> saves the menu for the chosen rooms. Example: "Apply to 1 Classrooms".</li>
+</ul>
+<ol start="8" type="1">
+<li>Click the apply button. A message such as "Importing 3 day(s) to [room]…" shows, and the menu is on the calendar.</li>
+</ol>
+<h2 id="a20-what-to-write-in-the-menu-template">What to write in the menu template</h2>
+<p>The table below shows the columns of the sheet <strong>Meal Plan</strong> in the menu template:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Date</strong></td>
+<td>Filled in by the template</td>
+</tr>
+<tr class="even">
+<td><strong>Meal</strong></td>
+<td>A meal name of the template, such as Breakfast or Lunch</td>
+</tr>
+<tr class="odd">
+<td><strong>Foods</strong></td>
+<td>Names from the sheet <strong>Food Library</strong>, with commas. Example: "Apple slices, Whole Wheat Bread"</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-how-to-add-missing-foods-and-import-again">How to add missing foods and import again</h2>
+<p>To fix skipped foods:</p>
+<ol type="1">
+<li>Write down the names under <strong>Missing food items</strong>.</li>
+<li>Click <strong>Back</strong> and close the window.</li>
+<li>Click <strong>Food Library</strong> in <strong>Meal Planner</strong>.</li>
+<li>Click <strong>+ Add Food Item</strong>, fill in the name and category, add the allergens and click <strong>Add to Library</strong>. Do this for each food.</li>
+<li>Click <strong>Calendar</strong> in <strong>Meal Planner</strong>, click <strong>Import</strong> and upload the same file for the same dates.</li>
+</ol>
+<p>If the food is in the library under another name, correct the name in the file instead.</p>
+<h2 id="a20-how-to-export-or-print-a-menu">How to export or print a menu</h2>
+<p>To make a PDF of a menu:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Export</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/h8m6i2.png" alt="Export Meal Plan PDF window with a date range, the rooms and the export button" /></p>
+<p>Screenshot: This shows the <strong>Export Meal Plan PDF</strong> window, reached by clicking <strong>Export</strong> in <strong>Meal Planner</strong>.</p>
+<ul>
+<li><strong>Date range:</strong> the first and last day, written as YYYY-MM-DD.</li>
+<li><strong>Classrooms:</strong> the rooms in the PDF. The open room is chosen.</li>
+<li><strong>Cancel:</strong> closes the window.</li>
+<li><strong>Export button:</strong> names the number of rooms and downloads the PDF. Example: "Export 1 Classrooms".</li>
+</ul>
+<ol start="4" type="1">
+<li>Choose the dates and rooms.</li>
+<li>Click the export button. The PDF downloads without a message. Example: "meal-plan-2027-02.pdf". Open it and print it.</li>
+</ol>
+<h2 id="a20-menu-file-limits-and-workarounds">Menu file limits and workarounds</h2>
+<ul>
+<li>One import covers at most 1 month. Repeat it for each month.</li>
+<li>The import takes .xlsx files. Save a CSV or a Google Sheet as .xlsx first.</li>
+<li>The export is a PDF and can't be imported. To reuse a menu, save it as a template.</li>
+</ul>
+<h2 id="a20-when-a-menu-import-doesnt-work-as-expected">One Excel sheet with the food menu for all classrooms or several classrooms</h2>
+<p>Yes, one Excel file with the food menu can go to several classrooms or to all of them at once. The file has no column for the room. You choose the classrooms in the window <strong>Import Meal Plan</strong>:</p>
+<ol>
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Import</strong>.</li>
+<li>Under <strong>Apply to classrooms</strong>, choose every room that gets this menu. Only the open room is chosen at the start.</li>
+<li>Set <strong>Date range</strong>. One import covers at most 1 month.</li>
+<li>Click <strong>Download CACFP template</strong>, write the foods in the file, and save it.</li>
+<li>Click <strong>Next</strong>, upload the file, and click the apply button.</li>
+</ol>
+<p>Each room then has its own copy of the menu, so a later change is made per room.</p>
+<h2>When a menu import doesn't work as expected</h2>
+<h3 id="a20-please-select-an-excel-file-xlsx">"Please select an Excel file (.xlsx)"</h3>
+<p>The message "Please select an Excel file (.xlsx)" means that the menu file has another type, for example CSV. Open it in Excel, choose Save As, choose .xlsx and upload the new file. Copy the content into the downloaded template if the columns are different.</p>
+<h3 id="a20-some-foods-are-skipped-in-the-menu-import">"Some foods are skipped in the menu import"</h3>
+<p>Skipped foods are not in the <strong>Food Library</strong> under the name in the file. The review says "These items are not in your Food Library and will be skipped. Add them in Food Library first, then re-upload."</p>
+<h2 id="a20-questions-about-menu-files-this-article-does-not-answer">Questions about menu files this article does not answer</h2>
+<ul>
+<li>Can I import a menu from a PDF or a picture? The import takes .xlsx files.</li>
+</ul>
+</body>
+</html>

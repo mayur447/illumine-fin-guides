@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Multi-Center Dashboard: What does Admissions &amp; Capacity show, and how is the Retention Rate counted?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="admissions">Multi-Center Dashboard: What does Admissions &amp; Capacity show, and how is the Retention Rate counted?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: the page Admissions &amp; Capacity: Students, New Enrollments, Retention Rate, capacity utilization, Lost, New, Retained and Available for each center</p>
+<p>See also: Multi-Center Dashboard: What do the numbers and charts on the overview page mean?; Multi-Center Dashboard: How do I choose the centers and the dates?; Multi-Center Dashboard: What changes on it when a center does something?</p>
+<p>Use this article to see which center grows, which one has free places, and how many children left. It is for school staff in the US on the Illumine website.</p>
+<h2>Customer questions about Admissions &amp; Capacity</h2>
+<p>School staff ask these questions about this page:</p>
+<ul>
+<li>How is Lost calculated?</li>
+<li>Why is our Retention Rate only 54% when almost nobody left?</li>
+<li>Which of our centers has free places?</li>
+<li>Why is the available number negative?</li>
+<li>Why does the capacity show 0%?</li>
+</ul>
+<h2>Short answer about Admissions &amp; Capacity</h2>
+<p><strong>Lost</strong> counts children whose status became Inactive or Withdrawn within the chosen dates. Graduated children don't count as lost. <strong>Retention Rate</strong> is the share of children who were already there, out of all children. Many new children make it lower, also when nobody left. <strong>Available</strong> is <strong>School Capacity</strong> minus the new and the retained children.</p>
+<h2>Who can use Admissions &amp; Capacity and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff with the tick <strong>Access multi center dashboard</strong>.</li>
+<li><strong>Where:</strong> click <strong>Multi-Center Dashboard</strong> in the left menu, then <strong>Admissions &amp; Capacity</strong>.</li>
+</ul>
+<h2>What the three tiles of Admissions &amp; Capacity mean</h2>
+<p><img alt="The page Admissions &amp; Capacity with three tiles, the admissions chart and the projection, filled with sample centers" src="https://mayur447.github.io/illumine-fin-guides/multi-center-dashboard/screenshots/admissions.png" /></p>
+<p>Screenshot: This shows the page Admissions &amp; Capacity with three tiles, the admissions chart and the projection, filled with sample centers.</p>
+<ul>
+<li><strong>Students:</strong> the children of the chosen centers and dates. With <strong>All</strong> in <strong>Student Status</strong>, children who left are counted too. With <strong>Active</strong>, only children who attend now.</li>
+<li><strong>New Enrollments:</strong> new children, in percent of all children.</li>
+<li><strong>Retention Rate:</strong> children who were there before the period and stayed, in percent of all children.</li>
+<li><strong>Total Admissions Over Time Across All Centers:</strong> how many children each center had at the end of each month. It is not the number of new children.</li>
+<li><strong>Projected Admission % change in Next Month:</strong> how many more or fewer children are expected from open inquiries, compared to this month. <strong>N.A.</strong> next to a center means that there are no expected admissions from inquiries to compare for this center. It has nothing to do with <strong>School Capacity</strong>, and nothing needs to be filled in.</li>
+</ul>
+<p>Example with <strong>Active</strong> in <strong>Student Status</strong>: 130 children, of which 20 are new and 110 were there before, give 15% New Enrollments and 85% Retention Rate. Together this is 100%. With <strong>All</strong>, the two are lower than 100% together, because children who left or are on hold are in the total.</p>
+<h2>Why the Retention Rate can be low although nobody left</h2>
+<p>The <strong>Retention Rate</strong> compares with <strong>all</strong> children, not with the children at the start. A center that opens and gets 59 new children has a very low Retention Rate, and it is a good sign.</p>
+<p>To see how many families you kept, use <strong>Student Retention Data Across Centers</strong> at the end of the page and count: <strong>Retained</strong> divided by <strong>Retained plus Lost</strong>. Example: 110 retained and 2 lost means that 98% stayed.</p>
+<h2>What Lost, New, Retained and Available mean</h2>
+<p>The table or the rings <strong>Student Retention Data Across Centers</strong> are at the end of the page.</p>
+<p><img alt="The chart Student Retention Data Across Centers with a ring for each sample center in the colors Retained, New and Lost" src="https://mayur447.github.io/illumine-fin-guides/multi-center-dashboard/screenshots/retention.png" /></p>
+<p>Screenshot: This shows the chart Student Retention Data Across Centers with a ring for each sample center in the colors Retained, New and Lost.</p>
+<table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What it counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Lost</strong></td>
+<td>Children set to Inactive or Withdrawn on a day within the chosen dates</td>
+</tr>
+<tr>
+<td><strong>New</strong></td>
+<td>Children who started within the dates</td>
+</tr>
+<tr>
+<td><strong>Retained</strong></td>
+<td>Children who were there before the dates and stayed</td>
+</tr>
+<tr>
+<td><strong>Available</strong></td>
+<td><strong>School Capacity</strong> minus New and Retained. A number with a minus means more children than capacity, or no capacity filled in</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Graduated:</strong> not Lost. The child only leaves the number of children.</li>
+<li><strong>On Hold:</strong> not Lost. With <strong>Active</strong> in <strong>Student Status</strong>, a child on hold is not counted at all, so the percentages can move a little. With <strong>All</strong>, the child stays in the total.</li>
+<li><strong>For December only:</strong> choose December 1 to December 31 in <strong>Filters</strong>. Only status changes of December count.</li>
+</ul>
+<p>To see numbers instead of rings, choose <strong>Table</strong> in <strong>Filters</strong> under <strong>View Comparisons in</strong>.</p>
+<h2>How to find the center with free places</h2>
+<ol>
+<li>Click <strong>Multi-Center Dashboard</strong> in the left menu and click <strong>Admissions &amp; Capacity</strong>.</li>
+<li>Click <strong>Filters</strong>, choose the centers, choose <strong>Active</strong> in <strong>Student Status</strong>, and click <strong>Save</strong>.</li>
+<li>Scroll to <strong>% Capacity Utilization Trend In Each Center</strong>. It shows how full each center is, in percent for each month.</li>
+<li>Scroll to the end and read <strong>Available</strong> for each center.</li>
+</ol>
+<p>The filter stays as you saved it. Set <strong>Student Status</strong> back to <strong>All</strong> when you want children of all statuses again.</p>
+<p><strong>Available</strong> here means free places. <strong>Available Capacity</strong> on the overview is something else: the full capacity of the center.</p>
+<p>This is about the whole center. For the free places of a program or a room, switch to the center and use <strong>Check Availability</strong> in <strong>Program</strong>.</p>
+<h2>How to set the capacity of the whole center (School Capacity)</h2>
+<p>The capacity of the whole center is <strong>School Capacity</strong> in <strong>School Details</strong>. It is one number for the center, separate from the capacity of each room and each program. The Multi-Center Dashboard uses only this number. <strong>0%</strong> or a minus in <strong>Available</strong> often means that <strong>School Capacity</strong> is empty.</p>
+<ol>
+<li>Switch to the center: click the name of the center at the top of the website and choose it.</li>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>School Details</strong>.</li>
+<li>Click the pencil icon at the part with <strong>School Capacity</strong>, type the number of children, and save.</li>
+<li>Load <strong>Admissions &amp; Capacity</strong> again.</li>
+</ol>
+<p>The link <strong>Click here</strong> on the page opens <strong>School Details</strong> of the center you are in, not of the center in the chart.</p>
+<h2>How Admissions &amp; Capacity works from start to finish</h2>
+<ol>
+<li><strong>A child starts.</strong> The child is <strong>New</strong> in this month.</li>
+<li><strong>The month ends.</strong> In a later period, the same child is <strong>Retained</strong>.</li>
+<li><strong>The child leaves</strong> and gets the status Withdrawn or Inactive. The child is <strong>Lost</strong> on this day.</li>
+<li><strong>The number of children goes down</strong> in <strong>Total Admissions Over Time</strong>.</li>
+</ol>
+<h2>How schools describe problems with Admissions &amp; Capacity, and what each one means</h2>
+<ul>
+<li><strong>"Retention fell and nobody left":</strong> many new children came.</li>
+<li><strong>"Leavers" or "churn":</strong> the number <strong>Lost</strong>.</li>
+<li><strong>"Lost is too high":</strong> children were set to Inactive only for a pause. Use On Hold for a pause.</li>
+<li><strong>"Over 100% full":</strong> more children than <strong>School Capacity</strong>.</li>
+<li><strong>"Utilization is 0":</strong> <strong>School Capacity</strong> is empty.</li>
+</ul>
+<h2>How Admissions &amp; Capacity connects to other parts of Illumine</h2>
+<ul>
+<li><strong>Depends on the status of each child:</strong> "Center Management: change a child's status and what each status does" explains the statuses.</li>
+<li><strong>Depends on School Capacity:</strong> the capacity of rooms and programs is not used here.</li>
+<li><strong>Works with inquiries:</strong> the projection comes from open inquiries of the centers.</li>
+<li><strong>Where the line is:</strong> the page has no names of children. For the names, use the page <strong>Students</strong> in the center and click the card <strong>Withdrawn</strong> or <strong>Inactive</strong>.</li>
+</ul>
+<h2>Questions about Admissions &amp; Capacity this article does not answer</h2>
+<ul>
+<li>Can I change how the Retention Rate is counted? No.</li>
+</ul>
+</body>
+</html>

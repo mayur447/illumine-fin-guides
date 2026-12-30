@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Programs: Student row actions on a program&#x27;s Students tab, and the child&#x27;s own Programs tab</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="programs-student-row-actions-on-a-programs-students-tab-and-the-childs-own-programs-tab">Programs:
+Student row actions on a program's Students tab, and the child's own
+Programs tab</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-21</p>
+<p>Owns: the View Program page header, the program's Students tab, the
+three-dot menu on a student's row, the Edit Enrollment panel, moving a
+child to another plan of the same program, and the Programs tab on the
+child's own profile</p>
+<p>See also: Programs: Enroll and re-enroll children into a program; Programs: Billing rules for programs, including pause, switch off, proration and one-time charges; Programs: Add or edit a child before enrolling the child in a program</p>
+<p>Use this article to explain what each action on a child's row does
+(Edit Enrollment, View Invoice, Generate New Invoice, Pause Billing,
+Resume Billing, Remove from Program), and how the same enrollment looks
+and is edited from the child's profile. This article is for school staff
+who use the Illumine website in a US school.</p>
+<h2
+id="customer-questions-about-student-row-actions-in-a-program">Customer
+questions about student row actions in a program</h2>
+<p>School staff ask these questions about the actions on a child's row
+in a program:</p>
+<ul>
+<li>"How do I change a child's days in a program?"</li>
+<li>"How do I move a child to a different tuition plan?"</li>
+<li>"How do I pause billing for one child?"</li>
+<li>"What does Plan Paused mean?"</li>
+<li>"I removed a child but the invoices are still there."</li>
+<li>"A child is missing from the Students tab."</li>
+</ul>
+<h2 id="short-answer-about-student-row-actions-in-a-program">Short
+answer about student row actions in a program</h2>
+<p>Each child's row on a program's <strong>Students</strong> tab has a
+three-dot menu (⋮) with <strong>View Profile</strong>, <strong>Edit
+Enrollment</strong>, <strong>View Invoice</strong>, <strong>Generate New
+Invoice</strong>, <strong>Pause Billing</strong> and <strong>Remove from
+Program</strong>. <strong>Edit Enrollment</strong> changes the child's
+dates, room, days and tuition plan. The same actions are on the
+<strong>Programs</strong> tab of the child's profile under other names:
+<strong>Edit Detail</strong>, <strong>Remove Student</strong> and
+<strong>Pause Billing</strong>. Removing a child does not delete
+invoices that were already created.</p>
+<h2 id="who-can-use-student-row-actions-in-a-program-and-where">Who can
+use student row actions in a program and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website in
+a US school. The Program Permissions drawer has permissions named
+<strong>Assign Students to Programs</strong>, <strong>Pause or resume
+Student billing</strong> and <strong>Remove student from
+Programs</strong> for each role. Example: in the demo account Finance
+Admin and Principal cannot pause billing or remove students.</li>
+<li><strong>Does not apply to:</strong> a student with no tuition plan,
+whose menu has no <strong>View Invoice</strong> and no <strong>Generate
+New Invoice</strong>.</li>
+</ul>
+<h2 id="how-to-open-a-program-and-its-students-tab">How to open a
+program and its Students tab</h2>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program</strong>.</li>
+<li>Click the program's name. The View Program page opens on the
+<strong>Students</strong> tab.</li>
+</ol>
+<p>The View Program page also opens from <strong>View Program</strong>
+in the three-dot menu (⋮) on the program's row.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/034-details-popover.jpg"
+alt="The Details popover on the View Program page" /></p>
+<p>Screenshot: This shows the <strong>Details</strong> popover open on
+the View Program page.</p>
+<ul>
+<li>The View Program page has the breadcrumb "Programs / [program name]"
+and an Active badge.</li>
+<li>The <strong>Details</strong> popover shows Schedule, Age Range,
+Rooms, Max Days/Student, Created and Days.</li>
+</ul>
+<h2 id="the-students-tab-of-a-program">The Students tab of a
+program</h2>
+<p>The <strong>Students</strong> tab of a program lists the children
+enrolled in that program.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/035-students-tab.jpg"
+alt="The Students tab of a program" /></p>
+<p>Screenshot: This shows the <strong>Students</strong> tab of a
+program, with its filters, the <strong>+ Enroll Students</strong> button
+and the list of children.</p>
+<ul>
+<li><strong>+ Enroll Students</strong> opens the Enroll Students
+screen.</li>
+<li>The columns are Name, Tuition Plan, Enrollment (the start date plus
+day chips), Room and Next Invoice. A three-dot menu (⋮) sits at the end
+of each row.</li>
+<li>The list shows 20 children per page.</li>
+<li>Empty state: "No students assigned yet. Assign students to this
+program to start tracking attendance, generating invoices, and managing
+enrollment." It comes with a <strong>+ Enroll Students</strong>
+button.</li>
+</ul>
+<h2 id="filters-on-the-students-tab-of-a-program">Filters on the
+Students tab of a program</h2>
+<p>The Students tab of a program has five filters.</p>
+<ul>
+<li>Search by name.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/036-room-filter.jpg"
+alt="The Room filter on a program&#39;s Students tab" /></p>
+<p>Screenshot: This shows the <strong>Room</strong> filter open on a
+program's <strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Room</strong>: filters the children by room.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/037-enrollment-status.jpg"
+alt="The Enrollment Status filter on a program&#39;s Students tab" /></p>
+<p>Screenshot: This shows the <strong>Enrollment Status</strong> filter
+open on a program's <strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Enrollment Status</strong>: the options are All, Active,
+Upcoming and Completed.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/038-student-status.jpg"
+alt="The Student Status filter on a program&#39;s Students tab" /></p>
+<p>Screenshot: This shows the <strong>Student Status</strong> filter
+open on a program's <strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Student Status</strong>: the options are All, Active, On
+hold, Withdrawn, Inactive and Signed up.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/039-date-range.jpg"
+alt="The Enrollment Dates range on a program&#39;s Students tab" /></p>
+<p>Screenshot: This shows the <strong>Enrollment Dates</strong> range on
+a program's <strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Enrollment Dates</strong>: a date range.</li>
+<li>Example: on 12/17/2026 the range read 01/01/2026 - 01/01/2031 in the
+demo account. The range may be a rolling default that changes with the
+year, so these dates are not fixed.</li>
+<li>An enrollment that starts or runs outside the range shown is hidden.
+A child can then look "missing" until the range is widened.</li>
+</ul>
+<h2 id="the-bulk-bar-on-the-students-tab-of-a-program">The bulk bar on
+the Students tab of a program</h2>
+<p>Ticking the checkboxes on a program's Students tab shows a bulk
+bar.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/040-bulk-bar.jpg"
+alt="The bulk bar on a program&#39;s Students tab" /></p>
+<p>Screenshot: This shows the bulk bar that appears on a program's
+<strong>Students</strong> tab when children are ticked.</p>
+<ul>
+<li>The bulk bar reads "N Students Selected".</li>
+<li>The bulk bar appears above the list when one or more children are
+ticked. It shows the count, for example "2 Students Selected", and has
+<strong>Pause Billing</strong>, <strong>Remove Student</strong> and
+<strong>Clear Selection</strong>.</li>
+<li><strong>Clear Selection</strong> takes the ticks off again and hides
+the bulk bar. No child is changed.</li>
+<li><strong>Pause Billing</strong> and <strong>Remove Student</strong>
+both ask for confirmation.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/047-bulk-pause.jpg"
+alt="The confirmation for pausing billing for several students" /></p>
+<p>Screenshot: This shows the confirmation that opens from <strong>Pause
+Billing</strong> in the bulk bar on a program's
+<strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Pause Billing</strong> in the bulk bar pauses billing for
+every ticked child after the confirmation.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/048-bulk-remove.jpg"
+alt="The confirmation for removing several students" /></p>
+<p>Screenshot: This shows the confirmation that opens from
+<strong>Remove Student</strong> in the bulk bar on a program's
+<strong>Students</strong> tab.</p>
+<ul>
+<li><strong>Remove Student</strong> in the bulk bar removes every ticked
+child from the program after the confirmation.</li>
+</ul>
+<h2 id="the-three-dot-menu-on-a-students-row">The three-dot menu on a
+student's row</h2>
+<p>The three-dot menu (⋮) at the end of a child's row on a program's
+Students tab has these options.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/041-row-menu.jpg"
+alt="The three-dot menu on a student&#39;s row" /></p>
+<p>Screenshot: This shows the three-dot menu (⋮) open on a student's row
+on a program's <strong>Students</strong> tab.</p>
+<ul>
+<li><strong>View Profile</strong>: opens the student's profile.</li>
+<li><strong>Edit Enrollment</strong>: opens an inline panel for the
+child's dates, room, days and tuition plans.</li>
+<li><strong>View Invoice</strong>: jumps to the student's invoices. It
+shows only for students with a tuition plan.</li>
+<li><strong>Generate New Invoice</strong>: creates an invoice now. It
+shows only for students with a tuition plan.</li>
+<li><strong>Pause Billing</strong>: pauses the child's billing.</li>
+<li><strong>Remove from Program</strong>: removes the child from the
+program.</li>
+<li>A student with <strong>no tuition plan</strong> only gets
+<strong>View Profile</strong>, <strong>Edit Enrollment</strong>,
+<strong>Pause Billing</strong> and <strong>Remove from
+Program</strong>.</li>
+</ul>
+<h2 id="pause-billing-and-resume-billing-for-one-student">Pause Billing
+and Resume Billing for one student</h2>
+<p><strong>Pause Billing</strong> in the three-dot menu (⋮) on a
+student's row pauses that child's billing.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/042-pause-dialog.jpg"
+alt="The Pause Billing confirmation for one student" /></p>
+<p>Screenshot: This shows the confirmation that opens from <strong>Pause
+Billing</strong> in the three-dot menu on a student's row.</p>
+<ul>
+<li>The confirmation reads "Are you sure you want to pause billing for
+this student?" The buttons are <strong>Cancel</strong> and <strong>Pause
+Billing</strong>.</li>
+<li>After <strong>Pause Billing</strong>, the message "Billing has been
+paused successfully." shows.</li>
+<li>The student's <strong>Next Invoice</strong> cell changes from the
+amount to <strong>Plan Paused</strong>.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/043-menu-while-paused.jpg"
+alt="The three-dot menu on a student&#39;s row while billing is paused" /></p>
+<p>Screenshot: This shows the three-dot menu (⋮) on a student's row
+while that student's billing is paused.</p>
+<ul>
+<li>While a student's billing is <strong>paused</strong>, the menu shows
+only <strong>View Profile</strong>, <strong>Edit Enrollment</strong>,
+<strong>Resume Billing</strong> and <strong>Remove from
+Program</strong>.</li>
+<li>While billing is paused, the menu has no <strong>View
+Invoice</strong>, no <strong>Generate New Invoice</strong> and no
+<strong>Pause Billing</strong>.</li>
+<li><strong>Resume Billing</strong> replaces <strong>Pause
+Billing</strong> in the menu while billing is paused.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/044-resume-dialog.jpg"
+alt="The Resume Billing confirmation for one student" /></p>
+<p>Screenshot: This shows the confirmation that opens from
+<strong>Resume Billing</strong> in the three-dot menu on a student's
+row.</p>
+<ul>
+<li>The confirmation reads "Are you sure you want to resume billing for
+this student?" The buttons are <strong>Cancel</strong> and
+<strong>Resume Billing</strong>.</li>
+<li>After <strong>Resume Billing</strong>, the message "Billing has been
+resumed successfully." shows, and the <strong>Next Invoice</strong>
+amount returns.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/045-pause-dialog.jpg"
+alt="A second view of the Pause Billing confirmation" /></p>
+<p>Screenshot: This shows the Pause Billing confirmation again, opened
+from a student's row on a program's <strong>Students</strong> tab.</p>
+<ul>
+<li>The Pause Billing confirmation is the same each time it opens: "Are
+you sure you want to pause billing for this student?"</li>
+</ul>
+<h2 id="plan-paused-in-the-next-invoice-column">Plan Paused in the Next
+Invoice column</h2>
+<p><strong>Plan Paused</strong> in the <strong>Next Invoice</strong>
+column of a program's Students tab has two causes.</p>
+<ul>
+<li>A child whose plan is paused shows <strong>Plan Paused</strong>. The
+plan is paused with <strong>Pause this plan</strong> on the program's
+<strong>Tuition Plans</strong> tab.</li>
+<li>A child whose billing was paused with <strong>Pause Billing</strong>
+shows the same words.</li>
+<li>Resuming clears <strong>Plan Paused</strong>. The plan is resumed
+with <strong>Resume this plan</strong> on the <strong>Tuition
+Plans</strong> tab. The child is resumed with <strong>Resume
+Billing</strong> in the three-dot menu (⋮) on the child's row.</li>
+</ul>
+<h2 id="remove-from-program-for-one-student">Remove from Program for one
+student</h2>
+<p><strong>Remove from Program</strong> in the three-dot menu (⋮) on a
+student's row removes the child's enrollment from the program.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/046-remove-dialog.jpg"
+alt="The Remove from Program confirmation" /></p>
+<p>Screenshot: This shows the confirmation that opens from
+<strong>Remove from Program</strong> in the three-dot menu on a
+student's row.</p>
+<ul>
+<li>The confirmation reads "Remove this student from the program? All
+future invoices will be canceled." The buttons are
+<strong>Cancel</strong> and <strong>Remove</strong>.</li>
+</ul>
+<h3>What happens to the child's history after Remove from Program</h3>
+<p><strong>Remove from Program</strong> deletes the enrollment. It does not end it with a date.</p>
+<ul>
+<li>The child's row disappears from the program's <strong>Students</strong> tab. No <strong>Completed</strong> row is left.</li>
+<li>The room that came from the program is taken off the child.</li>
+<li>Upcoming invoices of the program are canceled. Invoices that were already created stay, with their status, on the program's <strong>Invoices</strong> tab and on the child's billing page. Staff must void them if they are not needed.</li>
+<li>On <strong>Enroll Students</strong> the child is listed under <strong>New Students</strong>, not under <strong>Re-enroll</strong>, because Illumine no longer has a past enrollment in this program.</li>
+</ul>
+<p><strong>To keep the history of a child who is leaving,</strong> don't remove the child. Click the three-dot menu (⋮) on the child's row, click <strong>Edit Enrollment</strong>, and set the <strong>End Date</strong>. Use <strong>Remove from Program</strong> only when the enrollment was a mistake.</p>
+<h2 id="subsidy-triangle-on-the-students-tab">Orange or red triangle, or a "Subsidy Expired" banner, on the program's Students tab</h2>
+<p>A triangle in the <strong>Enrollment</strong> column of a child's row is about the child's subsidy, not about the enrollment. Orange means that a subsidy expires within 7 days ("Subsidy Expiring Soon"), and red means that it has expired. The banner "Subsidy Expired" at the top names the children with an expired subsidy. The school renews the subsidy on the child's <strong>Subsidy</strong> tab with <strong>Update Expiry Date</strong>; the steps are in the Payments &amp; Subsidy guide.</p>
+<h2 id="the-edit-enrollment-panel">The Edit Enrollment panel</h2>
+<p><strong>Edit Enrollment</strong> in the three-dot menu (⋮) on a
+student's row opens an inline panel.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/049-edit-enrollment.jpg"
+alt="The Edit Enrollment panel" /></p>
+<p>Screenshot: This shows the <strong>Edit Enrollment</strong> panel
+open under a student's row on a program's <strong>Students</strong>
+tab.</p>
+<ul>
+<li>The Edit Enrollment panel has <strong>Start Date</strong>,
+<strong>End Date</strong>, <strong>Room</strong> and
+<strong>Days</strong>.</li>
+<li>The panel has a Tuition Plans table with the columns Plan, Base,
+Discount, Subsidy and Net.</li>
+<li>The panel has an <strong>Apply financial aid</strong> checkbox at
+the top right of the table. Ticking it adds a <strong>Financial
+Aid</strong> column to the Tuition Plans table, next to Subsidy, with
+its own <strong>+ Add</strong> box. It is used when part of a child's
+tuition is paid by a financial aid provider.</li>
+<li><strong>+ Add</strong> in the Financial Aid column opens "Add
+Financial Aid". It has <strong>Financial Aid Provider</strong>,
+<strong>Amount Type</strong> (Fixed or Percentage) and
+<strong>Amount</strong>. The buttons are <strong>Cancel</strong> and
+<strong>Save</strong>.</li>
+<li>The buttons are <strong>Cancel</strong> and <strong>Save
+Changes</strong>.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/050-add-discount.jpg"
+alt="The Add Discount options in the Edit Enrollment panel" /></p>
+<p>Screenshot: This shows the options that open from <strong>+ Add
+Discount</strong> in the Edit Enrollment panel.</p>
+<ul>
+<li><strong>+ Add Discount</strong> in <strong>Edit Enrollment</strong> adds a discount to the child's whole invoice of this plan. The window says "Applies at invoice level".</li>
+<li>A discount on one single charge is set on the tuition plan itself, for all its children. A plan with <strong>Custom Terms</strong> is different: there, one child can get a discount on one charge or on a term.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/051-discount-list.jpg"
+alt="The list of existing discounts in the Edit Enrollment panel" /></p>
+<p>Screenshot: This shows the list of existing discounts that can be
+picked from <strong>+ Add Discount</strong> in the Edit Enrollment
+panel.</p>
+<ul>
+<li>You can pick an existing discount, or create a new one with <strong>Create new</strong>. More than one discount can be ticked.</li>
+<li>Click <strong>Next</strong> to see the new total before anything is saved.</li>
+</ul>
+<p>To see the new total before you save a discount for a child:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program</strong>.</li>
+<li>Click the program's name.</li>
+<li>Click the <strong>Students</strong> tab.</li>
+<li>Click the three-dot menu (⋮) at the end of the child's row, and click <strong>Edit Enrollment</strong>.</li>
+<li>Click <strong>+ Add Discount</strong> in the <strong>Discount</strong> column of the plan.</li>
+<li>Tick the discount and click <strong>Next</strong>. The window shows the new total under <strong>TOTAL DUE</strong>.</li>
+<li>Click <strong>Save Discount</strong>, and then <strong>Save Changes</strong> in the Edit Enrollment panel.</li>
+</ol>
+<p>On a <strong>Custom Terms</strong> plan or an installment plan there is no <strong>Next</strong> step: the window <strong>Add Discount</strong> itself shows the new price before you click <strong>Save Discounts</strong>.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/review-before-saving.png" alt="Add Discount window in Edit Enrollment with Review before saving, Subtotal, the discount and TOTAL DUE" /></p>
+<p>Screenshot: This shows <strong>Review before saving.</strong>, the last step of <strong>+ Add Discount</strong> in the Edit Enrollment panel.</p>
+<ul>
+<li><strong>Subtotal:</strong> the amount before the new discount.</li>
+<li><strong>The discount:</strong> its name and the amount that comes off.</li>
+<li><strong>TOTAL DUE:</strong> what the family pays per invoice with this discount. Example: $900.00 minus a discount of $20.00 is $880.00.</li>
+<li><strong>Choose a different discount:</strong> goes back to the list.</li>
+<li><strong>Save Discount:</strong> puts the discount in the <strong>Discount</strong> column. Click <strong>Save Changes</strong> in the Edit Enrollment panel afterwards, or the discount is not kept.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/052-create-discount.jpg"
+alt="The Create Discount form in the Edit Enrollment panel" /></p>
+<p>Screenshot: This shows the form for creating a new discount from
+<strong>+ Add Discount</strong> in the Edit Enrollment panel.</p>
+<ul>
+<li>A new discount has Name, Discount Mode (Fixed or Dynamic), a value
+in % or as a number, Item Code, and Standard or Conditional.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/053-add-subsidy.jpg"
+alt="The Add subsidy form in the Edit Enrollment panel" /></p>
+<p>Screenshot: This shows the form that opens from <strong>+ Add</strong> in the <strong>Subsidy</strong> column of the Edit Enrollment panel.</p>
+<ul>
+<li><strong>+ Add</strong> in the <strong>Subsidy</strong> column opens "Add Subsidy", which reads "Add
+subsidy details for this child's tuition record." It has <strong>Subsidy
+Provider</strong>, <strong>Subsidy Amount</strong>, <strong>Open
+Calculator</strong>, <strong>Start Date</strong> and <strong>Expiry
+Date</strong>. The buttons are <strong>Cancel</strong> and <strong>Save
+Subsidy</strong>.</li>
+<li><strong>Open Calculator</strong> works out the subsidy amount from
+daily rates, for a school that knows the provider's daily rate but not
+the amount per cycle. It shows the Tuition Plan Total Rate, the Working
+Days in Cycle and the Tuition Daily Rate. The school types the Subsidy
+Provider Total Reimbursement Daily Rate and the Parent Daily Co-Pay. The
+calculator then shows the Subsidy Monthly Reimbursement and the Parent
+Monthly Rate. The buttons are <strong>Reset</strong> and <strong>Apply
+calculations</strong>. Example: for a $900.00 plan and 22 working days,
+the Tuition Daily Rate showed $40.91.</li>
+<li>The Add Subsidy dialog reads "Reminders will be auto-sent to
+responsible staff and parents before the subsidy expires."</li>
+<li>Reminders go out before the subsidy's expiry.</li>
+<li><strong>Net</strong> in the Tuition Plans table is the price of a full billing period, with the full subsidy taken off. When the child starts or ends in the middle of a period and proration is on, the invoice prorates both the tuition and the subsidy, so the amount under <strong>Next Invoice</strong> on the <strong>Students</strong> tab is different from <strong>Net</strong>.</li>
+<li>After <strong>Save Subsidy</strong>, click <strong>Save Changes</strong>. The message is "Student updated", and <strong>Next Invoice</strong> on the <strong>Students</strong> tab shows the new amount at once.</li>
+</ul>
+<h2 id="net-different-from-next-invoice">Why Net in Edit Enrollment is different from the Next Invoice amount</h2>
+<p><strong>Net</strong> in the Edit Enrollment panel and the amount under <strong>Next Invoice</strong> on the program's <strong>Students</strong> tab can differ, because <strong>Net</strong> is the price of a full billing period and <strong>Next Invoice</strong> is the amount of the one invoice that comes next.</p>
+<ul>
+<li><strong>Most common reason: the child starts or ends in the middle of the billing period</strong> and proration is on for the plan. The next invoice then counts only the enrolled days, for the tuition and for the subsidy. Example: a $900.00 plan with a $400.00 subsidy shows <strong>Net</strong> $500.00, and the invoice for 7 of 19 days shows $184.21. This is correct, and nothing has to be changed.</li>
+<li><strong>The invoices after it</strong> cover full periods, so they show the <strong>Net</strong> amount again.</li>
+<li><strong>To see the calculation,</strong> go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>, click the <strong>Upcoming Invoices</strong> tab, and open the child's invoice. The lines show the prorated days.</li>
+</ul>
+<h2 id="the-tuition-plan-checkboxes-in-the-edit-enrollment-panel">The
+tuition plan checkboxes in the Edit Enrollment panel</h2>
+<p>In the Tuition Plans table of the Edit Enrollment panel, each plan of
+the program is a row with a checkbox in front of the plan name.</p>
+<ul>
+<li>A ticked checkbox means the child is on that plan.</li>
+<li>The checkboxes are not exclusive. Ticking a second plan while the
+first is still ticked puts the child on both plans in the same
+program.</li>
+<li>A yellow warning appears under a newly ticked plan when its billing
+starts later than today. Example: "Plan B (TEST) bills from 01/01/2027.
+It will not generate any invoices for 12/16/2026 - 12/31/2026."</li>
+<li>Unticking a plan clears the discount and the subsidy shown on that
+plan's row. The row shows a dash for Discount, Subsidy and Net, so they
+no longer apply to the child.</li>
+<li>A newly ticked plan starts with its own base price and with empty
+<strong>+ Add Discount</strong> and <strong>+ Add</strong> boxes.</li>
+</ul>
+<h2
+id="how-to-move-a-child-to-another-tuition-plan-of-the-same-program">How
+to move a child to another tuition plan of the same program</h2>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program</strong>.</li>
+<li>Click the program's name.</li>
+<li>Click the <strong>Students</strong> tab.</li>
+<li>Click the three-dot menu (⋮) at the end of the child's row.</li>
+<li>Click <strong>Edit Enrollment</strong>.</li>
+<li>Tick the new plan and untick the old one.</li>
+<li>Click <strong>Remove</strong> in the popover <strong>Remove this
+tuition plan from the student?</strong> The other button is
+<strong>Cancel</strong>.</li>
+<li>Click <strong>Save Changes</strong>. The message <strong>Student
+updated</strong> appears.</li>
+</ol>
+<p>After the save:</p>
+<ul>
+<li>The child's row on the <strong>Students</strong> tab shows the new
+Tuition Plan and the new Next Invoice date and amount.</li>
+<li>The <strong>Tuition Plans</strong> tab counts the child under the
+new plan.</li>
+<li>Invoices that were already generated stay on the
+<strong>Invoices</strong> tab under Generated, unchanged.</li>
+<li>The Upcoming list then holds an invoice on the new plan. Example: in the demo account: Plan B billing date
+12/28/2026, billing period 01/01/2027 - 01/31/2027, due 12/31/2026,
+$700.00.</li>
+<li>The old plan's discount and subsidy are not carried over. Add them
+again on the new plan's row if they still apply.</li>
+<li>Example: a child on a $900.00 plan with a 10% sibling discount and a
+$400.00 agency subsidy is moved to a $700.00 plan. The next invoice is
+$700.00.</li>
+</ul>
+<p>What a plan change does to invoices is explained in "Tuition &amp;
+Billing: Setting a tuition plan's invoice date, billing period and
+billing in advance".</p>
+<h2 id="the-childs-own-profile-and-its-tabs">The child's own profile and
+its tabs</h2>
+<p>Only children that already exist in Illumine can be enrolled in a
+program.</p>
+<p>To open a child's profile:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong>.</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+</ol>
+<ul>
+<li>A child's profile has the tabs Profile, Programs, Attendance,
+Billing, Timeline, Documents, Notes, Forms, Gallery, Immunization and
+Progress.</li>
+<li>Two of these tabs mirror the program: the <strong>Profile</strong>
+tab and the <strong>Programs</strong> tab.</li>
+</ul>
+<p><img
+src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/154-profile-tab-with-the-room-and-programs-fields.jpg"
+alt="The Profile tab of a child with the Room and Programs fields" /></p>
+<p>Screenshot: This shows the <strong>Profile</strong> tab of a child,
+with the <strong>Room</strong> and <strong>Programs</strong> fields in
+the Student Information section.</p>
+<ul>
+<li>The Student Information section on the <strong>Profile</strong> tab
+shows <strong>Room</strong> and <strong>Programs</strong>.</li>
+<li><strong>Programs</strong> is read-only on the Profile tab.
+<strong>Room</strong> can be changed when you edit the Student
+Information card.</li>
+<li>Example: for Aadhya Menon in the demo account, Programs reads
+"Preschool,Winter Camp".</li>
+</ul>
+<h2 id="the-programs-tab-on-the-childs-own-profile">The Programs tab on
+the child's own profile</h2>
+<p>The <strong>Programs</strong> tab on a child's profile lists the
+child's enrollments.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/152-student-profile-programs-tab.jpg"
+alt="The Programs tab on a child&#39;s profile" /></p>
+<p>Screenshot: This shows the <strong>Programs</strong> tab on a child's
+profile, with one row per enrollment.</p>
+<ul>
+<li>The title reads "Programs (N)". Example: "Programs (2)" in the demo
+account.</li>
+<li>The tab has a "Program status: Assigned" label, a search box and
+<strong>+ Assign Program</strong>.</li>
+<li>The columns are Programs (a link that opens that program), Program
+Stage, Rooms, Date Range, Days Of Week and Tuition Plan. Example:
+Program Stage "Active", and Tuition Plan "Preschool Monthly Plan" or
+"Winter Camp fee".</li>
+<li><strong>Date Range</strong> shows a single start date for a Lifetime
+program. Example: 11/20/2026.</li>
+<li><strong>Date Range</strong> shows a start date and an end date for a
+dated program. Example: 12/13/2026 to 01/02/2027.</li>
+<li>A confirmed Program Transition shows up on this tab as a new
+<strong>Upcoming</strong> row.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/153-row-menu-on-the-programs-tab.jpg"
+alt="The three-dot menu on a row of the child&#39;s Programs tab" /></p>
+<p>Screenshot: This shows the three-dot menu (⋮) open on a row of the
+<strong>Programs</strong> tab on a child's profile.</p>
+<ul>
+<li>The three-dot menu (⋮) on an <strong>Active</strong> row offers
+<strong>Edit Detail</strong>, <strong>Remove Student</strong> and
+<strong>Pause Billing</strong>.</li>
+<li>The three-dot menu (⋮) on an <strong>Upcoming</strong> row offers
+only <strong>Edit Detail</strong> and <strong>Remove
+Student</strong>.</li>
+</ul>
+<h2
+id="two-ways-to-enroll-a-child-and-the-same-actions-under-two-names">Two
+ways to enroll a child, and the same actions under two names</h2>
+<p>A child can be enrolled in two ways. Both write the same
+enrollment.</p>
+<ul>
+<li>From the program: click <strong>+ Enroll Students</strong> on the
+program's <strong>Students</strong> tab.</li>
+<li>From the child's own profile: click <strong>+ Assign
+Program</strong> on the child's <strong>Programs</strong> tab.</li>
+</ul>
+<p>The menu on the child's Programs tab is the same set of actions as
+the menu on the program's student row.</p>
+<ul>
+<li><strong>Edit Detail</strong> on the child's Programs tab is
+<strong>Edit Enrollment</strong> on the program's Students tab.</li>
+<li><strong>Remove Student</strong> on the child's Programs tab is
+<strong>Remove from Program</strong> on the program's Students tab.</li>
+<li><strong>Pause Billing</strong> is <strong>Pause Billing</strong> in
+both places.</li>
+</ul>
+<h2>Put one child in two programs</h2>
+<p>A child can be in two or more programs at the same time, for example preschool in the morning and after care in the afternoon. Each program has its own days and its own tuition plan. To add the second program:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the tab <strong>Programs</strong>.</li>
+<li>Click <strong>+ Assign Program</strong>.</li>
+<li>Choose the second program, the start date, the room, the days and the tuition plan.</li>
+<li>Save it.</li>
+</ol>
+<p>The first program stays as it is. Each tuition plan creates its own invoice. If the second program is not to be billed, enroll the child without a tuition plan.</p>
+<h2 id="edit-detail-and-remove-student-on-the-childs-programs-tab">Edit
+Detail and Remove Student on the child's Programs tab</h2>
+<p></p>
+<ul>
+<li><strong>Edit Detail</strong> opens "Edit Detail · [program
+name]".</li>
+<li>Edit Detail has <strong>Start Date</strong>, <strong>End
+Date</strong>, <strong>Room</strong>, <strong>Days</strong> chips and a
+Tuition Plans table (Plan, Base, Discount, Subsidy, Net).</li>
+<li><strong>End Date</strong> has a clear button. An end date can be
+removed to make the enrollment open-ended.</li>
+<li>The Tuition Plans table has a checkbox to remove the plan from the
+student, <strong>+ Add Discount</strong> and <strong>+ Add</strong> in the <strong>Subsidy</strong> column.</li>
+<li><strong>Save Changes</strong> shows the message "Student
+updated".</li>
+<li><strong>Remove Student</strong> opens "Remove student from program?"
+The text reads "This will permanently delete the student's program
+assignment data. Existing invoices will remain visible on the student's
+profile." The buttons are <strong>Cancel</strong> and
+<strong>Proceed</strong>.</li>
+<li>After <strong>Proceed</strong>, a "Student Removed from Program"
+notice appears: "The student has been successfully removed from the
+program. Please note: any associated invoices will not be deleted
+automatically and must be removed manually."</li>
+<li>The row then disappears, and the count in "Programs (N)" drops.</li>
+</ul>
+<h2 id="the-two-different-remove-dialogs">The two different remove
+dialogs</h2>
+<p>There are two different remove dialogs. Both remove the child's
+enrollment from that program.</p>
+<ul>
+<li>On the program's <strong>Students</strong> tab, <strong>Remove from
+Program</strong> asks "Remove this student from the program? All future
+invoices will be canceled." The buttons are <strong>Cancel</strong> and
+<strong>Remove</strong>.</li>
+<li>On the child's own <strong>Programs</strong> tab, <strong>Remove
+Student</strong> asks "Remove student from program?" and says "This will
+permanently delete the student's program assignment data. Existing
+invoices will remain visible on the student's profile." The buttons are
+<strong>Cancel</strong> and <strong>Proceed</strong>.</li>
+</ul>
+<h2 id="programs-on-the-students-list">Programs on the Students
+list</h2>
+<p>The <strong>Students</strong> page in <strong>Center
+Management</strong> also shows program information.</p>
+<ul>
+<li>The Students page has a <strong>Programs</strong> filter.</li>
+<li>The Students page has <strong>Programs</strong> and <strong>Upcoming
+Program</strong> columns. They show which children are in a program and
+which have a next program waiting, for example after a confirmed
+transition.</li>
+<li>The <strong>Students without program</strong> card on the Program
+list page counts active children who are in no active program. Example:
+10.</li>
+</ul>
+<h2 id="how-a-student-row-action-works-from-start-to-finish">How a
+student row action works from start to finish</h2>
+<p>The actions on a child's row in a program follow the same chain.</p>
+<ol type="1">
+<li><strong>The child is enrolled.</strong> The child's row appears on
+the program's <strong>Students</strong> tab with the Tuition Plan, the
+Enrollment, the Room and the Next Invoice.</li>
+<li><strong>The school changes the enrollment with Edit
+Enrollment.</strong> Dates, room, days and plans are changed in one
+panel and saved with <strong>Save Changes</strong>. The message "Student
+updated" shows.</li>
+<li><strong>A change affects future invoices only.</strong> Invoices
+that were already generated stay unchanged. A new plan starts with its
+own base price, and the old plan's discount and subsidy are not carried
+over.</li>
+<li><strong>The school pauses or resumes billing.</strong> <strong>Pause
+Billing</strong> changes <strong>Next Invoice</strong> to <strong>Plan
+Paused</strong>, and <strong>Resume Billing</strong> brings the amount
+back.</li>
+<li><strong>The school removes the child.</strong> <strong>Remove from
+Program</strong> cancels future invoices. Invoices that were already
+created stay and are voided by staff.</li>
+</ol>
+<h2
+id="how-schools-describe-problems-with-student-row-actions-and-what-each-one-means">How
+schools describe problems with student row actions, and what each one
+means</h2>
+<p>Schools use their own words for the actions on a child's row. Each
+line gives the meaning and the fix.</p>
+<ul>
+<li><strong>"The child is missing", "I enrolled her but she is not
+there":</strong> the <strong>Enrollment Dates</strong> range or the
+<strong>Enrollment Status</strong> filter on the Students tab hides the
+enrollment. Widen the range.</li>
+<li><strong>"Change the schedule", "change her days":</strong>
+<strong>Edit Enrollment</strong>, then <strong>Days</strong>.</li>
+<li><strong>"Switch the fee", "change the rate for this child":</strong>
+tick the new plan and untick the old plan in <strong>Edit
+Enrollment</strong>.</li>
+<li><strong>"The discount disappeared":</strong> unticking a plan clears
+its discount and subsidy. Add them again on the new plan's row.</li>
+<li><strong>"The child is on two plans":</strong> the plan checkboxes
+are not exclusive. Untick the plan that does not apply.</li>
+<li><strong>"Stop charging this child for a while":</strong>
+<strong>Pause Billing</strong> on the child's row.</li>
+<li><strong>"Unenroll", "withdraw from the program", "take the child
+out":</strong> <strong>Remove from Program</strong> on the program's
+Students tab, or <strong>Remove Student</strong> on the child's Programs
+tab.</li>
+</ul>
+<h2 id="how-student-row-actions-connect-to-other-parts-of-illumine">How
+student row actions connect to other parts of Illumine</h2>
+<p>These rules show how the actions on a child's row in a program work
+with other pages of Illumine.</p>
+<ul>
+<li><strong>Depends on:</strong> <strong>View Invoice</strong> and
+<strong>Generate New Invoice</strong> on a child's row depend on the
+child having a tuition plan in the program.</li>
+<li><strong>Controls:</strong> the days saved in <strong>Edit
+Enrollment</strong> control when the child is expected on the
+<strong>Student Attendance</strong> page in
+<strong>Attendance</strong>.</li>
+<li><strong>When it changes:</strong> removing a child from a program
+removes the row on the child's <strong>Programs</strong> tab, and it
+does not delete invoices on the child's <strong>Billing</strong>
+tab.</li>
+<li><strong>Where the line is:</strong> an invoice itself is not changed
+from the child's row in a program. Invoice changes are done on the
+<strong>Invoices</strong> page in <strong>Tuition &amp;
+Billing</strong>.</li>
+<li><strong>What parents see:</strong> removing a child from a program sends the parent nothing, and invoices that already exist stay in the Illumine parent app until staff void them. After staff void an invoice, it disappears from the parent app, and the parent gets no notification.</li>
+</ul>
+<h2
+id="points-about-student-row-actions-from-the-illumine-help-center">More facts about student row actions</h2>
+<p></p>
+<ul>
+<li>A child with no parent on the profile cannot be ticked in Enroll
+Students.</li>
+</ul>
+<h2
+id="questions-about-student-row-actions-this-article-does-not-answer">Questions
+about student row actions this article does not answer</h2>
+<ul>
+<li>What happens to invoices when billing is paused or a child is
+removed? This is covered in "Programs: Billing rules for programs, including pause, switch off, proration and one-time charges".</li>
+</ul>
+<h2 id="w10-when-student-row-actions-dont-work-as-expected">When student row actions don't work as expected</h2>
+<p>These are the student row problems schools report most, each with its cause and fix.</p>
+<ul>
+<li><strong>"The child's enrollment dates, room, days or plan are wrong":</strong> the school fixes them itself with <strong>Edit Enrollment</strong> on the child's row of the program's <strong>Students</strong> tab, or with <strong>Edit Detail</strong> on the program's row of the child's <strong>Programs</strong> tab; both open the same panel, and <strong>Save Changes</strong> shows "Student updated". Dates are the usual cause of "child missing from the Students tab" and "wrong invoice period", so check <strong>Start Date</strong> and <strong>End Date</strong> first.</li>
+<li><strong>"I removed a child but the invoices are still there":</strong> removing a child from a program deletes the enrollment. It does not delete invoices that were already created; they stay visible on the child's profile and must be voided by staff.</li>
+<li><strong>"Plan not assigned" after unticking the plan:</strong> after <strong>Remove</strong> and <strong>Save Changes</strong> in <strong>Edit Enrollment</strong>, the row shows "Plan not assigned" under Tuition Plan and under Next Invoice. Open <strong>Edit Enrollment</strong> again, tick the plan and click <strong>Save Changes</strong>.</li>
+<li><strong>"An end date before the start date was not kept":</strong> an end date before the start date shows "Student updated", but the end date is not kept.</li>
+</ul>
+<p>The full steps are in Programs: Problems with enrollment, attendance status and missing children.</p>
+</body>
+</html>

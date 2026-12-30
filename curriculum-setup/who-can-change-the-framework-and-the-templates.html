@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Curriculum Setup: Who can change the framework and the templates?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="permissions">Curriculum Setup: Who can change the framework and the templates?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: the permissions for Curriculum Setup in Access Control, and what a role sees without them</p>
+<p>See also: Curriculum Setup: What is on the Manage page, and which page does which job?; Curriculum Setup: What does each message mean?</p>
+<p>Use this article when a staff member can't open Manage or can't change something in it, or when a school wants to protect its setup. It is for school staff in the US on the Illumine website.</p>
+<h2>Customer questions about permissions for Curriculum Setup</h2>
+<p>School staff ask these questions about permissions:</p>
+<ul>
+<li>I can't see Assessment, Manage or the Assessment Builder. Why?</li>
+<li>How do I stop teachers from changing our milestones?</li>
+<li>A teacher should make templates, but not change the framework. Is that possible?</li>
+<li>Why does it say "Permission denied" when the button is there?</li>
+</ul>
+<h2>Short answer about permissions for Curriculum Setup</h2>
+<p>Curriculum Setup is protected by six permissions in the group <strong>Assessment</strong> of <strong>Access Control</strong>. <strong>Show manage assessments page</strong> decides who can open <strong>Manage</strong>. <strong>Add or update learning framework</strong> and <strong>Add or delete milestones and category</strong> protect the framework, and three permissions are for templates. A permission belongs to a role, so a change is for everybody with that role.</p>
+<h2>Who can use Access Control for Curriculum Setup and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff who can open <strong>Access Control</strong> in Settings, on the website.</li>
+</ul>
+<h2>How a permission for Curriculum Setup works from start to finish</h2>
+<ol>
+<li><strong>The role decides whether the page is there.</strong> Without <strong>Show manage assessments page</strong>, the page <strong>Manage</strong> is not in the menu.</li>
+<li><strong>The role decides which buttons are there.</strong> Without <strong>Add or update learning framework</strong>, most buttons of the framework are hidden.</li>
+<li><strong>Some buttons stay visible.</strong> A click then shows "Permission denied. Please contact your school admin for permission to perform this action", and nothing is changed.</li>
+</ol>
+<h2>What each permission allows</h2>
+<p>The table shows the six permissions that protect Curriculum Setup:</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Where it is in the group Assessment</th>
+<th>What it allows</th>
+<th>Without it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Show manage assessments page</strong></td>
+<td><strong>Assessment Settings</strong></td>
+<td>Opening <strong>Manage</strong></td>
+<td><strong>Manage</strong> is missing. With the Montessori Framework, the menu Curriculum Setup is empty</td>
+</tr>
+<tr>
+<td><strong>Add or update learning framework</strong></td>
+<td><strong>Assessment Settings</strong></td>
+<td>Adding and changing areas, the CSV upload and the button <strong>Manage</strong></td>
+<td><strong>Add Development Area</strong>, the CSV button, <strong>Manage</strong>, <strong>+ Sub-area</strong> and <strong>Actions</strong> are hidden</td>
+</tr>
+<tr>
+<td><strong>Add or delete milestones and category</strong></td>
+<td><strong>Student Assessment</strong></td>
+<td>Changing milestones and sub-areas</td>
+<td>"Permission denied" shows after a click</td>
+</tr>
+<tr>
+<td><strong>Create assessment template</strong></td>
+<td><strong>Assessment Template</strong></td>
+<td>Making templates</td>
+<td>Meant to stop it, but the button can stay visible</td>
+</tr>
+<tr>
+<td><strong>Edit assessment template</strong></td>
+<td><strong>Assessment Template</strong></td>
+<td>Changing templates</td>
+<td>Meant to stop it, but <strong>Edit</strong> can stay visible and open the form</td>
+</tr>
+<tr>
+<td><strong>Delete assessment template</strong></td>
+<td><strong>Assessment Template</strong></td>
+<td>Deleting templates</td>
+<td>Meant to stop it, but <strong>Delete</strong> can stay visible</td>
+</tr>
+</tbody>
+</table>
+<p>The template buttons <strong>Create Assessment Template</strong>, <strong>Edit</strong> and <strong>Delete</strong> can be visible for a role without the permission. To keep a role away from templates for sure, take <strong>Show manage assessments page</strong> away from it.</p>
+<h2>How to change the permissions of a role</h2>
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>Assessment</strong> in the list on the left.</li>
+<li>Open <strong>Student Assessment</strong>, <strong>Assessment Settings</strong> or <strong>Assessment Template</strong> with the small arrow.</li>
+<li>Tick or untick the permission.</li>
+<li>Click <strong>Save</strong>. "Successfully updated permission lists &amp; user roles" shows.</li>
+</ol>
+<p><img alt="The group Assessment in Access Control with the permissions for observations and templates open" src="https://mayur447.github.io/illumine-fin-guides/curriculum-setup/screenshots/permissions.png" /></p>
+<p>Screenshot: This shows the group Assessment in Access Control with the permissions for observations and templates open.</p>
+<ul>
+<li><strong>List on the left:</strong> the groups of permissions.</li>
+<li><strong>Tick box in front of a permission:</strong> gives it to the role.</li>
+<li><strong>Select All:</strong> ticks everything in one part. <strong>Assessment</strong> also holds Conference Reports and observations, so read the names first.</li>
+<li><strong>Learning Journey</strong> is empty here. Its permissions are under <strong>Assessment Reports</strong>.</li>
+</ul>
+<p><strong>View as this role</strong> next to the role shows the website as this role sees it. A click on a save button in this view still saves with your own rights, so use it to look and not to test saving.</p>
+<h2>How to protect the setup from changes by teachers</h2>
+<p>Take <strong>Show manage assessments page</strong> away from the role of the teachers. They can still tag milestones on lessons, record progress and write observations and assessments, because these have their own permissions. If teachers should look at the framework, leave this permission and take away <strong>Add or update learning framework</strong> and <strong>Add or delete milestones and category</strong>.</p>
+<p>For a teacher who makes templates but doesn't change the framework, tick <strong>Show manage assessments page</strong>, <strong>Create assessment template</strong> and <strong>Edit assessment template</strong>, and untick <strong>Add or update learning framework</strong> and <strong>Add or delete milestones and category</strong>.</p>
+<h2>How schools describe permission problems, and what each one means</h2>
+<ul>
+<li><strong>"Curriculum Setup opens, but nothing is in it":</strong> the role lacks <strong>Show manage assessments page</strong>.</li>
+<li><strong>"I see the areas, but there is no Add button":</strong> the role lacks <strong>Add or update learning framework</strong>.</li>
+<li><strong>"I am unable to see assessments, learning journeys and reports":</strong> these pages have their own permissions, such as <strong>View assessments</strong> and <strong>View learning journey page</strong>.</li>
+</ul>
+<h2>How permissions for Curriculum Setup connect to other parts of Illumine</h2>
+<ul>
+<li><strong>Depends on Access Control:</strong> permissions are set for a role, and staff get them with their role.</li>
+<li><strong>Does not control lessons:</strong> creating lessons needs <strong>Add or update lessons</strong> in the group <strong>Lessons</strong>.</li>
+<li><strong>Does not control stages for children:</strong> recording on the Progress Grid is possible without any of these permissions.</li>
+<li><strong>Where the line is:</strong> these six permissions protect the setup. The records of the children are protected by the permissions for observations, assessments and Conference Reports.</li>
+</ul>
+<h2>When a permission does not work</h2>
+<p>Ask the staff member to reload the website, and check that they have the role you changed. The role is on the profile of the staff member.</p>
+<h2>Questions about permissions this article does not answer</h2>
+<ul>
+<li>Which permissions does each role have in my school? Look at the role in <strong>Access Control</strong>, because schools change them.</li>
+</ul>
+</body>
+</html>

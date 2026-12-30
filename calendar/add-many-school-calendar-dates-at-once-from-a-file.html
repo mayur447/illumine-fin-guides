@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: add many School Calendar dates at once from a file</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a7-calendar-add-many-school-calendar-dates-at-once-from-a-file">Calendar: add many School Calendar dates at once from a file</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Bulk upload of the School Calendar: the file, its columns, the preview, the messages, and why rows are missing<br /> See also: Calendar: add a holiday, event or important date to the School Calendar; Calendar: use the Calendar pages with several centers</p>
+<p>Use this article to load a whole year of holidays and events into the <strong>School Calendar</strong> from one file, and to find out why some rows didn't arrive. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a7-customer-questions-about-the-school-calendar-bulk-upload">Customer questions about the School Calendar bulk upload</h2>
+<p>School staff ask these questions about uploading the <strong>School Calendar</strong>:</p>
+<ul>
+<li>"Is there a bulk upload for the school calendar?"</li>
+<li>"It says uploaded but some holidays are missing."</li>
+<li>"Can I disable comments when I bulk add?"</li>
+<li>"It says No data to parse."</li>
+<li>"I uploaded the file twice, how do I remove the doubles?"</li>
+</ul>
+<h2 id="a7-short-answer-about-the-school-calendar-bulk-upload">Short answer about the School Calendar bulk upload</h2>
+<p>To add many dates to the <strong>School Calendar</strong>, click the three-dot menu (⋮) next to <strong>Add</strong>, click <strong>Bulk upload</strong>, click <strong>Download Format</strong>, fill in one row per entry and upload the file. The message "School calendar data uploaded" shows even when a row was left out, so compare the count on the calendar with the number of rows in the file.</p>
+<h2 id="a7-who-can-use-the-school-calendar-bulk-upload-and-where">Who can use the School Calendar bulk upload and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with the permission <strong>Create new calender</strong> (spelled this way in Illumine).</li>
+<li><strong>Files:</strong> .csv and .xlsx.</li>
+</ul>
+<h2 id="a7-how-the-school-calendar-bulk-upload-works">How the School Calendar bulk upload works</h2>
+<p>The bulk upload of the <strong>School Calendar</strong> reads each row of the file as one entry. It checks the type and the room names against the words Illumine knows. A row with an unknown word is left out without a message. Entries from a file are the same as entries made with <strong>Add</strong>: staff can open, edit and delete them one by one.</p>
+<h2 id="a7-how-the-school-calendar-bulk-upload-works-from-start-to-finish">How the School Calendar bulk upload works from start to finish</h2>
+<p>A bulk upload of the <strong>School Calendar</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff download the format.</strong> The file has the right column names. Without the header row, Illumine can't read the file.</li>
+<li><strong>Staff fill in one row per entry.</strong> The words for the type and the rooms must be the same as in Illumine.</li>
+<li><strong>Staff upload the file and look at Data Preview.</strong> A red exclamation mark means an empty cell. In an optional column, that is fine.</li>
+<li><strong>Staff click Save.</strong> The good rows become entries at once. Rows with an unknown type or room don't show on the calendar, and the message is the same. A date that can't exist, such as 15/01/2027, stops the whole file with "Upload correct schedule file".</li>
+<li><strong>Nobody is told.</strong> The file has no column for notifications, so parents see the entries without an alert.</li>
+<li><strong>A second upload adds the rows again.</strong> Illumine doesn't compare the rows with what is there, so the same file twice gives each entry twice.</li>
+</ol>
+<h2 id="a7-how-schools-describe-school-calendar-upload-problems-and-what-each-one-means">How schools describe School Calendar upload problems, and what each one means</h2>
+<p>Schools use their own words for bulk upload problems on the <strong>School Calendar</strong>:</p>
+<ul>
+<li><strong>"It said success but only half is there":</strong> the other rows have a type or a room that Illumine doesn't know. Correct them and upload only those rows.</li>
+<li><strong>"There are red marks in my file":</strong> the cell is empty. Fill in the required columns, and leave the optional ones.</li>
+<li><strong>"I wrote no for comments and comments are off":</strong> any word in the comments column turns comments off. Leave the cell empty.</li>
+<li><strong>"Nobody was told about the uploaded holidays":</strong> <strong>Bulk upload</strong> sends no notification to parents or staff. Post an <strong>Announcement</strong> under <strong>Parent Communication</strong>, or edit one entry and tick the notification boxes.</li>
+<li><strong>"Everything is there twice":</strong> the file was uploaded twice, for example with a second click on <strong>Save</strong>. There is no way to remove only the doubles at once. Delete the extra entries one by one.</li>
+<li><strong>"Parents got no message":</strong> an upload sends none. Post an <strong>Announcement</strong> to tell families that the calendar is ready.</li>
+<li><strong>"No data to parse":</strong> the header row is missing, or the file is empty.</li>
+</ul>
+<h2 id="a7-how-the-school-calendar-bulk-upload-connects-to-other-parts-of-illumine">How the School Calendar bulk upload connects to other parts of Illumine</h2>
+<p>These rules show how the <strong>School Calendar</strong> bulk upload works with other features:</p>
+<ul>
+<li><strong>Depends on room names:</strong> the <strong>classroom</strong> column must hold the names on the <strong>Rooms</strong> page of <strong>Center Management</strong> (called <strong>Campus Management</strong> with the Montessori framework), or "All Rooms".</li>
+<li><strong>Controls prorated invoices too:</strong> a <strong>Holiday</strong> from the file counts like any other <strong>Holiday</strong> entry for prorated invoices in <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>Does not fill the staff holidays:</strong> the days for staff are added separately on the <strong>Holiday Calendar</strong> under <strong>Staff Holidays</strong>.</li>
+<li><strong>Does not reach other centers without their ids:</strong> the <strong>centerIds</strong> column decides the centers, and an empty column means the open center.</li>
+</ul>
+<h2 id="a7-how-to-upload-many-entries-to-the-school-calendar">How to upload many entries to the School Calendar</h2>
+<p>To upload many entries to the <strong>School Calendar</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>School Calendar</strong>.</li>
+<li>Click the three-dot menu (⋮) next to <strong>Add</strong>.</li>
+<li>Click <strong>Bulk upload</strong>.</li>
+<li>Click <strong>Download Format</strong> and open the file "Bulk Onboarding School Calendar Format.csv".</li>
+<li>Fill in one row per entry, and save the file. Keep the header row.</li>
+<li>Drop the file in the box, or click the box and choose it.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/w45v89.png" alt="Bulk upload page of the School Calendar with Download Format, the upload box and the instructions" /></p>
+<p>Screenshot: This shows the <strong>Bulk upload / School Calendar</strong> page, reached by clicking the three-dot menu (⋮) next to <strong>Add</strong> and then <strong>Bulk upload</strong>.</p>
+<ul>
+<li><strong>Back arrow:</strong> returns to the calendar without uploading.</li>
+<li><strong>Download Format:</strong> downloads the empty file with the right columns.</li>
+<li><strong>Drop or Browse file here to upload:</strong> the box for the filled file.</li>
+<li><strong>Instructions to upload:</strong> keep the header, write dates as MM/DD/YYYY and times as HH:MM, and use <strong>Holiday</strong>, <strong>Event</strong> or <strong>Important Date</strong> as the type.</li>
+</ul>
+<ol start="8" type="1">
+<li>Check the rows in <strong>Data Preview</strong>.</li>
+<li>Click <strong>Save</strong>. The message "School calendar data uploaded" shows.</li>
+<li>Open the calendar in <strong>List View</strong> and compare the total with your file.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/bk34zv.png" alt="Data Preview of a calendar file with rows, columns and red marks on empty cells" /></p>
+<p>Screenshot: This shows the <strong>Data Preview</strong> before saving, reached by choosing a file on the <strong>Bulk upload / School Calendar</strong> page.</p>
+<ul>
+<li><strong>File name under the folder:</strong> the file you chose. Example: "cal.csv".</li>
+<li><strong>Rows:</strong> one row per entry, as Illumine read it.</li>
+<li><strong>Red exclamation mark:</strong> an empty cell. It also shows in optional columns such as <strong>endDate</strong>, and it does not stop the upload.</li>
+<li><strong>A wrong type, room or date:</strong> the preview does not mark it. Example: the type "Party" is shown like the others and is missing on the calendar later.</li>
+<li><strong>Cancel:</strong> removes the file and saves nothing.</li>
+<li><strong>Save:</strong> saves the rows.</li>
+</ul>
+<h2 id="a7-columns-of-the-school-calendar-upload-file">Columns of the School Calendar upload file</h2>
+<p>The table below shows what to write in each column of the <strong>School Calendar</strong> file:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>Required</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>name</strong></td>
+<td>Yes</td>
+<td>The name of the entry</td>
+</tr>
+<tr class="even">
+<td><strong>type</strong></td>
+<td>Yes</td>
+<td>Holiday, Event or Important Date</td>
+</tr>
+<tr class="odd">
+<td><strong>startDate</strong></td>
+<td>Yes</td>
+<td>MM/DD/YYYY</td>
+</tr>
+<tr class="even">
+<td><strong>classroom</strong></td>
+<td>Yes</td>
+<td>A room name, several names with commas, or All Rooms</td>
+</tr>
+<tr class="odd">
+<td><strong>endDate</strong></td>
+<td>No</td>
+<td>MM/DD/YYYY; leave empty for one day</td>
+</tr>
+<tr class="even">
+<td><strong>startTime</strong> and <strong>endTime</strong></td>
+<td>No</td>
+<td>HH:MM with 24 hours, such as 14:00 for 2 PM; leave empty for "All Day"</td>
+</tr>
+<tr class="odd">
+<td><strong>description</strong></td>
+<td>No</td>
+<td>Text for parents</td>
+</tr>
+<tr class="even">
+<td><strong>disableComments</strong></td>
+<td>No</td>
+<td>Leave empty to keep comments; any word turns them off</td>
+</tr>
+<tr class="odd">
+<td><strong>staffOnly</strong></td>
+<td>No</td>
+<td>Yes hides the entry from parents; no or empty shows it</td>
+</tr>
+<tr class="even">
+<td><strong>centerIds</strong></td>
+<td>No</td>
+<td>Ids of centers; fill in all rows or none</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a7-school-calendar-bulk-upload-limits-and-workarounds">School Calendar bulk upload limits and workarounds</h2>
+<ul>
+<li>The upload has no undo and no bulk delete. Test with 2 rows first, then upload the rest.</li>
+<li>The file has no column for a cover photo, for files or for notifications. Add them with <strong>Edit</strong> on the entry.</li>
+<li>The number of rows that were left out is not shown. Example: a file with 20 rows and 18 new entries on the calendar has 2 rows with a wrong type or room.</li>
+</ul>
+<h2 id="a7-when-the-school-calendar-bulk-upload-doesnt-work-as-expected">When the School Calendar bulk upload doesn't work as expected</h2>
+<h3 id="a7-some-rows-of-my-school-calendar-file-are-missing">"Some rows of my School Calendar file are missing"</h3>
+<p>Missing rows of a <strong>School Calendar</strong> file have a type or a room name that Illumine doesn't know. Compare the type with <strong>Holiday</strong>, <strong>Event</strong> and <strong>Important Date</strong>, and the room with the names on the <strong>Rooms</strong> page, letter by letter. Upload a new file with only the corrected rows.</p>
+<h3 id="a7-upload-correct-schedule-file">"Upload correct schedule file"</h3>
+<p>The message "Upload correct schedule file" shows when a date in the <strong>School Calendar</strong> file can't be read, for example because the day comes first. Nothing from the file is saved. Write each date as MM/DD/YYYY and upload the file again. Example: January 15, 2027 is 01/15/2027. A date such as 04/02/2027 is read as April 2, so check dates that could be read both ways.</p>
+<h3 id="a7-please-fill-campus-ids-for-all-rows-or-leave-them-all-empty">"Please fill campus IDs for all rows or leave them all empty."</h3>
+<p>The message "Please fill campus IDs for all rows or leave them all empty." shows when some rows have a value in <strong>centerIds</strong> and others don't. Empty the whole column when the dates are for one center.</p>
+<h2 id="a7-questions-about-the-school-calendar-bulk-upload-this-article-does-not-answer">Questions about the School Calendar bulk upload this article does not answer</h2>
+<ul>
+<li>How many rows can one file have? The page gives no limit.</li>
+<li>Where do I find the id of each center? The page doesn't show it, and the example in the file is the same in each center. Leave the column empty and upload the file in each center.</li>
+</ul>
+</body>
+</html>

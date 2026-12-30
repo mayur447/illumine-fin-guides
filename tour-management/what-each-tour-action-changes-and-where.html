@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: what each tour action changes and where</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a21-tour-management-what-each-tour-action-changes-and-where">Tour Management: what each tour action changes and where</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: Tables of each tour action and its effect on the tour, the inquiry, the family's emails, the booking page and the staff schedule<br />
+See also: Tour Management: before you click an action that can't be undone; Tour Management: how tours and inquiries work together</p>
+<p>Use this article to see at a glance what a tour action changes, and what it leaves alone. It is for US school staff who want to know the effect before they click.</p>
+<h2 id="a21-customer-questions-about-what-tour-actions-change">Customer questions about what tour actions change</h2>
+<p>School staff ask these questions about what tour actions change:</p>
+<ul>
+<li>"If I cancel the tour, does the inquiry change?"</li>
+<li>"Will the parent get an email if I edit the tour?"</li>
+<li>"Does the time open again for other families?"</li>
+<li>"Does changing the calendar change booked tours?"</li>
+<li>"What happens to tours when I change our time zone?"</li>
+</ul>
+<h2 id="a21-short-answer-about-what-tour-actions-change">Short answer about what tour actions change</h2>
+<p>Actions on a tour change that tour, can email the family and can move the inquiry's stage. The stage names in the tables, such as Tour Scheduled and Toured, are the ones Illumine starts with, and a school that renamed its inquiry stages sees its own names. Actions on a calendar change the times families can book from then on, and leave booked tours where they are. The one setting that changes booked tours and calendars together is the school's time zone.</p>
+<h2 id="a21-who-can-use-this-table-of-tour-changes-and-where">Who can use this table of tour changes and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff with Tour Management permissions on the website, in the US region.</li>
+<li><strong>Does not apply to:</strong> changes made on the inquiry itself, which do not change the tour.</li>
+</ul>
+<h2 id="a21-what-each-action-on-a-tour-changes">What each action on a tour changes</h2>
+<p>The table below shows what each action on a booked tour changes. The inquiry column applies when Inquiry Status Automation and that event are on.</p>
+<table>
+
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>The tour</th>
+<th>The family</th>
+<th>The inquiry</th>
+<th>The booking page</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Family or staff book</td>
+<td>New, Scheduled</td>
+<td>Confirmation and reminders</td>
+<td>Created, or moved to Tour Scheduled from an early stage</td>
+<td>The time is taken once it is full</td>
+</tr>
+<tr class="even">
+<td>Edit details or notes</td>
+<td>Details change</td>
+<td>No message</td>
+<td>The parent's name changes too</td>
+<td>No change</td>
+</tr>
+<tr class="odd">
+<td>Change the staff member</td>
+<td>New person</td>
+<td>No message</td>
+<td>No change</td>
+<td>No change</td>
+</tr>
+<tr class="even">
+<td>Reschedule</td>
+<td>New time, Scheduled</td>
+<td>Rescheduled email</td>
+<td>Moved to Tour Scheduled only from an early stage</td>
+<td>Old time opens, new time is taken</td>
+</tr>
+<tr class="odd">
+<td>Mark completed</td>
+<td>Completed</td>
+<td>Thank-you email at once; reminders stop</td>
+<td>To Toured, only from Tour Scheduled</td>
+<td>No change</td>
+</tr>
+<tr class="even">
+<td>No Show</td>
+<td>No Show</td>
+<td>Sorry-we-missed-you email at once; reminders stop</td>
+<td>To Tour No Show, from Tour Scheduled or Toured</td>
+<td>No change</td>
+</tr>
+<tr class="odd">
+<td>Cancel</td>
+<td>Canceled, crossed out</td>
+<td>Canceled email unless unticked; reminders stop</td>
+<td>To Tour Cancelled, from Tour Scheduled, Toured or Tour No Show</td>
+<td>The time opens</td>
+</tr>
+<tr class="even">
+<td>Cancel with Delete from calendar</td>
+<td>Gone from <strong>Appointments</strong></td>
+<td>Canceled email unless unticked</td>
+<td>Same as Cancel; the inquiry stays</td>
+<td>The time opens</td>
+</tr>
+<tr class="odd">
+<td>Delete the family's inquiry</td>
+<td>Stays Scheduled; it shows <strong>Create inquiry</strong> again</td>
+<td>No message; the visit still stands</td>
+<td>Deleted for good, with its activity list</td>
+<td>No change</td>
+</tr>
+<tr class="even">
+<td>Create inquiry on a tour</td>
+<td>Linked to the new inquiry</td>
+<td>No tour message</td>
+<td>Created in the stage you choose</td>
+<td>No change</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a21-what-each-change-to-a-tour-calendar-or-setting-changes">What each change to a tour calendar or setting changes</h2>
+<p>The table below shows what a change to a calendar or a tour setting does.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Change</th>
+<th>New bookings</th>
+<th>Booked tours</th>
+<th>Families</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hours, days or length</td>
+<td>Follow the new times</td>
+<td>Keep their time and length</td>
+<td>Not told</td>
+</tr>
+<tr class="even">
+<td>Staff on the calendar</td>
+<td>Go to the new staff</td>
+<td>Keep their person</td>
+<td>Not told</td>
+</tr>
+<tr class="odd">
+<td>Questions on the form</td>
+<td>New questions</td>
+<td>Keep old answers</td>
+<td>Not told</td>
+</tr>
+<tr class="even">
+<td>Notice, limit, capacity</td>
+<td>Follow the new rule</td>
+<td>No change</td>
+<td>Not told</td>
+</tr>
+<tr class="odd">
+<td>Switch <strong>Active</strong> off</td>
+<td>Stop</td>
+<td>Stay; staff can still change them</td>
+<td>The link says it is no longer taking responses</td>
+</tr>
+<tr class="even">
+<td>Delete the calendar</td>
+<td>Stop for good</td>
+<td>Stay Scheduled, can't be rescheduled</td>
+<td>Not told</td>
+</tr>
+<tr class="odd">
+<td>Add a block-off</td>
+<td>Not possible in that time</td>
+<td>Stay</td>
+<td>Not told</td>
+</tr>
+<tr class="even">
+<td>Email wording</td>
+<td>Use the new wording</td>
+<td>Next message uses the new wording</td>
+<td>Sent emails stay</td>
+</tr>
+<tr class="odd">
+<td>Tour address</td>
+<td>Use the new address</td>
+<td>Next message uses the new address</td>
+<td>Sent emails stay</td>
+</tr>
+<tr class="even">
+<td>Template set deleted</td>
+<td>Use School default</td>
+<td>Next message uses School default</td>
+<td>Not told</td>
+</tr>
+<tr class="odd">
+<td>School time zone</td>
+<td>Times shift</td>
+<td>The shown times shift</td>
+<td>Not told</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a21-how-a-tour-change-works-from-start-to-finish">How a tour change works from start to finish</h2>
+<p>Tour changes always follow this chain:</p>
+<ol type="1">
+<li><strong>A person makes the change,</strong> staff or family. Illumine does not complete, cancel or move a tour by itself. Where a school uses the AI Enrollment Agent, that agent can book, move and cancel for a family who calls.</li>
+<li><strong>The tour or calendar changes at once.</strong></li>
+<li><strong>The message for that action goes out,</strong> if it is switched on and the family has an email address or phone number.</li>
+<li><strong>The inquiry follows</strong> only when the automation is on and the inquiry is in a stage it can move from.</li>
+<li><strong>Anything else stays as it was,</strong> such as invoices, attendance and the child's record, because tours are not linked to them.</li>
+</ol>
+<h2 id="a21-how-schools-describe-tour-changes-they-didnt-expect-and-what-each-one-means">How schools describe tour changes they didn't expect, and what each one means</h2>
+<p>Schools use their own words for tour changes they didn't expect:</p>
+<ul>
+<li><strong>"The parent got an email I didn't mean to send":</strong> completing, no show, rescheduling and canceling each send one.</li>
+<li><strong>"The parent didn't hear about the new teacher":</strong> editing sends nothing.</li>
+<li><strong>"The inquiry went back to canceled after I cleaned up old tours":</strong> canceling a completed tour moves the inquiry to Tour Cancelled.</li>
+<li><strong>"I changed the length to 60 minutes and old tours are still 30":</strong> booked tours keep their length.</li>
+<li><strong>"I took her off the calendar and she still has tours":</strong> booked tours keep their person.</li>
+<li><strong>"I changed the time zone and everything is wrong":</strong> calendars, block-offs, staff holidays and booked tours all shift.</li>
+</ul>
+<h2 id="a21-how-a-tour-change-connects-to-other-parts-of-illumine">How a tour change connects to other parts of Illumine</h2>
+<p>These rules show where tour changes reach other features:</p>
+<ul>
+<li><strong>Inquiries:</strong> a tour status can move the inquiry's stage, and the inquiry's stage never moves the tour.</li>
+<li><strong>Staff Schedule:</strong> a rescheduled or reassigned tour moves on <strong>Staff Schedule</strong>, and a canceled one opens the staff member's time.</li>
+<li><strong>Billing:</strong> no tour action creates, changes or cancels an invoice.</li>
+<li><strong>Attendance:</strong> marking a tour completed does not check anyone in.</li>
+<li><strong>Parent app:</strong> tour changes reach families by email and text, not in the parent app.</li>
+</ul>
+<h2 id="a21-when-a-tour-change-doesnt-show">When a tour change doesn't show</h2>
+<h3 id="a21-the-change-is-saved-but-another-page-looks-the-same">The change is saved but another page looks the same</h3>
+<p>A tour change that is saved but does not show on another page often needs that page to be reloaded. Reload the <strong>Inquiries</strong> or <strong>Staff Schedule</strong> page. If the inquiry still has the old stage, it was not in a stage the automation can move, so set it by hand.</p>
+<h2 id="a21-questions-about-tour-changes-this-article-does-not-answer">Questions about tour changes this article does not answer</h2>
+<ul>
+<li>Can Illumine support tell who edited a tour's details?</li>
+</ul>
+</body>
+</html>

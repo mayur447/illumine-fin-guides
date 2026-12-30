@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: build the Food Library with foods, allergens and combos</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a21-calendar-build-the-food-library-with-foods-allergens-and-combos">Calendar: build the Food Library with foods, allergens and combos</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Food Library tab: add, edit, archive, restore and delete foods, serving sizes, allergens, combos, and the food import<br /> See also: Calendar: plan, change and clear the menu in Meal Planner; Calendar: import a menu from Excel, and export a menu as PDF</p>
+<p>Use this article to add your own foods with their allergens, to group foods into a combo, and to take a food off future menus. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a21-customer-questions-about-the-food-library">Customer questions about the Food Library</h2>
+<p>School staff ask these questions about the <strong>Food Library</strong>:</p>
+<ul>
+<li>"How do I add our own dish?"</li>
+<li>"Where do I put the allergens?"</li>
+<li>"I can't delete a food."</li>
+<li>"The food disappeared from next week's menu."</li>
+<li>"It says a food with this name already exists, but I can't see it."</li>
+</ul>
+<h2 id="a21-short-answer-about-the-food-library">Short answer about the Food Library</h2>
+<p>The <strong>Food Library</strong> is the list of foods that <strong>Meal Planner</strong> uses for menus. To add a food, click <strong>+ Add Food Item</strong>, fill in the name and category, click its allergens and click <strong>Add to Library</strong>. Archiving a food takes it off menus after today and off templates, and restoring it does not put it back on those menus or templates.</p>
+<h2 id="a21-who-can-use-the-food-library-and-where">Who can use the Food Library and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website who open <strong>Meal Planner</strong>. No separate permission is needed, so agree who may change foods.</li>
+</ul>
+<h2 id="a21-how-the-food-library-works">How the Food Library works</h2>
+<p>Each food has a name, a category, allergens and serving sizes by age. The category decides the group in which staff find the food. The allergens decide the red line on the menu. A <strong>combo</strong> is two or more foods under one name, for example a soup with milk.</p>
+<h2 id="a21-how-a-food-works-from-start-to-finish">How a food works from start to finish</h2>
+<p>A food in the <strong>Food Library</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff add the food.</strong> It can be ticked on menus at once. Without allergens, it shows "No allergy on record" and gives no red line.</li>
+<li><strong>Staff use it on menus and in templates.</strong> A change of its allergens or name applies to the food.</li>
+<li><strong>Staff archive it when it is no longer served.</strong> Illumine removes it from menus after today and from templates. Menus of today and earlier keep it.</li>
+<li><strong>A combo with an archived food is archived too.</strong> It comes back when the food is restored.</li>
+<li><strong>Staff restore it if needed.</strong> It can be used again, and future menus and templates have to be filled in again.</li>
+<li><strong>Staff delete it for good from the Archived list.</strong> A food that is still on an old menu or in a template is kept.</li>
+</ol>
+<h2 id="a21-how-schools-describe-food-library-problems-and-what-each-one-means">How schools describe Food Library problems, and what each one means</h2>
+<p>Schools use their own words for the <strong>Food Library</strong>:</p>
+<ul>
+<li><strong>"There's no delete":</strong> foods are archived first. <strong>Delete permanently</strong> is on the <strong>Archived</strong> list.</li>
+<li><strong>"It vanished from next week":</strong> someone archived the food. Restore it and add it to the menus again.</li>
+<li><strong>"The name already exists":</strong> the food is there, perhaps under <strong>Archived</strong>. Restore it instead of adding it.</li>
+<li><strong>"No warning for eggs":</strong> the allergen was not chosen on the food.</li>
+<li><strong>"I imported our list and the allergen is empty":</strong> a word that Illumine doesn't know is dropped. Use the nine names in the list.</li>
+<li><strong>"All desserts became grains":</strong> an unknown category in the file is saved as <strong>Grain</strong>. Correct it with <strong>Edit</strong>.</li>
+</ul>
+<h2 id="a21-how-the-food-library-connects-to-other-parts-of-illumine">How the Food Library connects to other parts of Illumine</h2>
+<p>These rules show how the <strong>Food Library</strong> works with other features:</p>
+<ul>
+<li><strong>Controls the menus:</strong> a menu in <strong>Meal Planner</strong> can hold only foods and combos of the library.</li>
+<li><strong>Controls the allergen line:</strong> the red line on the menu and in the parent app comes from the allergens of the foods.</li>
+<li><strong>Controls the menu import:</strong> foods in an Excel menu must have the same names as in the library.</li>
+<li><strong>Is separate from a child's allergies:</strong> the allergies on a child's profile are not compared with the foods.</li>
+<li><strong>Read more:</strong> "Center Management: change child details, health, allergies and emergency contacts" explains how to save the allergy of a child.</li>
+</ul>
+<h2 id="a21-how-to-find-a-food">How to find a food</h2>
+<p>To open the <strong>Food Library</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/xr80y4.png" alt="Food Library with Active and Archived, search, filters, and foods with category, serving and allergens" /></p>
+<p>Screenshot: This shows the <strong>Food Library</strong> tab, reached by clicking <strong>Food Library</strong> in <strong>Meal Planner</strong>.</p>
+<ul>
+<li><strong>Active and Archived:</strong> foods in use, and foods taken out of use, with their number.</li>
+<li><strong>Import:</strong> loads foods from an Excel file.</li>
+<li><strong>Create Combo:</strong> groups foods under one name.</li>
+<li><strong>+ Add Food Item:</strong> adds a food.</li>
+<li><strong>Search foods:</strong> finds a food by name.</li>
+<li><strong>All Categories:</strong> <strong>Milk</strong>, <strong>Grain</strong>, <strong>Meat/Meat Alternate</strong>, <strong>Vegetable</strong> or <strong>Fruit</strong>.</li>
+<li><strong>All Allergens:</strong> shows foods with one of nine allergens: <strong>Milk</strong>, <strong>Eggs</strong>, <strong>Peanuts</strong>, <strong>Tree Nuts</strong>, <strong>Wheat</strong>, <strong>Soy</strong>, <strong>Fish</strong>, <strong>Shellfish</strong> and <strong>Sesame</strong>.</li>
+<li><strong>Name:</strong> click the arrows to sort.</li>
+<li><strong>Serving:</strong> the portion by age. <strong>Allergens:</strong> what is saved, or "No allergy on record".</li>
+<li><strong>Box on a row:</strong> tick foods to archive several at once. A line then shows the number, for example "1 Selected", with <strong>Cancel</strong> and <strong>Archive</strong>.</li>
+<li><strong>Combos:</strong> they are in the same list with the category <strong>Combo</strong>. The three-dot menu (⋮) on the row has <strong>Edit</strong> and <strong>Archive</strong> for them too.</li>
+<li><strong>Three-dot menu (⋮) on a row:</strong> <strong>Edit</strong> and <strong>Archive</strong>.</li>
+</ul>
+<h2 id="a21-how-to-add-a-food">How to add a new food with its allergens to the Food Library</h2>
+<p>A new food for the menu is added with <strong>+ Add Food Item</strong> in the <strong>Food Library</strong> of <strong>Meal Planner</strong>. You type the name, choose the category and click the allergens in the same window. To add a new food:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click <strong>+ Add Food Item</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/k61oy9.png" alt="Add Food Item window with name, category, additional information and allergen buttons" /></p>
+<p>Screenshot: This shows the <strong>Add Food Item</strong> window, reached by clicking <strong>+ Add Food Item</strong>.</p>
+<ul>
+<li><strong>Food Name:</strong> up to 200 characters. Illumine suggests foods from its own list while you type. Required.</li>
+<li><strong>Category:</strong> the food group. Required.</li>
+<li><strong>Additional Information:</strong> click it for the serving sizes.</li>
+<li><strong>Allergens:</strong> click each allergen the food contains. A tick shows that it is chosen.</li>
+<li><strong>Add to Library:</strong> saves the food. It is gray until the name and category are filled in.</li>
+</ul>
+<ol start="5" type="1">
+<li>Fill in the name and category, and click the allergens.</li>
+<li>Click <strong>Add to Library</strong>. The message "Food item added successfully" shows.</li>
+</ol>
+<h2 id="a21-how-to-change-a-food-its-allergens-or-serving-sizes">How to change a food, its allergens or serving sizes</h2>
+<p>To change a food:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click the three-dot menu (⋮) on the food's row.</li>
+<li>Click <strong>Edit</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/94fn4g.png" alt="Edit Food Item window with serving sizes for four ages, units, allergens, Delete and Save" /></p>
+<p>Screenshot: This shows the <strong>Edit Food Item</strong> window, reached by clicking the three-dot menu (⋮) on a food and then <strong>Edit</strong>.</p>
+<ul>
+<li><strong>Serving Size:</strong> the portion for <strong>Infants</strong>, <strong>1–2 years</strong>, <strong>3–5 years</strong> and <strong>6–12 years</strong>.</li>
+<li><strong>Unit:</strong> tbsp, oz, fl oz, cup, slice or piece. The amount can be any text, so check it.</li>
+<li><strong>Allergens:</strong> click to add or remove one.</li>
+<li><strong>Delete:</strong> archives the food after a question. It does not delete it for good.</li>
+<li><strong>Save:</strong> saves the change. The message is "Food item updated".</li>
+</ul>
+<h2 id="a21-how-to-archive-restore-or-delete-a-food">How to archive, restore or delete a food</h2>
+<p>To take a food out of use:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click the three-dot menu (⋮) on the food's row.</li>
+<li>Click <strong>Archive</strong>.</li>
+<li>Read the question "Archive this food item? It will be removed from future menus and templates. Past menus keep this item. You can restore it later from the Archived tab."</li>
+<li>Click <strong>Yes</strong>. The message counts what changed, for example "1 food item archived (1 combo affected). Removed from 1 future menus and 0 templates."</li>
+</ol>
+<p>To bring a food back:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click <strong>Archived</strong>.</li>
+<li>Click the three-dot menu (⋮) on the food's row.</li>
+<li>Click <strong>Restore</strong>. The message is "1 food item restored". Add the food to the future menus and the templates again.</li>
+</ol>
+<p>To delete a food for good:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click <strong>Archived</strong>.</li>
+<li>Click the three-dot menu (⋮) on the food's row.</li>
+<li>Click <strong>Delete permanently</strong>.</li>
+<li>Click <strong>Yes</strong>. A food that is still on a menu or in a template stays, and the message says "0 food item(s) deleted. 1 kept — still used in menus or templates".</li>
+</ol>
+<h2 id="a21-how-to-make-a-combo">How to make a combo</h2>
+<p>To group foods into a combo:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click <strong>Create Combo</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/w6r94d.png" alt="Create Food Combo window with a name, food groups, a search and one food ticked" /></p>
+<p>Screenshot: This shows the <strong>Create Food Combo</strong> window, reached by clicking <strong>Create Combo</strong>.</p>
+<ul>
+<li><strong>Combo Name:</strong> the name on the menu.</li>
+<li><strong>Food groups with numbers:</strong> filter the list.</li>
+<li><strong>Search foods:</strong> finds a food. Ticked foods stay ticked while you search for the next one.</li>
+<li><strong>"2 Selected · min 2":</strong> a combo needs at least 2 foods.</li>
+<li><strong>Create Combo button:</strong> gray until there is a name and 2 foods.</li>
+</ul>
+<ol start="5" type="1">
+<li>Fill in the name and tick at least 2 foods.</li>
+<li>Click the <strong>Create Combo</strong> button. The message "Combo created: [name]" shows. The combo takes the allergens of its foods. When you change the allergens of a food later, its combos and the menus with the food show the new allergens at once.</li>
+</ol>
+<h2 id="a21-how-to-import-foods-from-excel">How to import foods from Excel</h2>
+<p>To add many foods at once:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Meal Planner</strong>.</li>
+<li>Click <strong>Food Library</strong>.</li>
+<li>Click <strong>Import</strong>.</li>
+<li>Click <strong>Download CACFP Food Library Template</strong> and fill in one row per food.</li>
+<li>Click <strong>Next</strong> and click <strong>Choose filled Excel file (.xlsx)</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/x91nu7.png" alt="Import Food Library from Excel, step Upload, with the file button and a tip" /></p>
+<p>Screenshot: This shows the second step of <strong>Import Food Library from Excel</strong>, reached by clicking <strong>Import</strong> and then <strong>Next</strong>.</p>
+<ul>
+<li><strong>Choose filled Excel file (.xlsx):</strong> the foods are saved as soon as you choose the file. There is no review.</li>
+<li><strong>Tip:</strong> use the list for the category, and commas between allergens.</li>
+<li><strong>Back and Cancel:</strong> return to the first step, or close the window.</li>
+</ul>
+<ol start="7" type="1">
+<li>Read the message, for example "Imported 4 food items" and "3 added, 1 updated".</li>
+</ol>
+<p>The table below shows the columns of the food file:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Name</strong></td>
+<td>Required. A row without a name is left out. An existing name updates that food</td>
+</tr>
+<tr class="even">
+<td><strong>Category</strong></td>
+<td>Grain, Meat/Meat Alternate, Vegetable, Fruit or Milk. Another word is saved as Grain</td>
+</tr>
+<tr class="odd">
+<td><strong>Serving</strong> columns</td>
+<td>Amount and unit, such as 1/2 cup. A serving without a unit is dropped</td>
+</tr>
+<tr class="even">
+<td><strong>Allergens</strong></td>
+<td>Names from the list, with commas. Another word is dropped without a message</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a21-food-library-limits-and-workarounds">Food Library limits and workarounds</h2>
+<ul>
+<li>An unknown allergen in the import file is dropped without a message. After an import, look at the <strong>Allergens</strong> column of each new food, because a missing allergen gives no warning on the menu.</li>
+<li>A food name can be used once, also when the food is archived.</li>
+<li>Restoring a food doesn't refill the menus and templates from which it was removed.</li>
+</ul>
+<h2 id="a21-when-the-food-library-doesnt-work-as-expected">When the Food Library doesn't work as expected</h2>
+<h3 id="a21-import-failed-cant-find-end-of-central-directory">"Import failed: Can't find end of central directory"</h3>
+<p>The message "Import failed: Can't find end of central directory : is this a zip file ?" means that the food file is not a real Excel file, for example a CSV. Open it in Excel, save it as .xlsx and choose the new file.</p>
+<h3 id="a21-a-combo-is-archived-and-i-cant-restore-it">"A combo is archived and I can't restore it"</h3>
+<p>A combo is archived together with one of its foods. The note says "This combo is archived because one or more of its food items were archived. Restoring those items will automatically restore this combo." Restore the food that the note names.</p>
+<h2 id="a21-questions-about-the-food-library-this-article-does-not-answer">Questions about the Food Library this article does not answer</h2>
+<ul>
+<li>Can a tenth allergen be added? The list has nine, and no button adds another.</li>
+<li>Which foods does the food program accept? Ask your sponsor or state agency.</li>
+</ul>
+</body>
+</html>

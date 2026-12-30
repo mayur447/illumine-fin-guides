@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: staff hours, timecards and payroll in Time Tracking</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-staff-hours-timecards-and-payroll-in-time-tracking">Attendance:
+staff hours, timecards and payroll in Time Tracking</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Time Tracking (BETA) tab: timecards, Time Summary, Payroll,
+pay rates, overtime settings and Time Tracking permissions<br />
+See also: Attendance: staff check-in, check-out and absence on the
+website; Attendance: staff time off, leave policy, holidays and
+weekends</p>
+<p>Use this article to read staff timecards, fix a missed clock-out,
+review overtime, set pay rates and see a payroll sheet. It is for school
+Admin users in the US region with the Time Tracking permissions.</p>
+<h2 id="customer-questions-about-time-tracking">Customer questions about
+Time Tracking</h2>
+<p>School staff ask these questions about Time Tracking:</p>
+<ul>
+<li>"Where do I see how many hours each teacher worked?"<br />
+</li>
+<li>"A teacher forgot to clock out. How do I fix it?"<br />
+</li>
+<li>"How do I set overtime rules?"<br />
+</li>
+<li>"How do I set an hourly rate?"<br />
+</li>
+<li>"What does Needs attention mean?"<br />
+</li>
+<li>"Where is the payroll report?"<br />
+</li>
+<li>"Why can't my office manager see pay rates?"<br />
+</li>
+<li>"Why is the pay lower than the hours the teacher worked?"<br />
+</li>
+<li>"If I change an hourly rate, does the pay for past weeks
+change?"<br />
+</li>
+<li>"Do we pay staff for the time between two check-ins, like a lunch
+break?"<br />
+</li>
+<li>"Why does Payroll show different hours from the time card
+report?"</li>
+</ul>
+<h2 id="short-answer-about-time-tracking">Short answer about Time
+Tracking</h2>
+<p>Time Tracking is the <strong>Time Tracking (BETA)</strong> tab of the
+<strong>Staff Attendance</strong> page in the
+<strong>Attendance</strong> menu. It has three sub-tabs: <strong>All
+Timecards</strong> (every shift with its regular and overtime hours and
+a status), <strong>Time Summary</strong> (totals per staff member) and
+<strong>Payroll</strong> (hours multiplied by pay rates). Missing
+clock-outs are closed with the <strong>Close at</strong> link, pay rates
+are set in <strong>Configure rates</strong>, and overtime rules are set
+in <strong>Settings</strong>.</p>
+<h2 id="who-can-use-time-tracking-and-where">Who can use Time Tracking
+and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Roles with <strong>View time
+tracking</strong>; <strong>Edit time tracking</strong> to change
+entries; <strong>Manage time tracking settings</strong> for the settings
+window; <strong>Manage time tracking pay rates (payroll)</strong> for
+pay rates and pay figures. US website.</li>
+<li><strong>Does not apply to:</strong> Roles without those permissions.
+Example: in the demo account, Senior Teacher, Marketing, Teacher and Lead
+Admissions Coordinator have no pay rates access, and Billing Coordinator
+and Montessori Teacher have none of the four.</li>
+</ul>
+<h2 id="how-time-tracking-works">How Time Tracking works</h2>
+<p>Time Tracking turns staff check-ins and check-outs into timecards.
+Each timecard has a date, staff member, daily total, room, check-in,
+check-out, shift total, regular and overtime hours and a status.
+Overtime is decided by the settings (weekly or daily threshold). The
+<strong>Time Summary</strong> adds the totals up per staff member, and
+the <strong>Payroll</strong> sub-tab multiplies them by the pay
+rates.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/18-time-tracking.png"
+alt="The Time Tracking tab with filters, tiles and the All Timecards table" /></p>
+<p>Screenshot: This shows <strong>Time Tracking (BETA)</strong> on
+<strong>Staff Attendance</strong>, with the <strong>All
+Timecards</strong> sub-tab.</p>
+<ul>
+<li><strong>Permissions, Settings, Export buttons:</strong> open the
+role matrix, the overtime settings, and a download.
+<strong>Export</strong> opens the <strong>Export timecards</strong>
+window, where the user chooses dates, staff and rooms and downloads an
+Excel file.<br />
+</li>
+<li><strong>Filters:</strong> a period menu (<strong>Custom date
+range</strong>, <strong>Week</strong>, <strong>Month</strong>,
+<strong>Last 3 months</strong> — the starting choice), <strong>All
+Staff</strong>, <strong>All Rooms</strong>, and the <strong>Clocked in
+now</strong> and <strong>Split by room</strong> toggle buttons.
+<strong>Split by room</strong> shows one row for each check-in and
+check-out, with a <strong>Time In Room</strong> column. <strong>Clocked
+in now</strong> is for finding the people who are checked in at this
+moment; read the count in the <strong>Currently clocked in</strong>
+tile.<br />
+</li>
+<li><strong>Tiles:</strong> <strong>Timecard hours</strong>,
+<strong>Employees</strong>, <strong>Currently clocked in</strong> and
+<strong>Needs attention</strong>. Example: in the demo account these
+were 224h 21m, 10, 0 and 34. Clicking <strong>Needs attention</strong>
+filters to those rows and lowers the hours to 200h 21m.<br />
+</li>
+<li><strong>Hr Min | Decimal toggle:</strong> shows hours as hours and
+minutes or as decimals.<br />
+</li>
+<li><strong>Columns:</strong> <strong>Date</strong>,
+<strong>Staff</strong> (with an employee id), <strong>Daily
+Total</strong>, <strong>Room</strong>, <strong>Check In</strong>,
+<strong>Check Out</strong>, <strong>Shift Total</strong>,
+<strong>Regular</strong>, <strong>Overtime</strong>,
+<strong>Status</strong>.<br />
+</li>
+<li><strong>Expand arrow:</strong> shows each shift of the day, with who
+recorded it and when.</li>
+</ul>
+<h2 id="how-time-tracking-works-from-start-to-finish">How Time Tracking
+works from start to finish</h2>
+<p>Time Tracking always follows this chain.</p>
+<ol>
+<li><strong>Staff check in and out in Staff Attendance.</strong> Each
+pair becomes a shift on the timecard.</li>
+<li><strong>A missing check-out flags the shift.</strong> The status
+shows <strong>Missed clock-out</strong> in red and the <strong>Needs
+attention</strong> tile counts it. A missing check-out does not get a <strong>Late</strong> tag, because the tag is added to a check-out time. Example: in the demo account, the <strong>Settings</strong> menu has no switch that sends an alert when a staff member forgets to check out. <strong>Enable automatic staff check-out</strong> on <strong>Attendance</strong> in <strong>Settings</strong> closes open records instead, at the time that the school chooses in the box next to the switch, for example 6:00 PM.</li>
+<li><strong>An Admin closes the shift.</strong> The <strong>Close
+at</strong> link opens an edit with check-in, check-out and a note;
+saving closes it.</li>
+<li><strong>Illumine splits regular and overtime hours.</strong> The
+overtime rule in <strong>Settings</strong> decides which hours are
+overtime.</li>
+<li><strong>Time Summary and Payroll read the result.</strong> Payroll
+multiplies regular and overtime hours by the pay rates. Hours of a day
+with an open problem go to <strong>Pending Review</strong> and are not
+paid until the shift is closed.</li>
+<li><strong>A staff member without a rate shows Not set.</strong> Rates
+are set in <strong>Configure rates</strong>.</li>
+</ol>
+<h2
+id="how-schools-describe-time-tracking-problems-and-what-each-one-means">How
+schools describe Time Tracking problems, and what each one means</h2>
+<p>Schools use their own words for hours and pay.</p>
+<ul>
+<li><strong>"Forgot to clock out":</strong> the shift has <strong>Missed
+clock-out</strong>; use <strong>Close at</strong>.<br />
+</li>
+<li><strong>"Hours look wrong":</strong> check whether the period is
+<strong>Last 3 months</strong> and whether <strong>Split by
+room</strong> is on.<br />
+</li>
+<li><strong>"Overtime is wrong":</strong> the overtime settings are
+weekly or daily; a staff role listed under exempt roles gets none.<br />
+</li>
+<li><strong>"The pay is too low":</strong> hours in <strong>Pending
+Review</strong> are not in the pay. Close the missed clock-outs, and the
+hours move to <strong>Regular</strong> and are paid.<br />
+</li>
+<li><strong>"No pay shown":</strong> the staff member's rate says
+<strong>Not set</strong> in <strong>Payroll</strong>.<br />
+</li>
+<li><strong>"Can't see Payroll":</strong> the role needs <strong>Manage
+time tracking pay rates (payroll)</strong>, together with <strong>View
+time tracking</strong> and <strong>Record staff attendance</strong>,
+because <strong>Payroll</strong> sits inside those pages.<br />
+</li>
+<li><strong>"Timesheet":</strong> the <strong>All Timecards</strong>
+table.<br />
+</li>
+<li><strong>"Lunch break is not paid" or "lunch break is paid and should
+not be":</strong> this is the time between a check-out and the next
+check-in; <strong>Pay for gap hours</strong> in the <strong>Time
+Tracking settings</strong> decides it for the whole school.<br />
+</li>
+<li><strong>"The report and Payroll do not match":</strong> the time
+card reports use their own rules (15-minute rounding, overtime over 8
+hours a day, no paid gaps), and <strong>Payroll</strong> follows the
+settings.</li>
+</ul>
+<h2 id="how-time-tracking-connects-to-other-parts-of-illumine">How Time
+Tracking connects to other parts of Illumine</h2>
+<p>These rules show how Time Tracking works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Staff check-ins on <strong>Staff
+Attendance</strong>; a shift start and end in each staff profile if the
+daily threshold uses scheduled shifts.<br />
+</li>
+<li><strong>Controls:</strong> The payroll sheet totals and the
+<strong>Needs attention</strong> count.<br />
+</li>
+<li><strong>When it changes:</strong> A new pay rate, a new overtime
+rule, a role added to the exempt list and the <strong>Pay for gap
+hours</strong> switch all recalculate past days at once, not only future
+days.<br />
+</li>
+<li><strong>Where the line is:</strong> Time off hours show in
+<strong>Time Summary</strong> as a <strong>Time Off</strong> column, but
+leave is requested and approved in <strong>Staff Time Off</strong>.</li>
+</ul>
+<h2 id="how-to-close-a-missed-clock-out">How to close a missed
+clock-out</h2>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click the <strong>Needs attention</strong> tile. Clicking it again
+shows all timecards.</li>
+<li>Click <strong>Close at</strong> on the row with <strong>Missed
+clock-out</strong>.</li>
+<li>Set <strong>Check in</strong> and <strong>Check out</strong> in the
+<strong>Edit</strong> dialog.</li>
+<li>Type a <strong>Note</strong> ("Reason for edit (optional)") if
+needed.</li>
+<li>Click <strong>Save</strong>. The message "Time entry updated"
+appears. Example: in the demo account, saving with a blank check-out also gave
+this message and no error, so check that the check-out is filled
+in.</li>
+</ol>
+<h2 id="how-to-read-the-time-summary">How to read the Time Summary</h2>
+<p>The <strong>Time Summary</strong> sub-tab adds the hours up for each
+staff member. It opens from the <strong>Time Tracking</strong> tab of
+<strong>Staff Attendance</strong> with a click on <strong>Time
+Summary</strong>.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/21-time-summary.png"
+alt="The Time Summary sub-tab with hour tiles and a per-staff table" /></p>
+<p>Screenshot: This shows the <strong>Time Summary</strong> sub-tab of
+<strong>Time Tracking</strong>.</p>
+<ul>
+<li><strong>Tiles:</strong> <strong>Total hours</strong>,
+<strong>Regular hours</strong>, <strong>Overtime hours</strong> and
+<strong>Needs review</strong>. Example: 224h 21m, 215h 42m, 8h 39m and
+10.<br />
+</li>
+<li><strong>Columns:</strong> <strong>Staff</strong>,
+<strong>Role</strong>, <strong>Regular</strong>,
+<strong>Overtime</strong>, <strong>Pending Review</strong> (red chip for
+hours with an open problem), <strong>Time Off</strong> (days) and
+<strong>Total</strong>. <strong>Total</strong> adds regular, overtime,
+pending review and time off hours. Example: 4h regular, 25h 31m pending
+review and 10h of time off give 39h 31m.<br />
+</li>
+<li><strong>Time Off in days:</strong> the hours off divided by 8.
+Example: two days off for a person whose day is 5 hours show as 1.25
+days.<br />
+</li>
+<li><strong>Needs review tile:</strong> the number of staff members who
+have hours in <strong>Pending Review</strong>.<br />
+</li>
+<li><strong>Expandable rows:</strong> open a staff member's detail.</li>
+</ul>
+<h2 id="how-to-read-the-payroll-sheet-and-set-pay-rates">How to read the
+Payroll sheet and set pay rates</h2>
+<p>The <strong>Payroll</strong> sub-tab multiplies hours by pay rates,
+and <strong>Configure rates</strong> is where the rates are entered.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/22-payroll.png"
+alt="The Payroll sub-tab with the payroll sheet and rate columns" /></p>
+<p>Screenshot: This shows the <strong>Payroll</strong> sub-tab, with the
+heading "Payroll sheet" and the period.</p>
+<ul>
+<li><strong>Heading:</strong> shows the period, for example "For Sep 21,
+2026 – Dec 21, 2026", and says to expand a row to see daily
+shifts.<br />
+</li>
+<li><strong>Configure rates and Export CSV:</strong> open the rates
+drawer, and download the payroll sheet at once with the message "Payroll
+CSV downloaded".<br />
+</li>
+<li><strong>Columns:</strong> the timecard columns plus
+<strong>Hourly</strong>, <strong>OT Rate</strong> (overtime rate),
+<strong>Regular Pay</strong>, <strong>OT Pay</strong> and <strong>Total
+Pay</strong>; <strong>Not set</strong> where no rate exists.<br />
+</li>
+<li><strong>Expanded row:</strong> daily lines with a status of
+<strong>Forgotten</strong> (clock-out missing) or
+<strong>Closed</strong>.</li>
+</ul>
+<h3 id="which-hours-are-paid-on-the-payroll-sheet">Which hours are paid
+on the Payroll sheet</h3>
+<p>Staff leave is kept apart from worked hours. Time off of a staff member (casual leave, medical leave or any other type) is not counted as regular hours and is not paid on the <strong>Payroll</strong> sheet. That is why a leave type needs no “unpaid” setting here. The leave still shows as time off on that day, because it was saved on the tab <strong>Staff Time Off</strong>; there is no option that hides a saved leave from staff attendance.</p>
+<p><strong>Regular Pay</strong> is regular hours times the hourly rate,
+and <strong>OT Pay</strong> is overtime hours times the overtime rate.
+Two kinds of hours are listed but not paid on the sheet.</p>
+<ul>
+<li><strong>Pending Review hours are not paid.</strong> Example: a
+teacher with 9h regular, 23h 35m pending review and a rate of $18.00
+showed <strong>Total Pay</strong> $162.00, which is 9 times 18. After
+the missed clock-outs are closed, the hours count.</li>
+<li><strong>Time off is not paid on this sheet.</strong> Example: a
+teacher with 4h regular, 1.25 days of time off and a rate of $18.00
+showed $72.00. A school that pays for leave adds it in its own
+payroll.</li>
+</ul>
+<h3 id="the-configure-pay-rates-drawer">The Configure pay rates
+drawer</h3>
+<p>The <strong>Configure pay rates</strong> drawer is where the hourly
+and overtime rates are typed.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/23-configure-pay-rates.png"
+alt="The Configure pay rates drawer with hourly and overtime rate fields" /></p>
+<p>Screenshot: This shows the <strong>Configure rates</strong> drawer
+opened from <strong>Payroll</strong>.</p>
+<ul>
+<li><strong>Explanation text:</strong> leave a field blank to skip it; a
+blank overtime rate means overtime is paid at the regular rate.<br />
+</li>
+<li><strong>Filters:</strong> <strong>All roles</strong>, <strong>Active
+only</strong> and a name search, with "10 of 11 staff".<br />
+</li>
+<li><strong>Columns:</strong> <strong>Staff</strong>,
+<strong>Role</strong>, <strong>Hourly rate (<span
+class="math inline">/<em>h</em><em>r</em>) *  * <em>a</em><em>n</em><em>d</em> *  * <em>O</em><em>v</em><em>e</em><em>r</em><em>t</em><em>i</em><em>m</em><em>e</em><em>r</em><em>a</em><em>t</em><em>e</em>(</span>/hr)</strong>,
+with a <strong>1.5×</strong> quick button. The quick button shows once
+an hourly rate is typed, and it fills the overtime rate with one and a
+half times the hourly rate. Changing the hourly rate does not change the
+overtime rate by itself.<br />
+</li>
+<li><strong>Save rates:</strong> saves with the message "Pay rates
+saved"; 10 rows per page.</li>
+</ul>
+<p>To set or change a pay rate:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click <strong>Payroll</strong>.</li>
+<li>Click <strong>Configure rates</strong>.</li>
+<li>Type the <strong>Hourly rate (<span
+class="math inline">/<em>h</em><em>r</em>) *  * <em>a</em><em>n</em><em>d</em><em>t</em><em>h</em><em>e</em> *  * <em>O</em><em>v</em><em>e</em><em>r</em><em>t</em><em>i</em><em>m</em><em>e</em><em>r</em><em>a</em><em>t</em><em>e</em>(</span>/hr)</strong>,
+or click <strong>1.5×</strong> for the overtime rate.</li>
+<li>Click <strong>Save rates</strong>.</li>
+</ol>
+<p>A new rate changes the pay of every past day too. There is no start
+date for a rate. Example: a rate changed from $22.00 to $30.00 raised
+the pay of the last three months from $293.15 to $399.75 at once. A
+school that must keep the old pay for past weeks clicks <strong>Export
+CSV</strong> for the old period before it changes the rate.</p>
+<h2 id="how-to-export-timecards-and-payroll">How to export timecards and
+payroll</h2>
+<p>Time Tracking has two downloads: <strong>Export</strong> for hours
+and <strong>Export CSV</strong> for pay.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/52-export-timecards.png"
+alt="The Export timecards window with date range, staff and room" /></p>
+<p>Screenshot: This shows the <strong>Export timecards</strong> window that
+opens from <strong>Export</strong> on the <strong>Time Tracking</strong>
+tab.</p>
+<ul>
+<li><strong>Blue note:</strong> the filters are copied from the page,
+and changing them here does not change the page.<br />
+</li>
+<li><strong>Date range, Staff and Room:</strong> what goes into the
+file. <strong>All staff</strong> and <strong>All rooms</strong> are the
+starting choices.<br />
+</li>
+<li><strong>Open timecards only and Split by room (one row per
+segment):</strong> two more boxes that show when the window is opened
+from <strong>All Timecards</strong>.<br />
+</li>
+<li><strong>Cancel and Download:</strong> <strong>Download</strong>
+makes the Excel file and shows "Export downloaded".</li>
+</ul>
+<p><strong>Export</strong> gives a different file for each sub-tab:</p>
+<ul>
+<li><strong>From All Timecards:</strong> one row per person per day,
+with <strong>Name</strong>, <strong>Employee Code</strong>,
+<strong>Staff ID</strong>, <strong>Campus Name</strong>, <strong>Campus
+Code</strong>, <strong>Date</strong>, <strong>Day</strong>,
+<strong>Room(s)</strong>, <strong>Time in</strong>, <strong>Time
+out</strong>, <strong>Shift total</strong>, <strong>Shift
+status</strong> and <strong>Needs review</strong>. A shift with no
+check-out has the status <strong>Forgotten</strong>, a total that starts
+with ~ and <strong>Yes</strong> in <strong>Needs review</strong>.</li>
+<li><strong>From Time Summary:</strong> one row per person, with
+<strong>Staff Member</strong>, <strong>Employee Code</strong>,
+<strong>Staff ID</strong>, <strong>Status</strong>, <strong>Campus
+Name</strong>, <strong>Campus Code</strong>, <strong>Start
+Date</strong>, <strong>End Date</strong>, <strong>Regular
+Hours</strong>, <strong>OT Hours</strong>, <strong>Pending Review
+Regular Hours</strong>, <strong>Pending Review OT Hours</strong>,
+<strong>Time Off Hours</strong>, <strong>Total Hours</strong> and
+<strong>Exempt From OT</strong>.</li>
+</ul>
+<p><strong>Export CSV</strong> on the <strong>Payroll</strong> sub-tab
+gives one row per person with <strong>Staff</strong>, <strong>Employee
+code</strong>, <strong>Role</strong>, <strong>Regular hours</strong>,
+<strong>Overtime hours</strong>, <strong>Pending review hours</strong>,
+<strong>Time off hours</strong>, <strong>Hourly rate</strong>,
+<strong>OT rate</strong>, <strong>Regular pay</strong>, <strong>Overtime
+pay</strong> and <strong>Total pay</strong>. A person with no rate has
+empty pay columns.</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Choose the period at the top.</li>
+<li>Click <strong>All Timecards</strong> or <strong>Time
+Summary</strong>.</li>
+<li>Click <strong>Export</strong>.</li>
+<li>Check the choices and click <strong>Download</strong>.</li>
+<li>For pay, click <strong>Payroll</strong> and then <strong>Export
+CSV</strong> instead.</li>
+</ol>
+<h2 id="how-to-set-overtime-rules">How to set overtime rules</h2>
+<p>Overtime rules are set in the <strong>Time Tracking settings</strong>
+window.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/20-time-tracking-settings.png"
+alt="The Time Tracking settings window with overtime, work week, gap hours and exempt roles" /></p>
+<p>Screenshot: This shows the <strong>Time Tracking settings</strong>
+window opened from <strong>Settings</strong>.</p>
+<ul>
+<li><strong>Overtime rule choice:</strong> weekly ignores the daily
+rule, and daily ignores the weekly one. In this picture
+<strong>Daily</strong> is selected, and the weekly option (40 hours a
+week) is the other choice.<br />
+</li>
+<li><strong>Staff without shift times:</strong> the daily rule falls
+back to the fixed daily threshold.<br />
+</li>
+<li><strong>Roles exempt from overtime:</strong> a list to choose from,
+at the bottom of the window. It offers the roles that staff have
+(Administrator, Center Head, Lead Admissions Coordinator, Super Admin and Teacher, for example). A role is exempt only after it is
+chosen; none is chosen at first.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click <strong>Settings</strong>.</li>
+<li>Choose <strong>Weekly</strong> (hours over the weekly threshold, 40
+hours a week, counted from the work week start) or
+<strong>Daily</strong> (hours over a daily threshold; the demo shows 8
+hours, greyed out while "Use each staff's scheduled shift duration from
+their profile" is ticked).</li>
+<li>Set <strong>Work week starts on</strong>.</li>
+<li>Switch <strong>Pay for gap hours</strong> on or off. Off means that
+the time between a clock-out and a later clock-in on the same day is
+unpaid.</li>
+<li>Choose <strong>Roles exempt from overtime</strong> if some roles
+should not earn overtime.</li>
+<li>Click <strong>Save settings</strong>. <strong>Cancel</strong> or
+Escape closes without saving.</li>
+</ol>
+<p>These settings change past days as well as new ones:</p>
+<ul>
+<li><strong>Exempt role:</strong> all hours of the role count as
+regular. Example: exempting Center Head changed one person from 8h
+regular and 3h 33m overtime to 11h 33m regular and no overtime, and the
+pay from $293.15 to $254.10. Removing the role brought the old numbers
+back.</li>
+<li><strong>Pay for gap hours:</strong> switching it on or off
+recalculates past days too. See "What Pay for gap hours does".</li>
+</ul>
+<h2 id="what-pay-for-gap-hours-does">What Pay for gap hours does</h2>
+<p><strong>Pay for gap hours</strong> decides whether staff are paid for
+the time between a check-out and the next check-in on the same day, for
+example a lunch break or a split shift. The switch is in the
+<strong>Time Tracking settings</strong> window under <strong>Timekeeping
+rules</strong>, and it is for example off.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/58-gap-hours-paid.png"
+alt="A timecard with two check-ins on one day and a daily total that includes the gap" /></p>
+<p>Screenshot: This shows <strong>All Timecards</strong> on <strong>Time
+Tracking</strong> with one timecard opened, while <strong>Pay for gap
+hours</strong> is on.</p>
+<ul>
+<li><strong>The two lines in the opened timecard:</strong> 8:00 AM to
+8:30 AM and 9:30 AM to 9:45 AM, so the gap is 1 hour.<br />
+</li>
+<li><strong>Daily Total:</strong> 1h 45m with the switch on. With the
+switch off the same day showed 45m.<br />
+</li>
+<li><strong>Check In and Check Out on the main row:</strong> the first
+check-in and the last check-out of the day.<br />
+</li>
+<li><strong>Name and time under each check-in and check-out:</strong>
+who recorded it and when.<br />
+</li>
+<li><strong>Hours on rows with Missed clock-out:</strong> an estimate,
+because the check-out is missing. These hours are <strong>Pending
+Review</strong> and are not paid until the shift is closed.</li>
+</ul>
+<p>What the switch changes, with a gap of 1 hour at an hourly rate of
+$22.00:</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>What is compared</th>
+<th>Switch off</th>
+<th>Switch on</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Daily Total</strong> of the timecard</td>
+<td>45m</td>
+<td>1h 45m</td>
+</tr>
+<tr class="even">
+<td><strong>Total Pay</strong> of the person for the month on
+<strong>Payroll</strong></td>
+<td>$309.65</td>
+<td>$331.65</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>It can create overtime.</strong> With the
+<strong>Daily</strong> rule, gap time counts towards the overtime limit
+of the day. Example: 8:00 AM to 8:30 AM and 9:30 AM to 5:00 PM is 8
+hours of work. With the switch on, the day counted as 9 hours, the last
+hour was overtime at $33.00, and the month went from 3h 33m to 4h 33m of
+overtime.</li>
+<li><strong>It is one setting for the whole school.</strong> It cannot
+be switched on for one person or one role.</li>
+<li><strong>It changes past days at once.</strong> Export the old period
+first if those numbers must stay.</li>
+<li><strong>A room change can make a gap too.</strong> When a staff
+member checks out of one room and into another some minutes later, those
+minutes are a gap and are unpaid with the switch off.</li>
+<li><strong>It counts only between two records on the same day.</strong>
+Time before the first check-in and after the last check-out is not a
+gap.</li>
+<li><strong>It does not change the time card reports.</strong> The
+<strong>Staff Time Card Summary</strong> and <strong>Staff Time Card
+Details</strong> reports show the gap in the <strong>Meal break</strong>
+column and do not pay it, also when the switch is on. Use the
+<strong>Payroll</strong> sub-tab for pay that follows this setting.</li>
+</ul>
+<p>How to switch it on or off:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click <strong>Settings</strong>.</li>
+<li>Switch <strong>Pay for gap hours</strong> on or off, under
+<strong>Timekeeping rules</strong>.</li>
+<li>Click <strong>Save settings</strong>.</li>
+</ol>
+<p><strong>To pay some breaks and not others:</strong> leave the switch
+off. For a paid break the staff member stays checked in, and for an
+unpaid break the staff member checks out and in again. A person who
+stays checked in still counts as staff on <strong>Student Staff
+Ratio</strong> during the break, so a room can look covered when it is
+not. Which breaks must be paid depends on the wage rules that apply to
+the school.</p>
+<h2 id="how-to-set-who-can-use-time-tracking">How to set who can use
+Time Tracking</h2>
+<p>The <strong>Permissions</strong> button on <strong>Time
+Tracking</strong> decides which roles see each part of it.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/19-time-tracking-permissions.png"
+alt="The Time Tracking permissions matrix with View, Edit, Settings and Pay rates columns per role" /></p>
+<p>Screenshot: This shows the <strong>Time Tracking</strong> permissions
+drawer opened from <strong>Permissions</strong>.</p>
+<ul>
+<li><strong>Columns:</strong> <strong>View</strong>,
+<strong>Edit</strong>, <strong>Settings</strong> and <strong>Pay
+rates</strong> for each role.<br />
+</li>
+<li><strong>Examples in the demo account:</strong> Lead Admissions
+Coordinator has <strong>View</strong> only; Billing Coordinator and
+Montessori Teacher have none.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click <strong>Permissions</strong>.</li>
+<li>Tick the boxes for each role.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>The role also needs <strong>Record staff attendance</strong>; without
+it the whole <strong>Staff Attendance</strong> page, with <strong>Time
+Tracking</strong> inside it, is missing from the menu.</p>
+<h2 id="r250-own-hours">A staff member checks their own hours</h2>
+<p>A staff member who wants to see their own hours asks an admin, because <strong>View time tracking</strong> on the website opens the <strong>Time Tracking</strong> tab with the timecards of the staff, and there is no permission for only the own hours. Don't give this permission to a teacher who should not see the hours of colleagues. An admin can give a staff member the own hours in this way:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu and click <strong>Staff Attendance</strong>.</li>
+<li>Click the tab <strong>Time Tracking</strong> and click <strong>Export</strong>.</li>
+<li>Choose the dates and the staff member, and download the Excel file.</li>
+<li>Send the file to the staff member.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can check your own hours on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap your name, and tap <strong>Time Tracking</strong>. "Staff App: staff list, staff profiles, hours and invitations" has the steps.</p>
+<p><strong>Pay rates</strong> are a separate permission, <strong>Manage time tracking pay rates (payroll)</strong>.</p>
+<h2 id="time-tracking-limits-and-workarounds">Time Tracking limits and
+workarounds</h2>
+<ul>
+<li>A pay rate has no start date, so a new rate recalculates past pay.
+Export the old period first.</li>
+<li>A staff member without a pay rate shows <strong>Not set</strong> and
+no pay.</li>
+<li>The tab is labelled BETA, so features may change.</li>
+</ul>
+<h2 id="when-time-tracking-doesnt-work-as-expected">When Time Tracking
+doesn't work as expected</h2>
+<h3 id="payroll-shows-not-set">"Payroll shows Not set"</h3>
+<p>No rate exists for that person. An Admin adds it in these steps:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click <strong>Payroll</strong>.</li>
+<li>Click <strong>Configure rates</strong>.</li>
+<li>Type the <strong>Hourly rate ($/hr)</strong> on the person's
+row.</li>
+<li>Click <strong>Save rates</strong>.</li>
+</ol>
+<h3 id="the-pay-is-lower-than-the-hours-worked">"The pay is lower than
+the hours worked"</h3>
+<p>The person has hours in <strong>Pending Review</strong>, and those
+hours are not paid. Close each missed clock-out:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking</strong> tab.</li>
+<li>Click the <strong>Needs attention</strong> tile.</li>
+<li>Click <strong>Close at</strong> on the row with <strong>Missed
+clock-out</strong>.</li>
+<li>Set the real check-out time.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<h3 id="time-tracking-shows-no-timecards-i-expect">"Time Tracking shows
+no timecards I expect"</h3>
+<p>Check the period at the top, the staff and room filters, and whether
+the <strong>Needs attention</strong> tile is selected. A selected tile
+has a blue border and hides every timecard without a problem; click it
+again to show all.</p>
+<h2 id="time-tracking-statuses-and-terms">Time Tracking statuses and
+terms</h2>
+<ul>
+<li><strong>Missed clock-out:</strong> a shift with a check-in and no
+check-out.</li>
+<li><strong>Forgotten:</strong> the same problem shown on a payroll
+line.</li>
+<li><strong>Closed:</strong> a shift an Admin closed with <strong>Close
+at</strong>.</li>
+<li><strong>Needs attention</strong> (a tile on <strong>All
+Timecards</strong>, for example 34) and <strong>Needs
+review</strong> (a tile on <strong>Time Summary</strong>, for example 10) are two separate counts. <strong>Needs attention</strong>
+counts timecards with a problem, and <strong>Needs review</strong>
+counts staff members who have at least one such timecard. <strong>Needs
+review</strong> is also the status of a timecard whose hours cannot be
+counted, and a <strong>Yes</strong> or <strong>No</strong> column in the
+exported timecards.</li>
+</ul>
+<h2
+id="what-time-tracking-does-when-a-check-out-is-earlier-than-the-check-in">What
+Time Tracking does when a check-out is earlier than the check-in</h2>
+<p>Time Tracking warns about an earlier check-out but still saves it. Example: in the demo account, a timecard with a check-in of 08:00 AM was edited in
+the <strong>Edit</strong> window to a check-out of 07:00 AM. A yellow
+message appeared in the window: "Check-out is earlier than check-in on
+the same day. If cross-midnight the duration would be 23.0 hours —
+otherwise double-check AM / PM."</p>
+<ul>
+<li><strong>Saving:</strong> <strong>Save</strong> still worked and
+showed "Time entry updated". Illumine does not block it.</li>
+<li><strong>Result on the timecard:</strong> the row showed
+<strong>Daily Total</strong> 0h, <strong>Regular</strong> 0h and
+<strong>Overtime</strong> 0h with the status <strong>Needs
+review</strong>, so the day shows no hours until the times are
+corrected.</li>
+<li><strong>Fixing it:</strong>
+<ol type="1">
+<li>Click the arrow on the timecard's row.</li>
+<li>Click the pencil icon (✎).</li>
+<li>Set the check-out after the check-in. Example: 07:00 AM changed to
+01:00 PM.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol></li>
+<li><strong>Cross-midnight shifts:</strong> the message names the 23.0
+hours that would be counted if the shift really ended after midnight, so
+a school with night shifts should check AM / PM before saving.</li>
+</ul>
+<p>The student check-out behaves differently: Student Attendance saves
+an earlier check-out with no message (see "Attendance: how to check
+students in, check them out and mark them absent on the website").</p>
+<h2 id="why-payroll-and-the-time-card-reports-show-different-hours">Why
+Payroll and the time card reports show different hours</h2>
+<p>The <strong>Payroll</strong> sub-tab and the time card reports on the
+<strong>Reports</strong> page count hours by different rules, so the
+totals of one person can differ.</p>
+<ul>
+<li><strong>Payroll</strong> counts exact minutes and follows the
+<strong>Time Tracking settings</strong>: weekly or daily overtime, shift
+length, gap hours and exempt roles.</li>
+<li><strong>Staff Time Card Summary</strong> and <strong>Staff Time Card
+Details</strong> round each time to the nearest 15 minutes, count every
+hour over 8 in a day as overtime, and never pay a gap. The settings do
+not change them: with the weekly rule selected, the summary still showed
+3:30 of overtime for a day of 11:30.</li>
+<li>Example: the same day of 11h 33m is 3h 33m overtime on
+<strong>Payroll</strong> and 3:30 in the report.</li>
+</ul>
+<h2 id="n39-payroll-programs-such-as-gusto">Payroll programs such as Gusto, ADP or Paychex: is there an integration?</h2>
+<p>Illumine has no integration with a payroll program such as Gusto, ADP or Paychex, so staff hours are not sent there by themselves. Illumine works out the hours, and the school takes them to its payroll program as a file:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Time Tracking (BETA)</strong> tab.</li>
+<li>Click <strong>Payroll</strong>, and choose the period.</li>
+<li>Click <strong>Export CSV</strong>.</li>
+</ol>
+<p>The export looks like the table on the <strong>Payroll</strong> page, with one row for each staff member. Check with the payroll program which columns its import needs, and change the names of the columns in the file if they are different. QuickBooks, Xero and Zoho are accounting programs: that connection is for invoices and payments of families, not for staff hours.</p>
+<h2
+id="questions-about-time-tracking-this-article-does-not-answer">Questions
+about Time Tracking this article does not answer</h2>
+<ul>
+<li>How staff clock in and out from a phone or at a kiosk. See "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)".</li>
+<li>How a school sends the hours to its own payroll company; that
+depends on the payroll company's file format.</li>
+</ul>
+</body>
+</html>

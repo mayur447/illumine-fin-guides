@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inquiries: Which permissions do staff need for inquiries?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="permissions">Inquiries: Which permissions do staff need for inquiries?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: the Inquiries group in Access Control, what a role with view-only access sees, why a button or a menu item is missing</p>
+<p>See also: Inquiries: How do I find an inquiry, and why is a family missing from my list?</p>
+<p>Use this article to give a staff role the right access to inquiries, and to find out why somebody does not see a page, a button or a name in a list. It is for school staff in the US who manage roles on the Illumine website.</p>
+<h2>Customer questions about inquiry permissions</h2>
+<p>School staff ask these questions about inquiry permissions:</p>
+<ul>
+<li>My colleague does not see Inquiries in the menu. Why?</li>
+<li>There is no Add Inquiry button. What is missing?</li>
+<li>I can't change the stage of an inquiry.</li>
+<li>Marketing is missing in my menu.</li>
+<li>Where is the Webhooks tab?</li>
+<li>Why can't I assign an inquiry to a teacher?</li>
+<li>Can staff see only their own inquiries?</li>
+<li>How do I check what a role can see?</li>
+</ul>
+<h2>Short answer about inquiry permissions</h2>
+<p>Permissions belong to a role, not to a person. Click <strong>Settings</strong> in the left menu, then <strong>Access Control</strong>, choose the role, click <strong>Inquiries</strong>, tick what the role needs and click <strong>Save</strong>. To see inquiries, a role needs <strong>View enquiry page</strong>. To add inquiries or change a stage, it needs <strong>Add or update enquiry</strong> too. <strong>On this page, inquiries are spelled "enquiry".</strong></p>
+<h2>Who can use Access Control and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff who are allowed to manage roles, on the Illumine website, in <strong>Settings</strong>.</li>
+<li><strong>Does not apply to:</strong> families. They have no access to inquiries.</li>
+</ul>
+<h2>How an inquiry permission works from start to finish</h2>
+<p>Access to inquiries always follows this chain:</p>
+<ol>
+<li><strong>Each staff member has a role.</strong> The school chooses the names of its roles.</li>
+<li><strong>The role has permissions.</strong> They are ticked on the <strong>Access Control</strong> page.</li>
+<li><strong>Illumine hides what is not allowed.</strong> Menu items, buttons and arrows are missing instead of showing an error.</li>
+<li><strong>A change counts for everybody with this role.</strong> The page says "Successfully updated permission lists &amp; user roles".</li>
+<li><strong>The person loads the page again</strong> and sees the new menu.</li>
+</ol>
+<h2>How schools describe permission problems, and what each one means</h2>
+<p>Schools use their own words for missing permissions:</p>
+<ul>
+<li><strong>"The button is not there":</strong> the role has no permission for it.</li>
+<li><strong>"The page is empty" or "Inquiries is missing in the menu":</strong> <strong>View enquiry page</strong> is not ticked.</li>
+<li><strong>"I see the stage, but it is not a list":</strong> <strong>Add or update enquiry</strong> is not ticked, or the inquiry is archived.</li>
+<li><strong>"The teacher is not in the Assign list":</strong> the teacher's role can't view inquiries.</li>
+<li><strong>"Enquiry":</strong> this is another spelling of inquiry.</li>
+</ul>
+<h2>How to change the inquiry permissions of a role</h2>
+<p>You change the inquiry permissions of a role on the <strong>Access Control</strong> page:</p>
+<p><img alt="Access Control with the group Enquiry Forms open and the other groups of Inquiries" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/access-inquiries.png" /></p>
+<p>Screenshot: This shows the inquiry permissions of a role, with the group <strong>Enquiry Forms</strong> open.</p>
+<ol>
+<li>Click <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role under <strong>Select Role</strong>.</li>
+<li>Click <strong>Inquiries</strong> in the list at the left.</li>
+<li>Click a group, such as <strong>Enquiry</strong>, to open it.</li>
+<li>Tick the permissions, or tick <strong>Select All</strong> for the whole group.</li>
+<li>Click <strong>Save</strong>. Illumine shows "Successfully updated permission lists &amp; user roles".</li>
+</ol>
+<p>Give the role <strong>Add new student profile</strong> in the group <strong>Student Management</strong> under <strong>Campus Management</strong> too, if its staff should admit children with <strong>Create Student</strong>. "Campus Management" is called "Center Management" when the school has the Montessori framework turned off.</p>
+<h2>What each inquiry permission allows</h2>
+<p>The table lists the inquiry permissions with their exact names:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Permission</th>
+<th>What it is for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Student Management</strong></td>
+<td><strong>Add new student profile</strong></td>
+<td>Admit a child with <strong>Create Student</strong></td>
+</tr>
+<tr>
+<td><strong>Enquiry</strong></td>
+<td><strong>View enquiry page</strong></td>
+<td>See the inquiries, the dashboard, tasks and enrollment packets</td>
+</tr>
+<tr>
+<td><strong>Enquiry</strong></td>
+<td><strong>Add or update enquiry</strong></td>
+<td>Add, edit, archive, transfer, import and assign inquiries, change the stage, change the columns for everybody, see the <strong>Webhooks</strong> tab</td>
+</tr>
+<tr>
+<td><strong>Enquiry</strong></td>
+<td><strong>Delete enquiry</strong></td>
+<td>Delete inquiries for good</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>View enquiry forms page</strong></td>
+<td>See the <strong>Inquiry Forms</strong> page</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>Add or update enquiry forms</strong></td>
+<td>Make, change and publish forms</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>Share enquiry forms</strong></td>
+<td>Share forms and packets. <strong>Add or update enquiry</strong> is needed too</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>Delete enquiry forms</strong></td>
+<td>Delete forms</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>View enquiry form submissions</strong></td>
+<td>Read submitted forms</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>Approve enquiry form submissions</strong>, <strong>Reject enquiry forms submissions</strong>, <strong>Request changes in enquiry form submissions</strong></td>
+<td>Check submitted forms</td>
+</tr>
+<tr>
+<td><strong>Enquiry Forms</strong></td>
+<td><strong>Update enquiry form submission status after initial approval or rejection or submission</strong></td>
+<td>Change a decision later</td>
+</tr>
+<tr>
+<td><strong>SMS</strong></td>
+<td><strong>Access SMS configuration</strong></td>
+<td>Text messages</td>
+</tr>
+<tr>
+<td><strong>Whatsapp</strong></td>
+<td><strong>View Whatsapp messages</strong>, <strong>Send Whatsapp messages</strong>, <strong>View Whatsapp templates</strong>, <strong>Create Whatsapp template</strong>, <strong>Configure Whatsapp</strong></td>
+<td>WhatsApp messages</td>
+</tr>
+<tr>
+<td><strong>Facebook</strong></td>
+<td><strong>Configure Facebook leads page</strong></td>
+<td>Connect Facebook lead ads</td>
+</tr>
+<tr>
+<td><strong>Phone Calls</strong></td>
+<td><strong>Setup and configure phone calls (account, service numbers, AI assistants)</strong></td>
+<td>Set up the phone agent</td>
+</tr>
+<tr>
+<td><strong>Phone Calls</strong></td>
+<td><strong>Make calls, link calls to leads, and update caller type</strong></td>
+<td>Call families</td>
+</tr>
+<tr>
+<td><strong>Phone Calls</strong></td>
+<td><strong>Delete call records</strong></td>
+<td>Delete call records</td>
+</tr>
+<tr>
+<td><strong>Marketing</strong></td>
+<td><strong>View automation and campaign</strong></td>
+<td>See the <strong>Marketing</strong> page</td>
+</tr>
+<tr>
+<td><strong>Marketing</strong></td>
+<td><strong>Edit and delete automation and campaign</strong></td>
+<td>Make, change and delete automations and campaigns</td>
+</tr>
+</tbody>
+</table>
+<h2>What a role that can only view inquiries sees</h2>
+<p>A role with <strong>View enquiry page</strong> and without <strong>Add or update enquiry</strong> can read, but not change inquiries:</p>
+<p><img alt="Inquiries page for a view-only role without Add Inquiry and with a short row menu" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/view-only-role.png" /></p>
+<p>Screenshot: This shows the <strong>Inquiries</strong> page as a role that can only view inquiries. There is no <strong>Add Inquiry</strong> button.</p>
+<ul>
+<li>The list, the filters and the number tiles are there.</li>
+<li><strong>Add Inquiry</strong> is missing, the stage has no arrow, and the owner can't be changed.</li>
+<li>The three-dot menu (⋮) of a row has only <strong>Send Email</strong>, and <strong>Create Student</strong> if the role may add students.</li>
+<li><strong>Marketing</strong> and <strong>Facebook</strong> are missing in the menu, because they have their own permissions.</li>
+<li><strong>Setup</strong> opens without the <strong>Webhooks</strong> tab.</li>
+</ul>
+<h3>How to check what a role sees</h3>
+<p><strong>View as this role</strong> shows the website as a staff member with this role sees it:</p>
+<ol>
+<li>Click <strong>Settings</strong> in the left menu, and then <strong>Access Control</strong>.</li>
+<li>Choose the role under <strong>Select Role</strong>.</li>
+<li>Click <strong>View as this role</strong>. A line at the top says that you are viewing the app as this role.</li>
+<li>Look at the pages.</li>
+<li>Click <strong>Exit view</strong> at the top.</li>
+</ol>
+<p><strong>While you view as a role, "Any changes you make are still saved under your own access."</strong> Look only, and do not change or delete anything in this view.</p>
+<h2>Example roles for inquiries</h2>
+<p>These examples show which permissions a school can give:</p>
+<ul>
+<li><strong>Example: front desk staff who only answer questions.</strong> <strong>View enquiry page</strong>.</li>
+<li><strong>Example: staff who handle new families.</strong> <strong>View enquiry page</strong>, <strong>Add or update enquiry</strong>, all of <strong>Enquiry Forms</strong> except <strong>Delete enquiry forms</strong>, <strong>View automation and campaign</strong>, and <strong>Add new student profile</strong>.</li>
+<li><strong>Example: the person who runs ads.</strong> All of <strong>Marketing</strong>, and <strong>Configure Facebook leads page</strong>.</li>
+</ul>
+<p>Give <strong>Delete enquiry</strong> to few people, because a deleted inquiry can't be restored.</p>
+<h2>How inquiry permissions connect to other parts of Illumine</h2>
+<p>The rules in this list show how inquiry permissions work with other parts of Illumine:</p>
+<ul>
+<li><strong>Depends on User Roles:</strong> the roles themselves are made in <strong>Settings</strong> on the <strong>User Roles</strong> page, and a staff member gets a role on the staff profile.</li>
+<li><strong>Controls the owner list:</strong> only staff whose role can view inquiries can be chosen as <strong>Inquiry Owner</strong> or for a task.</li>
+<li><strong>Tour Management:</strong> tours have their own group of permissions with the name <strong>Tour Management</strong>.</li>
+<li><strong>Forms:</strong> student forms have their own permissions in the group <strong>Forms</strong>.</li>
+<li><strong>Where the line is:</strong> a permission opens a page for the whole role. It can't be limited to single inquiries.</li>
+<li><strong>Read more:</strong> "Programs: Permissions, Access Control and roles for Programs" explains how roles and permissions work in general.</li>
+</ul>
+<h2>When a permission doesn't work as expected</h2>
+<h3>The staff member still doesn't see the page</h3>
+<p>If a staff member still does not see the page after you changed the role, check these points:</p>
+<ol>
+<li>You clicked <strong>Save</strong> on the <strong>Access Control</strong> page.</li>
+<li>The staff member has this role, and not another one with a similar name.</li>
+<li>The staff member has loaded the website again.</li>
+</ol>
+<h3>Staff should see only their own inquiries</h3>
+<p>There is no permission that limits staff to their own inquiries. Everybody who can view inquiries sees all inquiries of the center. Staff can use the <strong>Staff</strong> filter above the list to see only the families they handle.</p>
+<h2>Questions about inquiry permissions this article does not answer</h2>
+<ul>
+<li>Which permissions does each of our roles have now? The <strong>Access Control</strong> page of your school shows this.</li>
+</ul>
+</body>
+</html>

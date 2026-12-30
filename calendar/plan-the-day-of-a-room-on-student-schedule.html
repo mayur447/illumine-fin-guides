@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: plan the day of a room on Student Schedule</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a10-calendar-plan-the-day-of-a-room-on-student-schedule">Calendar: plan the day of a room on Student Schedule</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Student Schedule page and the Add Schedule Item form: fields, repeating days, messages, and what families see<br /> See also: Calendar: change or delete Student Schedule items for one day or many days; Calendar: upload a Student Schedule from Excel; Parent App: attendance, schedule and live streaming</p>
+<p>Use this article to plan the day of a room, such as circle time, lunch and nap, for one day or for each week, so that staff and families can see it. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a10-customer-questions-about-student-schedule">Customer questions about Student Schedule</h2>
+<p>School staff ask these questions about <strong>Student Schedule</strong>:</p>
+<ul>
+<li>"How do I set up the daily classroom schedule?"</li>
+<li>"How do I add it from Monday to Friday?"</li>
+<li>"Do I have to enter the same daily plan for each classroom?"</li>
+<li>"Can I copy a schedule to next week?"</li>
+<li>"Circle Time ends Friday, can I extend it to June?"</li>
+<li>"Is the classroom schedule based on attendance?"</li>
+<li>"Where do parents see the schedule?"</li>
+<li>"It says Schedule Not Uploaded."</li>
+</ul>
+<h2 id="a10-short-answer-about-student-schedule">Short answer about Student Schedule</h2>
+<p><strong>Student Schedule</strong> is the plan of a room for a day. To add an item, click <strong>Add Schedule</strong>, choose the type, title, start date, start time and room, and click <strong>Submit</strong>. Fill in the <strong>End Date</strong> and <strong>Days Of Week</strong> to repeat the item on chosen weekdays. Families of the room see the plan on the <strong>Schedule</strong> page of the parent app.</p>
+<h2 id="a10-who-can-use-student-schedule-and-where">Who can use Student Schedule and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with <strong>View student schedule</strong> to look, and <strong>Add or edit student schedule details</strong> to add.</li>
+<li><strong>Does not apply to:</strong> a single child. The plan is for a room, not for one child.</li>
+</ul>
+<h2 id="a10-how-student-schedule-works">How Student Schedule works</h2>
+<p>Each item on <strong>Student Schedule</strong> has a type, a title, a room, a day and a start time. An item that repeats is saved as one item per day, so each day can later be changed alone or together with the others. The page shows one day of one room at a time.</p>
+<h2 id="a10-how-student-schedule-works-from-start-to-finish">How Student Schedule works from start to finish</h2>
+<p>Planning a room on <strong>Student Schedule</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff add an item with a room and a time.</strong> The item shows on its day for that room, for staff and for families.</li>
+<li><strong>Staff add an End Date and weekdays.</strong> Illumine makes one item for each chosen weekday between the two dates.</li>
+<li><strong>The items stay as they are.</strong> Attendance, holidays and staff shifts don't change them, because the plan doesn't read those pages.</li>
+<li><strong>A holiday needs a hand.</strong> Items on a closed day stay until staff delete them.</li>
+<li><strong>At the end date, the plan stops.</strong> The next day shows "Schedule Not Uploaded" until staff add new items, because the plan doesn't renew itself.</li>
+</ol>
+<h2 id="a10-how-schools-describe-student-schedule-problems-and-what-each-one-means">How schools describe Student Schedule problems, and what each one means</h2>
+<p>Schools use their own words for <strong>Student Schedule</strong>:</p>
+<ul>
+<li><strong>"Schedule Not Uploaded":</strong> nothing is planned for this room on this day. Look at the room in <strong>Filter by class</strong> and the date first.</li>
+<li><strong>"It worked last month and now it's empty":</strong> the end date has passed. Add the items again with a new end date.</li>
+<li><strong>"All our classrooms have the same daily plan":</strong> enter it once. Choose all the rooms under <strong>Room</strong> in the <strong>Add Schedule</strong> form, or choose them in <strong>Additional Details</strong> when you upload a file. Each room then has its own copy, so a later change is made per room.</li>
+<li><strong>"Copy to next week":</strong> there is no copy button. Add the item again with a start and end date for the coming weeks, or upload a file.</li>
+<li><strong>"Days Of Week is gray":</strong> it needs an <strong>End Date</strong> first.</li>
+<li><strong>"The schedule still shows on Labor Day":</strong> a holiday doesn't clear it. Delete the items of that day.</li>
+<li><strong>"It is not the lunch menu":</strong> a <strong>Food</strong> item here is separate from the menu in <strong>Meal Planner</strong>.</li>
+<li><strong>"My child's schedule":</strong> families see the plan of the room. The days a child attends are in the child's program.</li>
+</ul>
+<h2 id="a10-how-student-schedule-connects-to-other-parts-of-illumine">How Student Schedule connects to other parts of Illumine</h2>
+<p>These rules show how <strong>Student Schedule</strong> works with other features:</p>
+<ul>
+<li><strong>Depends on rooms:</strong> an item needs a room, and families see the plan of the rooms their child is in.</li>
+<li><strong>Controls the parent app page:</strong> the <strong>Schedule</strong> page of the parent app shows the items of <strong>Student Schedule</strong> for the day.</li>
+<li><strong>Is separate from Meal Planner:</strong> a <strong>Food</strong> item on <strong>Student Schedule</strong> doesn't fill the <strong>Menu</strong> of a <strong>Food</strong> post; the menu in <strong>Meal Planner</strong> does.</li>
+<li><strong>Is separate from Staff Schedule:</strong> a staff member chosen in <strong>Assign Staff</strong> gets no shift, and a shift adds nothing to the room's plan.</li>
+<li><strong>Is separate from School Calendar:</strong> a <strong>Holiday</strong> entry leaves the items of the day in place.</li>
+<li><strong>Where the line is:</strong> the days and hours a child attends come from the child's program in <strong>Program</strong>, not from <strong>Student Schedule</strong>.</li>
+<li><strong>Read more:</strong> "Center Management: add, edit or upload rooms, with capacity, ages and the default room" explains how rooms are made and renamed.</li>
+</ul>
+<h2 id="a10-how-to-see-the-plan-of-a-room-on-student-schedule">How to see the plan of a room on Student Schedule</h2>
+<p>To see the plan of a room:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>. The page opens on today.</li>
+<li>Choose the room in <strong>Filter by class</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/z9jnmu.png" alt="Student Schedule of one room and day with the room filter open and one lunch item" /></p>
+<p>Screenshot: This shows the <strong>Student Schedule</strong> page with the room list open, reached by clicking <strong>Calendar</strong> and then <strong>Student Schedule</strong>.</p>
+<ul>
+<li><strong>Date with arrows:</strong> goes one day back or forward.</li>
+<li><strong>Filter by class:</strong> <strong>All Rooms</strong> or one room.</li>
+<li><strong>Filter by staff:</strong> <strong>All Staff</strong>, or the items assigned to one staff member.</li>
+<li><strong>Item:</strong> the start time, the type with its icon, the title and the description. Example: "Lunch" at 11:30 AM.</li>
+<li><strong>Pencil icon on the item:</strong> changes the item for this day or for more days.</li>
+<li><strong>Trash icon on the item:</strong> deletes the item for this day or for more days.</li>
+<li><strong>Small calendar with year, month, Month and Year:</strong> jumps to a date.</li>
+<li><strong>Add Schedule:</strong> adds an item by hand.</li>
+<li><strong>Add Schedule using excel:</strong> adds many items from a file.</li>
+<li><strong>Delete Schedule for Multiple Days:</strong> removes an item over a range of dates.</li>
+</ul>
+<h2 id="n64-student-schedule-of-a-whole-month">Can I see the students' schedule for a full week or a full month in one timetable?</h2>
+<p>No. <strong>Student Schedule</strong> shows the items of one day at a time, and there is no week view or month view with all items on one page. To look at the other days of the month:</p>
+<ol>
+<li>Go to <strong>Calendar</strong> and click <strong>Student Schedule</strong>.</li>
+<li>Choose the room in <strong>Filter by class</strong>.</li>
+<li>Click a day in the small calendar to see the items of that day, or use the arrows next to the date to go one day back or forward.</li>
+</ol>
+<p>For a timetable of the whole month on one page, keep the plan in a spreadsheet and add it to Illumine with <strong>Add Schedule using excel</strong>. The spreadsheet is then your overview, and Illumine shows families the plan of each day. Two other pages do have a longer view, but they hold something else: <strong>School Calendar</strong> shows a whole month of events and holidays, and <strong>Staff Schedule</strong> shows the staff shifts of a week. The weekdays on which one child attends are on the child's profile, on the tab <strong>Programs</strong>.</p>
+<h2 id="n13-activities-with-staff-names">A calendar of activities with the name of the staff member who leads each one</h2>
+<p>To plan activities with the names of the staff who lead them, use <strong>Student Schedule</strong>. Each item there has the field <strong>Assign Staff</strong>:</p>
+<ol>
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Click <strong>Add Schedule</strong>.</li>
+<li>Choose the <strong>Type</strong> and type the <strong>Title</strong>, for example Art club.</li>
+<li>Pick the <strong>Start Date</strong>. To repeat it, pick the <strong>End Date</strong> and the weekdays in <strong>Days Of Week</strong>.</li>
+<li>Set the <strong>Start Time</strong> and the end time.</li>
+<li>Choose the <strong>Room</strong>.</li>
+<li>In <strong>Assign Staff</strong>, choose who leads the activity.</li>
+<li>Click <strong>Submit</strong>. The message "Added" shows.</li>
+</ol>
+<p>To see the activities of one staff member, use the filter <strong>All Staff</strong> on <strong>Student Schedule</strong>. Families see the Student Schedule of their child's room. For a plan that only the team may see, add an entry on <strong>School Calendar</strong>, tick <strong>Staff Only</strong>, and type the names of the staff in the title or the description, because Assign Staff is a field of Student Schedule.</p>
+<h2 id="a10-how-to-add-an-item-to-student-schedule">How to add an item to Student Schedule</h2>
+<p>To add an item to <strong>Student Schedule</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Click <strong>Add Schedule</strong>.</li>
+<li>Choose the <strong>Type</strong> and fill in the <strong>Title</strong>.</li>
+<li>Pick the <strong>Start Date</strong>.</li>
+<li>To repeat the item, pick the <strong>End Date</strong> and choose the weekdays in <strong>Days Of Week</strong>.</li>
+<li>Set the <strong>Start Time</strong>, and the end time if you want one.</li>
+<li>Choose the <strong>Room</strong>, or several rooms.</li>
+<li>Click <strong>Submit</strong>. The message "Added" shows, and the item is on its days.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can add an item to the daily plan of a room on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Schedule Planner</strong>, choose the room, and tap the plus sign on the day. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/ya7ine.png" alt="Add Schedule Item form with type, title, dates, weekdays, start time, room, staff and description" /></p>
+<p>Screenshot: This shows the <strong>Add Schedule Item</strong> form with the staff list open, reached by clicking <strong>Add Schedule</strong> on <strong>Student Schedule</strong>.</p>
+<ul>
+<li><strong>Type:</strong> the kind of activity, from the activity types of the school. Example: "Circle Time".</li>
+<li><strong>Title:</strong> the name that staff and families see. For the type <strong>Food</strong>, choose a meal from the list, such as <strong>Breakfast</strong> or <strong>Lunch</strong>.</li>
+<li><strong>Start Date and End Date:</strong> the first and last day. Without an end date, the item is for one day.</li>
+<li><strong>Days Of Week:</strong> the weekdays on which the item repeats. It is gray until there is an <strong>End Date</strong>.</li>
+<li><strong>Start Time and End time (optional):</strong> the hours. The start time is filled in with the time now, so correct it.</li>
+<li><strong>Room:</strong> one or more rooms. Required.</li>
+<li><strong>Assign Staff:</strong> who leads the activity. Optional.</li>
+<li><strong>Description:</strong> details for families. For the type <strong>Food</strong>, the box is called <strong>Menu</strong>: write the foods with commas.</li>
+<li><strong>Cancel:</strong> closes the form without saving.</li>
+<li><strong>Submit:</strong> saves the item.</li>
+</ul>
+<h2>Copy last week's schedule to next week</h2>
+<p>Which steps you need depends on the schedule you mean, because only the menu has a copy button:</p>
+<ul>
+<li><strong>Daily plan of a room (Student Schedule):</strong> there is no button to copy a week. Let the items repeat instead. Go to <strong>Calendar</strong>, click <strong>Student Schedule</strong>, click <strong>Add Schedule</strong>, fill in the item, pick an <strong>End Date</strong>, choose the weekdays in <strong>Days Of Week</strong> and click <strong>Submit</strong>. The item is then on each chosen weekday until the end date. For a full week plan, upload a file.</li>
+<li><strong>Shifts of staff (Staff Schedule):</strong> go to <strong>Calendar</strong>, click <strong>Staff Schedule</strong>, click <strong>+ Add Schedule</strong>, fill in the shift, switch on <strong>Repeat weekly</strong>, choose the days, pick <strong>Effective Start Date</strong> and <strong>Effective End Date</strong> (at most 6 months later) and click <strong>Save Schedule</strong>.</li>
+<li><strong>Menu (Meal Planner):</strong> go to <strong>Calendar</strong>, click <strong>Meal Planner</strong>, open last week, click <strong>Copy menu</strong>, choose a day in next week and click the copy button.</li>
+</ul>
+<h2 id="a10-how-to-check-a-repeated-item-on-student-schedule">How to check a repeated item on Student Schedule</h2>
+<p>An item that repeats shows on each chosen weekday of <strong>Student Schedule</strong>. Click the date in the small calendar to check a day.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/51km05.png" alt="Student Schedule on a Monday with a repeated circle time item and its assigned staff member" /></p>
+<p>Screenshot: This shows one day of a repeated item on <strong>Student Schedule</strong>, reached by clicking a date in the small calendar.</p>
+<ul>
+<li><strong>Time and title:</strong> the same on each day of the series. Example: "Morning Circle" at 9:00 AM.</li>
+<li><strong>Assigned staffs:</strong> the people chosen in <strong>Assign Staff</strong>.</li>
+<li><strong>Blue day in the small calendar:</strong> the day on the screen.</li>
+</ul>
+<h2 id="a10-student-schedule-settings-what-the-school-chooses-and-what-is-fixed">Student Schedule settings: what the school chooses and what is fixed</h2>
+<p>The table below shows what the school decides about <strong>Student Schedule</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Types</td>
+<td>They are the activity types of the school, set in <strong>Activity Posts</strong> under <strong>Settings</strong></td>
+</tr>
+<tr class="even">
+<td>Titles, rooms, times and staff</td>
+<td>Yes, per item</td>
+</tr>
+<tr class="odd">
+<td>Meals in the title list of <strong>Food</strong></td>
+<td>They follow the meals of the school</td>
+</tr>
+<tr class="even">
+<td>Sending a notification to parents</td>
+<td>No, the form has no box for it</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a10-student-schedule-limits-and-workarounds">Student Schedule limits and workarounds</h2>
+<ul>
+<li>A saved item, such as Circle Time, can't be extended to a later date. Click <strong>Add Schedule</strong> and add it again for the new dates.</li>
+<li><strong>Student Schedule</strong> has no copy to the next week. Use an end date that covers the term, or upload a file.</li>
+<li>An item can't be planned for one child. Choose the room.</li>
+<li><strong>Student Schedule</strong> does not follow attendance or holidays. Delete the items of a closed day.</li>
+<li>The report <strong>Daily Schedule Report</strong> under <strong>Reports</strong> gives the schedules of a room in one file.</li>
+</ul>
+<h2 id="a10-when-student-schedule-doesnt-work-as-expected">When Student Schedule doesn't work as expected</h2>
+<h3 id="a10-i-cant-submit-the-add-schedule-item-form">"I can't submit the Add Schedule Item form"</h3>
+<p>The <strong>Add Schedule Item</strong> form asks for the missing field:</p>
+<ul>
+<li>"Please select schedule type": choose the <strong>Type</strong>.</li>
+<li>"Please enter title": fill in the <strong>Title</strong>.</li>
+<li>"Please enter start date": pick the <strong>Start Date</strong>.</li>
+<li>"Please enter class": choose the <strong>Room</strong>.</li>
+<li>"Please fill out all details": one of the required fields is still empty.</li>
+</ul>
+<h3 id="a10-parents-dont-see-the-rooms-schedule">"Parents don't see the room's schedule"</h3>
+<p>Parents who see an empty <strong>Schedule</strong> page have a child in another room, or nothing is planned for the day. Go to <strong>Calendar</strong>, click <strong>Student Schedule</strong>, choose the child's room in <strong>Filter by class</strong> and look at the same date.</p>
+<h2 id="a10-questions-about-student-schedule-this-article-does-not-answer">Questions about Student Schedule this article does not answer</h2>
+<ul>
+<li>Can a parent get an alert when the plan changes? The form has no notification.</li>
+</ul>
+</body>
+</html>

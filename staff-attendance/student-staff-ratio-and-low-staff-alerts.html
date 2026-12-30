@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: Student Staff Ratio and low staff alerts</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="attendance-student-staff-ratio-and-low-staff-alerts">Attendance:
+Student Staff Ratio and low staff alerts</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Student Staff Ratio page and its configuration page (target
+ratios per room, time intervals, low staff alerts)<br />
+See also: Attendance: staff check-in, check-out and absence on the
+website; Attendance: how to check students in, check them out and mark
+them absent on the website; Programs: Student Staff Ratio, target ratios for a room and low-staff alerts</p>
+<p>Use this article to see how many children each checked-in staff
+member is responsible for, to set a target ratio per room and time of
+day, and to switch on low staff alerts. It is for school Admin users in
+the US region.</p>
+<h2 id="customer-questions-about-student-staff-ratio">Customer questions
+about Student Staff Ratio</h2>
+<p>School staff ask these questions about the ratio:</p>
+<ul>
+<li>"Where do I see our staff-to-child ratio right now?"<br />
+</li>
+<li>"How do I set a 1 to 4 ratio for the infant room?"<br />
+</li>
+<li>"How do I get an alert when we are under-staffed?"<br />
+</li>
+<li>"Who receives the alert, and on which days?"<br />
+</li>
+<li>"Why does the ratio page say no attendance records?"<br />
+</li>
+<li>"Why does a room with children and no teacher show Optimal?"<br />
+</li>
+<li>"It says my time intervals overlap but they do not. What do I
+do?"</li>
+</ul>
+<h2 id="short-answer-about-student-staff-ratio">Short answer about
+Student Staff Ratio</h2>
+<p>The <strong>Student Staff Ratio</strong> page in the
+<strong>Attendance</strong> menu shows checked-in staff, checked-in
+students and the overall ratio for a date. The gear icon opens
+<strong>Configure target ratio and alerts</strong>, where each room has
+target ratios for time intervals (for example 1:4) and an optional
+<strong>Low Staff Alert</strong> for chosen staff on chosen days. On the
+website the sign of a room below its target is the orange <strong>Low
+Staff</strong> tag on the room card; no alert showed in the
+<strong>Alert Panel</strong> or under the bell icon while a room was below its target, so do not rely on the alert
+alone.</p>
+<p>The ratio page shows who is checked in now. It has no schedule. The planned shifts of teachers are on another page: click <strong>Calendar</strong> in the left menu, and then <strong>Staff Schedule</strong>. The daily plan of a room is on <strong>Student Schedule</strong> in the same menu.</p>
+<h2
+id="what-the-student-staff-ratio-page-shows-once-people-are-checked-in">What
+the Student Staff Ratio page shows once people are checked in</h2>
+<p>The <strong>Student Staff Ratio</strong> page shows a card for each
+room that has checked-in people.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/42-ratio-with-checkins.png"
+alt="The Student Staff Ratio page after one student and one staff member checked in, with room cards" /></p>
+<p>Screenshot: This shows the <strong>Student Staff Ratio</strong> page
+after one student and one staff member were checked in, reached from
+<strong>Student Staff Ratio</strong> in the <strong>Attendance</strong>
+menu.</p>
+<ul>
+<li><strong>Tiles:</strong> Checked In Staff 1, Checked In Students 1
+and Overall Ratio 1:1 in this example.<br />
+</li>
+<li><strong>Room Filter:</strong> <strong>All Rooms</strong>,
+<strong>Under Staffed</strong> and <strong>Over Staffed</strong>;
+choosing <strong>Under Staffed</strong> showed no room cards because no
+room was under target.<br />
+</li>
+<li><strong>Room cards:</strong> each shows the room name, a tag
+(<strong>Optimal</strong> or <strong>Low Staff</strong>), the
+<strong>Target</strong> (1:4), <strong>Live Ratio</strong> and a count
+such as "1 Staff : 0 Students", plus a gear that opens that room's
+settings. <strong>Live Ratio</strong> showed "-" when one side had
+zero.<br />
+</li>
+<li><strong>Chart View and Alert Panel:</strong> below the cards; the
+panel read "0 Critical Alerts", "No alerts found" and "All rooms
+operating normally".</li>
+</ul>
+<h2 id="what-a-room-below-its-target-looks-like">What a room below its
+target looks like</h2>
+<p>A room that has too few staff for its target gets the <strong>Low
+Staff</strong> tag on the ratio page.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/53-low-staff-card.png"
+alt="A room card with the Low Staff tag, a target of 1 to 1 and a live ratio of 1 to 2" /></p>
+<p>Screenshot: This shows the <strong>Student Staff Ratio</strong> page
+with one room under its target.</p>
+<ul>
+<li><strong>Low Staff tag:</strong> orange, beside the room name. In
+this picture the target is 1:1 and the live ratio is 1:2, with 1 staff
+and 2 students.<br />
+</li>
+<li><strong>Under Staffed filter:</strong> lists only the rooms with
+that tag. <strong>Over Staffed</strong> lists rooms with more staff than
+the target asks for.<br />
+</li>
+<li><strong>Chart View:</strong> <strong>All Rooms</strong> and a button
+for each room, above the heading <strong>Individual Classroom
+Ratios</strong>. A red dot marks the room below its target. Clicking a
+room shows its target, its live ratio and a chart of the
+staff-to-student ratio during the day.<br />
+</li>
+<li><strong>Alert Panel:</strong> in this picture it still says "0
+Critical Alerts" and "No alerts found" although the room is below its
+target, so read the tag on the room card and not only the panel.</li>
+</ul>
+<p><strong>A room with children and no staff does not get the
+tag.</strong> With 0 staff and 1 student the card showed
+<strong>Optimal</strong>, <strong>Live Ratio</strong> "-" and "0 Staff :
+1 Students", and the <strong>Alert Panel</strong> stayed at 0. Check the
+count line on every card that shows "-", because a room with children
+and no checked-in staff is the case that matters most.</p>
+<h2 id="who-can-use-student-staff-ratio-and-where">Who can use Student
+Staff Ratio and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Users who can see the <strong>Student
+Staff Ratio</strong> item in the <strong>Attendance</strong> menu on the
+US website; the attendance groups on the <strong>Access Control</strong>
+page have no separate permission for it.</li>
+<li><strong>Does not apply to:</strong> Rooms with alerts disabled (they
+still show ratios but send no alerts).</li>
+</ul>
+<h2 id="how-student-staff-ratio-works">How Student Staff Ratio
+works</h2>
+<p>The page counts people who have a check-in on the chosen date, so it
+is empty until check-ins exist. Once there are check-ins, a card appears
+for each room that has a checked-in student or staff member, and the
+page does not refresh by itself. Example: in the demo account, the staff count
+stayed 0 until the page was reloaded after the staff check-in. Targets
+are set per room and per time interval. Alerts are per room.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/28-student-staff-ratio.png"
+alt="The Student Staff Ratio page with the date filter, gear icon and tiles" /></p>
+<p>Screenshot: This shows the <strong>Student Staff Ratio</strong> page,
+reached from <strong>Student Staff Ratio</strong> in the
+<strong>Attendance</strong> menu.</p>
+<ul>
+<li><strong>Filter by Date:</strong> the day shown, starting on
+today.<br />
+</li>
+<li><strong>Gear icon:</strong> opens the configuration page.<br />
+</li>
+<li><strong>Tiles:</strong> <strong>Checked In Staff</strong>,
+<strong>Checked In Students</strong>, <strong>Overall Ratio</strong>
+(shows "-" with no data) and <strong>All Rooms</strong> (the number of
+rooms; for example 5).<br />
+</li>
+<li><strong>Empty state:</strong> "No attendance records found" with
+"There are currently no attendance records to display".</li>
+</ul>
+<h2 id="how-student-staff-ratio-works-from-start-to-finish">How Student
+Staff Ratio works from start to finish</h2>
+<p>The ratio always follows this chain.</p>
+<ol>
+<li><strong>Staff and students are checked in.</strong> These are the
+records the page counts.</li>
+<li><strong>The page shows the totals and ratio after a reload.</strong>
+Example: in the demo account one student in <strong>Preschool
+Room</strong> and one staff member in <strong>Demo Room</strong> gave
+Checked In Staff 1, Checked In Students 1 and Overall Ratio 1:1.</li>
+<li><strong>A target ratio exists per room.</strong> Intervals such as
+Morning 7:00 to 10:00 AM have a ratio.</li>
+<li><strong>Alerts can be switched on for a room.</strong> The settings
+window says the selected staff receive alert notifications on the
+selected days when staffing drops below the target. On the website no alert appears, so the sign to watch is the
+<strong>Low Staff</strong> tag on the room card.</li>
+<li><strong>The configuration can be changed any time.</strong>
+<strong>Save Settings</strong> applies it.</li>
+</ol>
+<h2 id="how-schools-describe-ratio-problems-and-what-each-one-means">How
+schools describe ratio problems, and what each one means</h2>
+<p>Schools use their own words for ratios.</p>
+<ul>
+<li><strong>"Ratio is blank":</strong> nobody is checked in on that
+date.<br />
+</li>
+<li><strong>"Staff-child ratio / headcount":</strong> the
+<strong>Overall Ratio</strong> tile.<br />
+</li>
+<li><strong>"Alert when we're short":</strong> switch on <strong>Enable
+Low Staff Alerts</strong> for the room, and also watch the <strong>Low
+Staff</strong> tag on the room card, because no alert shows on the website.<br />
+</li>
+<li><strong>"The room is full of children and it says all
+good":</strong> no staff member is checked in to that room, so there is
+no ratio to compare and the card shows <strong>Optimal</strong>. Check
+the line that counts staff and students.<br />
+</li>
+<li><strong>"Alert goes to the wrong person":</strong> check
+<strong>Select Staff to send alerts</strong>.</li>
+<li>"Ratio report for licensing" or "ratio for a past date": choose the day in <strong>Filter by Date</strong> and use the chart of each room. No report shows the ratio.</li>
+</ul>
+<h2 id="how-student-staff-ratio-connects-to-other-parts-of-illumine">How
+Student Staff Ratio connects to other parts of Illumine</h2>
+<p>These rules show how the ratio works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Student and staff check-ins and the
+rooms in <strong>Campus Management</strong>.<br />
+</li>
+<li><strong>Controls:</strong> The <strong>Low Staff</strong> tag of
+each room, and the low staff alert setting for the chosen staff.<br />
+</li>
+<li><strong>When it changes:</strong> Changing a room's target changes
+the tag on the room card after the page is reloaded; it does not change
+any attendance record.<br />
+</li>
+<li><strong>Where the line is:</strong> The ratio counts people by the
+room saved on their check-in, not everyone in the building; the tiles at
+the top count the whole school. The <strong>Dashboard</strong>
+Attendance card shows a <strong>Live Ratio</strong> of counts, while
+this page holds the targets.</li>
+<li><strong>Read more:</strong> "Programs: Student Staff Ratio, target ratios for a room and low-staff alerts" explains target ratios for a room in Programs.</li>
+<li><strong>Read more:</strong> "Center Management: add, edit or upload rooms, with capacity, ages and the default room" explains room capacity, which is not the ratio and stops nobody.</li>
+</ul>
+<h2 id="how-to-set-the-target-ratio-and-alerts-for-a-room">How to set
+the target ratio and alerts for a room</h2>
+<p>The target ratio of each room is set on the <strong>Configure target
+ratio and alerts</strong> page.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/29-ratio-config.png"
+alt="The Configure target ratio and alerts page with rooms, alert state and target ratios" /></p>
+<p>Screenshot: This shows <strong>Configure target ratio and
+alerts</strong>, opened from the gear on <strong>Student Staff
+Ratio</strong>.</p>
+<ul>
+<li><strong>Table columns:</strong> <strong>Classroom Name</strong>,
+<strong>Low Staff Alert</strong> (<strong>Enabled</strong> green or
+<strong>Disabled</strong> grey), <strong>Target Ratios</strong> (for
+example Morning 1:4, Noon 1:4, Playtime 1:4) and a settings gear.<br />
+</li>
+<li><strong>Rooms shown:</strong> every room of the school, each with its own alert state. Example: in the demo account Infant Room and Toddler Room are enabled, and Demo, Preschool and Primary are disabled.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Staff Ratio</strong>.</li>
+<li>Click the gear icon at the top right.</li>
+<li>Click the gear on the room's row.</li>
+<li>Set the intervals: type or change the <strong>Activity
+Label</strong>, <strong>Start Time</strong>, <strong>End Time</strong>
+and the ratio.</li>
+<li>Switch <strong>Enable Low Staff Alerts</strong> on or off. The
+<strong>Low Staff</strong> tag on the room card shows with alerts on or
+off.</li>
+<li>Tick the days, and pick the staff in <strong>Select Staff to send
+alerts</strong>.</li>
+<li>Click <strong>Save Settings</strong>. No message appears; the window
+closes and the table shows the new targets.</li>
+</ol>
+<h3 id="a-rooms-ratio-settings">A room's ratio settings</h3>
+<p>The gear on a room's row opens the ratio settings of that room.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/30-room-ratio-settings.png"
+alt="A room&#39;s ratio settings with intervals, alert switch, days and staff recipients" /></p>
+<p>Screenshot: This shows a room's settings window, opened from the gear on
+a row of the configuration page.</p>
+<ul>
+<li><strong>Set Ratio Intervals:</strong> each interval has
+<strong>Activity Label</strong>, <strong>Start Time</strong>,
+<strong>End Time</strong>, and "Expected students per staff ratio (1:X)"
+(for example 4), with a trash icon. The school names each interval and sets its times. Example: in the demo account the intervals are Morning 7:00 to 10:00 AM, Noon 10:01 AM to 1:00 PM and Playtime 1:01 to 4:00 PM.<br />
+</li>
+<li><strong>Further down the same window, outside the picture:</strong>
+<strong>Add Time Interval</strong>, <strong>Enable Low Staff
+Alerts</strong>, the day boxes and the staff list.<br />
+</li>
+<li><strong>Add Time Interval:</strong> adds an interval that starts as
+9:00 AM to 10:00 AM with a ratio of 1:4. The <strong>Activity
+Label</strong> can be left empty, and the interval is then saved without
+a name.<br />
+</li>
+<li><strong>Overlapping intervals:</strong> cannot be saved. The message
+is "Please fix the following issues:" with a line such as "Intervals
+"Morning" and "Noon" have overlapping times."<br />
+</li>
+<li><strong>Gaps between intervals:</strong> can be saved. During a gap
+the room card still shows a target (Example: <strong>Target:
+1:4</strong> at a time that no interval covered), so set intervals for
+the whole day to be sure which target counts.<br />
+</li>
+<li><strong>Enable Low Staff Alerts:</strong> "Alert when staff levels
+drop below target ratio".<br />
+</li>
+<li><strong>Days of the week:</strong> Monday to Sunday boxes (for example Monday to
+Friday ticked).<br />
+</li>
+<li><strong>Select Staff to send alerts:</strong> a searchable list of
+staff with email and role; the line "1 staff member(s) will receive
+notifications" counts the chosen people.<br />
+</li>
+<li><strong>Cancel and Save Settings:</strong> close or save.</li>
+</ul>
+<h2>How to show the ratio of a past day, for example to a licensing inspector</h2>
+<p>The page <strong>Student Staff Ratio</strong> shows past days too, but it has no button to print or download. There is no ratio report on the <strong>Reports</strong> page either.</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Staff Ratio</strong>.</li>
+<li>Choose the day in <strong>Filter by Date</strong>.</li>
+<li>Under <strong>Chart View</strong>, click a room. The chart shows the staff-to-student ratio of that room during the day, and the dashed line is the target.</li>
+<li>To keep a copy, print the page with your browser, or save it as a PDF from the browser's print window.</li>
+</ol>
+<p>The tiles <strong>Checked In Staff</strong> and <strong>Checked In Students</strong> count the people who are checked in and not yet out, so they can show 0 for a past day although the chart has a line. Use the chart of each room for a past day.</p>
+<p>For the records behind the ratio, make two reports on the <strong>Reports</strong> page: <strong>Weekly Attendance Report</strong> in the tab <strong>Student Attendance</strong> has the times and signatures of the children for each room, for up to 7 days, and <strong>Staff Time Card Details</strong> in the tab <strong>Staff</strong> has the hours of the staff.</p>
+
+<h2 id="student-staff-ratio-limits-and-workarounds">Student Staff Ratio
+limits and workarounds</h2>
+<ul>
+<li>The ratio is counted per room from the room saved on each check-in:
+the student's room and the staff member's room can differ, and each room
+card then shows only its own side (Example: the demo account showed "1 Staff : 0
+Students" for <strong>Demo Room</strong> and "0 Staff : 1 Students" for
+<strong>Preschool Room</strong>).</li>
+</ul>
+<h2 id="when-student-staff-ratio-doesnt-work-as-expected">When Student
+Staff Ratio doesn't work as expected</h2>
+<h3 id="the-page-says-no-attendance-records-found">"The page says no
+attendance records found"</h3>
+<p>No check-ins exist for that date. Check someone in, or change the
+date.</p>
+<h3 id="it-says-the-intervals-overlap-but-they-do-not">"It says the
+intervals overlap, but they do not"</h3>
+<p>This can happen after the time of an existing interval is changed.
+Delete the changed interval and add it again:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Staff Ratio</strong>.</li>
+<li>Click the gear icon at the top right.</li>
+<li>Click the gear on the room's row.</li>
+<li>Click the trash icon beside the interval that was changed.</li>
+<li>Click <strong>Add Time Interval</strong>.</li>
+<li>Type the <strong>Activity Label</strong>.</li>
+<li>Choose the <strong>Start Time</strong> and the <strong>End
+Time</strong>, and type the ratio.</li>
+<li>Click <strong>Save Settings</strong>.</li>
+</ol>
+<h3 id="a-room-shows-optimal-but-nobody-is-with-the-children">"A room
+shows Optimal but nobody is with the children"</h3>
+<p>The room has checked-in children and no checked-in staff, so there is
+no ratio to compare and the tag stays <strong>Optimal</strong>. Check
+the teacher in:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click <strong>Check In</strong> on the teacher's row.</li>
+<li>Set the time and click <strong>Check-in</strong>.</li>
+<li>Go to <strong>Attendance</strong> in the left menu again.</li>
+<li>Click <strong>Student Staff Ratio</strong>.</li>
+</ol>
+<h2 id="targets-state-rules-and-mixed-age-rooms">Targets, state rules
+and mixed-age rooms</h2>
+<p>The ratio page compares checked-in staff with checked-in students
+against the <strong>Target</strong> that the school types for each room
+and time interval (Example: <strong>Target: 1:4</strong> on a room
+card). The page has no table of state ratios and no setting for
+mixed-age rooms, so a school that must follow a state rule for mixed-age
+rooms sets the target it needs for that room itself.</p>
+<h2 id="when-the-student-staff-ratio-counts-change">When the Student
+Staff Ratio counts change</h2>
+<p>The Student Staff Ratio page shows counts from attendance, and it does not update by itself while open.</p>
+<ul>
+<li><strong>Students:</strong> after a student was checked in on Student
+Attendance, <strong>Checked In Students</strong> on the Student Staff
+Ratio page went from 39 to 40 once the page was reloaded. Checked-out
+and absent students are not counted.</li>
+<li><strong>Staff:</strong> Example: in the demo account an Inactive staff member
+who was checked in was still counted (Checked In Staff 9, room showing 4
+staff), and the count did not change after that person was checked out.
+Reload the page and compare with the daily <strong>Staff
+Attendance</strong> list.</li>
+<li><strong>Whether the page refreshes on its own:</strong> Example: in the demo account a student was checked out while the Student Staff Ratio page
+stayed open; about 55 seconds later <strong>Checked In Students</strong>
+still showed 40, and after the page was reloaded it showed 39. The page
+does not update by itself, so reload it to see current numbers.</li>
+</ul>
+<h2
+id="questions-about-student-staff-ratio-this-article-does-not-answer">Questions
+about Student Staff Ratio this article does not answer</h2>
+<ul>
+<li>How a low staff alert reaches the chosen staff and how soon. Example: in the demo account, a room stayed below its target for about ten minutes with
+alerts on, and nothing appeared in the <strong>Alert Panel</strong> or
+under the bell icon on the website. Look at the <strong>Low Staff</strong> tag on the room cards during the day.</li>
+</ul>
+</body>
+</html>

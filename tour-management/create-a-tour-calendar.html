@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: create a tour calendar</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a4-tour-management-create-a-tour-calendar">Tour Management: create a tour calendar</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-29<br />
+Owns: The Create Calendar form as a whole, its Basics section, its error messages, Preview and saving<br />
+See also: Tour Management: choose tour days, times and specific dates; Tour Management: choose who runs tours and who is told; Tour Management: set booking notice, limits and reminders; Tour Management: choose the booking form questions and look</p>
+<p>Use this article to create a tour calendar that families can book from, check it with <strong>Preview</strong>, and fix the messages that stop it from saving. It is for US school staff who set up tours.</p>
+<h2 id="a4-customer-questions-about-creating-a-tour-calendar">Customer questions about creating a tour calendar</h2>
+<p>School staff ask these questions about creating a tour calendar:</p>
+<ul>
+<li>"How do I set up tours so parents can book online?"</li>
+<li>"How do I set up an open house?"</li>
+<li>"How do I set up parent-teacher conferences?"</li>
+<li>"Why won't my calendar save?"</li>
+<li>"Can two families book the same time?"</li>
+<li>"Can I copy a calendar?"</li>
+<li>"How many calendars should I make?"</li>
+</ul>
+<h2 id="a4-short-answer-about-creating-a-tour-calendar">Short answer about creating a tour calendar</h2>
+<p>To create a tour calendar, go to <strong>Tour Management</strong>, click the <strong>Calendars</strong> tab and click <strong>+ Create Calendar</strong>. Fill in the name, the start and end dates, how many families can share a time, the days and hours, and at least one staff member, then click <strong>Save Calendar</strong>. The message "Calendar saved successfully" appears and the calendar is <strong>Active</strong>, so anyone with its booking link can book.</p>
+<h2 id="a4-who-can-use-the-create-calendar-form-and-where">Who can use the Create Calendar form and where</h2>
+<ul>
+<li><strong>Applies to:</strong> a role with the permission <strong>Add appointment calendar</strong>, on the website, in the US region.</li>
+<li><strong>Does not apply to:</strong> roles without it, which don't see <strong>+ Create Calendar</strong>.</li>
+</ul>
+<h2 id="a4-how-a-tour-calendar-works">How a tour calendar works</h2>
+<p>A tour calendar is one bookable kind of visit with its own link. Make a separate calendar whenever the length, the days, the staff, the questions or the wording differ, because those are set per calendar. Example: one calendar for private tours and another for a spring open house.</p>
+<p>The number in <strong>Max capacity per slot</strong> is how many families can book the same time. With 1, the time disappears after the first booking. With 10, ten families can book it before it disappears.</p>
+<h2 id="a4-how-a-tour-calendar-works-from-start-to-finish">How a tour calendar works from start to finish</h2>
+<p>A tour calendar always follows this chain:</p>
+<ol type="1">
+<li><strong>The school fills in the form.</strong> Nothing is saved or visible to families yet.</li>
+<li><strong>The school checks Preview.</strong> The preview shows the booking page with the current, unsaved settings.</li>
+<li><strong>The school clicks Save Calendar.</strong> The calendar appears on the <strong>Calendars</strong> tab as <strong>Active</strong> and gets its own booking link.</li>
+<li><strong>The school shares the link.</strong> The calendar does not appear in the parent app or on the school's website by itself.</li>
+<li><strong>Changes later apply to new bookings.</strong> Tours that are already booked keep their date, time and staff.</li>
+</ol>
+<h2 id="a4-how-to-create-a-tour-calendar">How to create a tour calendar</h2>
+<p>Create a tour calendar from the <strong>Calendars</strong> tab.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the <strong>Calendars</strong> tab.</li>
+<li>Click <strong>+ Create Calendar</strong>.</li>
+<li>Fill in <strong>Basics</strong>.</li>
+<li>Fill in <strong>Availability</strong>, the days and hours.</li>
+<li>Fill in <strong>Staff</strong>, who runs the tours and who is told about bookings.</li>
+<li>Check <strong>Booking rules</strong>, <strong>Booking form fields</strong> and <strong>Advanced settings</strong>. Each has working defaults.</li>
+<li>Click <strong>Preview</strong> to see the booking page.</li>
+<li>Click <strong>Save Calendar</strong>. The message "Calendar saved successfully" appears.</li>
+<li>On the calendar's card, click <strong>Copy Link</strong> and make a test booking.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/10-create-calendar-basics.png" alt="Create Calendar form with the Basics section filled in" /></p>
+<p>Screenshot: This shows the <strong>Basics</strong> section of the <strong>Create Calendar</strong> form, reached by going to <strong>Tour Management</strong>, clicking <strong>Calendars</strong> and clicking <strong>+ Create Calendar</strong>.</p>
+<ul>
+<li><strong>The list on the left</strong> (<strong>Basics</strong>, <strong>Availability</strong>, <strong>Staff</strong>, <strong>Booking rules</strong>, <strong>Booking form fields</strong>, <strong>Advanced settings</strong>) jumps to that part of the form.</li>
+<li><strong>Calendar name</strong> is what families see at the top of the booking page, unless a form title is set in <strong>Advanced settings</strong>. Example: Campus Tour.</li>
+<li><strong>Start date</strong> is the first day families can visit.</li>
+<li><strong>End date</strong> is the last day families can visit. No times show after it, so choose a date far enough ahead. A date before the start date is not accepted.</li>
+<li><strong>Max capacity per slot</strong> is how many families can book the same time. It must be a whole number of at least 1.</li>
+<li><strong>Labels</strong> groups calendars for staff. The plus icon (⊕) next to it leaves the form without saving.</li>
+<li><strong>Email &amp; SMS wording</strong> chooses the template set for this calendar's messages. The default is <strong>School default</strong>.</li>
+<li><strong>Preview</strong> shows the booking page. <strong>Cancel</strong> leaves without saving. <strong>Save Calendar</strong> saves it. The same three buttons are repeated at the bottom of the form.</li>
+</ul>
+<h2 id="n61-two-tours-at-the-same-time">Book two tours at the same time: two families who want the same day and time</h2>
+<p>Two or more families can have a tour at the same time when the tour calendar has room for them. The number in <strong>Max capacity per slot</strong> decides how many families can book the same time. With 1, the time is gone after the first booking. To allow two tours at the same time:</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the <strong>Calendars</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the calendar and click <strong>Edit</strong>.</li>
+<li>In <strong>Basics</strong>, set <strong>Max capacity per slot</strong> to 2 or more.</li>
+<li>Click <strong>Save Calendar</strong>. The message "Calendar saved successfully" shows.</li>
+<li>Book each family for the same time with <strong>Add Appointment</strong>, one after the other, or send both families the booking link.</li>
+</ol>
+<p>For one exception, you don't have to change the capacity: book the second family with <strong>Book a time outside the available slots</strong> in <strong>Add Appointment</strong>. This booking doesn't count toward the capacity.</p>
+<p>For two different kinds of tour at the same time, for example one for toddlers and one for preschool, make two calendars. Each calendar has its own days, times, staff and link, so both can offer the same time.</p>
+<h2 id="a4-how-to-check-a-calendar-with-preview-before-saving">How to check a calendar with Preview before saving</h2>
+<p><strong>Preview</strong> shows what families will see, before the calendar is saved.</p>
+<ol type="1">
+<li>In the calendar form, click <strong>Preview</strong>.</li>
+<li>Click a date, a time and <strong>Continue</strong> to see the questions.</li>
+<li>Click <strong>Back to settings</strong> to return to the form.</li>
+</ol>
+<p>The preview says "Live preview of your current settings (not yet saved)". It does not hide staff holidays, times that are already full, or dates past the advance booking limit, so the real booking page can show fewer dates.</p>
+<p><strong>Preview Form</strong> in the three-dot menu (⋮) of a saved calendar is different. It opens the real booking page, and submitting it makes a real booking with real emails.</p>
+<h2 id="a4-how-to-set-up-parent-teacher-conferences">How to set up parent-teacher conferences</h2>
+<p>Set up parent-teacher conferences as a calendar of their own.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu, click the <strong>Calendars</strong> tab and click <strong>+ Create Calendar</strong>.</li>
+<li>Name it, for example with the teacher's name, and set <strong>Max capacity per slot</strong> to 1.</li>
+<li>In <strong>Availability</strong>, set the length, choose <strong>Specific dates</strong> and add the conference days.</li>
+<li>In <strong>Staff</strong>, pick the teacher and untick <strong>Create an inquiry every time a tour is booked</strong>.</li>
+<li>In <strong>Booking form fields</strong>, don't add mandatory questions, so staff can also book enrolled children.</li>
+<li>Click <strong>Save Calendar</strong>.</li>
+<li>Make one calendar per teacher, click <strong>Copy Link</strong> on each and send the link to that teacher's families.</li>
+</ol>
+<p>A booking through the link is not connected to the child's profile, and there is no list of families who have not booked yet. Both work with a student form: add the field <strong>Appointment</strong> to a form for enrolled families and share the form with the children of this teacher. The booking then belongs to the child, and the form's page shows who has not answered. "Forms: How do I create a form and add questions?" explains it in the section about booking a time in a student form. You can also book the visit yourself with <strong>Add Appointment</strong> and <strong>Existing student</strong>. Conference emails use the tour wording, so choose a template set with your own text.</p>
+<h2 id="a4-messages-that-stop-a-tour-calendar-from-saving">Messages that stop a tour calendar from saving</h2>
+<p>A tour calendar doesn't save until each of these messages is fixed. The message shows next to the field or as a notice.</p>
+<table>
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"Please fill all details"</td>
+<td>Fill in each field marked with a red star</td>
+</tr>
+<tr class="even">
+<td>"Name is required"</td>
+<td>Type a calendar name</td>
+</tr>
+<tr class="odd">
+<td>"Start date is required" or "End date is required"</td>
+<td>Pick the date</td>
+</tr>
+<tr class="even">
+<td>"Capacity is required"</td>
+<td>Type how many families can share a time</td>
+</tr>
+<tr class="odd">
+<td>"Capacity must be a whole number of at least 1"</td>
+<td>Type 1 or more</td>
+</tr>
+<tr class="even">
+<td>"Staff members are required."</td>
+<td>Pick at least one person under <strong>Assign appointments to</strong></td>
+</tr>
+<tr class="odd">
+<td>"Please select at least one day"</td>
+<td>Switch on a weekday</td>
+</tr>
+<tr class="even">
+<td>"Please add at least one date, with a start and end time"</td>
+<td>Add a date when <strong>Specific dates</strong> is chosen</td>
+</tr>
+<tr class="odd">
+<td>"Start time should be less than end time"</td>
+<td>Correct AM and PM so the day starts before it ends</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a4-how-schools-describe-problems-creating-a-tour-calendar-and-what-each-one-means">How schools describe problems creating a tour calendar, and what each one means</h2>
+<p>Schools use their own words for problems with a new calendar:</p>
+<ul>
+<li><strong>"It won't let me save":</strong> a required field is empty. Read the red message; it names the field.</li>
+<li><strong>"Only one family can book and then the time is gone":</strong> <strong>Max capacity per slot</strong> is 1. Raise it for group tours and open houses.</li>
+<li><strong>"Parents see nothing after June":</strong> the <strong>End date</strong> has passed or is close. Edit the calendar and move it later.</li>
+<li><strong>"I made it but no parent has booked":</strong> the link has not been shared yet.</li>
+<li><strong>"I want the same calendar again for the fall":</strong> a calendar can't be copied. Move the end date of the old one, or create a new one.</li>
+<li><strong>"The preview shows Christmas as open":</strong> the preview does not hide staff holidays. Check with <strong>Preview Form</strong> after saving.</li>
+<li><strong>"I tested the form and now there is a fake tour":</strong> the test was made on <strong>Preview Form</strong>, which is the real page. Cancel that tour with <strong>Send email to family</strong> unticked.</li>
+</ul>
+<h2 id="a4-how-a-tour-calendar-connects-to-other-parts-of-illumine">How a tour calendar connects to other parts of Illumine</h2>
+<p>These rules show how a tour calendar works with other features:</p>
+<ul>
+<li><strong>Depends on staff:</strong> a tour calendar needs at least one staff member from the center in <strong>Assign appointments to</strong>.</li>
+<li><strong>Controls inquiries:</strong> a family's own booking on the calendar creates an inquiry when <strong>Create an inquiry every time a tour is booked</strong> is ticked.</li>
+<li><strong>Uses the wording of a template set:</strong> the emails and texts of a tour come from the set chosen on its calendar.</li>
+<li><strong>When it changes:</strong> editing a tour calendar changes the times offered from then on and leaves booked tours where they are.</li>
+<li><strong>Where the line is:</strong> one calendar has one tour length and one set of questions, so a different kind of visit needs a second calendar.</li>
+</ul>
+<h2 id="a4-tour-calendar-settings-what-the-school-chooses-and-what-is-fixed">Tour calendar settings: what the school chooses and what is fixed</h2>
+<p>The table below shows the main settings of a new tour calendar and their defaults.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Setting</th>
+<th>Default</th>
+<th>What it changes</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Days and hours</td>
+<td>Monday to Friday, 9:00 AM to 5:00 PM</td>
+<td>When families can book</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Tour length</td>
+<td>30 minutes</td>
+<td>The length and spacing of times</td>
+<td>Yes, at least 1 minute</td>
+</tr>
+<tr class="odd">
+<td>Staff notified by email</td>
+<td>On</td>
+<td>Whether chosen staff get emails</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Create an inquiry</td>
+<td>On, stage Tour Scheduled</td>
+<td>Whether a booking creates an inquiry</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Minimum booking notice</td>
+<td>On, 1 hour</td>
+<td>How late families can book</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Advance booking limit</td>
+<td>Off</td>
+<td>How far ahead families can book</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Reminders</td>
+<td>1 day and 1 hour before</td>
+<td>When reminder emails and texts go</td>
+<td>Yes, up to 3</td>
+</tr>
+<tr class="even">
+<td>Standard form questions</td>
+<td>All required</td>
+<td>What families must answer</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>In-app staff notification</td>
+<td>On</td>
+<td>Alerts in Illumine for chosen staff</td>
+<td>No, it stays on</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a4-tour-calendar-limits-and-workarounds">Tour calendar limits and workarounds</h2>
+<p>A tour calendar has these limits:</p>
+<ul>
+<li>A calendar can't be copied. Open the old one next to the new form and type the settings again.</li>
+<li>A tour that needs different times per staff member needs one calendar per person.</li>
+<li>An unsaved form is lost when you leave the page.</li>
+</ul>
+<h2 id="a4-when-creating-a-tour-calendar-doesnt-work-as-expected">When creating a tour calendar doesn't work as expected</h2>
+<h3 id="a4-save-calendar-shows-start-time-should-be-less-than-end-time">Save Calendar shows "Start time should be less than end time"</h3>
+<p>Save Calendar shows "Start time should be less than end time" when a day ends before it starts, most often because of AM and PM. Look at each switched-on day in <strong>Availability</strong> and correct the hours. If you did not change the hours, check whether the school's time zone was changed, because that shifts the hours of every calendar.</p>
+<h2 id="a4-questions-about-creating-a-tour-calendar-this-article-does-not-answer">Questions about creating a tour calendar this article does not answer</h2>
+<ul>
+<li>Is there a maximum number of calendars a school can have?</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Parent Communication: choose what each role can do (permissions)</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  img{max-width:100%}
+  @media(max-width:600px){table{display:block;overflow-x:auto}}
+</style>
+</head>
+<body>
+<h1 id="a15-choose-what-each-role-can-do-permissions">Parent Communication: choose what each role can do (permissions)</h1>
+<p>Region: US<br />
+App version: web 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: the Parent communication permissions on Access Control, what each tick allows, and how to test a role<br />
+See also: Parent Communication: approve teachers&#x27; posts before families see them; Parents and the school website: parent notes about medicine, food or pickup; Parents and the school website: feedback and concerns from parents; Parent Communication: write posts with AI (AI Activities); Parent Communication: share the handbook, files and links (Resource Center)</p>
+<p>Use this article to decide which staff can post, approve, delete, send newsletters and read notes, and to find out why a page is missing for a teacher. It is for admins in the US region who manage roles on the Illumine website.</p>
+<h2>Customer questions about Parent Communication permissions</h2>
+<p>School admins ask these questions about Parent Communication permissions:</p>
+<ul>
+<li>"How do I stop teachers from deleting posts?"</li>
+<li>"A teacher doesn't see Notes in the menu."</li>
+<li>"Who can send announcements?"</li>
+<li>"How do I make a teacher's posts wait for me?"</li>
+<li>"Can I see what the teacher sees?"</li>
+<li>"I changed the role and nothing happened."</li>
+</ul>
+<h2>Short answer about Parent Communication permissions</h2>
+<p>Permissions belong to a role. Go to <strong>Settings</strong>, click <strong>Access Control</strong>, choose the role under <strong>Select Role</strong>, click <strong>Parent communication</strong>, tick or untick what the role can do, and click <strong>Save</strong>. <strong>View as this role</strong> shows the website as this role sees it. A staff member who is signed in signs out and in again to get the change.</p>
+<h2>Who can use Parent Communication permissions and where</h2>
+<ul>
+<li><strong>Applies to:</strong> admins on the Illumine website in the US region who can open <strong>Access Control</strong> in <strong>Settings</strong>.</li>
+<li><strong>Does not apply to:</strong> one single person. A tick counts for everyone with the role, so give the person another role when only one teacher should differ.</li>
+</ul>
+<h2>How Parent Communication permissions work</h2>
+<p>Each tick allows one thing. <strong>Activities</strong>, <strong>Notes</strong>, <strong>Feedback</strong> and the <strong>Resource Center</strong> have their own view permission: without it, the page is missing from the menu. An action such as deleting needs its own tick as well, so a teacher can see a post and not be able to delete it.</p>
+<p><img loading="lazy" alt="Access Control page with the groups of permissions under Parent communication" src="https://mayur447.github.io/illumine-fin-guides/parent-communication/screenshots/permissions.jpg" /></p>
+<p>Screenshot: This shows <strong>Access Control</strong> with <strong>Parent communication</strong> chosen for one role.</p>
+<ul>
+<li><strong>List on the left:</strong> the areas of Illumine. <strong>Parent communication</strong> holds the ticks of this article.</li>
+<li><strong>Arrow in front of a group:</strong> opens the group and shows its ticks.</li>
+<li><strong>Select All:</strong> ticks the whole group, so the role can do everything in it.</li>
+<li><strong>Cancel and Save:</strong> drop or keep the changes. A change counts after <strong>Save</strong>.</li>
+</ul>
+<h2>What each Parent Communication permission allows</h2>
+<p>The following table shows each tick under <strong>Parent communication</strong> and what a role can't do without it:</p>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Tick</th>
+<th>Without the tick</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Notes</strong></td>
+<td><strong>View notes page</strong></td>
+<td><strong>Notes</strong> is missing from the menu</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td><strong>Mark as done</strong></td>
+<td>The role can't close a note</td>
+</tr>
+<tr>
+<td><strong>Notes</strong></td>
+<td><strong>Comment on notes</strong></td>
+<td>The role can't answer in a note</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>View activity page</strong></td>
+<td>The role can't open <strong>Activities</strong></td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Add new post</strong></td>
+<td>The role can't post</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Edit post</strong></td>
+<td>The role can't change a post</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Delete post</strong></td>
+<td>The role can't delete a post</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Pin activity</strong></td>
+<td>The role can't pin a post</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Post student announcement</strong></td>
+<td>The role can't send an announcement to families</td>
+</tr>
+<tr>
+<td><strong>Post Activity</strong></td>
+<td><strong>Post activities without approval</strong></td>
+<td>Posts wait when their type needs approval, and the role has no <strong>Approve</strong> button. With the tick, the role posts at once and can approve posts of others</td>
+</tr>
+<tr>
+<td><strong>Voice notes</strong></td>
+<td><strong>Add or delete voice note</strong></td>
+<td>The role can't add a sound message</td>
+</tr>
+<tr>
+<td><strong>Concern</strong></td>
+<td><strong>View concerns page</strong></td>
+<td>The role can't open <strong>Feedback</strong></td>
+</tr>
+<tr>
+<td><strong>Concern</strong></td>
+<td><strong>Comment</strong> and <strong>Resolve</strong></td>
+<td>The role can't answer or close a concern</td>
+</tr>
+<tr>
+<td><strong>Newsletter</strong></td>
+<td><strong>Create newsletters</strong></td>
+<td>The role can't design a newsletter</td>
+</tr>
+<tr>
+<td><strong>Newsletter</strong></td>
+<td><strong>Add/edit/delete newsletter templates</strong></td>
+<td>The role can't change templates</td>
+</tr>
+<tr>
+<td><strong>Newsletter</strong></td>
+<td><strong>Share newsletters with students</strong></td>
+<td>The role can't send a newsletter</td>
+</tr>
+<tr>
+<td><strong>Parent Comments</strong></td>
+<td><strong>Delete parent comment</strong></td>
+<td>The role can't remove a parent's comment</td>
+</tr>
+</tbody>
+</table>
+<p>The group <strong>Daily Report</strong> has no ticks and shows "No Data". The ticks for AI posts are under <strong>AI features</strong>, and the ticks for the Resource Center are under <strong>Campus Management</strong> (called <strong>Center Management</strong> without the Montessori framework).</p>
+<h2>How to change a permission and check it</h2>
+<p>To change a permission and check it:</p>
+<ol>
+<li>Go to <strong>Settings</strong> and click <strong>Access Control</strong>.</li>
+<li>Choose the role under <strong>Select Role</strong>.</li>
+<li>Click <strong>Parent communication</strong> and open the group with its arrow.</li>
+<li>Tick or untick the permission.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Click <strong>View as this role</strong>. A banner says "You are viewing the app as [role]. Any changes you make are still saved under your own access." Open <strong>Parent Communication</strong> and look for the page. Don't post while you look, because posts are real.</li>
+<li>Click <strong>Exit view</strong> in the banner. If the page is still missing, go back and check that the change was saved.</li>
+</ol>
+<h2>How a change of permission works from start to finish</h2>
+<p>Parent Communication permissions follow this chain:</p>
+<ol>
+<li><strong>An admin changes a tick and saves.</strong> The rule counts for the role, not for one person.</li>
+<li><strong>Staff with the role sign out and in again.</strong> Until then, their screen can show the old menu.</li>
+<li><strong>The menu follows.</strong> A page without the view tick is gone, and what is on it stays stored.</li>
+<li><strong>Work that waits needs somebody else.</strong> When teachers lose <strong>Post activities without approval</strong>, an admin has to approve their posts each day.</li>
+<li><strong>Giving the tick back restores the access.</strong> No posts or notes are lost in between.</li>
+</ol>
+<h2>How schools describe permission problems, and what each one means</h2>
+<p>Schools use their own words for permissions:</p>
+<ul>
+<li><strong>"Can the assistant see what the teacher posted for parents?":</strong> yes. A staff member whose role has <strong>View activity page</strong> opens <strong>Activities</strong> under <strong>Parent Communication</strong>, and this page shows the posts of other staff too. An assistant sees the children of the rooms on their own staff profile. A <strong>Staff Announcement</strong> under <strong>Messages</strong> is different: only the staff you choose see it.</li>
+<li><strong>"Can I stop teachers from seeing last year's posts?":</strong> there is no permission for a year or a date. <strong>View activity page</strong> opens all dates or none. What you can limit is the children: a teacher sees the children of the rooms on the staff profile.</li>
+<li><strong>"The teacher can't see Notes":</strong> the role has no <strong>View notes page</strong>.</li>
+<li><strong>"She can post but not send an announcement":</strong> the role has no <strong>Post student announcement</strong>.</li>
+<li><strong>"A teacher deleted a parent's comment":</strong> the role has <strong>Delete parent comment</strong>. Untick it.</li>
+<li><strong>"I only want to check one new teacher":</strong> permissions are for roles. Make a role for new teachers.</li>
+<li><strong>"I changed it and she still sees it":</strong> the change wasn't saved, or she hasn't signed in again.</li>
+<li><strong>"The substitute sees almost nothing":</strong> the substitute's role is missing the view ticks, such as <strong>View activity page</strong> and <strong>View notes page</strong>.</li>
+<li><strong>"The AI button is missing":</strong> the role is missing the ticks <strong>Generate AI activities</strong> and <strong>Post activity with AI</strong>. They are under <strong>AI features</strong> on <strong>Access Control</strong>.</li>
+</ul>
+<h2>How the Parent Communication area connects to other parts of Illumine</h2>
+<p>The following rules show how Parent Communication permissions work with other features:</p>
+<ul>
+<li><strong>Depends on the staff member's role:</strong> a staff member gets the permissions of the role on the staff profile, so a new role on the profile changes the pages at the next sign-in.</li>
+<li><strong>Controls approval of posts:</strong> the tick <strong>Post activities without approval</strong> decides about a post together with the type's setting in <strong>Activity Settings</strong>, as "Parent Communication: approve teachers' posts before families see them" explains.</li>
+<li><strong>Does not change what parents can do:</strong> permissions are for staff, and <strong>Other Settings</strong> decide which features parents have in the parent app, as "Parents and the school website: switch parts of the parent app on or off" explains.</li>
+<li><strong>Works with Messages:</strong> chats with parents have their own area <strong>Messages</strong> on <strong>Access Control</strong>, so the ticks under <strong>Parent communication</strong> don't open or close them.</li>
+<li><strong>In the parent app:</strong> parents don't notice a role's permissions, except that a post waiting for approval is not shown to them.</li>
+<li><strong>Read more:</strong> "Center Management: choose what each role can do with children, staff, rooms and groups" explains the permissions for children, staff and rooms.</li>
+</ul>
+<h2>What the school chooses for permissions, and what is fixed</h2>
+<p>The table shows what can be changed about permissions:</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ticks of a role</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Ticks of one person</td>
+<td>No. Use another role</td>
+</tr>
+<tr>
+<td>The list of ticks</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="r250-like-comment">Which permission lets staff like or comment on a post</h2>
+<p>There is no separate permission for liking a post or for writing a comment on a post. In <strong>Access Control</strong>, the group <strong>Post Activity</strong> covers viewing, adding, editing, deleting and pinning posts, and the group <strong>Parent Comments</strong> has one tick, <strong>Delete parent comment</strong>, which is about deleting.</p>
+<p>When a staff member can't comment on a post or like it, check these causes:</p>
+<ul>
+<li><strong>Comments are off for this post or this type:</strong> then the button <strong>Comment</strong> is missing for everyone. Click <strong>Edit Activity</strong> on the post and switch <strong>Enable comments</strong> on, or switch it on for the type in <strong>Activity Settings</strong>.</li>
+<li><strong>The role can't open the page:</strong> the role needs <strong>View activity page</strong> under <strong>Post Activity</strong> to open <strong>Activities</strong>.</li>
+<li><strong>The change is new:</strong> a changed permission counts after the staff member signs out and in again.</li>
+</ul>
+<h2>Limits of Parent Communication permissions and workarounds</h2>
+<ul>
+<li><strong>Daily Reports</strong> can't be hidden from a role with a tick under <strong>Parent communication</strong>, and there is no tick for sending the reports.</li>
+<li>A tick can't be limited to one activity type. Use approval in <strong>Activity Settings</strong> for single types.</li>
+</ul>
+<h2>When a permission doesn't work as expected</h2>
+<p>Schools have the following problems with permissions. Each heading below names one problem, and the text under it gives the cause and the fix.</p>
+<h3>A staff member still can't open a page after the change</h3>
+<p>A change of a permission counts after the staff member signs out and in again. If the page is still missing, check the change:</p>
+<ol>
+<li>Go to <strong>Settings</strong> and click <strong>Access Control</strong>.</li>
+<li>Under <strong>Select Role</strong>, choose the role that is on the staff member's profile.</li>
+<li>Click <strong>Parent communication</strong> and look whether the tick is still there. If it is not, set the tick again and click <strong>Save</strong>.</li>
+<li>Click <strong>View as this role</strong>, open the page, and click <strong>Exit view</strong> at the end.</li>
+</ol>
+<h2>Questions about Parent Communication permissions this article does not answer</h2>
+<ul>
+<li>Does the page <strong>Newsletters</strong> leave the menu when a role has none of the newsletter ticks? Use <strong>View as this role</strong> on <strong>Access Control</strong> to see it.</li>
+<li>Which ticks does each ready-made role have at the start?</li>
+</ul>
+</body>
+</html>

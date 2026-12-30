@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Adding an extra charge to an invoice with a debit note</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-adding-an-extra-charge-to-an-invoice-with-a-debit-note">Tuition
+&amp; Billing: Adding an extra charge to an invoice with a debit
+note</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the <strong>Issue Debit Note</strong> form and the
+<strong>Debit Notes</strong> tab on <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong></p>
+<p>See also: Tuition &amp; Billing: Creating a one-time invoice; Tuition
+&amp; Billing: Editing, cloning or voiding an invoice; Tuition &amp;
+Billing: Recording a payment and checking payments</p>
+<p>Use this article to charge a family an extra amount that belongs to
+an invoice already sent, such as a late pick-up fee for that month,
+without editing or replacing the original invoice. This debit note
+article is for school staff who use the Illumine website in a US
+school.</p>
+<h2 id="customer-questions-about-debit-notes">Customer questions about
+debit notes</h2>
+<p>School staff ask these questions about debit notes:</p>
+<ul>
+<li><p>“The invoice already went out. How do I add a late fee to
+it?”</p></li>
+<li><p>“What is a debit note?”</p></li>
+<li><p>“Where do I see the extra charges I added?”</p></li>
+<li><p>“Can the extra charge use the family’s credit?”</p></li>
+</ul>
+<h2 id="short-answer-about-debit-notes">Short answer about debit
+notes</h2>
+<p>A debit note is an extra charge, usually raised against an existing
+invoice; <strong>Create Debit Note</strong> on the <strong>Debit
+Notes</strong> tab also makes debit notes that are not tied to an
+invoice. Open the invoice’s detail page (click the invoice number on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>),
+click <strong>Actions</strong>, then <strong>Issue Debit Note</strong>,
+set the <strong>Billing Period</strong>, add lines with <strong>Add new
+line</strong>, and click <strong>Save</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Click <strong>Actions</strong>, then <strong>Issue Debit
+Note</strong>.</p></li>
+<li><p>Set the <strong>Billing Period</strong>, add lines with
+<strong>Add new line</strong>, and click <strong>Save</strong>.</p></li>
+</ol>
+<p>Debit notes are listed on the <strong>Debit Notes</strong> tab of
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>, and
+a debit note can also be started there with <strong>Create Debit
+Note</strong>.</p>
+<h2 id="who-can-use-debit-notes-and-where">Who can use debit notes and
+where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the debit note feature, for school
+staff on the Illumine website (us.illumine.app) in a US school.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Add debit notes</strong>,
+<strong>Record payment</strong> and <strong>Void an invoice or debit
+note</strong>. Example: in the demo account the <strong>Teacher</strong>
+role has every Billing permission ticked, including those for debit
+notes; this is the demo school’s own choice, not a default, and each
+school sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> voided invoices, which cannot
+be changed or billed further.</p></li>
+<li><p><strong>Center or Campus wording for debit notes:</strong> in a
+US school whose lesson <strong>Framework</strong> is set to Montessori
+(<strong>Lesson Settings</strong> in <strong>Settings</strong>),
+Illumine says “Campus” everywhere it otherwise says “Center” (for
+example <strong>Campus Management</strong> for <strong>Center
+Management</strong> and <strong>Multi-Campus Dashboard</strong> for
+<strong>Multi-Center Dashboard</strong>), including campus pickers,
+messages and report titles. For debit notes, only those words change:
+the pages, buttons and steps are the same, so a school that sees
+“Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-debit-notes-work">How debit notes work</h2>
+<p>A debit note adds money owed on top of an invoice without changing
+the invoice itself. It gets its own number (Example: in the demo
+account, <strong>DN-4</strong>), its own <strong>Debit Date</strong>,
+due date, lines and status (starting at <strong>DUE</strong>), and, when
+raised from an invoice’s detail page, is tied to that invoice
+(<strong>Raised Against</strong> on the <strong>Debit Notes</strong>
+tab). The original invoice keeps its amount and status.</p>
+<p>Example: in the demo account a $15 debit note raised on 12/18/2026
+against INV-58 (a paid $1,100 invoice) became <strong>DN-4</strong> with
+status <strong>DUE</strong>, due 12/25/2026 (7 days),
+<strong>Pending</strong> 15; INV-58 stayed <strong>PAID</strong> at
+$1,100. Each school sees its own invoices and amounts.</p>
+<h2 id="how-a-debit-note-works-from-start-to-finish">How a debit note
+works from start to finish</h2>
+<p>A debit note follows this chain:</p>
+<ol type="1">
+<li><p><strong>Staff open Issue Debit Note</strong> from the invoice’s
+detail page. The <strong>Invoice Number</strong> is filled and
+locked.</p></li>
+<li><p><strong>Staff fill dates and lines.</strong> <strong>Debit
+Date</strong> defaults to today and the due option to <strong>7
+days</strong>. <strong>Billing Period</strong> is required; without it
+“Select billing period” and “Please fill out all details” show.</p></li>
+<li><p><strong>Staff click Save.</strong> The debit note is created with
+its own <strong>DN</strong> number and status <strong>DUE</strong> and
+is listed on the <strong>Debit Notes</strong> tab; <strong>Send debit
+via email to parent</strong> decides whether the parent is
+emailed.</p></li>
+<li><p><strong>The family owes the debit note separately</strong> from
+the invoice, with its own due date; its <strong>Pending</strong> and
+<strong>Paid</strong> amounts show on the <strong>Debit Notes</strong>
+tab.</p></li>
+<li><p><strong>Changes afterwards</strong> are made from the debit
+note’s three-dot menu (⋮) on the <strong>Debit Notes</strong> tab:
+<strong>Edit</strong>, <strong>View Debit</strong>, <strong>Email
+Debit/Receipt</strong> or <strong>Void Debit</strong>.</p></li>
+</ol>
+<h2
+id="how-schools-describe-debit-note-problems-and-what-each-one-means">How
+schools describe debit note problems, and what each one means</h2>
+<p>Schools use their own words for debit notes. The list below maps them
+to the cause and fix:</p>
+<ul>
+<li><p><strong>“Add a late fee to an invoice already sent”:</strong>
+Illumine adds an automatic <strong>Late fee</strong> line to overdue
+invoices from the late fee values on <strong>Billing</strong> in
+<strong>Settings</strong> (see Tuition &amp; Billing: How late fees are
+added to overdue invoices); for a one-off extra charge on top of that,
+issue a debit note against the invoice.</p></li>
+<li><p><strong>“Add a charge but keep the invoice as it is”:</strong> a
+debit note leaves the original invoice unchanged.</p></li>
+<li><p><strong>“I can’t save the debit note”:</strong> <strong>Billing
+Period</strong> is empty; pick a start and end date.</p></li>
+<li><p><strong>“Where are the extra charges?”:</strong> every debit note
+is listed on the <strong>Debit Notes</strong> tab of
+<strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>.</p></li>
+</ul>
+<h2 id="how-a-debit-note-connects-to-other-parts-of-illumine">How a
+debit note connects to other parts of Illumine</h2>
+<p>The rules below show how debit notes work with other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> a debit note raised from an
+invoice’s detail page needs that invoice to exist and not be voided,
+while a debit note made with <strong>Create Debit Note</strong> on the
+<strong>Debit Notes</strong> tab is not tied to an invoice.</p></li>
+<li><p><strong>Depends on:</strong> the <strong>Tax</strong> list on a
+debit note shows the tax rates on the <strong>Tax Rate</strong> tab of
+<strong>Tuition Plan</strong> in <strong>Tuition &amp;
+Billing</strong>.</p></li>
+<li><p><strong>Controls:</strong> <strong>Settle with credit</strong> on
+a debit note uses the family’s credit balance from the <strong>Credit
+Balance</strong> tab of <strong>Student Balances</strong> in
+<strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p><strong>Where the line is:</strong> an extra charge for a new
+period is a one-time invoice; a debit note is for money that belongs to
+an invoice already raised.</p></li>
+<li><strong>What parents see:</strong> a debit note sends the parent the notification "A new debit note created for [child name]", and the bill is marked DN in the Illumine parent app.</li>
+</ul>
+<p><strong>AutoPay:</strong> AutoPay charges debit notes as well as invoices. A debit note that still has an unpaid amount is charged once its due date is today or earlier, for a child whose status is Active or Signed up and a parent who has AutoPay on for that child, as “Tuition &amp; Billing: When AutoPay charges parents, and what happens when a charge fails” explains.</p>
+<h2 id="how-to-issue-a-debit-note">How to issue a debit note</h2>
+<p>To issue a debit note for one invoice:</p><ol type="1"><li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li><li><p>Click <strong>Invoices</strong>.</p></li><li><p>Set <strong>Student Status</strong> to <strong>All</strong> if the child isn’t active.</p></li><li><p>Click the invoice number to open the invoice’s detail page.</p></li><li><p>Click <strong>Actions</strong>, then <strong>Issue Debit Note</strong>.</p></li></ol>
+<p><img alt="The top of the Issue Debit Note form, opened from an invoice’s detail page, then Actions , then Issue Debit Note ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/14-issue-debit-note.png" /></p>
+<p>Screenshot: This shows the top of the <strong>Issue Debit
+Note</strong> form, opened from an invoice’s detail page, then
+<strong>Actions</strong>, then <strong>Issue Debit Note</strong>.</p>
+<ul>
+<li><p><strong>Child and room:</strong> who the debit note is
+for.</p></li>
+<li><p><strong>Invoice Number (locked) and Total Invoice Amt:</strong>
+the invoice the debit note is raised against and its total.</p></li>
+<li><p><strong>Debit Date (required):</strong> the date the debit note
+is raised; default today.</p></li>
+<li><p><strong>After how many days will the debit be due?:</strong>
+<strong>1 days</strong> to <strong>10 days</strong>; default <strong>7
+days</strong>.</p></li>
+<li><p><strong>Billing Period (required):</strong> start and end date
+the debit note covers.</p></li>
+<li><p><strong>Send debit via email to parent:</strong>
+<strong>Yes</strong> (default) emails the debit note to the parent;
+<strong>No</strong> does not.</p></li>
+</ul>
+<p>The steps are:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open its detail page.</p></li>
+<li><p>Click <strong>Actions</strong>, then <strong>Issue Debit
+Note</strong>.</p></li>
+<li><p>Check <strong>Debit Date</strong>, choose the due days, and set
+<strong>Billing Period</strong>.</p></li>
+<li><p>Choose <strong>Yes</strong> or <strong>No</strong> for
+<strong>Send debit via email to parent</strong>.</p></li>
+<li><p>Click <strong>Add new line</strong> and fill the line. Choose
+<strong>Tax</strong> if needed and tick <strong>Settle with
+credit</strong> to use the family’s credit balance toward the debit
+note.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
+</ol>
+<p>Further down the form:</p>
+<ul>
+<li><p><strong>Lines table:</strong> <strong>Type</strong> (the school’s
+charge list, with <strong>Create New Item</strong> at the top; picking a
+charge fills <strong>Item Description</strong> and <strong>Gross
+Amount</strong> with the charge’s name and price, which can be changed),
+<strong>Discount</strong> (an amount with a unit picker),
+<strong>Discount Description</strong>, <strong>Amount</strong>, a trash
+icon, and <strong>Add new line</strong>.</p></li>
+<li><p><strong>Sub Total</strong>, <strong>Tax</strong> and
+<strong>Total:</strong> <strong>Tax</strong> offers
+<strong>None</strong> or the school’s tax rates (Example: in the demo
+account, <strong>Sales Tax (TEST)-5 %</strong>).</p></li>
+<li><p><strong>Settle with credit:</strong> off by default; uses the
+family’s credit balance toward the debit note.</p></li>
+<li><p><strong>School Notes (Not visible to parents<em>)<strong> and
+</strong>Parent Notes (Visible to parents</em>)</strong>, then
+<strong>Cancel</strong> and <strong>Save</strong>.</p></li>
+</ul>
+<h2 id="n32-after-hours-late-pickup-late-fee">After-hours care, late pickup and late fees: what is different</h2>
+<p>Schools often mix up three charges, and only one of them is automatic:</p>
+<ul>
+<li><strong>After-hours or extra care:</strong> a child stays longer than planned or comes on an extra day. Attendance never adds a charge, so staff bill it: as a debit note on the invoice of that month, or as a one-time invoice, for example with an hourly charge. When a child needs the longer care every week, make a program with its own tuition plan for it, and the plan then bills by itself.</li>
+<li><strong>Late pickup fee:</strong> a family collects the child after closing time. It is not automatic either. Staff add it as a debit note.</li>
+<li><strong>Late fee:</strong> an invoice was not paid in time. Illumine adds it by itself when late fees are set on the <strong>Billing</strong> page in <strong>Settings</strong>. It has nothing to do with the time of a pickup.</li>
+</ul>
+<h2 id="how-to-charge-a-late-pickup-fee">How to charge a late pickup fee</h2>
+<p>A late pickup fee is added by staff. Checking a child out late, in the kiosk or on the website, adds no charge to the bill. The automatic <strong>Late fee</strong> in Illumine is for overdue invoices, and not for late pickups. To charge a family for a late pickup, add a debit note to an invoice of that month:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Invoices</strong>.</p></li>
+<li><p>Click the invoice number of the child’s invoice.</p></li>
+<li><p>Click <strong>Actions</strong>, then <strong>Issue Debit Note</strong>.</p></li>
+<li><p>Set <strong>Billing Period</strong>, for example the day of the late pickup.</p></li>
+<li><p>Click <strong>Add new line</strong>. Choose the charge in <strong>Type</strong>, or make one with <strong>Create New Item</strong>, for example Late pickup, and check the amount.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
+</ol>
+<p>The parent gets the notification "A new debit note created for [child name]" and sees the late pickup fee in the Illumine parent app with the bills, marked DN. If there is no invoice for that month, make the late pickup fee a debit note without an invoice: click the <strong>Debit Notes</strong> tab on <strong>Invoices</strong>, click <strong>Create Debit Note</strong>, tick the child, and fill in the same boxes. To find late pickups, open the report <strong>Daily Time Card</strong> and read the column <strong>Late Check-Out</strong>.</p>
+<h2>How to charge a fee for insufficient funds (NSF fee) or a returned payment</h2>
+<p>It depends on how the family paid:</p>
+<ul>
+<li><strong>Online from a bank account:</strong> the payment shows “Payment failed due to insufficient funds”, and a fee that comes with it is called <strong>Failed Payment Fee</strong>. Look at the child's invoices and debit notes before you add a fee of your own, so that the family isn't charged twice.</li>
+<li><strong>A bounced check or another payment that staff recorded:</strong> Illumine adds no fee by itself, because it can't see that the bank returned the check. The automatic <strong>Late fee</strong> is only for overdue invoices.</li>
+</ul>
+<p>To charge the school's own NSF fee, add it by hand as a debit note on the invoice:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the invoice number of the child's invoice.</li>
+<li>Click <strong>Actions</strong>, then <strong>Issue Debit Note</strong>.</li>
+<li>Set <strong>Billing Period</strong>.</li>
+<li>Click <strong>Add new line</strong>. Choose the charge in <strong>Type</strong>, or make one with <strong>Create New Item</strong>, for example NSF fee, and check the amount. Your school decides the amount.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>The parent sees the NSF fee as a separate bill marked DN. The charge you made stays in the list, so next time you only choose it. If the family gets a new invoice anyway, you can add the NSF fee as a line on that invoice instead.</p>
+
+<h2 id="how-to-find-debit-notes-on-the-debit-notes-tab">How to find
+debit notes on the Debit Notes tab</h2>
+<p>To find debit notes, go to <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong> and click <strong>Debit
+Notes</strong> (go to <strong>Tuition &amp; Billing</strong>, click
+<strong>Invoices</strong>, then click the <strong>Debit Notes</strong>
+tab). The list below explains the tab:</p>
+<p><img alt="The Debit Notes tab on Invoices in Tuition & Billing with the totals and a debit note’s three-dot menu (⋮) open." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/36-debit-note-row-menu.png" /></p>
+<p>Screenshot: This shows the <strong>Debit Notes</strong> tab on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong> with
+the totals and a debit note’s three-dot menu (⋮) open.</p>
+<ul>
+<li><p><strong>Create Debit Note:</strong> opens the <strong>Issue Debit
+Note</strong> page for one or several children, without tying the debit
+note to an invoice (the page has a student list, the debit note fields
+and <strong>Save</strong>).</p></li>
+<li><p><strong>Filters:</strong> <strong>Filter By</strong> (default
+<strong>Creation Date</strong>), <strong>Time Range</strong> (default
+<strong>This Month</strong>), <strong>Student Status</strong> (default
+<strong>All Status</strong>), <strong>Status</strong> (default
+<strong>All</strong>), <strong>Room</strong> and
+<strong>Group</strong>.</p></li>
+<li><p><strong>Totals:</strong> <strong>Debit Note Amount</strong>,
+<strong>Pending Amount</strong> and <strong>Paid Amount</strong>, the
+totals of the debit notes that match the filters.</p></li>
+<li><p><strong>Search:</strong> by student name, debit id, admission
+number or preferred name.</p></li>
+<li><p><strong>Columns:</strong> <strong>Student Name</strong>,
+<strong>Debit Id</strong> with its status, <strong>Date Raised</strong>,
+<strong>Due Date</strong>, <strong>Raised Against</strong> (the invoice;
+Example: in the demo account, INV-58), <strong>Total</strong>,
+<strong>Pending</strong>, <strong>Paid</strong>, <strong>Latest
+Payment</strong>, a download icon, and a three-dot menu (⋮).</p></li>
+<li><p><strong>Three-dot menu (⋮):</strong> <strong>Edit</strong>
+(change the debit note), <strong>View Debit</strong> (open the debit
+note document), <strong>Email Debit/Receipt</strong> (sends the debit
+note PDF to the parent) and <strong>Void Debit</strong> (cancel the
+debit note). This menu has no <strong>Record Payment</strong>; a debit
+note is paid from the child’s billing page:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click [child name].</p></li>
+<li><p>Open the <strong>Debit</strong> tab.</p></li>
+<li><p>Click the debit note’s three-dot menu (⋮).</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+</ol></li>
+<li><p><strong>Debit note email:</strong> <strong>Email
+Debit/Receipt</strong> sends the debit note PDF to the parent at once,
+with no confirmation step, and shows “Debit PDF email sent”. A debit
+note saved with <strong>Send debit via email to parent</strong> set to
+<strong>Yes</strong> is emailed straight away. The email’s subject is
+“New Debit Note created by [school name] of amount USD. [amount] for
+[child name]!”, its body asks the parent to find the attached debit note
+and says it can also be viewed in Illumine, and it attaches
+debitNote-[number].pdf; it goes to the family’s email addresses with
+copies to the cc addresses on <strong>Billing</strong> in
+<strong>Settings</strong>.</p></li>
+<li><p><strong>Paying a debit note from credit:</strong> a debit note
+can be paid from the family’s credit by ticking <strong>Use
+credit</strong> on its <strong>Record Payment</strong> on the child’s
+<strong>Debit</strong> tab: go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Student Balances</strong>, click the
+child’s name, open the <strong>Debit</strong> tab, click the debit
+note’s three-dot menu (⋮), click <strong>Record Payment</strong>, and
+tick <strong>Use credit</strong>.</p></li>
+</ul>
+<h2
+id="how-to-issue-a-debit-note-for-several-children-from-the-debit-notes-tab">How
+to issue a debit note for several children from the Debit Notes tab</h2>
+<p><strong>Create Debit Note</strong> on the <strong>Debit
+Notes</strong> tab opens the <strong>Issue Debit Note</strong> page,
+where one debit note can be raised for several children at once.</p>
+<p><img alt="The Issue Debit Note page opened with Create Debit Note on the Debit Notes tab of Invoices in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/39-issue-debit-note-tab.png" /></p>
+<p>Screenshot: This shows the <strong>Issue Debit Note</strong> page
+opened with <strong>Create Debit Note</strong> on the <strong>Debit
+Notes</strong> tab of <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>.</p>
+<ul>
+<li><p><strong>Select Students:</strong> the list of children, with
+<strong>All Classroom</strong>, <strong>All Group</strong> and
+<strong>All Programs</strong> filters, <strong>Search by name</strong>,
+the counter “0 Selected” and <strong>Select All</strong>. Each ticked
+child gets the debit note.</p></li>
+<li><p><strong>Debit Date (required):</strong> the date of the debit
+note, today by default.</p></li>
+<li><p><strong>After how many days will the debit be due?:</strong>
+<strong>1 days</strong> to <strong>10 days</strong>, default <strong>7
+days</strong>.</p></li>
+<li><p><strong>Billing Period (required):</strong> the start and end
+dates the charge covers.</p></li>
+<li><p><strong>Send debit via email to parent:</strong>
+<strong>Yes</strong> (default) or <strong>No</strong>.</p></li>
+<li><p><strong>Lines table</strong> with <strong>Add new line:</strong>
+<strong>Type</strong>, <strong>Item Description</strong>, <strong>Gross
+Amount</strong>, <strong>Discount</strong>, <strong>Discount
+Description</strong> and <strong>Amount</strong>, with <strong>Sub
+Total</strong>, <strong>Tax</strong> and <strong>Total</strong>
+below.</p></li>
+<li><p><strong>Settle with credit:</strong> uses the family’s credit
+balance on the debit note.</p></li>
+<li><p><strong>School Notes (Not visible to parents<em>)<strong> and
+</strong>Parent Notes (Visible to parents</em>)</strong>, then
+<strong>Cancel</strong> or <strong>Save</strong>.</p></li>
+</ul>
+<p>This page has no invoice field, so a debit note made here is not
+raised against an invoice; a debit note raised from an invoice’s detail
+page shows that invoice under <strong>Raised Against</strong>.</p>
+<h2 id="how-to-record-a-payment-against-a-debit-note">How to record a
+payment against a debit note</h2>
+<p>A payment against a debit note is recorded from the child’s billing
+page, on its <strong>Debit</strong> tab. Go to <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong>, click the
+child’s name, open the <strong>Debit (USD [amount])</strong> tab and
+open the debit note’s three-dot menu (⋮):</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name.</p></li>
+<li><p>Open the <strong>Debit (USD [amount])</strong> tab.</p></li>
+<li><p>Click the debit note’s three-dot menu (⋮).</p></li>
+</ol>
+<h3 id="the-childs-debit-tab">The child’s Debit tab</h3>
+<p>The child’s <strong>Debit</strong> tab lists the child’s debit notes
+and holds the <strong>Record Payment</strong> option for each one.</p>
+<p><img alt="The Debit tab on a child’s billing page with a debit note’s three-dot menu (⋮) open, reached from [child name] on Student Balances in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/41-debit-row-menu-profile.png" /></p>
+<p>Screenshot: This shows the <strong>Debit</strong> tab on a child’s
+billing page with a debit note’s three-dot menu (⋮) open, reached from
+[child name] on <strong>Student Balances</strong> in <strong>Tuition
+&amp; Billing</strong>.</p>
+<ul>
+<li><p><strong>Due</strong>, <strong>Paid</strong>,
+<strong>Void:</strong> switch the list between unpaid, paid and voided
+debit notes; <strong>Due</strong> is shown first.</p></li>
+<li><p><strong>Debit USD [amount]:</strong> the total still owed on
+debit notes. Example: in the demo account <strong>USD
+15</strong>.</p></li>
+<li><p><strong>Add Debit:</strong> raises a new debit note for this
+child.</p></li>
+<li><p><strong>Columns:</strong> <strong>Debit Id</strong> with its
+status, <strong>Date Raised</strong>, <strong>Due Date</strong>,
+<strong>Balance</strong>, <strong>Raised Against</strong>,
+<strong>Total</strong> and <strong>Payment Date</strong>.</p></li>
+<li><p><strong>Three-dot menu (⋮):</strong> <strong>Edit</strong>,
+<strong>Record Payment</strong>, <strong>View Debit</strong>,
+<strong>Email Debit/Receipt</strong> and <strong>Void Debit</strong>.
+<strong>Record Payment</strong> appears here and not on the
+<strong>Debit Notes</strong> tab.</p></li>
+</ul>
+<h3 id="the-record-payment-page-for-a-debit-note">The Record Payment
+page for a debit note</h3>
+<p>The <strong>Record Payment</strong> page for a debit note opens from
+<strong>Record Payment</strong> in the debit note’s three-dot menu (⋮)
+on the child’s <strong>Debit</strong> tab.</p>
+<p><img alt="The Record Payment page opened from Record Payment in a debit note’s three-dot menu (⋮) on the child’s Debit tab." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/42-record-payment-debit.png" /></p>
+<p>Screenshot: This shows the <strong>Record Payment</strong> page
+opened from <strong>Record Payment</strong> in a debit note’s three-dot
+menu (⋮) on the child’s <strong>Debit</strong> tab.</p>
+<ul>
+<li><p><strong>Header:</strong> the child, the room and the debit note
+number (Example: in the demo account, DN-4).</p></li>
+<li><p><strong>Select Payer:</strong> the paying parent,
+locked.</p></li>
+<li><p><strong>Amount:</strong> filled with the debit note’s balance
+(Example: in the demo account, 15.00); it can be lowered for a part
+payment.</p></li>
+<li><p><strong>Payment Mode:</strong> the list comes from
+<strong>Billing Modes</strong> in <strong>Billing</strong> in
+<strong>Settings</strong> and starts on its first mode (for example Cash).</p></li>
+<li><p><strong>Payment Date:</strong> today by default.</p></li>
+<li><p><strong>Email receipt to parent:</strong> <strong>Yes</strong>
+(default) or <strong>No</strong>.</p></li>
+<li><p><strong>Reference Number:</strong> optional, for a check or
+transfer number.</p></li>
+<li><p><strong>Amount Due</strong>, <strong>Total</strong>,
+<strong>Paid:</strong> the debit note’s figures on the right.</p></li>
+<li><p><strong>Record Payment:</strong> saves it. The message “Payment
+recorded” shows, and the debit note leaves the <strong>Due</strong>
+list.</p></li>
+</ul>
+<p>Example: in the demo account a $15 debit note paid in cash with
+<strong>No</strong> for the email showed “Payment recorded” and the tab
+changed to <strong>Debit (USD 0)</strong>.</p>
+<h2 id="how-to-void-a-debit-note">How to void a debit note</h2>
+<p>To void a debit note, open its three-dot menu (⋮) on the
+<strong>Debit Notes</strong> tab or on the child’s
+<strong>Debit</strong> tab and click <strong>Void Debit</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>Click the <strong>Debit Notes</strong> tab.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the debit note’s
+row.</p></li>
+<li><p>Click <strong>Void Debit</strong>.</p></li>
+</ol>
+<p><img alt="The dialog that opens with Void Debit in a debit note’s three-dot menu (⋮)." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/40-void-debit.png" /></p>
+<p>Screenshot: This shows the dialog that opens with <strong>Void
+Debit</strong> in a debit note’s three-dot menu (⋮).</p>
+<ul>
+<li><p><strong>Title:</strong> “Are you sure you want to void this
+invoice?”; the dialog uses the same wording as invoice voiding, and it
+voids the debit note shown in the dialog.</p></li>
+<li><p><strong>Text:</strong> “Voiding this invoice will also cancel all
+related payments, subsidies, and balance transfers, and the amount will
+be removed from the student’s balance.”</p></li>
+<li><p><strong>Debit note and amount:</strong> for example DN-4 and
+$15.</p></li>
+<li><p><strong>NOTE (required):</strong> the reason for
+voiding.</p></li>
+<li><p><strong>No</strong> closes the dialog; <strong>Yes</strong> voids
+the debit note.</p></li>
+</ul>
+<p>The <strong>Void Debit</strong> dialog changes when the debit note
+has been paid. On a paid debit note the three-dot menu (⋮) is
+<strong>Edit</strong>, <strong>View Receipt</strong>, <strong>View
+Debit</strong>, <strong>Email Debit/Receipt</strong> and <strong>Void
+Debit</strong> (no <strong>Record Payment</strong>), and the dialog is
+titled “Are you sure you want to void this debit?” with the text
+“Voiding this debit note will also cancel all related payments and
+balance transfers, and the amount will be removed from the student’s
+balance.” It adds the checkbox “Do you want to add credit balance, for
+combined balance of payments that may get voided due to this action?”,
+which was ticked when the dialog opened. With it ticked,
+<strong>Yes</strong> voids the debit note, cancels its payment and puts
+the paid amount on the family’s credit balance. Example: in the demo
+account voiding a paid $15 debit note moved it off the
+<strong>Paid</strong> list and changed the child’s page to
+<strong>Credit Balance : $ 15</strong>.</p>
+<p>A part-paid debit note (status <strong>PARTIALLY DUE</strong>) gets
+the same “void this debit?” dialog, with the credit checkbox ticked when
+it opens.</p>
+<ul>
+<li><p><strong>Credit box ticked:</strong> the paid part is cancelled
+and put on the family’s credit balance.</p></li>
+<li><p><strong>Credit box unticked:</strong> the paid part is cancelled
+and is not added anywhere; the ledger shows “Payment Voided” and the
+money recorded is no longer on the family’s account. Example: in the
+demo account a $10 debit note with $4 paid in cash, voided with the box
+unticked, showed the $4 payment as voided and the credit balance stayed
+the same. A school that has already received that money should leave the
+box ticked, or refund the family outside Illumine.</p></li>
+</ul>
+<h2 id="debit-note-limits-and-workarounds">Debit note limits and
+workarounds</h2>
+<ul>
+<li><p>The <strong>Invoice Number</strong> on a debit note cannot be
+changed once the form is opened from an invoice.</p></li>
+<li><p>The due option on a debit note goes up to 10 days.</p></li>
+<li><p><strong>An overdue debit note gets no automatic late
+fee;</strong> the <strong>Late fee</strong> line from
+<strong>Billing</strong> in <strong>Settings</strong> is added only to
+overdue invoices. To charge a fee on an unpaid debit note, staff add it
+by hand, for example with another debit note. Example: in the demo
+account DN-2 ($20, due 12/03/2026) was still $20 with no <strong>Late
+fee</strong> line on 12/21/2026, while the same family’s overdue invoice
+INV-5 carried the full $100 late fee.</p></li>
+</ul>
+<h2 id="when-debit-notes-dont-work-as-expected">When debit notes don’t
+work as expected</h2>
+<h3 id="select-billing-period">“Select billing period”</h3>
+<p>When “Select billing period” shows, the <strong>Billing
+Period</strong> is empty. Pick a start and end date and click
+<strong>Save</strong> again.</p>
+<h3 id="there-is-no-record-payment-on-the-debit-note">“There is no
+Record Payment on the debit note”</h3>
+<p><strong>Record Payment</strong> is not in the debit note’s menu on
+the <strong>Debit Notes</strong> tab of <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong>. The cause is that debit notes
+are paid from the child’s billing page. To fix it, open <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong>, click the
+child, open the <strong>Debit</strong> tab and use <strong>Record
+Payment</strong> in the debit note’s three-dot menu (⋮):</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name.</p></li>
+<li><p>Open the <strong>Debit</strong> tab.</p></li>
+<li><p>Click the debit note’s three-dot menu (⋮).</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+</ol>
+<h2
+id="questions-about-debit-notes-this-article-does-not-answer">Questions
+about debit notes this article does not answer</h2>
+<ul>
+<li>Does a debit note appear on the parent’s invoice PDF?</li>
+</ul>
+</body>
+</html>

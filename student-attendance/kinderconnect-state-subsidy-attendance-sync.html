@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: KinderConnect state subsidy attendance sync</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-kinderconnect-state-subsidy-attendance-sync">Attendance:
+KinderConnect state subsidy attendance sync</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: The Kinder Connect page: the four setup steps, the state list and
+the Demo Mode<br />
+See also: Attendance: where each attendance feature is and who can use
+it; Programs: The KinderConnect integration page</p>
+<p>Use this article to understand what the KinderConnect integration
+does, which states it covers, and what is needed to set it up. It is for
+school Admin users in the US region.</p>
+<h2 id="customer-questions-about-kinderconnect">Customer questions about
+KinderConnect</h2>
+<p>School staff ask these questions about KinderConnect:</p>
+<ul>
+<li>"How do I send attendance to the state subsidy system?"<br />
+</li>
+<li>"We are in Texas. Is KinderConnect supported?"<br />
+</li>
+<li>"Where do I enter our provider ID?"<br />
+</li>
+<li>"Can I try it without real credentials?"<br />
+</li>
+<li>"Who can sync?"</li>
+<li><strong>Read more:</strong> "Programs: The KinderConnect integration page" explains the KinderConnect integration page.</li>
+</ul>
+<h2 id="short-answer-about-kinderconnect">Short answer about
+KinderConnect</h2>
+<p>KinderConnect is on the <strong>Kinder Connect</strong> page in the
+<strong>Attendance</strong> menu. It lets a school record attendance
+once in Illumine, approve it, and send subsidy-eligible days to
+KinderConnect. The setup has four steps: <strong>Introduction</strong>,
+<strong>Enter credentials</strong>, <strong>Map students</strong> and
+<strong>Approve &amp; send</strong>. The page says it is available in
+Virginia, Louisiana, Missouri, New York and Texas.</p>
+<h2 id="who-can-use-kinderconnect-and-where">Who can use KinderConnect
+and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Admin users with <strong>View
+KinderConnect</strong> and <strong>Sync KinderConnect</strong>, in
+schools with a KinderConnect provider account.</li>
+<li><strong>States that are not in the list, for example Utah:</strong> the <strong>Kinder Connect</strong> page has no connection for the state. The school records attendance in Illumine as usual, downloads an attendance report from <strong>Reports</strong>, and sends it to the state the way it does now. Payments from the state can still be recorded in Illumine as a subsidy.</li>
+<li><strong>Does not apply to:</strong> Schools in other states, who
+"should continue their existing submission process".
+<strong>Oklahoma</strong> appears in the state list as "Coming Soon" and
+is disabled; <strong>Arizona</strong> can be selected but is not named
+in the availability notice.</li>
+</ul>
+<h2 id="how-kinderconnect-works">How KinderConnect works</h2>
+<p>The integration reads the attendance recorded in Illumine, lets the
+school approve it, and sends the eligible days. It needs the school's
+KinderConnect credentials from its KinderConnect support contact; they
+are typed on the <strong>Enter KinderConnect Credentials</strong> step,
+before <strong>Fetch Agencies</strong>.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/33-kinderconnect-intro.png"
+alt="The KinderConnect Integration introduction step" /></p>
+<p>Screenshot: This shows the <strong>KinderConnect Integration</strong>
+introduction, reached from <strong>Kinder Connect</strong> in the
+<strong>Attendance</strong> menu.</p>
+<ul>
+<li><strong>Stepper:</strong> <strong>Introduction</strong>,
+<strong>Enter credentials</strong>, <strong>Map students</strong>,
+<strong>Approve &amp; send</strong>.<br />
+</li>
+<li><strong>Description:</strong> "Record attendance once in illumine,
+approve it, and sync subsidy-eligible days to KinderConnect - no
+duplicate entry."<br />
+</li>
+<li><strong>What this integration does:</strong> record once and sync
+once, stays compliant, bulk approve and send, and easy
+corrections.<br />
+</li>
+<li><strong>Availability notice:</strong> lists Virginia, Louisiana,
+Missouri, New York and Texas.<br />
+</li>
+<li><strong>Set up integration:</strong> moves to the credentials
+step.<br />
+</li>
+<li><strong>Demo Mode switch (top right):</strong> off in this picture;
+switching it on shows a banner "You're exploring Illumine in Demo Mode"
+with <strong>Exit demo</strong>. In Demo Mode the credentials step still
+has the same boxes, and <strong>Fetch Agencies</strong> stays disabled
+until they are filled in.</li>
+</ul>
+<h2 id="how-kinderconnect-works-from-start-to-finish">How KinderConnect
+works from start to finish</h2>
+<p>Setup always follows this chain.</p>
+<ol>
+<li><strong>Read the introduction.</strong> Nothing is connected
+yet.</li>
+<li><strong>Enter credentials.</strong> Choose a state and type the
+provider ID(s) and password; <strong>Fetch Agencies</strong> stays
+disabled until they are typed.</li>
+<li><strong>Map students.</strong> The third step on the stepper. It
+opens after the credentials are accepted.</li>
+<li><strong>Approve &amp; send.</strong> The fourth and last step on the
+stepper, after the students are mapped.</li>
+</ol>
+<h2
+id="how-schools-describe-kinderconnect-problems-and-what-each-one-means">How
+schools describe KinderConnect problems, and what each one means</h2>
+<p>Schools use their own words for KinderConnect.</p>
+<ul>
+<li><strong>"Texas workforce / KinderBridge":</strong> the school wants
+the Texas connection; choose Texas in step 2.<br />
+</li>
+<li><strong>"Provider ID":</strong> the id from the school's
+KinderConnect contact; Texas takes several IDs with
+<strong>+</strong>.<br />
+</li>
+<li><strong>"Can't click Fetch Agencies":</strong> the credentials are
+not typed yet.<br />
+</li>
+<li><strong>"It says missing photo, signature, location. How can I bypass it?" or "sync the attendance without the photo":</strong> these are KinderConnect requirements and not a mistake in the check-in. Texas schools need all three. "KinderConnect says a photo, signature or location is missing" in this article has the steps.<br />
+</li>
+<li><strong>"My state is greyed":</strong> Oklahoma is marked Coming
+Soon.</li>
+</ul>
+<h2 id="how-kinderconnect-connects-to-other-parts-of-illumine">How
+KinderConnect connects to other parts of Illumine</h2>
+<p>These rules show how KinderConnect works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Saved student attendance and the
+permissions <strong>View KinderConnect</strong> (to see the page) and
+<strong>Sync KinderConnect</strong> (to send).<br />
+</li>
+<li><strong>Controls:</strong> Only the sync to KinderConnect; daily
+attendance stays in Illumine.<br />
+</li>
+<li><strong>When it changes:</strong> Correcting a record in Illumine is
+how a wrong day is fixed before sending.<br />
+</li>
+<li><strong>Where the line is:</strong> Schools outside the listed
+states keep their own submission process.</li>
+</ul>
+<h2 id="what-to-do-for-kinderconnect-every-week">What to do for KinderConnect every week</h2>
+<p>KinderConnect reads the attendance that is saved in Illumine, so the weekly work is to complete the attendance and then send it:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>, and go through each day of the week. Add missing check-outs, and correct wrong times with <strong>Edit</strong>.</li>
+<li>Click <strong>Kinder Connect</strong> in the <strong>Attendance</strong> menu.</li>
+<li>Check that new children on subsidy are matched on <strong>Map students</strong>.</li>
+<li>Approve the days and send them on <strong>Approve &amp; send</strong>.</li>
+</ol>
+<p>A day can only be sent when the child has saved attendance for it and is matched with a KinderConnect child. When a day didn't go, check these two first, correct the attendance, and send it again. When both are right, the Illumine support team can check it and needs the exact message on the page. The child's subsidy dates and the agency's payments are in <strong>Tuition &amp; Billing</strong>, not on this page.</p>
+<h2 id="n32-kinderconnect-missing-photo-signature-location">KinderConnect says a photo, signature or location is missing</h2>
+<p>On <strong>Approve &amp; send</strong>, KinderConnect shows each attendance record as <strong>Eligible</strong>, <strong>Needs Approval</strong>, <strong>Not Eligible</strong> or <strong>Synced</strong>. A record without a photo, a signature or a location goes to <strong>Needs Approval</strong> or <strong>Not Eligible</strong>, so it is not ready to send like an <strong>Eligible</strong> one.</p>
+<p><strong>Schools in Texas</strong> need all three for KinderConnect: the photo, the signature and the location. Don't switch them off to get past the message. To set them up:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Switch <strong>Disable Photo for attendance</strong> off, so that the app takes a photo at check-in and check-out.</li>
+<li>Switch <strong>Enable attendance signature for Student</strong> on.</li>
+<li>Switch <strong>Enable Geo Fencing</strong> on, click <strong>Set location</strong> and choose the place of your school, and type the allowed distance in <strong>Location Threshold (in meters)</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<ul>
+<li><strong>Which check-ins have all three:</strong> a check-in in the app or at the kiosk takes the photo. A check-in that staff save on the website takes no photo, so use the kiosk or the app for children whose attendance goes to KinderConnect.</li>
+<li><strong>Days that were saved before the switches were on</strong> may have no photo, signature or location. Don't expect a changed switch to add them later. Ask the Illumine support team what can be done for these days, and give the exact message and the dates.</li>
+<li><strong>Only for the children in KinderConnect?</strong> No. The photo is one switch for the whole school, so it can't be limited to some children or some rooms, and there is no separate photo switch for staff. The signature has two switches, one for students and one for staff, and each covers everyone in its group.</li>
+<li><strong>Schools in other states:</strong> check with your KinderConnect contact what your state asks for before you switch the photo or the signature off.</li>
+</ul>
+<h2 id="how-to-start-the-kinderconnect-setup">How to start the
+KinderConnect setup</h2>
+<p>The setup starts with the <strong>Set up integration</strong> button
+on the <strong>Kinder Connect</strong> page.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/34-kinderconnect-credentials.png"
+alt="The Enter KinderConnect Credentials step with the state list" /></p>
+<p>Screenshot: This shows the <strong>Enter KinderConnect
+Credentials</strong> step.</p>
+<ul>
+<li><strong>Select State:</strong> Texas, Virginia, Louisiana, Missouri,
+New York, Arizona and Oklahoma (Oklahoma is marked "Coming Soon").<br />
+</li>
+<li><strong>Provider Credentials:</strong> the fields depend on the
+state.<br />
+</li>
+<li><strong>Fetch Agencies:</strong> disabled until credentials are
+typed.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Kinder Connect</strong>.</li>
+<li>Click <strong>Set up integration</strong>.</li>
+<li>On <strong>Enter KinderConnect Credentials</strong> choose the
+<strong>State</strong> (Texas, Virginia, Louisiana, Missouri, New York
+or Arizona; Oklahoma is disabled).</li>
+<li>Type the credentials; Texas asks for <strong>Provider IDs</strong>
+(numbers only; click + for more) and <strong>Password</strong>, Virginia
+and New York ask for a <strong>Provider ID</strong> and
+<strong>Password</strong>.</li>
+<li>Click <strong>Fetch Agencies</strong>.</li>
+</ol>
+<h2 id="kinderconnect-limits-and-workarounds">KinderConnect limits and
+workarounds</h2>
+<ul>
+<li>The availability notice names five states (Virginia, Louisiana,
+Missouri, New York and Texas), while <strong>Arizona</strong> can also
+be selected in step 2.</li>
+</ul>
+<h2 id="when-kinderconnect-doesnt-work-as-expected">When KinderConnect
+doesn't work as expected</h2>
+<h3 id="fetch-agencies-is-disabled">"Fetch Agencies is disabled"</h3>
+<p>Type the provider ID(s) and password first.</p>
+<h2
+id="questions-about-kinderconnect-this-article-does-not-answer">Questions
+about KinderConnect this article does not answer</h2>
+<ul>
+<li>What the <strong>Map students</strong> and <strong>Approve &amp;
+send</strong> steps look like. They open only with a school's own
+KinderConnect credentials.</li>
+<li>What happens if a state's credentials are wrong.</li>
+<li>How a school with several provider IDs outside Texas adds them.</li>
+<li>Whether a sync can be undone.</li>
+</ul>
+</body>
+</html>

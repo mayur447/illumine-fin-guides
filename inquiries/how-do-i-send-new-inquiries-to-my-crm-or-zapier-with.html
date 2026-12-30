@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inquiries: How do I send new inquiries to my CRM or Zapier with webhooks?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="webhooks">Inquiries: How do I send new inquiries to my CRM or Zapier with webhooks?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: the Webhooks tab in Inquiries Setup: adding, testing, editing, pausing, resuming and deleting a webhook, its events, security options, history, retries and failure emails</p>
+<p>See also: Inquiries: How do I archive, delete, transfer, import or export inquiries?</p>
+<p>Use this article to send inquiry data from Illumine to a CRM (a customer relationship system such as HubSpot, Salesforce or Zoho), to Zapier or to another web address the moment something happens to an inquiry, and to find and resend what did not arrive. It is for school staff in the US who manage inquiries on the Illumine website.</p>
+<h2>Customer questions about webhooks for inquiries</h2>
+<p>School staff ask these questions about webhooks for inquiries:</p>
+<ul>
+<li>Can Illumine send our new leads to HubSpot, Salesforce or Zoho?</li>
+<li>How do I connect Illumine inquiries to Zapier?</li>
+<li>Can our marketing company get our inquiries automatically?</li>
+<li>Our landing page forms should come into Illumine. Can a webhook do that?</li>
+<li>Our CRM stopped getting leads. How do I see what failed?</li>
+<li>Can I send only admitted children, or only one stage?</li>
+<li>Is there an API or a webhook to sync enrolled students?</li>
+<li>I lost the signing secret. Where do I find it?</li>
+<li>What information about the family does the webhook send?</li>
+</ul>
+<h2>Short answer about webhooks for inquiries</h2>
+<p>A webhook sends inquiry data out of Illumine to a web address you choose, each time an event you picked happens: <strong>New inquiry</strong>, <strong>Admitted</strong> or <strong>Stage changed</strong>. You add a webhook by clicking <strong>Inquiries</strong> in the left menu, then <strong>Setup</strong>, then <strong>Webhooks</strong>, then <strong>Add webhook</strong>. You paste the address (URL) that your CRM, Zapier or developer gives you, pick the events and click <strong>Create webhook</strong>. A center can have up to 10 webhooks.</p>
+<p><strong>A webhook only sends data out of Illumine. It does not bring leads into Illumine.</strong></p>
+<h2>Who can use webhooks for inquiries and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff with the permission to add and edit inquiries, on the Illumine website, in the <strong>Inquiries</strong> menu under <strong>Setup</strong>. A center can have up to 10 webhooks.</li>
+<li><strong>Does not apply to:</strong> parents. Families do not see webhooks and get no message when their inquiry is sent to another system.</li>
+</ul>
+<h2>How a webhook for inquiries works from start to finish</h2>
+<p>Every webhook for inquiries follows this chain:</p>
+<ol>
+<li><strong>The school gets an address from the other system.</strong> The CRM, Zapier or a developer gives a web address that starts with https://. Illumine does not create this address, so a webhook can't be set up without it.</li>
+<li><strong>The school adds the webhook in Illumine.</strong> The school pastes the address, picks one or more events and clicks <strong>Create webhook</strong>. Illumine shows "[webhook name] is live" and a signing secret that is shown in full one time.</li>
+<li><strong>An event happens to an inquiry.</strong> For example, a family submits an inquiry form or a staff member changes a stage. Illumine sends the inquiry's data to the address within seconds. An event that was not picked sends nothing.</li>
+<li><strong>The other system answers.</strong> If it accepts the data, the job is done. If it answers with an error, Illumine tries again by itself, up to 8 times. The time between the tries gets longer: the first tries follow within minutes, later ones only after hours. The history shows the time of the next try.</li>
+<li><strong>The school checks the history.</strong> <strong>View history</strong> lists what was sent in the last 30 days, with the answer the other system gave. A send that failed or was canceled is sent again with the <strong>Resend</strong> button.</li>
+<li><strong>Inquiries from before are not sent.</strong> A webhook reacts to events that happen after it is created. It does not send the inquiries that were already in Illumine. To move existing inquiries to another system, use the <strong>Inquiry Report</strong> in <strong>Reports</strong>, which can be downloaded.</li>
+</ol>
+<h2>How schools describe webhook problems, and what each one means</h2>
+<p>Schools use their own words for webhooks:</p>
+<ul>
+<li><strong>"I want our leads to go to HubSpot":</strong> the school needs a webhook with the event <strong>New inquiry</strong>, and an address from HubSpot or from Zapier.</li>
+<li><strong>"I want leads from our website to come into Illumine":</strong> a webhook can't do this, because a webhook sends data out of Illumine. Families' details come in through an Illumine inquiry form that the school puts on its website.</li>
+<li><strong>"Integration", "API", "Zapier connection" or "sync":</strong> for inquiries, these usually mean a webhook.</li>
+<li><strong>"Our CRM is not getting anything":</strong> the webhook is <strong>Paused</strong>, the event was not picked, or the other system answered with an error. <strong>View history</strong> shows which one.</li>
+<li><strong>"It says 404":</strong> 404 is the other system's answer. It means that the address exists but nothing is waiting there, so the address is wrong or was removed.</li>
+<li><strong>"It keeps saying Retrying":</strong> the other system answered with an error and Illumine is still trying by itself.</li>
+<li><strong>"I paused it and now some leads are missing":</strong> pausing cancels sends that were waiting for another try. They are not sent when the webhook is resumed, so each one is resent from the history.</li>
+<li><strong>"The test failed but it still let me create it":</strong> a failed test does not stop <strong>Create webhook</strong> when the address exists.</li>
+</ul>
+<h2>How to add a webhook for inquiries</h2>
+<p>You add a webhook for inquiries on the <strong>Webhooks</strong> tab of the inquiries <strong>Setup</strong> page:</p>
+<p><img alt="Webhooks tab in Inquiries Setup with no webhooks and the Add webhook button" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/setup-webhooks.png" /></p>
+<p>Screenshot: This shows the <strong>Webhooks</strong> tab before the first webhook is added.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Setup</strong>.</li>
+<li>Click the <strong>Webhooks</strong> tab.</li>
+<li>Click <strong>Add webhook</strong>. The <strong>Add webhook</strong> panel opens on the right side.</li>
+<li>In <strong>URL</strong>, paste the address from your CRM, Zapier or developer.</li>
+<li>In <strong>Name</strong>, type a name that tells your staff where the data goes. Example: "HubSpot sync".</li>
+<li>Under <strong>When</strong>, tick at least one event. <strong>New inquiry</strong> is ticked already.</li>
+<li>Under <strong>Security</strong>, choose what the other system asks for, or leave <strong>None</strong>.</li>
+<li>Under <strong>If sending fails</strong>, choose who gets an email when sending keeps failing.</li>
+<li>Click <strong>Send test</strong>, and check in the other system that the test arrived.</li>
+<li>Click <strong>Create webhook</strong>. The panel changes to <strong>Webhook created</strong> and shows "[webhook name] is live".</li>
+</ol>
+<p>Before the first webhook is added, the <strong>Webhooks</strong> tab says "No webhooks yet" and "Get new inquiries, admissions and stage changes sent to your CRM the moment they happen."</p>
+<h3>The boxes in the Add webhook panel</h3>
+<p>The <strong>Add webhook</strong> panel has these boxes:</p>
+<p><img alt="Add webhook panel with Send to, When, Security and If sending fails" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/setup-webhook-add.png" /></p>
+<p>Screenshot: This shows the <strong>Add webhook</strong> panel with its <strong>Send to</strong>, <strong>When</strong> and <strong>Security</strong> boxes.</p>
+<ul>
+<li><strong>URL</strong> (required) is the address that receives the data. If it is empty, Illumine shows "Paste the URL to send to."</li>
+<li><strong>Name</strong> is the label in your webhook list. Each school chooses its own names.</li>
+<li><strong>New inquiry</strong> sends data when an inquiry is created. It is ticked by default.</li>
+<li><strong>Admitted</strong> sends data when an inquiry becomes <strong>Admitted</strong>.</li>
+<li><strong>Stage changed</strong> sends data when an inquiry moves to another stage. When it is ticked, a stage list appears.</li>
+<li><strong>Security</strong> has four choices: <strong>None</strong>, <strong>Bearer token</strong>, <strong>Basic auth</strong> and <strong>API Key</strong>.</li>
+<li><strong>If sending fails</strong> has two boxes: <strong>Email</strong>, where you choose staff members, and <strong>Cc</strong>, where you type other email addresses. Press Enter after each address in <strong>Cc</strong>. You can fill in <strong>Cc</strong> and leave <strong>Email</strong> empty.</li>
+<li><strong>Advanced settings</strong> holds the signing secret, extra <strong>Headers</strong> for developers, and a <strong>Sample payload</strong> (an example of the data) with <strong>Copy JSON</strong>.</li>
+<li><strong>Send test</strong> sends one example to the address at once. Tests are not listed in the history.</li>
+<li><strong>Cancel</strong> closes the panel and keeps nothing.</li>
+</ul>
+<h3>How to send only some stages</h3>
+<p>The <strong>Stage changed</strong> event of a webhook can cover every stage or only the ones you pick:</p>
+<p><img alt="Stage changed ticked in the Add webhook panel with the list of the school's stages" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-stage-list.png" /></p>
+<p>Screenshot: This shows the list of stages that opens under <strong>Stage changed</strong> in the <strong>Add webhook</strong> panel.</p>
+<ul>
+<li>With no stage picked, the box says <strong>All stages</strong> and "Includes stages you add later." New stages are then covered by themselves.</li>
+<li>With one or more stages picked, a move to any other stage sends nothing.</li>
+<li>The list shows your school's own stages, which each school names on the <strong>Stages and Sources</strong> tab. Example: a webhook for the stage <strong>Interested</strong> sends data when an inquiry moves to <strong>Interested</strong>, and sends nothing when it moves to <strong>Application Received</strong>.</li>
+</ul>
+<h3>What to choose under Security</h3>
+<p>The <strong>Security</strong> box decides how Illumine signs in to the other system when it sends an inquiry. The other system tells you which one it needs:</p>
+<ul>
+<li><strong>None:</strong> no sign-in. Every request is still signed with the signing secret, so a developer can check that it came from Illumine.</li>
+<li><strong>Bearer token:</strong> one box, <strong>Token</strong>.</li>
+<li><strong>Basic auth:</strong> two boxes, <strong>Username</strong> and <strong>Password</strong>.</li>
+<li><strong>API Key:</strong> two boxes, <strong>Header</strong> (the name the other system expects, for example X-API-Key) and <strong>Value</strong>.</li>
+</ul>
+<h2>How to save the signing secret of a webhook</h2>
+<p>The signing secret of a webhook is a private code that a developer uses to check that a request came from Illumine. Illumine shows it in full one time, right after you click <strong>Create webhook</strong>:</p>
+<p><img alt="Webhook created panel with the signing secret and the Copy button, secret blurred" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-created.png" /></p>
+<p>Screenshot: This shows the <strong>Webhook created</strong> panel, where the signing secret can be copied.</p>
+<ul>
+<li><strong>Copy</strong>, next to <strong>Signing secret</strong>, copies the whole secret. Illumine says: "Copy it now and keep it private. It is not shown again."</li>
+<li>Afterwards, the <strong>Edit webhook</strong> panel shows only the ends of the secret, under <strong>Advanced settings</strong>.</li>
+<li>If the secret is lost, add a new webhook with the same address, copy its new secret, and then delete the old webhook.</li>
+<li><strong>For developers: verify requests</strong> shows example code for Node.js and Python.</li>
+<li>"Events can arrive out of order. Use timestamp to keep the latest." means that a developer should compare the time inside the data, not the order of arrival.</li>
+<li><strong>View history</strong> opens the history of this webhook, and <strong>Done</strong> closes the panel.</li>
+<li>Many CRMs and Zapier setups do not ask for the signing secret. It is for developers who want an extra check.</li>
+</ul>
+<h2>What the webhook list shows</h2>
+<p>The webhook list on the <strong>Webhooks</strong> tab shows each webhook of the center in one row:</p>
+<p><img alt="Webhook list with name, events, status and last sent columns" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-list.png" /></p>
+<p>Screenshot: This shows the <strong>Webhooks</strong> tab with one webhook in the list.</p>
+<ul>
+<li><strong>Name</strong> shows the webhook's name with its address under it. Clicking the name opens <strong>Edit webhook</strong>.</li>
+<li><strong>Events</strong> shows what is sent. Example: "New inquiry, Stage changed (Interested)".</li>
+<li><strong>Status</strong> is <strong>Active</strong> (sending) or <strong>Paused</strong> (not sending).</li>
+<li><strong>Last Sent</strong> shows the last answer from the other system and how long ago it was. Example: "404 · 35 minutes ago". A dash means that no real event has been sent yet; a test does not count.</li>
+</ul>
+<h3>The three-dot menu of a webhook</h3>
+<p>The three-dot menu (⋮) at the end of a webhook's row has these options:</p>
+<p><img alt="Three-dot menu of a webhook with Edit, View history, Send test, Pause and Delete" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-row-menu.png" /></p>
+<p>Screenshot: This shows the three-dot menu of a webhook on the <strong>Webhooks</strong> tab.</p>
+<ul>
+<li><strong>Edit</strong> opens the same boxes as when the webhook was added. <strong>Save Changes</strong> keeps them and shows "Updated".</li>
+<li><strong>View history</strong> lists what was sent in the last 30 days.</li>
+<li><strong>Send test</strong> sends one example to the address.</li>
+<li><strong>Pause</strong> stops sending at once and shows "Updated". The option then changes to <strong>Resume</strong>.</li>
+<li><strong>Delete</strong> asks 'Delete "[webhook name]"? Sending stops and its history is deleted.' with <strong>Cancel</strong> and <strong>Delete</strong>. Use <strong>Pause</strong> instead if you may need the webhook or its history again.</li>
+</ul>
+<h2>How to see what a webhook sent, and what failed</h2>
+<p>The history of a webhook shows each event that was sent in the last 30 days:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Setup</strong>.</li>
+<li>Click the <strong>Webhooks</strong> tab.</li>
+<li>Click the three-dot menu (⋮) at the end of the webhook's row.</li>
+<li>Click <strong>View history</strong>.</li>
+<li>Click a row to see each try and the other system's answer.</li>
+</ol>
+<p><img alt="Webhook history with one failed event opened, showing four tries and the Resend button" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-history-failed-open.png" /></p>
+<p>Screenshot: This shows the history of a webhook with a failed event opened and the <strong>Resend</strong> button.</p>
+<ul>
+<li>Each row shows the event, the child, the date and time, the answer code and the number of tries. Example: "404 · Try 4 of 8".</li>
+<li>Each try has its own line with its answer, its time and how long the answer took.</li>
+<li>The box under the tries is the text that the other system sent back. It helps that system's support team find the problem.</li>
+<li><strong>All</strong> shows every event. The filter next to it shows failed events only. On the current version this filter and the tag of a failed event both read "Something went wrong. Please try again."; they mark a failed send, not a problem with the history page itself.</li>
+<li>An empty history says "Nothing sent yet." An empty list of failures says "No failures in the last 30 days."</li>
+</ul>
+<h3>What the tags in the webhook history mean</h3>
+<p>The tag on a row in the webhook history tells you whether you need to do something:</p>
+<table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Retrying</strong></td>
+<td>The other system answered with an error, and Illumine will try again by itself. The row shows the time of the next try.</td>
+<td>Wait, or fix the address or the other system before the next try. There is no <strong>Resend</strong> button in this state.</td>
+</tr>
+<tr>
+<td><strong>Canceled</strong></td>
+<td>The webhook was paused while this event was waiting for its next try.</td>
+<td>Resume the webhook, open the row and click <strong>Resend</strong>.</td>
+</tr>
+<tr>
+<td><strong>Something went wrong. Please try again.</strong></td>
+<td>The send failed and Illumine has stopped trying.</td>
+<td>Fix the cause, open the row and click <strong>Resend</strong>.</td>
+</tr>
+</tbody>
+</table>
+<h2>How to resend an inquiry that did not reach the CRM</h2>
+<p>The <strong>Resend</strong> button in the webhook history sends one event again:</p>
+<ol>
+<li>Fix the cause first, for example the address in <strong>Edit webhook</strong>.</li>
+<li>Make sure that the webhook's status is <strong>Active</strong>. While it is <strong>Paused</strong>, there is no <strong>Resend</strong> button.</li>
+<li>Open the webhook's three-dot menu (⋮) and click <strong>View history</strong>.</li>
+<li>Click the row of the event.</li>
+<li>Click <strong>Resend</strong>. Illumine shows "Delivery queued to resend" and sends it within seconds.</li>
+</ol>
+<p><strong>Resend sends the event one time. If that try fails too, Illumine does not keep trying, and the Resend button is there again.</strong> Each event is resent on its own.</p>
+<h2>How to pause and resume a webhook without losing inquiries</h2>
+<p>Pausing a webhook stops new sends and also cancels sends that were waiting for another try:</p>
+<p><img alt="Webhook history of a paused webhook with a canceled event and no Resend button" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-history-cancelled-paused.png" /></p>
+<p>Screenshot: This shows the history of a paused webhook, where a waiting send was canceled.</p>
+<ol>
+<li>Click the three-dot menu (⋮) at the end of the webhook's row.</li>
+<li>Click <strong>Pause</strong>. The status changes to <strong>Paused</strong>.</li>
+<li>When the other system is ready, open the same menu and click <strong>Resume</strong>. The status changes to <strong>Active</strong>.</li>
+<li>Open the same menu and click <strong>View history</strong>.</li>
+<li>Open each row with the tag <strong>Canceled</strong> and click <strong>Resend</strong>.</li>
+</ol>
+<p><strong>Resume does not send canceled events by itself.</strong></p>
+<h2>Which inquiry and family details a webhook sends</h2>
+<p>A webhook sends personal details of the child and the parents to the address you entered, so use only a system that your school trusts. Each event includes:</p>
+<ul>
+<li>the type of event and its date and time;</li>
+<li>the center;</li>
+<li>the inquiry's source, sub-source, stage and expected start date;</li>
+<li>the child's name, birth date and gender;</li>
+<li>the parents' names, email addresses and phone numbers;</li>
+<li>UTM tracking values (codes that show which ad or link brought the family);</li>
+<li>the answers to your school's own custom fields;</li>
+<li>the student's id, once the inquiry is linked to a student.</li>
+</ul>
+<p>To see the exact format, open <strong>Add webhook</strong> or <strong>Edit webhook</strong>, open <strong>Advanced settings</strong> and look at <strong>Sample payload</strong>. Illumine says there: "Fields stay the same within version 2026-12-01."</p>
+<h2>How a webhook connects to other parts of Illumine</h2>
+<p>The rules in this list show how webhooks work with other parts of Illumine:</p>
+<ul>
+<li><strong>Depends on stages:</strong> the <strong>Stage changed</strong> event uses the stages from the <strong>Stages and Sources</strong> tab in <strong>Setup</strong>, so a school that names its own stages sees those names in the webhook.</li>
+<li><strong>Reacts to stage changes:</strong> the <strong>Stage changed</strong> event follows the inquiry's stage, so a move to a stage that was not picked sends nothing.</li>
+<li><strong>Does not change inquiries:</strong> pausing or deleting a webhook leaves the inquiries, stages and students in Illumine as they are.</li>
+<li><strong>Works alongside custom fields:</strong> answers in the inquiry's custom fields, which your school made in <strong>Setup</strong>, are part of the data, so check what your forms ask before you send it to another system.</li>
+<li><strong>Where the line is:</strong> a webhook sends one event at a time as it happens; a list of existing inquiries comes from the <strong>Inquiry Report</strong> in <strong>Reports</strong>.</li>
+</ul>
+<h2>Webhook settings: what the school chooses and what is fixed</h2>
+<p>The table shows what a school chooses for a webhook and what Illumine fixes:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Address and name</td>
+<td>Empty</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Events</td>
+<td><strong>New inquiry</strong></td>
+<td>Yes, at least one is needed</td>
+</tr>
+<tr>
+<td>Stages for <strong>Stage changed</strong></td>
+<td><strong>All stages</strong></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><strong>Security</strong></td>
+<td><strong>None</strong></td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Who gets the failure email</td>
+<td>Nobody</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Number of tries</td>
+<td>8</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Time that history is kept</td>
+<td>30 days</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Number of webhooks per center</td>
+<td>Up to 10</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2>When a webhook doesn't work as expected</h2>
+<h3>"This URL's host could not be found. Check the address."</h3>
+<p>The message "This URL's host could not be found. Check the address." means that the web address of the webhook does not exist. Illumine shows it for <strong>Send test</strong> and for <strong>Create webhook</strong>, and nothing is created. Copy the address again from the CRM or Zapier and paste it without spaces.</p>
+<h3>"Test failed: 404"</h3>
+<p>The message "Test failed: 404" means that the webhook reached the other system, but nothing is waiting at that address:</p>
+<p><img alt="Add webhook panel with the message Test failed 404 and the other system's answer" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/webhook-test-failed.png" /></p>
+<p>Screenshot: This shows a failed test in the <strong>Add webhook</strong> panel, with the other system's answer under it.</p>
+<p>The text under the message is the other system's own answer. Check the address with that system. A failed test does not stop you from clicking <strong>Create webhook</strong>, so run the test again until it arrives.</p>
+<h3>The CRM gets no inquiries from Illumine</h3>
+<p>When the CRM gets no inquiries from a webhook, check these points in this order:</p>
+<ol>
+<li>The webhook's <strong>Status</strong> is <strong>Active</strong>, not <strong>Paused</strong>.</li>
+<li>The <strong>Events</strong> column lists the event you expect. A new inquiry needs <strong>New inquiry</strong>; a move to a stage needs <strong>Stage changed</strong> with that stage.</li>
+<li><strong>View history</strong> lists the event. If it is there, read the answer code. If it is not there, the event was not picked or happened before the webhook was added.</li>
+</ol>
+<h3>The webhook turned itself off</h3>
+<p>A webhook turns off when nothing gets through for 5 days. Fix the address or the other system first. Then open the three-dot menu (⋮) of the webhook, and click <strong>Resume</strong> to start sending again. Then use <strong>View history</strong> and <strong>Resend</strong> for the events that did not arrive.</p>
+<h3>Nobody was told that the webhook failed</h3>
+<p>Illumine sends the failure email when an event fails 8 times in a row, and only to the people under <strong>If sending fails</strong>. If both boxes are empty, nobody gets an email. To add someone, click the webhook's name, fill in <strong>Email</strong> or <strong>Cc</strong>, and click <strong>Save Changes</strong>.</p>
+<h3>You want to sync enrolled students, or you need an API</h3>
+<p><strong>Webhooks cover inquiries only.</strong> The event <strong>Admitted</strong> tells your other system the moment an inquiry becomes a student. Later changes of the student, such as a new room, a new status or a withdrawal, are not among the webhook events.</p>
+<ul>
+<li><strong>For a new student from an inquiry:</strong> use a webhook with the event <strong>Admitted</strong>.</li>
+<li><strong>For the list of all enrolled children:</strong> use a report, and upload the file to the other system. In <strong>Program</strong>, the <strong>Program Student Report</strong> gives one row for each enrolled child.</li>
+<li><strong>For an API:</strong> an API is a different way to connect than a webhook, because the other system asks Illumine for data itself. It is not set up in <strong>Inquiries</strong> or on the <strong>Webhooks</strong> page. The Illumine API can read and change students, parents, attendance, billing, inquiries and more, and it can read the staff list. A developer is needed for it. To get access, email support@myillumine.com with the name of the school, the centers to connect and what you want to build.</li>
+</ul>
+<h2>Questions about webhooks this article does not answer</h2>
+<ul>
+<li>How do I get the address in HubSpot, Salesforce, Zoho or Zapier? Each of those systems has its own steps.</li>
+<li>What does the failure email look like?</li>
+</ul>
+</body>
+</html>

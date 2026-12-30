@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inquiries: How do I send all enrollment forms to a family at once with an enrollment packet?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="enrollment-packets">Inquiries: How do I send all enrollment forms to a family at once with an enrollment packet?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: Enrollment Packets: building a packet with steps, sharing it, tracking and reviewing families&#x27; forms in it, changing a shared packet, removing and deleting</p>
+<p>See also: Inquiries: How do I send new inquiries to my CRM or Zapier with webhooks?</p>
+<p>Use this article to put your enrollment forms into one packet, send a family one link for all of them, see who has finished, and change a packet that families already have. It is for school staff in the US who enroll families on the Illumine website.</p>
+<h2>Customer questions about enrollment packets</h2>
+<p>School staff ask these questions about enrollment packets:</p>
+<ul>
+<li>How do I send all our enrollment paperwork in one go?</li>
+<li>Can I send one link instead of five forms?</li>
+<li>How do I see which family has not finished the forms?</li>
+<li>The family says they never got the packet. What now?</li>
+<li>Can I add a form after I sent the packet?</li>
+<li>A parent made a mistake. How do I let them change the form?</li>
+<li>Can the parent fill in the forms without an account?</li>
+<li>What happens if I delete a packet?</li>
+</ul>
+<h2>Short answer about enrollment packets</h2>
+<p>An enrollment packet groups several inquiry forms into steps and gives each family one link for all of them. You build a packet by clicking <strong>Inquiries</strong> in the left menu, then <strong>Enrollment Packets</strong>, then <strong>Create packet</strong>. You send it with the <strong>Share</strong> button, and the family fills in the forms without signing in. <strong>A packet can be shared only with an inquiry that has a parent email address.</strong></p>
+<h2>Who can use enrollment packets and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff who work with inquiries, on the Illumine website, in the <strong>Inquiries</strong> menu under <strong>Enrollment Packets</strong>.</li>
+<li><strong>Families:</strong> open the packet from the email or the link in a web browser. They do not need an Illumine account or the parent app.</li>
+<li><strong>Does not apply to:</strong> student forms. The form list of a packet offers the school's inquiry forms, and does not show forms made for enrolled students.</li>
+</ul>
+<h2>How an enrollment packet works from start to finish</h2>
+<p>An enrollment packet always follows this chain:</p>
+<ol>
+<li><strong>The school makes the forms first.</strong> Each form is made on the <strong>Inquiry Forms</strong> page and must be published. A packet with an unpublished form can't be shared.</li>
+<li><strong>The school builds the packet.</strong> The packet gets a name, one or more named steps, and forms in the steps. After <strong>Save</strong>, nothing has been sent yet.</li>
+<li><strong>The school shares the packet with families.</strong> Each family gets its own link. By default Illumine emails it at once.</li>
+<li><strong>The family fills in the forms.</strong> The family's page shows a progress bar and marks the next form. The packet counts as <strong>Done</strong> when the last form is submitted, before the school has checked it.</li>
+<li><strong>The school checks the answers.</strong> Staff approve, reject or ask for changes on each form. If staff reject a form or ask for changes, the packet goes back to not finished.</li>
+<li><strong>The answers go to the inquiry.</strong> After <strong>Approve</strong>, Illumine asks whether to copy the answers to the inquiry. It does not happen without that question.</li>
+<li><strong>The packet does not admit the child.</strong> The inquiry's stage stays where it was until staff change it or click <strong>Create Student</strong> on the inquiry.</li>
+</ol>
+<h2>How schools describe enrollment packet problems, and what each one means</h2>
+<p>Schools use their own words for enrollment packets:</p>
+<ul>
+<li><strong>"Enrollment paperwork", "registration pack", "onboarding forms" or "one link for all forms":</strong> these mean an enrollment packet.</li>
+<li><strong>"I can't tick the family":</strong> the inquiry has no parent email, and the list says "No email recorded".</li>
+<li><strong>"The parent did not get it":</strong> the email went to spam or to an old address, or the packet was shared with the email box unticked. Copy the packet link and send it yourself.</li>
+<li><strong>"It says Done but I have not approved anything":</strong> <strong>Done</strong> means that the family submitted every form, not that the school approved them.</li>
+<li><strong>"The parent can't change the answers":</strong> a submitted form is closed for the family until staff click <strong>Request Changes</strong>.</li>
+<li><strong>"It says a tour is missing":</strong> a form in the packet contains a tour booking that the family did not complete.</li>
+<li><strong>"I added a form but the family does not see it":</strong> families who already finished get a new form only when <strong>Completed Inquiries</strong> is switched on.</li>
+</ul>
+<h2>How to create an enrollment packet</h2>
+<p>You create an enrollment packet on the <strong>Enrollment Packets</strong> page:</p>
+<p><img alt="Packet builder with the packet name, one step and the Add Form link" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-builder.png" /></p>
+<p>Screenshot: This shows the packet builder, where a packet gets its name, steps and forms.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Enrollment Packets</strong>.</li>
+<li>Click <strong>Create packet</strong>. The packet builder opens on the <strong>Steps</strong> tab with one empty step.</li>
+<li>Type a name for the packet. Families see this name in the email and on their page.</li>
+<li>Type a name for the step. Example: "Health papers".</li>
+<li>Click <strong>Add Form</strong> and choose a form. The form appears as a row in the step.</li>
+<li>Click <strong>Add a step</strong> if you want to group the forms into more steps.</li>
+<li>Click <strong>Save</strong>. Illumine shows "Saved" and goes back to the list of packets.</li>
+</ol>
+<p>What to know about the packet builder:</p>
+<ul>
+<li>If the packet or a step has no name, Illumine shows "Name the packet and every step before saving" and keeps nothing.</li>
+<li>The list under <strong>Add Form</strong> has a search box and shows the inquiry forms of your school. Each school names its own forms.</li>
+<li>A form can be in a packet once. A form that is already in the packet is not offered again.</li>
+<li>The trash icon on a form's row takes the form out of the packet.</li>
+<li>A step without a form can be saved, but families do not see that step.</li>
+<li>The arrow next to the packet name goes back. If you leave before <strong>Save</strong>, the change is lost, and Illumine does not ask first.</li>
+</ul>
+<h3>What the list of enrollment packets shows</h3>
+<p>The list on the <strong>Enrollment Packets</strong> page shows one row for each packet:</p>
+<p><img alt="List of enrollment packets with Sent To, Completed and Last Updated columns" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-list-complete.png" /></p>
+<p>Screenshot: This shows the <strong>Enrollment Packets</strong> page with one packet that a family has finished.</p>
+<ul>
+<li>Under the packet's name you see the number of steps and forms. Example: "Steps: 2 · Forms: 2".</li>
+<li><strong>Sent To</strong> is the number of families who have the packet.</li>
+<li><strong>Completed</strong> is how many of them have submitted every form. Example: "1/1".</li>
+<li><strong>Last Updated</strong> shows the date and the staff member of the last change.</li>
+<li>The tag "No forms yet" means that the packet is still empty.</li>
+<li>Clicking a row opens the packet on its <strong>Inquiries</strong> tab, which lists the families.</li>
+<li>Before the first packet exists, the page says "No packets yet" and "Group forms into steps and send families one link for all of them."</li>
+</ul>
+<h2>Send all enrollment forms together, for example a packet with 5 forms: from building to sending</h2>
+<p>An enrollment packet sends several forms with one link. Build it once, and then share it with each new family. The forms must be inquiry forms and must be published.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and click <strong>Enrollment Packets</strong>.</li>
+<li>Click <strong>Create packet</strong>, and type a name for the packet and for the step.</li>
+<li>Click <strong>Add Form</strong> and choose the first form. Repeat this for the other forms.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Back in the list, click <strong>Share</strong> on the packet's row.</li>
+<li>Tick the family. If it isn't in the list, change the date filter, which starts on <strong>This Month</strong>.</li>
+<li>Leave <strong>Email the packet to parents</strong> ticked, and click <strong>Share</strong>.</li>
+</ol>
+<p>The parent gets one email with one link and needs no login. The inquiry needs a parent email address, or the packet can't be shared. For children who are enrolled already, use <strong>Registration Process</strong> in <strong>Forms</strong> instead, because a packet takes only inquiry forms.</p>
+<h2>How to share an enrollment packet with families</h2>
+<p>You share an enrollment packet with the <strong>Share</strong> button on the packet's row:</p>
+<p><img alt="Share window of an enrollment packet with one family ticked and the email box ticked" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-share-ticked.png" /></p>
+<p>Screenshot: This shows the <strong>Share</strong> window of an enrollment packet with one family chosen.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Enrollment Packets</strong>.</li>
+<li>Click <strong>Share</strong> on the packet's row.</li>
+<li>Tick the families who should get the packet. If a family is missing, change the date filter, which starts on <strong>This Month</strong>.</li>
+<li>Leave <strong>Email the packet to parents</strong> ticked to send the link by email. Untick it to share the forms without an email.</li>
+<li>Click <strong>Share</strong>. The button shows how many families are ticked and stays grey until you tick one.</li>
+<li>Illumine shows how many families got it. Example: "Inquiries shared: 1 · Emailed: 1".</li>
+</ol>
+<p>What to know about sharing an enrollment packet:</p>
+<ul>
+<li>You can search for an inquiry and filter by stage and source. Admitted inquiries are in the list too.</li>
+<li>A family without a parent email has a grey tick box and the note "No email recorded". Add the email on the inquiry first.</li>
+<li>"This packet cannot be shared until all its forms are published" means that the packet has no form yet or holds a form that is not published.</li>
+<li>The email comes from noreply@myillumine.com with your school's name, and its subject is "[School] has shared [packet name] for [child]".</li>
+</ul>
+<h3>How to send an enrollment packet from one family's inquiry</h3>
+<p>You can also send an enrollment packet from the inquiry of one family:</p>
+<p><img alt="Send Enrollment Packet window on an inquiry with the Packet list and the email tick box" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/send-packet-from-inquiry.png" /></p>
+<p>Screenshot: This shows the <strong>Send Enrollment Packet</strong> window that opens on an inquiry.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Inquiries</strong> in the list under it.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Forms</strong> tab.</li>
+<li>Click <strong>Send Enrollment Packet</strong>.</li>
+<li>Choose the packet, and leave <strong>Email the packet to parents</strong> ticked or untick it.</li>
+<li>Click <strong>Share</strong>.</li>
+</ol>
+<p>If the inquiry has no parent email, Illumine shows "Not shared, no parent email: 1" and shares nothing. <strong>This happens even when the email box is unticked, so every packet needs a parent email.</strong></p>
+<h3>How to get the packet link and send it yourself</h3>
+<p>The packet link opens one family's packet without an email from Illumine, for example to send it by text message:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Enrollment Packets</strong>.</li>
+<li>Click the packet's row. The <strong>Inquiries</strong> tab lists the families.</li>
+<li>Click the three-dot menu (⋮) on the family's row.</li>
+<li>Click <strong>Copy packet link</strong>. Illumine shows "Please wait while we generate link" and then "Copied to clipboard".</li>
+<li>Paste the link into your own message.</li>
+</ol>
+<p>Each family has its own link, so do not send one family's link to another family.</p>
+<h2>What families see when they open an enrollment packet</h2>
+<p>Families open an enrollment packet from the email or the link, without signing in:</p>
+<p><img alt="Family's page of an enrollment packet with the progress bar and the next form" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-family-view.png" /></p>
+<p>Screenshot: This shows the page a family sees when it opens an enrollment packet.</p>
+<ul>
+<li>The page shows your school's name and logo, the packet's name and a progress bar. Example: "0/1 forms · 0%".</li>
+<li>The forms are listed under their steps. The form to fill in next has the tag "NEXT UP".</li>
+<li>Details that are already on the inquiry, such as the child's name, are filled in for the family.</li>
+<li>After the last form, the page says "All forms submitted".</li>
+<li>A submitted form is closed. The family can't open it again unless staff ask for changes.</li>
+</ul>
+<h3>Why a family can't submit a form that has a tour booking</h3>
+<p>A packet form with a <strong>Required</strong> tour booking can't be submitted until the family picks a tour time, even when every other answer is filled in:</p>
+<p><img alt="Packet form with the message Missing required details to schedule appointment" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-form-tour-error.png" /></p>
+<p>Screenshot: This shows the message a family gets when it submits a form without completing the tour booking.</p>
+<ul>
+<li>The family sees "Missing required details to schedule appointment".</li>
+<li>To finish, the family picks a date and time in the booking part and fills in its second step.</li>
+<li><strong>For a packet, use forms without a tour booking.</strong> Families who get a packet have often visited the school already, and they would have to book another tour to finish.</li>
+</ul>
+<h2>How to see which families have finished an enrollment packet</h2>
+<p>The <strong>Inquiries</strong> tab of an enrollment packet shows how far each family is:</p>
+<p><img alt="Inquiries tab of a packet with two families, their status and progress" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-two-families.png" /></p>
+<p>Screenshot: This shows the <strong>Inquiries</strong> tab of an enrollment packet with the status and progress of each family.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Enrollment Packets</strong>.</li>
+<li>Click the packet's row.</li>
+<li>Read <strong>Status</strong> and <strong>Progress</strong> on each family's row.</li>
+<li>Click the arrow on a family's row to see each form with its own tag.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Not Started</strong></td>
+<td>The family has no finished form. This also shows when the school sent back the family's submitted form.</td>
+</tr>
+<tr>
+<td><strong>In Progress</strong></td>
+<td>Some forms are submitted, and at least one is not. Example: progress "1/2".</td>
+</tr>
+<tr>
+<td><strong>Done</strong></td>
+<td>The family submitted every form. The school may still have to check them.</td>
+</tr>
+</tbody>
+</table>
+<p>When a family finishes, Illumine adds "Enrollment packet completed" to the activity list of the inquiry.</p>
+<h3>The three-dot menu on a family's row</h3>
+<p>The three-dot menu (⋮) on a family's row in an enrollment packet has these options:</p>
+<p><img alt="Three-dot menu of a family in a packet with Remind, View Profile, Copy packet link and Remove" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-family-menu.png" /></p>
+<p>Screenshot: This shows the three-dot menu on a family's row in an enrollment packet.</p>
+<ul>
+<li><strong>Remind</strong> sends the packet email again at once, without a question. The email has the same words as the first one. The option is gone once the family is <strong>Done</strong>.</li>
+<li><strong>View Profile</strong> opens the family's inquiry in a new browser tab.</li>
+<li><strong>Copy packet link</strong> copies this family's own link.</li>
+<li><strong>Remove</strong> takes the packet away from this family and deletes the answers. Read "How to remove a family, a form or a whole enrollment packet" before you use it.</li>
+</ul>
+<h2>How to check, approve or send back a form in an enrollment packet</h2>
+<p>Submitted forms in an enrollment packet are checked one by one on the <strong>Inquiries</strong> tab of the packet:</p>
+<p><img alt="Submitted form in a packet with the Approve, Request Changes and Reject buttons" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-review-buttons.png" /></p>
+<p>Screenshot: This shows a submitted form in an enrollment packet with the buttons to check it.</p>
+<ol>
+<li>Open the packet and click the arrow on the family's row.</li>
+<li>Click the form's name to read the answers.</li>
+<li>Click <strong>Approve</strong>, <strong>Request Changes</strong> or <strong>Reject</strong>.</li>
+</ol>
+<p>What each button does:</p>
+<ul>
+<li><strong>Approve</strong> accepts the form at once. Then Illumine asks "Do you want to sync form values with entity profile?" <strong>Yes</strong> copies the answers to the inquiry and shows "Successfully synced!". <strong>No</strong> closes the question. The tick box "Copy files, if any, to the Inquiry profile." is ticked already.</li>
+<li><strong>Request Changes</strong> asks for a reason and opens the form again for the family. The family sees the reason and its earlier answers. The form's tag becomes "In-Review".</li>
+<li><strong>Reject</strong> asks for a reason and refuses the form. The family can read the form and the reason but has no button to send it again. To let the family correct it, click <strong>Request Changes</strong>.</li>
+</ul>
+<p><strong>Illumine does not email the family when staff click Request Changes.</strong> Tell the family yourself, or use <strong>Remind</strong> in the three-dot menu on the family's row.</p>
+<p>The reason is required for both buttons. If it is empty, Illumine shows "Reason is required."</p>
+<h2>How to add a form to an enrollment packet that families already have</h2>
+<p>When you add a form to an enrollment packet that is already shared, Illumine asks who should get it:</p>
+<p><img alt="Window You added a form with switches for pending and completed inquiries" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-you-added-form.png" /></p>
+<p>Screenshot: This shows the window that opens when a form is added to a shared enrollment packet.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Enrollment Packets</strong>.</li>
+<li>Click the packet's row, and then the <strong>Steps</strong> tab.</li>
+<li>Click <strong>Add Form</strong>, choose the form, and click <strong>Save</strong>. The window "You added [form name]" opens.</li>
+<li>Choose who gets the form, and click <strong>Save</strong> in the window. If you leave before this, the form is not added.</li>
+</ol>
+<ul>
+<li><strong>Pending Inquiries</strong> are families who are still filling in the packet. The switch is on. The form appears on the link they already have.</li>
+<li><strong>Completed Inquiries</strong> are families who already finished. The switch is off, so they stay <strong>Done</strong> and do not get the new form. If you switch it on, they go back to not finished. Example: "1/1" becomes "1/2".</li>
+<li><strong>Email them that a form was added</strong> is ticked for each group that is switched on. Pending families get the normal packet email again; its text does not say that a form was added. For families who had finished, tell them yourself as well, so that nobody waits.</li>
+</ul>
+<p>If a finished family gets the form although <strong>Completed Inquiries</strong> was off, the same form was in the packet before and is still open on the inquiry. Open the inquiry, click <strong>Forms</strong>, click the three-dot menu (⋮) next to that form and click <strong>Unshare</strong>.</p>
+<h2>How to remove a family, a form or a whole enrollment packet</h2>
+<p>Removing something from an enrollment packet has different results, depending on what you remove:</p>
+<p><img alt="Question before removing a family from an enrollment packet" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-remove-family-question.png" /></p>
+<p>Screenshot: This shows the question that Illumine asks before a family is removed from an enrollment packet.</p>
+<table>
+<thead>
+<tr>
+<th>What you remove</th>
+<th>Where</th>
+<th>Does Illumine ask first?</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A family</td>
+<td><strong>Remove</strong> in the three-dot menu on the family's row</td>
+<td>Yes</td>
+<td>The family's forms in this packet and the submitted answers are deleted for good, and the link stops working.</td>
+</tr>
+<tr>
+<td>A form</td>
+<td>The trash icon on the form's row on the <strong>Steps</strong> tab, then <strong>Save</strong></td>
+<td>No</td>
+<td>Families no longer see the form in the packet. A form that was still open stays under <strong>Pending Forms</strong> on the inquiry until you unshare it there.</td>
+</tr>
+<tr>
+<td>The whole packet</td>
+<td><strong>Delete</strong> in the three-dot menu on the packet's row</td>
+<td>Yes</td>
+<td>"Inquiries who already have this packet can still finish it with their link. It can no longer be shared."</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Removing a family deletes its answers and can't be undone.</strong> Open each submitted form and download its PDF first if you need to keep it.</p>
+<h2>How to copy an enrollment packet to your other centers</h2>
+<p>An enrollment packet can be copied to your other centers with <strong>Copy to multiple campuses</strong> in the three-dot menu (⋮) on the packet's row:</p>
+<p><img alt="Three-dot menu of an enrollment packet with Edit, Copy to multiple campuses and Delete" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/packet-menu.png" /></p>
+<p>Screenshot: This shows the three-dot menu on a packet's row on the <strong>Enrollment Packets</strong> page.</p>
+<ul>
+<li><strong>Edit</strong> opens the packet in the builder.</li>
+<li><strong>Copy to multiple campuses</strong> opens the window <strong>Assign to Campuses</strong>. Tick the centers and click <strong>Save</strong>. The option says "campuses" when the school has the Montessori framework turned on.</li>
+<li><strong>Delete</strong> stops further sharing of the packet. Families who already have it can still finish.</li>
+</ul>
+<h2>How an enrollment packet connects to other parts of Illumine</h2>
+<p>The rules in this list show how enrollment packets work with other parts of Illumine:</p>
+<ul>
+<li><strong>Depends on inquiry forms:</strong> a packet holds forms from the <strong>Inquiry Forms</strong> page, so a form must be made and published there first.</li>
+<li><strong>Depends on the inquiry:</strong> a packet is shared with an inquiry, and the inquiry must have a parent email.</li>
+<li><strong>Changes the inquiry's forms:</strong> each form of a shared packet also appears on the <strong>Forms</strong> tab of the inquiry, where one form can be unshared.</li>
+<li><strong>Does not change the stage:</strong> a finished packet does not move the inquiry to <strong>Admitted</strong>.</li>
+<li><strong>After admission:</strong> the packet's forms stay visible on the student's <strong>Forms</strong> tab under <strong>Inquiry Forms</strong>, not under <strong>Student Forms</strong>.</li>
+<li><strong>Where the line is:</strong> to send one form, use <strong>Share Form</strong> on the inquiry; use a packet when a family needs two or more forms.</li>
+</ul>
+<h2>Enrollment packet settings: what the school chooses and what is fixed</h2>
+<p>The table shows what a school chooses for an enrollment packet and what Illumine fixes:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Default</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Packet name, step names, order of steps</td>
+<td>Empty, one step</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Forms in the packet</td>
+<td>None</td>
+<td>Yes, each form once</td>
+</tr>
+<tr>
+<td><strong>Email the packet to parents</strong></td>
+<td>Ticked</td>
+<td>Yes, each time you share</td>
+</tr>
+<tr>
+<td>New form for pending families</td>
+<td>On</td>
+<td>Yes, each time you add a form</td>
+</tr>
+<tr>
+<td>New form for completed families</td>
+<td>Off</td>
+<td>Yes, each time you add a form</td>
+</tr>
+<tr>
+<td>Words of the packet email</td>
+<td>Set by Illumine</td>
+<td>No option on the <strong>Enrollment Packets</strong> page</td>
+</tr>
+<tr>
+<td>A parent email on the inquiry</td>
+<td>Needed</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2>When an enrollment packet doesn't work as expected</h2>
+<h3>The family did not get the enrollment packet email</h3>
+<p>If the family did not get the enrollment packet email, first check the parent's email address on the inquiry, and ask the family to look in the spam folder for noreply@myillumine.com. Then open the packet, click the three-dot menu (⋮) on the family's row, and click <strong>Remind</strong> to send it again or <strong>Copy packet link</strong> to send the link yourself.</p>
+<h3>"Not shared, no parent email"</h3>
+<p>The message "Not shared, no parent email: [number]" means that this number of inquiries has no parent email. Open the inquiry, click the pencil icon next to <strong>Details</strong>, type the parent's <strong>Email</strong>, click <strong>Save</strong>, and share the packet again.</p>
+<h3>The packet went from Done back to Not Started</h3>
+<p>An enrollment packet goes back from <strong>Done</strong> when staff click <strong>Request Changes</strong> or <strong>Reject</strong> on a form, or when a form was added with <strong>Completed Inquiries</strong> switched on. After <strong>Request Changes</strong>, the family finishes the open form, and the packet is <strong>Done</strong> again. After <strong>Reject</strong>, the family can't send the form again, so click <strong>Request Changes</strong> on it first.</p>
+<h3>A form was removed from the packet but is still pending</h3>
+<p>A form that was taken out of an enrollment packet stays under <strong>Pending Forms</strong> on the inquiry. Open the inquiry, click <strong>Forms</strong>, click the three-dot menu (⋮) next to the form, and click <strong>Unshare</strong>. Illumine asks "Are you sure?" and then shows "Successfully Unshared!".</p>
+<h2>Questions about enrollment packets this article does not answer</h2>
+<ul>
+<li>Are the answers kept when a form that a family already submitted is taken out of the packet?</li>
+<li>How do I build the forms that go into a packet? "Inquiries: How do I make an inquiry form, put it on our website and find what families sent?" has the steps.</li>
+</ul>
+</body>
+</html>

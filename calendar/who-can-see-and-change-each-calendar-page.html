@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: who can see and change each Calendar page</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a24-calendar-who-can-see-and-change-each-calendar-page">Calendar: who can see and change each Calendar page</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Calendar permissions in Access Control, what a role sees with and without each one, and how to test a role<br /> See also: Calendar: every Calendar message and what it means; Attendance: staff time off, leave policy, holidays and weekends</p>
+<p>Use this article to decide which roles can open and change each page under <strong>Calendar</strong>, and to fix a missing page or button. It is for people who manage roles on the Illumine website at US schools.</p>
+<h2 id="a24-customer-questions-about-calendar-permissions">Customer questions about Calendar permissions</h2>
+<p>School staff ask these questions about access to the <strong>Calendar</strong> pages:</p>
+<ul>
+<li>"I have no permission to add a holiday."</li>
+<li>"A teacher can't access the whole calendar."</li>
+<li>"Teachers should see the schedule but not change it."</li>
+<li>"How do I stop staff from changing the menu?"</li>
+<li>"The kitchen should record meals and nothing else."</li>
+</ul>
+<h2 id="a24-short-answer-about-calendar-permissions">Short answer about Calendar permissions</h2>
+<p>Calendar permissions are in <strong>Settings</strong> under <strong>Access Control</strong>: choose the role, click <strong>Calendar</strong>, tick what the role needs and click <strong>Save</strong>. <strong>School Calendar</strong>, <strong>Student Schedule</strong> and <strong>Staff Schedule</strong> disappear from the menu for a role without their view permission. <strong>Staff Holidays</strong>, <strong>Birthdays</strong> and the menu part of <strong>Meal Planner</strong> have no permission under <strong>Calendar</strong>, so each role sees them. A role that doesn't manage staff leave can read the staff holidays and can't change them.</p>
+<h2 id="a24-who-can-use-calendar-permissions-and-where">Who can use Calendar permissions and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website whose role can open <strong>Access Control</strong>.</li>
+<li><strong>Works per role:</strong> a permission is for all staff with the role, not for one person. For one person, give the person another role.</li>
+</ul>
+<h2 id="a24-how-calendar-permissions-work">How Calendar permissions work</h2>
+<p>Each permission shows or hides a page or a button. A role without the permission for a button doesn't see the button. The spelling "calender" in the names is Illumine's own. The table below shows what each Calendar permission gives:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Page</th>
+<th>Permission</th>
+<th>What the role can do with it</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>School Calendar</strong></td>
+<td><strong>View calender page</strong></td>
+<td>Open the page and read entries, also entries that are <strong>Staff Only</strong></td>
+</tr>
+<tr class="even">
+<td><strong>School Calendar</strong></td>
+<td><strong>Create new calender</strong></td>
+<td><strong>Add</strong> and <strong>Bulk upload</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>School Calendar</strong></td>
+<td><strong>Edit calender details</strong></td>
+<td><strong>Edit</strong> under <strong>Actions</strong></td>
+</tr>
+<tr class="even">
+<td><strong>School Calendar</strong></td>
+<td><strong>Delete calender</strong></td>
+<td><strong>Delete</strong> under <strong>Actions</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>School Calendar</strong></td>
+<td><strong>Comment on calender</strong></td>
+<td>Open and write comments</td>
+</tr>
+<tr class="even">
+<td><strong>School Calendar</strong></td>
+<td><strong>Add media to calender details</strong></td>
+<td>Add pictures or files to an entry</td>
+</tr>
+<tr class="odd">
+<td><strong>Student Schedule</strong></td>
+<td><strong>View student schedule</strong></td>
+<td>Read the plan of each room</td>
+</tr>
+<tr class="even">
+<td><strong>Student Schedule</strong></td>
+<td><strong>Add or edit student schedule details</strong></td>
+<td><strong>Add Schedule</strong>, <strong>Add Schedule using excel</strong> and the pencil icon</td>
+</tr>
+<tr class="odd">
+<td><strong>Student Schedule</strong></td>
+<td><strong>Delete student schedule</strong></td>
+<td>The trash icon and <strong>Delete Schedule for Multiple Days</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Staff Schedule</strong></td>
+<td><strong>View staff schedule</strong></td>
+<td>Read the shifts of all staff, and <strong>Export</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Staff Schedule</strong></td>
+<td><strong>Add, update or delete my own schedule</strong></td>
+<td><strong>+ Add Schedule</strong> and changes for the person's own shifts</td>
+</tr>
+<tr class="even">
+<td><strong>Staff Schedule</strong></td>
+<td><strong>Add, update or delete other staff members schedule</strong></td>
+<td>The same for all staff, with the import and <strong>Manage breaks</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>Staff Schedule</strong></td>
+<td><strong>Request staff schedule changes</strong></td>
+<td><strong>Requests</strong>, with the person's own requests</td>
+</tr>
+<tr class="even">
+<td><strong>Staff Schedule</strong></td>
+<td><strong>Approve or transfer staff schedule</strong></td>
+<td>Approve and reject requests of all staff</td>
+</tr>
+<tr class="odd">
+<td><strong>Meal Planner</strong></td>
+<td><strong>Manage meals served</strong></td>
+<td>The tab <strong>Record Meals Served</strong></td>
+</tr>
+<tr class="even">
+<td><strong>Meal Planner</strong></td>
+<td><strong>Manage claims</strong></td>
+<td>The tab <strong>Claims</strong> and the gear icon with the settings and rates</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a24-how-a-calendar-permission-works-from-start-to-finish">How a Calendar permission works from start to finish</h2>
+<p>A change of Calendar permissions follows this chain:</p>
+<ol type="1">
+<li><strong>A person who manages roles ticks the permission.</strong> Nothing changes until <strong>Save</strong> is clicked.</li>
+<li><strong>Illumine saves the role.</strong> The message is "Successfully updated permission lists &amp; user roles".</li>
+<li><strong>Staff with the role see the change after a reload.</strong> A page that was open keeps its old buttons until then.</li>
+<li><strong>A missing view permission removes the page from the menu.</strong> A saved link opens the <strong>Dashboard</strong> with "You don't have permission to view this page."</li>
+<li><strong>A missing button permission hides the button.</strong> The page itself still opens.</li>
+<li><strong>The change is undone in the same place.</strong> Tick or untick the permission again and save.</li>
+</ol>
+<h2 id="a24-how-schools-describe-calendar-access-problems-and-what-each-one-means">How schools describe Calendar access problems, and what each one means</h2>
+<p>Schools use their own words for access problems:</p>
+<ul>
+<li><strong>"The page isn't in my menu":</strong> the view permission is missing.</li>
+<li><strong>"I can see it but there's no Add button":</strong> the permission to create is missing.</li>
+<li><strong>"I can't open the comments":</strong> the role has no <strong>Comment on calender</strong>. The message is "You don't have the permission to view comments".</li>
+<li><strong>"A teacher sees everybody's shifts":</strong> <strong>View staff schedule</strong> shows all staff. There is no permission for seeing only the own shifts.</li>
+<li><strong>"I want to lock the menu":</strong> there is no permission for planning menus, so agree in the team who changes them.</li>
+<li><strong>"I gave the permission and nothing changed":</strong> <strong>Save</strong> was not clicked, the person has another role, or the page was not reloaded.</li>
+</ul>
+<h2 id="a24-how-calendar-permissions-connect-to-other-parts-of-illumine">How Calendar permissions connect to other parts of Illumine</h2>
+<p>These rules show how Calendar permissions work with other features:</p>
+<ul>
+<li><strong>Depends on roles:</strong> the permissions belong to the roles in <strong>Access Control</strong> under <strong>Settings</strong>, and each staff member has a role on the profile.</li>
+<li><strong>Is separate from time off:</strong> the rights for staff leave are under <strong>Staff Attendance</strong>, in the group <strong>Staff Leaves</strong>, in <strong>Access Control</strong>. A role without them sees the staff holidays and has no <strong>Add Holiday</strong> button.</li>
+<li><strong>Is separate from tours:</strong> tour calendars have their own group, <strong>Tour Management</strong>.</li>
+<li><strong>Does not control parents:</strong> what a family member sees in the parent app depends on that person's own permissions in the app.</li>
+<li><strong>Read more:</strong> "Center Management: choose what each role can do with children, staff, rooms and groups" explains the permissions for children, staff and rooms.</li>
+</ul>
+<h2 id="a24-how-to-change-what-a-role-can-do-in-calendar">How to change what a role can do in Calendar</h2>
+<p>To change Calendar permissions:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>Calendar</strong> in the list on the left.</li>
+<li>Click <strong>School Calendar</strong>, <strong>Student Schedule</strong>, <strong>Staff Schedule</strong> or <strong>Meal Planner</strong> to open the group.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/xditr3.png" alt="Access Control with the Calendar group open: Student Schedule, Staff Schedule and Meal Planner permissions" /></p>
+<p>Screenshot: This shows the <strong>Calendar</strong> permissions of one role, reached by going to <strong>Settings</strong>, clicking <strong>Access Control</strong> and clicking <strong>Calendar</strong>.</p>
+<ul>
+<li><strong>List on the left:</strong> the areas of Illumine. <strong>Calendar</strong> is chosen.</li>
+<li><strong>Group name with an arrow:</strong> opens and closes the permissions of one page.</li>
+<li><strong>Blue tick:</strong> the role has the permission.</li>
+<li><strong>Empty box:</strong> the role doesn't have it.</li>
+<li><strong>Select All next to a group:</strong> ticks or unticks the whole group.</li>
+<li><strong>Cancel:</strong> leaves without saving.</li>
+<li><strong>Save:</strong> saves the role.</li>
+</ul>
+<ol start="6" type="1">
+<li>Tick or untick the permissions.</li>
+<li>Click <strong>Save</strong>. The message "Successfully updated permission lists &amp; user roles" shows.</li>
+<li>Ask the staff member to reload the page.</li>
+</ol>
+<h2 id="a24-how-to-check-what-a-role-sees">How to check what a role sees</h2>
+<p>To see the website as a role sees it:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>View as this role</strong>. A bar at the top says "You are viewing the app as [role]. Any changes you make are still saved under your own access."</li>
+<li>Click <strong>Calendar</strong> in the menu and open the pages.</li>
+<li>Click <strong>Exit view</strong> in the bar when you are done.</li>
+</ol>
+<h2 id="a24-calendar-permission-examples">Calendar permission examples</h2>
+<p>The table below shows permissions that fit common jobs; each school decides for itself:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Job</th>
+<th>Permissions to tick</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Teacher who reads the calendar and plans the room</td>
+<td><strong>View calender page</strong>, <strong>Comment on calender</strong>, <strong>View student schedule</strong>, <strong>Add or edit student schedule details</strong></td>
+</tr>
+<tr class="even">
+<td>Person who plans shifts</td>
+<td><strong>View staff schedule</strong>, <strong>Add, update or delete other staff members schedule</strong>, <strong>Approve or transfer staff schedule</strong></td>
+</tr>
+<tr class="odd">
+<td>Teacher who may ask for a shift change</td>
+<td><strong>View staff schedule</strong>, <strong>Request staff schedule changes</strong></td>
+</tr>
+<tr class="even">
+<td>Kitchen or cook who records meals</td>
+<td><strong>Manage meals served</strong>; planning the menu on the website needs no permission</td>
+</tr>
+<tr class="odd">
+<td>Person who files the food program claim</td>
+<td><strong>Manage meals served</strong> and <strong>Manage claims</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="a24-calendar-permission-limits-and-workarounds">Calendar permission limits and workarounds</h2>
+<ul>
+<li><strong>Meal Planner</strong>, <strong>Birthdays</strong> and <strong>Staff Holidays</strong> can't be hidden with a Calendar permission. A role without any Calendar permission still sees the menu, the foods and the templates in <strong>Meal Planner</strong>.</li>
+<li>A role with <strong>View staff schedule</strong> sees the shifts of all staff, and also <strong>TIME OFF</strong> with the reason of the leave. To keep these private, don't tick it, and send each person their hours.</li>
+<li>Give the view permission together with the others. A role that can create entries but has no <strong>View calender page</strong> can't open the page.</li>
+</ul>
+<h2 id="a24-when-a-calendar-permission-doesnt-work-as-expected">When a Calendar permission doesn't work as expected</h2>
+<h3 id="a24-a-teacher-cant-edit-the-menu">"My teacher can't edit the menu"</h3>
+<p>No permission in <strong>Access Control</strong> switches menu editing on or off, so there is nothing to tick for it. A staff member who can open <strong>Meal Planner</strong> on the website can change the menu. Check these causes instead:</p>
+<ul>
+<li><strong>The week is wrong:</strong> open the room and the week that should change. Click <strong>+ Add</strong> next to the meal, also when it has food, tick or untick foods, and click <strong>Save All Meals</strong>. No message shows after saving.</li>
+<li><strong>The food is missing from the list:</strong> add it to the <strong>Food Library</strong> first.</li>
+<li><strong>The tab Record Meals Served or Claims is missing:</strong> these two tabs do need a permission, <strong>Manage meals served</strong> and <strong>Manage claims</strong>.</li>
+</ul>
+<h3 id="a24-can-only-the-cook-change-the-menu">"Can only the cook change the menu?"</h3>
+<p>No permission limits the menu on the website to one role. Each role that opens the website can add foods, import, copy, apply templates and clear weeks in <strong>Meal Planner</strong>, also a role without any Calendar permission. <strong>Manage meals served</strong> gives only the tab <strong>Record Meals Served</strong>. Agree in the team who changes the menu, and keep a copy with <strong>Save As Template</strong>.</p>
+<h3 id="a24-i-dont-have-permission-to-view-the-comments-of-an-event">"I don't have permission to view the comments of an event"</h3>
+<p>The comments of a <strong>School Calendar</strong> entry need the permission <strong>Comment on calender</strong> (spelled this way in Illumine). It is not under <strong>Parent communication</strong>. Someone who manages roles gives it:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>Calendar</strong> in the list on the left.</li>
+<li>Open <strong>School Calendar</strong>, tick <strong>Comment on calender</strong> and click <strong>Save</strong>.</li>
+<li>Ask the person to reload the page.</li>
+</ol>
+<h3 id="a24-i-ticked-the-permission-and-the-person-still-cant-see-the-page">"I ticked the permission and the person still can't see the page"</h3>
+<p>A Calendar permission that seems not to work was saved on another role or not saved. Open the person's profile and read the role, then open <strong>Access Control</strong> in <strong>Settings</strong>, choose this role, click <strong>Calendar</strong>, check the tick, click <strong>Save</strong> and ask the person to reload the page.</p>
+<h2 id="a24-questions-about-calendar-permissions-this-article-does-not-answer">Questions about Calendar permissions this article does not answer</h2>
+<ul>
+<li>Which role should a person have? The school decides.</li>
+<li>How are roles created? "Settings: How do I add, change or delete a staff role?" explains it.</li>
+</ul>
+</body>
+</html>

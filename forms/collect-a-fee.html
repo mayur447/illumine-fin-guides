@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Forms: How do I collect a fee with a form?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="fee">Forms: How do I collect a fee with a form?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-30</p>
+<p>Owns: Enable Fee, payment mode, amount, invoice created by a form, what reject does to the invoice</p>
+<p>See also: Forms: How do I create a form and add questions?; Forms: How do I check, approve or send back a form that a family filled in?</p>
+<p>Use this article to add a fee to a form, for example a registration fee or the price of a camp, and to know when Illumine bills the family. It is for school staff in the US on the Illumine website.</p>
+<h2>Customer questions about fees in a form</h2>
+<p>School staff ask these questions about fees in a form:</p>
+<ul>
+<li>Can I take a registration fee in the form?</li>
+<li>When does the parent get the invoice?</li>
+<li>Can I add two payments to one form?</li>
+<li>I rejected the form. Is the invoice gone?</li>
+<li>Can the parent pay by check or cash?</li>
+<li>Why is there no Save Draft button in the form?</li>
+<li>How do I change the amount?</li>
+<li>Can I make payment mandatory before a form can be submitted?</li>
+</ul>
+<h2>Short answer about fees in a form</h2>
+<p>To collect a fee, add <strong>Enable Fee</strong> from the group <strong>Advanced</strong> in the form builder, choose the payment mode and set the amount. <strong>When the family clicks Submit, Illumine creates the invoice and emails it at once, before your school approves the form.</strong> Rejecting the form does not cancel the invoice. A form can have one payment box, and the box can have several charges.</p>
+<h2>Who can use fees in a form and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff whose role can add or update student forms, on the Illumine website.</li>
+<li><strong>Audience:</strong> student forms. The Inquiries Guide explains a fee in an inquiry form.</li>
+<li><strong>Does not apply to:</strong> staff forms. A copy for staff loses the payment box.</li>
+</ul>
+<h2>How a form with a fee works from start to finish</h2>
+<p>A form with a fee always follows this chain:</p>
+<ol>
+<li><strong>You add the payment box and the amount.</strong> The amount comes from the items in your billing setup.</li>
+<li><strong>You publish and share the form.</strong> Nothing is billed yet.</li>
+<li><strong>The family sees the fee in the form</strong> with the heading "Payment required" and the amount.</li>
+<li><strong>The family clicks Submit.</strong> The invoice is created with the status <strong>Due</strong>, and the family gets it by email as a PDF. The due date is one day after the family submitted the form.</li>
+<li><strong>You record the payment</strong> on the invoice, if the family pays you directly. With <strong>Offline</strong>, the invoice stays <strong>Due</strong> until you do this.</li>
+<li><strong>You approve the form.</strong> This does not change the invoice.</li>
+<li><strong>If you send the form back, the family corrects the same form,</strong> and no second invoice is created.</li>
+<li><strong>If you reject the form, the invoice stays due.</strong> Void it under <strong>Tuition &amp; Billing</strong> if the family should not pay.</li>
+</ol>
+<h2>How schools describe fees in a form, and what each one means</h2>
+<p>Schools use their own words for fees in a form:</p>
+<ul>
+<li><strong>"The parent was billed before we approved":</strong> this is how it works. The invoice comes with <strong>Submit</strong>.</li>
+<li><strong>"The child is not coming, but the parent still has an invoice":</strong> the form was rejected, and the invoice was not voided.</li>
+<li><strong>"Payment details are missing in the invoice field":</strong> the payment box has no amount. Click the pencil icon (✎) next to <strong>Amount</strong> and add an item.</li>
+<li><strong>"Unshare does nothing":</strong> the invoice of the form still exists, paid or unpaid. Void it first, and then unshare the form.</li>
+<li><strong>"The parent can't save the form for later":</strong> a form with a fee has no <strong>Save Draft</strong>.</li>
+<li><strong>"The family sent the corrected form. Is it billed twice?":</strong> no. When a family corrects the same form after <strong>Request Changes</strong>, no second invoice is created. A family that starts a new form instead gets a new invoice. Void the invoice of the form that you don't need.</li>
+<li><strong>"I need two different fees":</strong> add a second charge in the same payment box with <strong>Add Charge</strong>, or make two forms.</li>
+</ul>
+<h2>How to add a fee to a form</h2>
+<p>You add the payment box in the form builder:</p>
+<ol>
+<li>Click <strong>Enable Fee</strong> in the group <strong>Advanced</strong> and double-click it, or drag it into the form.</li>
+<li>Click the box <strong>Payments</strong>.</li>
+<li>Choose <strong>Online</strong>, <strong>Offline</strong> or <strong>Both</strong>.</li>
+<li>Click the text or the pencil icon (✎) next to <strong>Amount</strong>.</li>
+<li>Choose the item, the quantity and the price, and click <strong>Save</strong>.</li>
+<li>Click <strong>Save</strong> in the form. If the form is already live, there is no <strong>Save</strong> button for a draft: click <strong>Publish</strong>, <strong>Next</strong> and <strong>Save</strong> instead.</li>
+</ol>
+<p><img alt="Payments box in the form builder with the payment mode" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/payments.png" /></p>
+<p>Screenshot: This shows the box <strong>Payments</strong> in the form builder.</p>
+<ul>
+<li><strong>Payments:</strong> click the box to open it. It is closed when you open the form.</li>
+<li><strong>Online:</strong> the family pays in Illumine. Your school's online payments must be set up for this, and for <strong>Both</strong>. The family submits the form first and pays after that, so <strong>Online</strong> does not make the payment mandatory.</li>
+<li><strong>Offline:</strong> the family pays you directly, for example by check. This is the default.</li>
+<li><strong>Both:</strong> offers online payment and shows the offline message.</li>
+<li><strong>Offline Payment Message:</strong> the text that families read for <strong>Offline</strong> and <strong>Both</strong>. Empty means "Payment will be collected offline by the school".</li>
+<li><strong>Online Payment Message:</strong> shows instead when you choose <strong>Online</strong>. It is optional, and you can write your own text for families in it.</li>
+<li><strong>Amount:</strong> the total of the charges.</li>
+<li><strong>Trash icon:</strong> removes the payment box. <strong>Enable Fee</strong> is then back in the left panel.</li>
+</ul>
+<h2 id="n66-mandatory-payment">Make payment mandatory before a registration or enquiry form can be submitted: is it possible?</h2>
+<p><strong>No. Illumine has no option to make the payment mandatory before a form can be submitted, also not with Online.</strong> The <strong>Payments</strong> box has no <strong>Required</strong> switch. With <strong>Online</strong>, the family clicks <strong>Submit</strong> first, and the payment page comes after that. A family that closes or reloads the payment page has sent the form without paying, and its invoice stays <strong>Due</strong>. With <strong>Offline</strong>, the family sends the form and pays the school directly.</p>
+<p>What to do when a family sent the form without paying the fee:</p>
+<ul>
+<li><strong>A new family that is not enrolled yet:</strong> it can't go back to the payment page, and the emailed invoice has no link to pay online. Take the payment another way, for example by check, and record it on the invoice that the form already made. For an inquiry form, this invoice is on the <strong>Invoices</strong> tab of the family's inquiry, not on the <strong>Invoices</strong> page under <strong>Tuition &amp; Billing</strong>. Use the steps below, and don't create a second invoice for the same fee.</li>
+<li><strong>A child who is enrolled:</strong> the unpaid fee is an invoice in the parent app. The parent can pay it there if your school takes online payments.</li>
+</ul>
+<p>To record the payment of a new family on the invoice of its form:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Inquiries</strong> in the list under it.</li>
+<li>Click the child's name. If the child isn't in the list, change the date filter <strong>This Month</strong>.</li>
+<li>Click the <strong>Invoices</strong> tab, and click the invoice. An unpaid fee shows <strong>Due</strong>.</li>
+<li>Click <strong>Record Payment</strong>.</li>
+<li>Check the <strong>Amount</strong>, and choose the <strong>Payment Mode</strong> and the <strong>Payment Date</strong>.</li>
+<li>Choose <strong>Yes</strong> or <strong>No</strong> for <strong>Email receipt to parent</strong>.</li>
+<li>Click <strong>Record Payment</strong>. The message is "Payment recorded", and the invoice shows <strong>Paid</strong>.</li>
+</ol>
+<p>To make sure that you get the fee, check that the invoice shows <strong>Paid</strong> before you give the family a place or approve the form. You can also write this rule in the form with the question type <strong>Instruction</strong>.</p>
+<h2>A form with a fee, from start to finish</h2>
+<p>To collect money with a form, for example a trip or a registration fee, add <strong>Enable Fee</strong> to it:</p>
+<ol>
+<li>Click <strong>Forms</strong> in the left menu, and then <strong>All Forms</strong>.</li>
+<li>Click the three-dot menu (⋮) on the form's row, and click <strong>Edit Form</strong>. For a new form, click <strong>Create Form</strong> instead.</li>
+<li>Double-click <strong>Enable Fee</strong> in the group <strong>Advanced</strong>.</li>
+<li>Click the box <strong>Payments</strong>, and choose <strong>Online</strong>, <strong>Offline</strong> or <strong>Both</strong>.</li>
+<li>Click the pencil icon (✎) next to <strong>Amount</strong>, choose the item, the quantity and the price, and click <strong>Save</strong>.</li>
+<li>Click <strong>Save</strong> in the form. If the form is already live, click <strong>Publish</strong>, <strong>Next</strong> and <strong>Save</strong> instead.</li>
+<li>Share the form from its row with <strong>Share</strong> and <strong>Share With Students</strong>.</li>
+</ol>
+<p><strong>Online</strong> and <strong>Both</strong> need online payments to be set up for the school. <strong>Offline</strong> means that the family pays the school directly, for example with a check.</p>
+<h2>How to set the charges of a form</h2>
+<p>The window <strong>Edit Fee</strong> works like a small invoice. You open it from the box <strong>Payments</strong> of the form, with the pencil icon (✎) next to <strong>Amount</strong>:</p>
+<p><img alt="Edit Fee window with two charges" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/edit-fee.png" /></p>
+<p>Screenshot: This shows the window <strong>Edit Fee</strong> after a click on <strong>Add Charge</strong>.</p>
+<ul>
+<li><strong>Item Name:</strong> the item from your billing setup, for example a registration fee. It must be chosen before <strong>Quantity</strong> and <strong>Unit Price</strong> can be changed.</li>
+<li><strong>Quantity and Unit Price:</strong> the number and the price of one.</li>
+<li><strong>Box below the item:</strong> the description that shows on the invoice.</li>
+<li><strong>Add Discount / Tax:</strong> adds a discount or a tax to this charge.</li>
+<li><strong>Trash icon:</strong> removes the charge.</li>
+<li><strong>Add Charge:</strong> adds another charge to the same invoice.</li>
+<li><strong>Invoice Discount:</strong> a discount on the whole amount.</li>
+<li><strong>School Notes:</strong> for your team. Parents can't see them.</li>
+<li><strong>Parent Notes:</strong> parents can read them.</li>
+</ul>
+<h2 id="n24-fee-in-preview">The payment is missing in the preview of a form, or I can't pay in the preview</h2>
+<p>The preview of a form shows the fee under the heading <strong>Payment Required</strong> at the end of the form, with the total amount. It has no button to pay and no <strong>Submit</strong>, because the banner says "This is just a preview of the actual form and therefore does not allow submission". With the payment mode <strong>Offline</strong>, the text under the amount is "Payment will be collected offline by the school".</p>
+<p>When there is no <strong>Payment Required</strong> in the preview at all, the form has no payment box yet: open the form with <strong>Edit Form</strong>, add <strong>Enable Fee</strong> under <strong>Advanced</strong>, set the amount and save. Then open the preview again.</p>
+<h2 id="n58-bank-account-in-a-form">Can families pay with or enter a bank account in a form, instead of a credit card?</h2>
+<p>A student form can ask for a bank account with the question <strong>Capture Payment Details</strong>. It is different from <strong>Enable Fee</strong>:</p>
+<ul>
+<li><strong>Enable Fee</strong> asks for the payment of one fee in the form. Its setting <strong>Select Payment Mode</strong> has <strong>Online</strong>, <strong>Offline</strong> and <strong>Both</strong>. It has no choice between card and bank account.</li>
+<li><strong>Capture Payment Details</strong> adds a page where the family saves a bank account or a card for later invoices. Its setting <strong>Select Payment Mode</strong> has <strong>Bank Account Details</strong>, <strong>Card Details</strong> and <strong>Any</strong>. It takes no fee in the form.</li>
+</ul>
+<p>To let families enter a bank account:</p>
+<ol type="1">
+<li>Click <strong>Forms</strong> in the left menu, and then <strong>All Forms</strong>.</li>
+<li>Open the student form with <strong>Edit Form</strong>.</li>
+<li>Add <strong>Capture Payment Details</strong> from the group <strong>Advanced</strong>.</li>
+<li>In <strong>Select Payment Mode</strong>, choose <strong>Bank Account Details</strong> or <strong>Any</strong>.</li>
+<li>Save the form and share it.</li>
+</ol>
+<p><strong>Capture Payment Details</strong> is only for forms with the audience Student, and only when the school has online payments. An inquiry form for new families doesn't have it. For a family that is still an inquiry, choose one of these ways:</p>
+<ul>
+<li>Set the fee to <strong>Offline</strong> or <strong>Both</strong>, write in the message how to pay, for example by check or bank transfer to the school, and record the payment on the invoice.</li>
+<li>Create the student first, with the status Signed up. The parent then pays the invoice in the parent app with a card or a US bank account.</li>
+</ul>
+<h2 id="n24-parents-change-quantity">Can parents choose the quantity in a form with a fee, and does the total change?</h2>
+<p>No. <strong>Quantity</strong> in the window <strong>Edit Fee</strong> is set by the school. The family sees one total amount in the form, with no quantity box, and can't change it. When families need different quantities, for example 1 or 3 tickets, use one of these ways:</p>
+<ul>
+<li><strong>Ask for the number, bill later:</strong> add a question such as "How many tickets?" to a form without a fee, and then create the invoice for each family under <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>One form for each quantity:</strong> make a form for 1 ticket and a form for 2 tickets, each with its own amount.</li>
+</ul>
+<h2 id="n24-online-enrollment-billed">Is a new family billed when they enroll online with a form?</h2>
+<p>Only for a fee that is inside the form. A form, an inquiry form or a <strong>Registration Process</strong> does not put the child into a program, so no tuition invoice comes from it. This is what creates an invoice:</p>
+<ul>
+<li><strong>The form has a payment box:</strong> the invoice for this fee is created when the family clicks <strong>Submit</strong>.</li>
+<li><strong>Tuition:</strong> starts when staff enroll the child in a program with a tuition plan. While billing of the program or the plan is switched off or paused, no tuition invoice is created.</li>
+</ul>
+<h2>How to see the invoice of a form</h2>
+<p>The answer of the family has a button to the invoice:</p>
+<ol>
+<li>Click <strong>Forms</strong> in the left menu, and then <strong>All Forms</strong>.</li>
+<li>Click the name of the form.</li>
+<li>Click the child.</li>
+<li>Scroll down and click <strong>View Invoice</strong>.</li>
+</ol>
+<p><img alt="Answer of a family to a form with a fee" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/view-invoice.png" /></p>
+<p>Screenshot: This shows the answer of a family to a form with a fee.</p>
+<ul>
+<li><strong>View Invoice:</strong> is at the end of the answers, below the last question. Scroll down to see it. It opens the invoice with <strong>Record Payment</strong> and <strong>Download Invoice</strong>.</li>
+<li><strong>Approve, Reject and Request Changes:</strong> decide about the form only, not about the invoice.</li>
+<li><strong>Void the invoice:</strong> the Tuition &amp; Billing Guide explains voiding an invoice and recording a payment.</li>
+</ul>
+<h2>How fees in a form connect to other parts of Illumine</h2>
+<p>These rules show how a fee in a form works with other features:</p>
+<ul>
+<li><strong>Depends on the billing items:</strong> the charges come from the items that your school has under <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>Creates an invoice:</strong> a form with a fee creates an invoice for the child's payer when the family submits it.</li>
+<li><strong>Is separate from tuition:</strong> the fee in a form does not start or change a tuition plan.</li>
+<li><strong>Does not follow the form's status:</strong> reject and request changes leave the invoice as it is. <strong>Unshare</strong> works only after the invoice is voided.</li>
+<li><strong>Is not a saved payment method:</strong> the question <strong>Capture Payment Details</strong> saves a card or bank account for later invoices. It shows in the form builder only if your school has online payments.</li>
+</ul>
+<h2>Questions about fees in a form this article does not answer</h2>
+<ul>
+<li>What happens to the form when an online payment fails?</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: change or delete Student Schedule items for one day or many days</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a11-calendar-change-or-delete-student-schedule-items-for-one-day-or-many-days">Calendar: change or delete Student Schedule items for one day or many days</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Editing and deleting Student Schedule items for one day, for multiple days, and Delete Schedule for Multiple Days<br /> See also: Calendar: plan the day of a room on Student Schedule; Calendar: before you click, Calendar actions you can't undo</p>
+<p>Use this article to move or correct an item on <strong>Student Schedule</strong>, and to clear a room's plan for a range of dates. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a11-customer-questions-about-changing-student-schedule">Customer questions about changing Student Schedule</h2>
+<p>School staff ask these questions about changing <strong>Student Schedule</strong>:</p>
+<ul>
+<li>"I can't edit or delete the student schedule."</li>
+<li>"How do I clear all student schedules for a range of dates?"</li>
+<li>"I changed one day, did the other days change too?"</li>
+<li>"How do I remove the schedule for the holidays?"</li>
+</ul>
+<h2 id="a11-short-answer-about-changing-student-schedule">Short answer about changing Student Schedule</h2>
+<p>To change an item on <strong>Student Schedule</strong>, click the pencil icon on it and choose <strong>Edit this schedule</strong> for one day or <strong>Edit for multiple days</strong> for a range. To remove an item over many dates, click <strong>Delete Schedule for Multiple Days</strong>. That button deletes as soon as you click <strong>Submit</strong>, without a question, and there is no undo.</p>
+<h2 id="a11-who-can-use-student-schedule-changes-and-where">Who can use Student Schedule changes and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with <strong>Add or edit student schedule details</strong> for the pencil icon, and <strong>Delete student schedule</strong> for the trash icon and <strong>Delete Schedule for Multiple Days</strong>.</li>
+<li><strong>Does not apply to:</strong> a role with only <strong>View student schedule</strong>, which sees the plan without these buttons.</li>
+</ul>
+<h2 id="a11-how-changing-student-schedule-works">How changing Student Schedule works</h2>
+<p>A repeated item on <strong>Student Schedule</strong> is a series of single days. A change for one day leaves the other days alone. A change for multiple days looks for the days of that series between two dates and changes them together. A deletion for multiple days looks for the type, the title, the room and the dates. It also takes days of the same series that were renamed alone.</p>
+<h2 id="a11-how-changing-student-schedule-works-from-start-to-finish">How changing Student Schedule works from start to finish</h2>
+<p>Changing <strong>Student Schedule</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff open the item with the pencil icon.</strong> A small menu asks for one day or multiple days.</li>
+<li><strong>For one day, the dates are fixed.</strong> Staff change the title, time, room, staff or text. The message is "Edited", and the other days stay.</li>
+<li><strong>For multiple days, staff choose the range.</strong> The weekdays of the series stay the same. The message counts the days, for example "4 schedules have been updated".</li>
+<li><strong>For a deletion over many days, staff fill in type, title, room and dates.</strong> Illumine deletes at once and counts, for example "3 schedules have been deleted".</li>
+<li><strong>A count of 0 means that nothing matched.</strong> The title, type, room or dates are different from the item.</li>
+<li><strong>Deleted items are gone.</strong> Add them again, or upload them from a file, because there is no undo.</li>
+</ol>
+<h2 id="a11-how-schools-describe-student-schedule-change-problems-and-what-each-one-means">How schools describe Student Schedule change problems, and what each one means</h2>
+<p>Schools use their own words when they change <strong>Student Schedule</strong>:</p>
+<ul>
+<li><strong>"It says 0 schedules have been deleted":</strong> the title or type is not the same as on the item. Copy the title exactly; capital letters don't matter.</li>
+<li><strong>"I changed Monday and the rest is still old":</strong> <strong>Edit this schedule</strong> changes one day. Use <strong>Edit for multiple days</strong>.</li>
+<li><strong>"I want it on Tuesday, not Monday":</strong> the weekdays of a series can't be changed. Delete the series and add it with the new weekdays.</li>
+<li><strong>"I moved the end date and the new days are empty":</strong> <strong>Edit for multiple days</strong> changes existing days and adds none. Add the item again with <strong>Add Schedule</strong> for the new dates.</li>
+<li><strong>"It deleted a day I had renamed":</strong> a day that was renamed alone still belongs to its series, and is deleted with it. To keep such a day, choose dates that leave it out.</li>
+<li><strong>"I can't see the pencil":</strong> the role has no permission to edit.</li>
+<li><strong>"I need to clear everything for the break":</strong> delete item by item, because one type and one title are needed each time.</li>
+</ul>
+<h2 id="a11-how-changing-student-schedule-connects-to-other-parts-of-illumine">How changing Student Schedule connects to other parts of Illumine</h2>
+<p>These rules show how changes on <strong>Student Schedule</strong> affect other features:</p>
+<ul>
+<li><strong>Changes the parent app at once:</strong> the <strong>Schedule</strong> page of the parent app shows the new plan, and families get no alert.</li>
+<li><strong>Leaves Meal Planner alone:</strong> deleting a <strong>Food</strong> item here does not remove the menu in <strong>Meal Planner</strong>.</li>
+<li><strong>Leaves Staff Schedule alone:</strong> removing a staff member from an item does not change the person's shift.</li>
+<li><strong>Is not done by a holiday:</strong> a <strong>Holiday</strong> entry on the <strong>School Calendar</strong> does not delete items, so clear the days yourself.</li>
+</ul>
+<h2 id="a11-how-to-change-one-day-on-student-schedule">How to change one day on Student Schedule</h2>
+<p>To change an item for one day:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Choose the room in <strong>Filter by class</strong> and click the date.</li>
+<li>Click the pencil icon (✎) on the item.</li>
+<li>Click <strong>Edit this schedule</strong>.</li>
+<li>Change the title, time, room, staff or description.</li>
+<li>Click <strong>Submit</strong>. The message "Edited" shows.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/4nlvas.png" alt="Menu of the pencil icon with Edit this schedule and Edit for multiple days" /></p>
+<p>Screenshot: This shows the menu of the pencil icon on an item, reached by clicking the pencil icon on <strong>Student Schedule</strong>.</p>
+<ul>
+<li><strong>Edit this schedule:</strong> changes the day on the screen. The dates can't be changed.</li>
+<li><strong>Edit for multiple days:</strong> changes the days of the series between two dates.</li>
+</ul>
+<h2 id="a11-how-to-change-many-days-on-student-schedule">How to change many days on Student Schedule</h2>
+<p>To change an item for many days:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Choose the room in <strong>Filter by class</strong> and click a date with the item.</li>
+<li>Click the pencil icon (✎) on the item.</li>
+<li>Click <strong>Edit for multiple days</strong>.</li>
+<li>Set the <strong>Start Date</strong> and <strong>End Date</strong> of the days you want to change.</li>
+<li>Make the change.</li>
+<li>Click <strong>Submit</strong>. The message counts the days, for example "4 schedules have been updated".</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/528khb.png" alt="Edit schedule item form for multiple days with type, title, start and end date, times, room and staff" /></p>
+<p>Screenshot: This shows the <strong>Edit schedule item</strong> form for many days, reached by clicking the pencil icon and then <strong>Edit for multiple days</strong>.</p>
+<ul>
+<li><strong>Start Date and End Date:</strong> the range in which days are changed. It is filled in with the range of the series. A later <strong>End Date</strong> adds no days: only days that already have the item are changed.</li>
+<li><strong>Title, Start Time, End time, Room, Assign Staff and Description:</strong> the new values for each day in the range.</li>
+<li><strong>No Days Of Week:</strong> the form has no weekdays, because the series keeps its own.</li>
+<li><strong>Submit:</strong> changes the days and counts them.</li>
+</ul>
+<h2 id="a11-how-to-delete-one-item-on-student-schedule">How to delete one item on Student Schedule</h2>
+<p>To delete an item of one day:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Choose the room in <strong>Filter by class</strong> and click the date.</li>
+<li>Click the trash icon on the item.</li>
+<li>Click <strong>Delete this schedule</strong>.</li>
+<li>Click <strong>Yes</strong> at "Delete schedule ? Confirm to delete". The message "Deleted" shows.</li>
+</ol>
+<h2 id="a11-how-to-delete-an-item-for-a-range-of-dates-on-student-schedule">How to delete an item for a range of dates on Student Schedule</h2>
+<p>To delete an item over many days:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Student Schedule</strong>.</li>
+<li>Click <strong>Delete Schedule for Multiple Days</strong>, or click the trash icon on the item and then <strong>Delete for multiple days</strong>.</li>
+<li>Fill in the <strong>Type</strong>, <strong>Title</strong>, <strong>Start Date</strong>, <strong>End Date</strong> and <strong>Room</strong>.</li>
+<li>Check the dates, because no question follows.</li>
+<li>Click <strong>Submit</strong>. The message counts the days, for example "3 schedules have been deleted".</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/8h3diq.png" alt="Delete schedule items form with type, title, start date, end date and the room list" /></p>
+<p>Screenshot: This shows the <strong>Delete schedule items</strong> form, reached by clicking <strong>Delete Schedule for Multiple Days</strong> on <strong>Student Schedule</strong>.</p>
+<ul>
+<li><strong>Type and Title:</strong> which item to delete. Both must match the item; capital letters don't matter.</li>
+<li><strong>Start Date and End Date:</strong> the first and last day of the deletion.</li>
+<li><strong>Room:</strong> the room or rooms in which the item is deleted.</li>
+<li><strong>Cancel:</strong> closes the form and deletes nothing.</li>
+<li><strong>Submit:</strong> deletes at once. There is no question and no undo.</li>
+</ul>
+<h2 id="a11-student-schedule-change-limits-and-workarounds">Student Schedule change limits and workarounds</h2>
+<ul>
+<li><strong>Delete Schedule for Multiple Days</strong> needs one type and one title. To clear a whole week with 6 different items, do it 6 times.</li>
+<li>The weekdays of a series can't be changed. Delete the series and add it again.</li>
+<li>There is no undo after a deletion. Keep the upload file of the term, so that you can upload the days again.</li>
+</ul>
+<h2 id="a11-when-changing-student-schedule-doesnt-work-as-expected">When changing Student Schedule doesn't work as expected</h2>
+<h3 id="a11-nothing-happens-when-i-edit-or-delete-the-student-schedule">"Nothing happens when I edit or delete the Student Schedule"</h3>
+<p>On <strong>Student Schedule</strong>, the pencil icon and the trash icon change nothing by themselves. Each opens a small menu, and the change is made only after the last step:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong> and click <strong>Student Schedule</strong>.</li>
+<li>Click the pencil icon (✎) or the trash icon on the item.</li>
+<li>Click an option in the menu: <strong>Edit this schedule</strong> or <strong>Edit for multiple days</strong>, or <strong>Delete this schedule</strong> or <strong>Delete for multiple days</strong>.</li>
+<li>After an edit, click <strong>Submit</strong>; the message "Edited" shows. After deleting one day, click <strong>Yes</strong> at "Delete schedule ? Confirm to delete"; the message "Deleted" shows.</li>
+</ol>
+<p>If the icons are missing, the role has no <strong>Add or edit student schedule details</strong> or <strong>Delete student schedule</strong> permission. If no menu opens after the page is loaded again, the Illumine support team can check it and needs the room, the date and the title of the item.</p>
+<h3 id="a11-can-i-extend-circle-time-or-another-item-to-a-later-date">"Can I extend Circle Time or another item to a later date?"</h3>
+<p>An item on <strong>Student Schedule</strong>, such as circle time, lunch or nap, can't be extended: a later <strong>End Date</strong> in <strong>Edit for multiple days</strong> adds no new days. To keep the item going, add it again with <strong>Add Schedule</strong>, with a <strong>Start Date</strong> after the last day and the new <strong>End Date</strong>. <strong>Circle Time</strong> is one of the types in the <strong>Add Schedule</strong> form, so it belongs to the daily plan of a room. It is not a program: the end date of a program is changed under <strong>Program</strong>, and that doesn't change the plan on <strong>Student Schedule</strong>.</p>
+<h3 id="a11-0-schedules-have-been-deleted">"0 schedules have been deleted"</h3>
+<p>The message "0 schedules have been deleted" shows when no item on <strong>Student Schedule</strong> matches the form. Open the day, read the type and title on the item, and use the same type, title, room and a range that includes the day.</p>
+<h2 id="a11-questions-about-changing-student-schedule-this-article-does-not-answer">Questions about changing Student Schedule this article does not answer</h2>
+<ul>
+<li>Can a deleted plan be restored? The page has no restore.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: staff attendance reports and payroll time card reports</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-staff-attendance-reports-and-payroll-time-card-reports">Attendance:
+staff attendance reports and payroll time card reports</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Staff category of the Reports page: the Staff Report and the
+eight Staff Attendance report cards, and the options on their
+forms<br />
+See also: Attendance: staff check-in, check-out and absence on the
+website; Attendance: staff hours, timecards and payroll in Time
+Tracking; Attendance: staff time off, leave policy, holidays and
+weekends</p>
+<p>Use this article to find the right staff attendance report, to fill
+in its form (dates, rooms, staff, branch, columns) and to know which
+report answers which question, for example who was late, who did not
+sign in, or which report feeds payroll. It is for school Admin users in
+the US region.</p>
+<h2 id="customer-questions-about-staff-attendance-reports">Customer
+questions about staff attendance reports</h2>
+<p>School staff ask these questions about staff reports:</p>
+<ul>
+<li>"Where do I find the staff attendance report?"<br />
+</li>
+<li>"How do I get the staff attendance with the employee ID for
+payroll?"<br />
+</li>
+<li>"Which report shows staff who did not sign in today?"<br />
+</li>
+<li>"Which report shows how many hours each teacher worked for
+payroll?"<br />
+</li>
+<li>"The staff attendance report does not show the leave reason or the
+center name."<br />
+</li>
+<li>"How do I see which room a teacher worked in and for how long?"</li>
+</ul>
+<h2 id="short-answer-about-staff-attendance-reports">Short answer about
+staff attendance reports</h2>
+<p>Staff reports are in the <strong>Staff</strong> category of the
+<strong>Reports</strong> page (the <strong>Reports</strong> item in the
+left menu). The category has a <strong>Staff Data</strong> group with
+the <strong>Staff Report</strong> card (complete staff data) and a
+<strong>Staff Attendance</strong> group with eight cards:
+<strong>Attendance Summary</strong>, <strong>Absentees Report</strong>,
+<strong>Late Attendance</strong>, <strong>Monthly Attendance</strong>,
+<strong>Daily Time Card</strong>, <strong>Payroll Hours Report</strong>,
+<strong>Staff Time Card Summary</strong> and <strong>Staff Time Card
+Details</strong>. Each card opens a form; the <strong>Generate
+Report</strong> button builds the report, and the finished report is
+listed under <strong>Reports generated today</strong> with
+<strong>View</strong> and <strong>Download</strong>.</p>
+<h2 id="who-can-use-staff-attendance-reports-and-where">Who can use
+staff attendance reports and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Users on the US website whose role has the permission <strong>Access staff attendance reports</strong>. It is in the group <strong>Reports</strong> of <strong>Access Control</strong>. Without it, the tab <strong>Staff</strong> is not shown on the <strong>Reports</strong> page.</li>
+<li><strong>Longest period of a staff report:</strong> 184 days for Attendance Summary, Absentees Report, Late Attendance, Monthly Attendance and Daily Time Card, and one year for Payroll Hours Report, Staff Time Card Summary and Staff Time Card Details.</li>
+<li><strong>Where:</strong> the <strong>Staff</strong> tab of the
+<strong>Reports</strong> page, in the category bar (the bar also has
+<strong>Favorite Reports</strong>, <strong>AI Reports</strong>,
+<strong>Student Attendance</strong>, <strong>Student Info</strong>,
+<strong>Billing</strong>, <strong>Inquiry</strong> and
+<strong>Admissions</strong>).</li>
+<li><strong>Does not apply to:</strong> Student attendance reports,
+which are in the <strong>Student Attendance</strong> category (see
+"Attendance: student attendance reports and how to set them up").</li>
+</ul>
+<h2 id="how-staff-attendance-reports-work">How staff attendance reports
+work</h2>
+<p>Staff attendance reports read what is saved on the <strong>Staff
+Attendance</strong> page and in <strong>Time Tracking</strong>. Nothing
+on the Reports page changes an attendance record. Eight cards cover
+three jobs: day-level lists (who signed in, who was marked absent, who
+was late), monthly totals per staff member, and payroll time cards.</p>
+<h2 id="how-a-staff-attendance-report-works-from-start-to-finish">How a
+staff attendance report works from start to finish</h2>
+<p>A staff attendance report always follows this chain.</p>
+<ol>
+<li><strong>Staff attendance records exist.</strong> Staff were checked
+in and out on <strong>Staff Attendance</strong> (or by the Attendance QR
+or the staff app).</li>
+<li><strong>The user opens the Staff tab on Reports.</strong> The user
+scrolls to the <strong>Staff Attendance</strong> group and clicks a
+card.</li>
+<li><strong>The form opens with defaults.</strong> Example: in the demo
+account <strong>Attendance date</strong> started on the last 7 days
+(12/15/2026 to 12/21/2026), <strong>Filter By</strong> was
+<strong>Room</strong>, and <strong>Status</strong> was
+<strong>Active</strong>.</li>
+<li><strong>The user chooses filters and columns.</strong> Room, staff
+member or branch, and for some cards the columns.</li>
+<li><strong>The user clicks Generate Report and stays on the
+page.</strong> The message "Report request submitted" shows, and after a
+few seconds the report is listed under <strong>Reports generated
+today</strong>. Leaving the page at once can stop the report.</li>
+<li><strong>Changing a record later changes later reports only.</strong>
+A file that was already built does not change.</li>
+</ol>
+<h2
+id="how-schools-describe-staff-report-problems-and-what-each-one-means">How
+schools describe staff report problems, and what each one means</h2>
+<p>Schools use their own words for staff reports.</p>
+<ul>
+<li><strong>"Staff sign-in sheet" or "who came in":</strong>
+<strong>Attendance Summary</strong>, described on its card as sign
+in-out records categorised at day and month level.<br />
+</li>
+<li><strong>"Who didn't sign in":</strong> two places. <strong>Absentees
+Report</strong> lists staff who were marked <strong>Absent</strong>.
+Staff who simply never checked in stay <strong>Pending</strong> and are
+not in the report; to see them, go to <strong>Staff Attendance</strong>,
+pick the date and click the <strong>Pending</strong> tile.<br />
+</li>
+<li><strong>"Who was late":</strong> <strong>Late Attendance</strong>,
+described on its card as a daily report listing the staff members who
+are late.<br />
+</li>
+<li><strong>"Month totals per teacher":</strong> <strong>Monthly
+Attendance</strong>, one row per staff member with the totals of the
+month: Present, Absent, Late, No Check-Out and hours. The day-by-day
+grid is in <strong>Attendance Summary</strong>.<br />
+</li>
+<li><strong>"Employee ID in the report":</strong> the <strong>Employee
+Code</strong> column, which holds the code from the staff profile.
+<strong>Staff ID</strong> is a different, long code made by Illumine.
+Both are in <strong>Monthly Attendance</strong> with <strong>All
+Columns</strong>. <strong>Custom</strong> offers only <strong>Staff
+ID</strong>.<br />
+</li>
+<li><strong>"Which room did they work in":</strong> <strong>Daily Time
+Card</strong>, described on its card as the time spent by each staff
+member in each room, including check-in and check-out times.<br />
+</li>
+<li><strong>"Payroll hours":</strong> <strong>Payroll Hours
+Report</strong> (each check-in and check-out with its hours, plus leave
+taken and leave left), <strong>Staff Time Card Summary</strong> (total,
+straight time and overtime hours per staff) and <strong>Staff Time Card
+Details</strong> (daily actual and rounded in and out times, meal
+breaks, paid time and a signature block).<br />
+</li>
+<li><strong>"No leave reason in the report":</strong> the
+<strong>Monthly Attendance</strong> report has no leave reason column;
+the reason is on the <strong>Staff Time Off</strong> tab instead. Example: in the demo account, <strong>Time Off Policy</strong> on <strong>Staff Time Off Management</strong> in <strong>Settings</strong> has the columns <strong>Time Off Type</strong>, <strong>Total Time Off</strong>, <strong>Monthly Increment</strong>, <strong>Default Time Off</strong> and <strong>Half Day Time Off</strong>, and no field that marks a leave as paid or unpaid.<br /> </li> <li><strong>"The report shows the wrong weekday for a date":</strong> first check how the school writes dates. <strong>Date format</strong> is on <strong>Other Settings</strong> in <strong>Settings</strong>. Example: in the demo account it shows the month first (12/22/2026), so 12/6/2026 means December 6, 2026, which is a Sunday. A person who reads the day first takes it as June 12, 2026, which was a Friday, and then the weekday looks wrong. A school that writes the day first can choose another format in <strong>Date format</strong>. If the format is right and the weekday is still wrong, the support team needs the report name, the child and the date.<br />
+</li>
+<li><strong>"Center name missing":</strong> the reports have the columns
+<strong>Campus Name</strong> and <strong>Campus Code</strong>, which
+hold the name and code of the center. If they are missing, set
+<strong>Columns</strong> to <strong>All Columns</strong>.</li>
+</ul>
+<h2
+id="how-staff-attendance-reports-connect-to-other-parts-of-illumine">How
+staff attendance reports connect to other parts of Illumine</h2>
+<p>These rules show how staff reports work with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Staff check-ins and check-outs saved on
+<strong>Staff Attendance</strong>.<br />
+</li>
+<li><strong>Controls:</strong> Nothing; staff reports only read.<br />
+</li>
+<li><strong>When it changes:</strong> Editing a staff record on
+<strong>Staff Attendance</strong> changes reports built afterwards;
+files already downloaded do not change.<br />
+</li>
+<li><strong>Where the line is:</strong> Pay rates, overtime rules and
+paid gap hours are set in <strong>Time Tracking</strong> and change the
+<strong>Payroll</strong> sub-tab, not the time card reports (see
+"Attendance: staff hours, timecards and payroll in Time Tracking"), and
+leave days and reasons are on the <strong>Staff Time Off</strong> tab
+(see "Attendance: staff time off, leave policy, holidays and
+weekends").<br />
+</li>
+<li><strong>Where the line is, for students:</strong> The
+<strong>Student Attendance</strong> category has its own cards; a staff
+report never lists children.</li>
+</ul>
+<h2 id="what-each-staff-attendance-report-form-asks">What each staff
+attendance report form asks</h2>
+<p>The staff reports sit in one group on the <strong>Reports</strong>
+page.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/43-staff-reports-list.png"
+alt="The Staff tab of the Reports page showing the Staff Attendance group with eight report cards" /></p>
+<p>Screenshot: This shows the <strong>Staff Attendance</strong> group on
+the <strong>Staff</strong> tab of the <strong>Reports</strong> page,
+reached from <strong>Reports</strong> in the left menu.</p>
+<ul>
+<li><strong>Report cards:</strong> <strong>Attendance Summary</strong>,
+<strong>Absentees Report</strong>, <strong>Late Attendance</strong>,
+<strong>Monthly Attendance</strong>, <strong>Daily Time Card</strong>,
+<strong>Payroll Hours Report</strong>, <strong>Staff Time Card
+Summary</strong> and <strong>Staff Time Card Details</strong>, each with
+a one-line description of what it shows.<br />
+</li>
+<li><strong>Star on a card:</strong> adds the card to <strong>Favorite
+Reports</strong> (the hover text is "Add to favorites").<br />
+</li>
+<li><strong>Wording note:</strong> the <strong>Monthly
+Attendance</strong> card in this group says "for each student" in its
+description, but it is listed under staff and its form filters by room,
+staff or branch.</li>
+</ul>
+<p>The first form below is shared by most of the cards.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/44-staff-attendance-summary-form.png"
+alt="The staff Attendance Summary report form with date range, filter by room staff or branch, and status" /></p>
+<p>Screenshot: This shows the <strong>Attendance Summary</strong> report
+form, opened from its card on the <strong>Staff</strong> tab.</p>
+<ul>
+<li><strong>Attendance date:</strong> required; starts on the last 7
+days (Example: 12/15/2026 to 12/21/2026 on 12/21/2026).<br />
+</li>
+<li><strong>Filter By:</strong> <strong>Room</strong> (default),
+<strong>Staff</strong> or <strong>Branch</strong>; <strong>Select
+Room</strong> says "Leave blank to select all rooms".<br />
+</li>
+<li><strong>Status:</strong> starts on <strong>Active</strong>, so staff
+who are not active are left out until their status is added.<br />
+</li>
+<li><strong>Info icon next to the title:</strong> explains the report;
+<strong>Cancel</strong> closes the form and <strong>Generate
+Report</strong> builds it.</li>
+</ul>
+<h3 id="the-monthly-attendance-report-columns">The Monthly Attendance
+report columns</h3>
+<p>The <strong>Monthly Attendance</strong> form adds an
+<strong>Aggregate by user</strong> checkbox and a
+<strong>Columns</strong> choice.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/45-staff-monthly-custom-columns.png"
+alt="The Monthly Attendance staff report form with Custom columns selected and the column list starting" /></p>
+<p>Screenshot: This shows the <strong>Monthly Attendance</strong> form with
+<strong>Columns</strong> set to <strong>Custom</strong>, opened from its
+card on the <strong>Staff</strong> tab.</p>
+<ul>
+<li><strong>Columns:</strong> <strong>All Columns</strong> or
+<strong>Custom</strong>. <strong>Custom</strong> opens <strong>Select
+Columns</strong> with a search box, <strong>Select All</strong> and a
+counter such as "Selected: 0 / 21".<br />
+</li>
+<li><strong>Columns to tick under Custom:</strong> 21 columns on three
+pages, 10 to a page; the numbers 1, 2 and 3 under the list are the
+pages. They are the columns listed under <strong>All Columns</strong> in
+this article, except <strong>Employee Code</strong>, which cannot be
+ticked under <strong>Custom</strong>. For the employee code, leave
+<strong>Columns</strong> on <strong>All Columns</strong>.
+<strong>Search</strong> finds a column by name.<br />
+</li>
+<li><strong>Staff ID and Employee Code:</strong> two different columns.
+<strong>Employee Code</strong> is the code on the staff profile
+(Example: EMP-4), and <strong>Staff ID</strong> is a long code that
+Illumine makes by itself (letters, numbers and dashes). A payroll
+company usually needs <strong>Employee Code</strong>.<br />
+</li>
+<li><strong>Aggregate by user:</strong> ticked, the report has one row
+per staff member for the whole date range, with <strong>All</strong> in
+the <strong>Month</strong> column. Unticked, it has one row per staff
+member per month, with the month's name. The two look the same when the
+dates are inside one month.<br />
+</li>
+<li><strong>All Columns:</strong> gives <strong>Name</strong>,
+<strong>Campus Name</strong>, <strong>Campus Code</strong>,
+<strong>Absent</strong>, <strong>Present</strong>, <strong>Late
+Check-In</strong>, <strong>Late Check-Out</strong>,
+<strong>Rooms</strong>, <strong>Early Check-In</strong>, <strong>Early
+Check-Out</strong>, <strong>No Check-Out</strong>, <strong>Time
+Off</strong>, <strong>Total Hours</strong>, <strong>Gap Hours</strong>,
+<strong>Total Worked Hours</strong>, <strong>Overtime Hours</strong>,
+<strong>Calendar Holiday</strong>, <strong>Weekend</strong>,
+<strong>Employee Code</strong>, <strong>Staff ID</strong>,
+<strong>Status</strong> and <strong>Month</strong>.</li>
+</ul>
+<h3 id="the-other-staff-report-forms">The other staff report forms</h3>
+<ul>
+<li><strong>Absentees Report and Late Attendance:</strong> date,
+<strong>Filter By</strong> (<strong>Room</strong>,
+<strong>Staff</strong>, <strong>Branch</strong>), <strong>Select
+Room</strong> and <strong>Columns</strong> (<strong>All Columns</strong>
+or <strong>Custom</strong>).</li>
+<li><strong>Daily Time Card:</strong> date, <strong>Filter By</strong>
+with <strong>Assigned Room</strong>, <strong>Staff</strong> and
+<strong>Branch</strong>, an <strong>Attendance Room</strong> choice,
+<strong>Select Room</strong> and <strong>Columns</strong>.</li>
+<li><strong>Payroll Hours Report:</strong> <strong>Pay period</strong>
+instead of a date, <strong>Filter By</strong> (<strong>Room</strong> or
+<strong>Staff</strong>), <strong>Select Room</strong>, and the option
+"Show only hours worked in the selected room".</li>
+<li><strong>Staff Time Card Summary and Staff Time Card
+Details:</strong> date, <strong>Filter By</strong>
+(<strong>Room</strong>, <strong>Staff</strong>,
+<strong>Branch</strong>), <strong>Select Room</strong>,
+<strong>Status</strong> (<strong>Active</strong>) and <strong>Pay
+code</strong> (<strong>All pay codes</strong>).</li>
+<li><strong>What the Attendance Summary holds:</strong> one row per
+staff member with <strong>Name</strong>, <strong>Employee Code</strong>,
+<strong>Staff ID</strong>, <strong>Campus Name</strong>, <strong>Campus
+Code</strong>, <strong>Room</strong>, <strong>Status</strong> and
+<strong>Created at</strong>, then one column per day that says
+<strong>Present</strong> or <strong>Weekend</strong>, or is empty when
+nothing was recorded.<br />
+</li>
+<li><strong>What the Daily Time Card holds:</strong> one row per
+check-in with the date, <strong>Check-In Time</strong>, <strong>Check-In
+By</strong>, <strong>Check-In Room</strong>, <strong>Late
+Check-In</strong>, <strong>Check-Out Time</strong>, <strong>Check-Out
+By</strong>, <strong>Check-out Room</strong>, <strong>Late
+Check-Out</strong>, <strong>Total Hours</strong>, <strong>Time Since
+Previous Room</strong>, <strong>Overtime Hours</strong>, notes,
+temperature and signatures.<br />
+</li>
+<li><strong>What the Late Attendance report holds:</strong> one row per
+staff member per day with a late check-in, with the times, rooms,
+<strong>Updated By</strong>, <strong>Check-In By</strong>,
+<strong>Check-Out By</strong> and the hours.<br />
+</li>
+<li><strong>What the Absentees Report holds:</strong> staff who were
+marked <strong>Absent</strong>, with the date and who marked it. Staff
+who stayed <strong>Pending</strong> are not on it.<br />
+</li>
+<li><strong>Staff Report (Staff Data group):</strong> described on its
+card as downloading complete staff data.</li>
+</ul>
+<h2 id="what-the-three-staff-payroll-reports-show">What the three staff
+payroll reports show</h2>
+<p><strong>Payroll Hours Report</strong>, <strong>Staff Time Card
+Summary</strong> and <strong>Staff Time Card Details</strong> are PDF
+reports. They do not show pay rates; pay is on the
+<strong>Payroll</strong> sub-tab of <strong>Time Tracking</strong>.</p>
+<ul>
+<li><strong>Payroll Hours Report:</strong> one page per staff member,
+headed "Job Punchcard Report", with the employee's details, each
+check-in and check-out with its hours and room, the leave taken in the
+period and the leave left in hours, and <strong>Total Work
+Time</strong>. Entries marked ## were not captured live; they were
+entered, edited or closed automatically.</li>
+<li><strong>Show only hours worked in the selected room:</strong> a
+checkbox on the <strong>Payroll Hours Report</strong> form, used after a
+room is picked. Unticked, a person who worked in that room is printed
+with all their hours in every room. Ticked, only the lines of that room
+are printed and counted. Example: with <strong>Infant Room</strong>
+picked, a person with 30 minutes in <strong>Infant Room</strong> and
+other hours in <strong>Demo Room</strong> showed every line with the box
+unticked, and only the 0.50 hours of <strong>Infant Room</strong> with
+it ticked. Leave it unticked to pay a person, because a ticked report
+leaves out the hours in other rooms.</li>
+<li><strong>Staff Time Card Summary:</strong> all staff in one list with
+<strong>HH:MM</strong> (paid time), <strong>ST</strong> (straight time)
+and <strong>OT</strong> (overtime), with subtotals and a period total. A
+red note counts the staff with missing punches.</li>
+<li><strong>Staff Time Card Details:</strong> one card per staff member
+with <strong>Date</strong>, <strong>Work area</strong>, <strong>Actual
+in</strong>, <strong>Actual out</strong>, <strong>Rounded in</strong>,
+<strong>Rounded out</strong>, <strong>Meal break</strong> and
+<strong>Paid time</strong>, the totals, and lines for the staff and
+supervisor signatures.</li>
+</ul>
+<p>Rules in the two time card reports:</p>
+<ul>
+<li><strong>Pay code is the staff member's role, and department is the
+assigned rooms.</strong> They are not set up anywhere else. To change a
+person's pay code, change the role on the staff profile.</li>
+<li><strong>Times are rounded to the nearest 15 minutes.</strong>
+Example: 8:30 AM to 8:03 PM counted as 11:30 instead of 11:33.</li>
+<li><strong>Overtime is the paid time over 8 hours in a day.</strong>
+Example: 11:30 became 8:00 straight time and 3:30 overtime. The overtime
+rule in <strong>Time Tracking settings</strong> does not change this:
+with <strong>Weekly</strong> selected there, the report still counted
+3:30 of overtime.</li>
+<li><strong>A gap between a check-out and the next check-in is shown as
+Meal break and is not paid,</strong> also when <strong>Pay for gap
+hours</strong> is on in <strong>Time Tracking</strong>. Example: 8:00 AM
+to 8:30 AM and 9:30 AM to 5:00 PM showed a <strong>Meal break</strong>
+of 1:00 and 8:00 of paid time.</li>
+<li><strong>Pay that follows the school's own rules is on
+Payroll.</strong> Use the <strong>Payroll</strong> sub-tab of
+<strong>Time Tracking</strong> when the school uses weekly overtime,
+shift lengths, exempt roles or paid gaps.</li>
+<li><strong>A missing punch is not paid.</strong> A check-in without a
+check-out counts as 0:00 and shows <strong>Missing</strong> in red. A
+check-out earlier than the check-in shows <strong>Invalid</strong>. Fix
+these on <strong>Staff Attendance</strong> or in <strong>Time
+Tracking</strong> before running payroll.</li>
+</ul>
+<h2 id="how-to-generate-a-staff-attendance-report">How to generate a
+staff attendance report</h2>
+<ol type="1">
+<li>Go to <strong>Reports</strong> in the left menu.</li>
+<li>Click the <strong>Staff</strong> tab in the category bar (use the
+arrow or the three dots if the tab is out of view).</li>
+<li>Scroll to the <strong>Staff Attendance</strong> group and click the
+card, for example <strong>Monthly Attendance</strong>.</li>
+<li>Set <strong>Attendance date</strong> (or <strong>Pay
+period</strong>), <strong>Filter By</strong>, <strong>Select
+Room</strong> and the other choices.</li>
+<li>For the employee code, leave <strong>Columns</strong> on <strong>All
+Columns</strong>. <strong>Custom</strong> offers <strong>Staff
+ID</strong> and not <strong>Employee Code</strong>.</li>
+<li>Click <strong>Generate Report</strong>. The message "Report request
+submitted" shows.</li>
+<li>Stay on the page until the report shows under <strong>Reports
+generated today</strong>.</li>
+<li>Click <strong>View</strong> to read it on the screen, or
+<strong>Download</strong> to save it. <strong>Recently Generated
+Reports</strong> on the <strong>Reports</strong> page lists reports that
+were built before.</li>
+</ol>
+<h2 id="staff-attendance-report-limits-and-workarounds">Staff attendance
+report limits and workarounds</h2>
+<ul>
+<li>Each form needs an <strong>Attendance date</strong> (or <strong>Pay
+period</strong>); without it the report cannot be generated.</li>
+<li><strong>Status</strong> starts on <strong>Active</strong> on the
+<strong>Attendance Summary</strong>, <strong>Staff Time Card
+Summary</strong> and <strong>Staff Time Card Details</strong> forms, so
+a staff member who is no longer active needs that status added to
+appear.</li>
+<li>The card of the <strong>Absentees Report</strong> says "no sign-in
+for the day", but the report lists only staff who were marked
+<strong>Absent</strong>; leave dates and reasons are on the
+<strong>Staff Time Off</strong> tab.</li>
+</ul>
+<h2 id="when-staff-attendance-reports-dont-work-as-expected">When staff
+attendance reports don't work as expected</h2>
+<h3 id="a-staff-member-is-missing-from-the-report">"A staff member is
+missing from the report"</h3>
+<p>The staff member has no saved record in the date range, is not in the
+chosen room, staff or branch filter, or is not <strong>Active</strong>
+when the form is filtered by <strong>Status</strong>. Check
+<strong>Staff Attendance</strong> for that date first.</p>
+<h3 id="the-report-does-not-show-the-leave-reason">"The report does not
+show the leave reason"</h3>
+<p>The column list of <strong>Monthly Attendance</strong> has no leave
+reason; the leave type and reason are on the <strong>Staff Time
+Off</strong> tab.</p>
+<h3 id="a-staff-member-has-no-employee-code-in-the-report">"A staff
+member has no Employee Code in the report"</h3>
+<p>The <strong>Employee Code</strong> is empty on the staff profile. An
+Admin fills it in:</p>
+<ol type="1">
+<li>Go to <strong>Campus Management</strong> in the left menu.</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the staff member's name.</li>
+<li>Click the pencil icon (✎) beside <strong>Staff
+Information</strong>.</li>
+<li>Type the <strong>Employee Code</strong> under
+<strong>Employment</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Generate the report again.</li>
+</ol>
+<h2
+id="questions-about-staff-attendance-reports-this-article-does-not-answer">Questions
+about staff attendance reports this article does not answer</h2>
+<ul>
+<li>Which file format a school's own payroll company accepts.</li>
+</ul>
+</body>
+</html>

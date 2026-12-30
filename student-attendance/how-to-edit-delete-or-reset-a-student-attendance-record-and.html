@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: how to edit, delete or reset a student attendance record and read the monthly view</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-how-to-edit-delete-or-reset-a-student-attendance-record-and-read-the-monthly-view">Attendance:
+how to edit, delete or reset a student attendance record and read the
+monthly view</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Edit Attendance dialog, Reset Record, deleting a record, and
+the MONTHLY view of Student Attendance<br />
+See also: Attendance: how to check students in, check them out and mark
+them absent on the website; Attendance: student attendance reports and
+how to set them up</p>
+<p>Use this article to fix a wrong student attendance record (wrong
+time, late flag or a record that should not exist), to put a child back
+to Pending, and to read the monthly summary of presence and absence. It
+is for school staff in the US region with the <strong>Update student
+attendance details</strong> permission.</p>
+<h2 id="customer-questions-about-fixing-student-attendance">Customer
+questions about fixing student attendance</h2>
+<p>School staff ask these questions about wrong attendance records:</p>
+<ul>
+<li>"I checked the wrong child in. How do I undo it?"<br />
+</li>
+<li>"How do I change the check-in time?"<br />
+</li>
+<li>"How do I remove a Late tag?"<br />
+</li>
+<li>"How do I clear attendance for a whole room?"<br />
+</li>
+<li>"Where do I see how many days a child was present this month?"<br />
+</li>
+<li>"What does Present Percentage mean?"<br />
+</li>
+<li>"How do I download monthly attendance?"</li>
+</ul>
+<h2 id="short-answer-about-fixing-student-attendance">Short answer about
+fixing student attendance</h2>
+<p>To fix a student attendance record, open the <strong>Student
+Attendance</strong> page in the <strong>Attendance</strong> menu, click
+the three-dot menu (⋮) on the child's row and choose
+<strong>Edit</strong>. In <strong>Edit Attendance</strong> change the
+check-in or check-out time with the pencil icon (✎), switch
+<strong>LATE</strong> on or off, or click the trash icon to delete the
+record, then click <strong>Save</strong>. To send children back to
+<strong>Pending</strong>, tick them and choose <strong>Reset
+Record</strong> in the <strong>More</strong> menu. The
+<strong>MONTHLY</strong> view shows each child's
+<strong>Present</strong>, <strong>Absent</strong>, <strong>Time
+Off</strong> and <strong>Present Percentage</strong> for a month.</p>
+<h2 id="who-can-use-record-editing-and-the-monthly-view">Who can use
+record editing and the monthly view</h2>
+<ul>
+<li><strong>Applies to:</strong> Roles with <strong>Update student
+attendance details</strong> for editing and <strong>Record student
+attendance</strong> for the row buttons, on the US website.</li>
+<li><strong>Does not apply to:</strong> A child with no record. The
+three-dot menu (⋮) and <strong>Edit</strong> appear only after a
+check-in, check-out or absence exists; before that, use <strong>Check
+In</strong>.</li>
+</ul>
+<h2 id="how-editing-a-student-attendance-record-works">How editing a
+student attendance record works</h2>
+<p><strong>Edit</strong> works on a record that already exists for the
+chosen date. The dialog shows the child, the date, the number of
+records, and one block for the record. Nothing changes until
+<strong>Save</strong>. A record deleted with the trash icon is removed
+when <strong>Save</strong> is clicked, and the child can then be checked
+in again. <strong>Reset Record</strong> does the same for many ticked
+children at once, but with no dialog and no confirmation.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/03-edit-attendance-dialog.png"
+alt="The Edit Attendance dialog for a student with check-in, late toggle, check-out and trash icon" /></p>
+<p>Screenshot: This shows the <strong>Edit Attendance</strong> dialog that
+opens from <strong>Edit</strong> in the three-dot menu (⋮) on a student
+row of <strong>Student Attendance</strong>.</p>
+<ul>
+<li><strong>Student name, date and "1 record":</strong> says whose
+record, which day, and how many records exist for that day.<br />
+</li>
+<li><strong>ROOM:</strong> the room saved on the check-in. While
+<strong>Disable room change</strong> is switched on in the attendance
+settings, as in this picture, the room is plain text with no pencil or
+drop-down, and clicking it opens nothing. In that case delete the record
+with the trash icon and add a new check-in in the right room. When
+<strong>Disable room change</strong> is switched off, a pencil icon (✎)
+shows beside the room, and the room of a saved record can be changed
+here.<br />
+</li>
+<li><strong>Several records on one day:</strong> a child checked in,
+checked out and checked in again has "2 records" in the dialog, one
+ROOM, CHECK IN and CHECK OUT block each, with the second showing
+<strong>Pending</strong> until a check-out. Example: in the demo account
+<strong>Ella Parker (TEST)</strong> showed a first record of 11:41 AM to
+11:42 AM and a second starting 11:42 AM.<br />
+</li>
+<li><strong>CHECK IN time with pencil:</strong> the pencil icon (✎)
+turns the time into hour, minute and AM/PM selectors with a green tick
+to accept and a red cross to cancel. While the time is being edited the
+<strong>LATE</strong> switch is hidden.<br />
+</li>
+<li><strong>LATE toggle (check-in and check-out):</strong> marks or
+unmarks the late tag without touching the time.<br />
+</li>
+<li><strong>CHECK OUT:</strong> shows <strong>Pending</strong> until a
+check-out exists, then the time.<br />
+</li>
+<li><strong>Trash icon:</strong> removes the record in the dialog; it
+takes effect when <strong>Save</strong> is clicked.<br />
+</li>
+<li><strong>Cancel and Save:</strong> <strong>Cancel</strong> closes
+with no change. <strong>Save</strong> shows "Attendance updated
+successfully".</li>
+</ul>
+<h2
+id="how-fixing-a-student-attendance-record-works-from-start-to-finish">How
+fixing a student attendance record works from start to finish</h2>
+<p>Fixing student attendance always follows this chain.</p>
+<ol>
+<li><strong>A record exists.</strong> Only then does the row show the
+three-dot menu (⋮) and <strong>Edit</strong>.</li>
+<li><strong>The user opens Edit.</strong> The dialog loads the saved
+room, times and late flags; nothing is changed yet.</li>
+<li><strong>The user changes what is wrong.</strong> A pencil edit, a
+<strong>LATE</strong> switch or the trash icon only changes the
+dialog.</li>
+<li><strong>The user clicks Save.</strong> Illumine updates the record,
+shows "Attendance updated successfully", and the row and tiles
+update.</li>
+<li><strong>If the record was deleted, the record is gone.</strong> A new
+<strong>Check In</strong> can then be recorded.</li>
+<li><strong>For many children, Reset Record replaces steps 2 to
+4.</strong> It clears the ticked children immediately, including
+absences.</li>
+</ol>
+<h2
+id="how-schools-describe-attendance-correction-problems-and-what-each-one-means">How
+schools describe attendance correction problems, and what each one
+means</h2>
+<p>Schools use their own words when a record is wrong.</p>
+<ul>
+<li><strong>"I checked in the wrong kid":</strong> open that child's
+<strong>Edit</strong>, click the trash icon, <strong>Save</strong>; or
+tick the child and use <strong>Reset Record</strong> in the
+<strong>More</strong> menu.<br />
+</li>
+<li><strong>"The time is wrong":</strong> <strong>Edit</strong>, click
+the pencil icon (✎) next to <strong>CHECK IN</strong> or <strong>CHECK
+OUT</strong>, set the time, click the tick, <strong>Save</strong>.<br />
+</li>
+<li><strong>"Remove the late mark":</strong> <strong>Edit</strong>,
+switch off <strong>LATE</strong>, <strong>Save</strong>.<br />
+</li>
+<li><strong>"Undo absent":</strong> tick the child and use <strong>Reset
+Record</strong> in the <strong>More</strong> menu, or check the child
+in, which replaces the absence.<br />
+</li>
+<li><strong>"There's no Edit option":</strong> the row has no record
+yet, so there is nothing to edit.<br />
+</li>
+<li><strong>"I need to wipe the room's attendance":</strong> filter the
+room, tick the header box, <strong>Reset Record</strong> in the
+<strong>More</strong> menu; there is no confirmation, so check the ticks
+first.</li>
+</ul>
+<p>Example: in the demo account <strong>Ella Parker (TEST)</strong> is
+the test child used for check-ins and resets; each school edits its own
+children.</p>
+<h2 id="how-editing-connects-to-other-parts-of-illumine">How editing
+connects to other parts of Illumine</h2>
+<p>These rules show how fixing attendance works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> A record must already exist on the
+day's list.<br />
+</li>
+<li><strong>Controls:</strong> The saved times and late flags are what
+the attendance reports and the monthly view read.<br />
+</li>
+<li><strong>When it changes:</strong> After a reset the child counts as
+<strong>Pending</strong> on the tiles, the <strong>Dashboard</strong>
+card and the ratio page.<br />
+</li>
+<li><strong>Where the line is:</strong> <strong>Edit</strong> does not
+show or change temperature; temperature is entered in the check-in and
+check-out dialogs only.</li>
+<li><strong>What parents see:</strong> a corrected check-in or check-out time shows on the child's <strong>Attendance</strong> page in the Illumine parent app, and parents can't change a time themselves.</li>
+</ul>
+<h2 id="how-to-edit-a-student-attendance-record">How to edit a student
+attendance record</h2>
+<p><strong>Edit</strong> opens the <strong>Edit Attendance</strong>
+dialog, where the times and late tags of a saved student record are
+changed.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/40-edit-attendance-completed.png"
+alt="The Edit Attendance dialog for a student who has both a check-in and a check-out" /></p>
+<p>Screenshot: This shows <strong>Edit Attendance</strong> for a child
+whose record has both a check-in and a check-out, reached from
+<strong>Edit</strong> in the three-dot menu (⋮).</p>
+<ul>
+<li><strong>Two LATE toggles:</strong> one beside the check-in and one
+beside the check-out, each switched independently.<br />
+</li>
+<li><strong>CHECK OUT time and pencil:</strong> edited the same way as
+the check-in time.<br />
+</li>
+<li><strong>Trash icon:</strong> deletes the whole record, check-in and
+check-out together.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the date.</li>
+<li>Click the three-dot menu (⋮) on the child's row.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>To change a time, click the pencil icon (✎) beside it and set the
+new time. To add or remove a late tag, use the <strong>LATE</strong>
+switch. To delete the record, click the trash icon.</li>
+<li>Click <strong>Save</strong>. The message "Attendance updated
+successfully" shows.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can correct a check-in time on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Attended</strong> on the <strong>Student</strong> card, tap <strong>Checked-In</strong>, tap the child, tap <strong>More</strong>, and tap <strong>Edit</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<h2 id="how-to-reset-student-attendance-records">How to reset student
+attendance records</h2>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Tick the children.</li>
+<li>Click <strong>More</strong>.</li>
+<li>Click <strong>Reset Record</strong>. The children return to
+<strong>Pending</strong> straight away. There is no confirmation and no
+undo.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can clear a child's attendance of the day on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Attended</strong> on the <strong>Student</strong> card, tap <strong>Checked-In</strong>, tap the child, tap <strong>More</strong>, and tap <strong>Reset</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<p>With nobody ticked, <strong>Reset Record</strong> changes nothing and
+shows "Select student to update to pending".</p>
+<h2 id="how-to-read-the-monthly-view">How to read the monthly view</h2>
+<p>The <strong>MONTHLY</strong> view shows one row per child with the
+attendance counts of a month.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/07-monthly-view.png"
+alt="The monthly Student Attendance view with month picker, room and program filters, Download Excel and the monthly table" /></p>
+<p>Screenshot: This shows the <strong>MONTHLY</strong> view of
+<strong>Student Attendance</strong>, reached by clicking
+<strong>MONTHLY</strong> on the <strong>Student Attendance</strong> page
+in the <strong>Attendance</strong> menu.</p>
+<ul>
+<li><strong>Month picker, Search, All Rooms, All Programs:</strong>
+choose the month and narrow the list.<br />
+</li>
+<li><strong>Download Excel:</strong> does not download this table. It
+opens the <strong>Child Attendance Detail Report</strong> form on the
+<strong>Reports</strong> page, where the user picks dates, rooms and
+columns and then clicks <strong>Generate Report</strong>.<br />
+</li>
+<li><strong>Name, Present, Absent, Time Off, Present Percentage
+columns:</strong> counts per child for the month and a percentage.
+Example: in the demo account a child with one approved one-day leave
+showed <strong>Time Off</strong> 1.<br />
+</li>
+<li><strong>"+1 more" next to a room:</strong> hover shows the other
+rooms; clicking opens the child's profile.<br />
+</li>
+<li><strong>Rows per page:</strong> 10, 20, 50 or 100.<br />
+</li>
+<li><strong>Empty months:</strong> a month with no records shows 0 in
+the columns. Example: in the demo account November 2026 had data.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Click <strong>MONTHLY</strong> at the top right.</li>
+<li>Choose the month.</li>
+<li>Choose a room or a program, or search by name, if a shorter list is
+needed.</li>
+<li>Read <strong>Present</strong>, <strong>Absent</strong>, <strong>Time
+Off</strong> and <strong>Present Percentage</strong> for each
+child.</li>
+</ol>
+<h2 id="how-present-percentage-is-worked-out-for-a-student">How Present
+Percentage is worked out for a student</h2>
+<p><strong>Present Percentage</strong> on the monthly view counts only
+days that have a record. It is the days marked present divided by the
+days marked present plus the days marked absent. <strong>Time
+Off</strong> days are shown in their own column and are not part of that
+sum.</p>
+<ul>
+<li>Example: in the demo account a child with <strong>Present</strong> 2
+and <strong>Absent</strong> 1 showed 67%, and a child with
+<strong>Present</strong> 3 and <strong>Absent</strong> 0 showed
+100%.</li>
+<li>Days with no record at all, such as a day that stayed
+<strong>Pending</strong>, do not lower the percentage. A child with one
+day present and no absence shows 100%, even when the month has many
+school days with no record.</li>
+<li>To make the percentage match real attendance, mark a child absent on
+the days the child did not come.</li>
+</ul>
+<h2 id="student-attendance-editing-limits-and-workarounds">Student
+attendance editing limits and workarounds</h2>
+<ul>
+<li><strong>Reset Record</strong> and the trash icon cannot be undone;
+check the child again afterwards with <strong>Check In</strong>.</li>
+<li>Editing does not offer temperature or notes; those are set when
+checking in or out.</li>
+<li><strong>Download Excel</strong> on the monthly view opens a report
+form; the columns of that report are listed in "Attendance: student
+attendance reports and how to set them up".</li>
+</ul>
+<h2 id="when-student-attendance-editing-doesnt-work-as-expected">When
+student attendance editing doesn't work as expected</h2>
+<h3 id="i-click-save-in-edit-and-nothing-changes">"I click Save in Edit
+and nothing changes"</h3>
+<p>The message "Attendance updated successfully" appears after
+<strong>Save</strong>. If the message does not appear, the dialog was
+closed with <strong>Cancel</strong>. If <strong>Edit</strong> itself is
+not offered, the role lacks <strong>Update student attendance
+details</strong>.</p>
+<h3 id="the-monthly-view-is-empty">"The monthly view is empty"</h3>
+<p>The chosen month has no records, or the filters hide the children.
+Set the room and program filters back to all.</p>
+<h2
+id="what-edit-attendance-does-when-the-check-out-is-earlier-than-the-check-in">What
+Edit Attendance does when the check-out is earlier than the
+check-in</h2>
+<p>Edit Attendance for a student record accepts any times and does not
+compare the check-out with the check-in. Example: in the demo account, a record
+with <strong>CHECK IN</strong> 08:30 AM and <strong>CHECK OUT</strong>
+07:58 AM showed both times in the dialog and <strong>Save</strong> gave
+no warning and no error. The row on Student Attendance then showed both
+times as saved. To correct the time:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the date.</li>
+<li>Click the three-dot menu (⋮) on the child's row.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Click the pencil icon (✎) beside <strong>CHECK OUT</strong> and set
+the right time.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Staff time cards behave differently: Time Tracking shows a yellow
+warning for an earlier check-out (see "Attendance: staff hours,
+timecards and payroll in Time Tracking").</p>
+<h2 id="what-student-attendance-records-about-who-did-what">What Student
+Attendance records about who did what</h2>
+<p>Illumine shows who marked attendance for whom, but it does not keep a
+separate history of who edited it. These are the results.</p>
+<ul>
+<li><p><strong>Who recorded:</strong> every time on a Student Attendance
+row, for a check-in, a check-out or an absence, is shown with "By" and
+the name of the user who saved it (for example "By [staff member's
+name]" under 08:30 AM). A child marked absent shows who marked it. The
+check-in and the check-out each have their own name, so two different
+people can show on one row.</p></li>
+<li><p><strong>Who edited:</strong> after a time is changed with
+<strong>Edit</strong>, the row still shows one "By" name per time.
+Illumine does not show both names for one time, and <strong>Edit
+Attendance</strong> has no notes field. A school that must know who
+corrects times gives <strong>Update student attendance details</strong>
+to a few roles only.</p></li>
+<li><p><strong>Audit Log:</strong> on a student's profile, the
+<strong>Actions</strong> menu has <strong>Student Logs</strong>, which
+opens an "Audit Log Detail" page with the tabs <strong>Student</strong>,
+<strong>Parent</strong>, <strong>Allergy</strong> and <strong>Emergency
+Contact</strong>, a date range, an <strong>Export</strong> button and
+entries with the time, the user's name and what changed (for example
+Student Status updated from "Active" to "Inactive"). Example: in the demo account, a check-out saved on the same day did not appear in this log, so it
+records profile changes and not attendance edits.</p></li>
+<li><p><strong>Audit Logs page:</strong> the <strong>Audit Logs</strong>
+page in the <strong>Settings</strong> menu has the categories
+<strong>Student Profile</strong>, <strong>Staff Profile</strong>,
+<strong>Program</strong>, <strong>Tuition Fee</strong>,
+<strong>Invoice</strong>, <strong>Debit Note</strong> and <strong>Credit
+Balance</strong>. There is no attendance category.</p></li>
+<li><p><strong>Who marked it, in the reports:</strong> the <strong>Daily
+Time Card</strong> and the <strong>Child Attendance Detail
+Report</strong> have the columns <strong>Check-In By</strong> and
+<strong>Check-Out By</strong>. The <strong>Absentees Report</strong> has
+<strong>Updated by</strong>, and the <strong>Late Attendance</strong>
+report has <strong>Updated By</strong>, <strong>Check-In By</strong> and
+<strong>Check-Out By</strong>. Names recorded by staff show "(Staff)"
+after the name in the student reports.</p></li>
+<li><p><strong>Check-ins made in the app or at a kiosk:</strong> they
+appear in the same list with the name of the person who made them. The
+app steps are covered in "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" and "Parent App: check a child in or out, and the check-in form".</p></li>
+</ul>
+<p>Example: "By [staff member's name]" next to 08:30 AM; each school's
+users and times are its own.</p>
+<h3
+id="how-to-see-who-checked-a-student-in-or-out-over-several-days">How to
+see who checked a student in or out over several days</h3>
+<ol type="1">
+<li>Go to <strong>Reports</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong> in the category bar.</li>
+<li>Click <strong>Daily Time Card</strong>.</li>
+<li>Set <strong>Attendance date</strong>.</li>
+<li>Choose <strong>Student</strong> or a room in <strong>Filter
+By</strong>.</li>
+<li>Click <strong>Generate Report</strong> and stay on the page until
+the report shows under <strong>Reports generated today</strong>.</li>
+<li>Click <strong>View</strong> and read <strong>Check-In By</strong>
+and <strong>Check-Out By</strong>.</li>
+</ol>
+<h2 id="n92017-why-a-child-is-checked-out-every-day-at-the-same-time">Why a child is checked out every day at the same time</h2>
+<p>When a child is shown as checked out at the same time every day although nobody checked the child out, look at the record first:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Choose one of the days under <strong>Date</strong>, and set <strong>Rooms</strong> to <strong>All Rooms</strong>.</li>
+<li>Read <strong>By</strong> under the check-out time. It is the name of the person who recorded it. Ask this person what happens at that time.</li>
+<li>Look at the same row for a second check-in with the same minute.</li>
+</ol>
+<p>A second check-in means that the child was moved to another room. <strong>Move</strong> in the staff app closes the record of the first room with a check-out and opens a new record in the next room, so the child is still at school. If a daily move is not wanted, ask staff to stop using <strong>Move</strong> for this child.</p>
+<p>Without a second check-in, the child was not moved. When the check-out has the same minute every day, look at the switch <strong>Enable automatic student check-out</strong> on <strong>Attendance</strong> in <strong>Settings</strong>: while it is on, Illumine checks out every child who is still checked in at the time in the box next to the switch. When the child was still at school, correct the time with the pencil icon (✎) in <strong>Edit</strong>. If nobody recorded the check-out, the Illumine support team can check it and needs the child's name, the dates and a screenshot of the row.</p>
+<h2
+id="questions-about-fixing-student-attendance-this-article-does-not-answer">Questions
+about fixing student attendance this article does not answer</h2>
+<ul>
+<li>Which name shows on a time after a second person edits it. Illumine
+shows one name per time.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inquiries: How do I send automatic emails and tasks to families with automations?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="automations">Inquiries: How do I send automatic emails and tasks to families with automations?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: the Automations tab in Marketing: triggers, conditions, actions, delays, publishing, switching off, SMS templates</p>
+<p>See also: Inquiries: How do I send one email to many families with a campaign?; Inquiries: How do I make email templates and my own task, note and activity types?</p>
+<p>Use this article to let Illumine send an email, a text or a form, or create a task, by itself when something happens to an inquiry. It is for school staff in the US who follow up with new families on the Illumine website.</p>
+<h2>Customer questions about automations</h2>
+<p>School staff ask these questions about automations:</p>
+<ul>
+<li>Can Illumine send a welcome email when a family fills in the form?</li>
+<li>How do I send a thank-you email after a tour?</li>
+<li>Can Illumine remind my staff to call a new family?</li>
+<li>Can the email go out one day later?</li>
+<li>Families got an email that nobody sent. Where does it come from?</li>
+<li>How do I stop an automatic email?</li>
+<li>Did the automatic email go out to this family?</li>
+<li>Can an automation move the family to another stage?</li>
+</ul>
+<h2>Short answer about automations</h2>
+<p>An automation does something by itself when an inquiry changes its stage, books a tour or comes in through a form. You make one by clicking <strong>Inquiries</strong> in the left menu, then <strong>Marketing</strong>, then <strong>Create Automation</strong>. It can send an email or a text, create a task, schedule a tour or share a form, at once or after a delay. <strong>To stop it, click its three-dot menu (⋮) and choose Mark as inactive.</strong></p>
+<h2>Who can use automations and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff with permission to view and edit automations and campaigns, on the Illumine website, on the <strong>Automations</strong> tab of the <strong>Marketing</strong> page in the <strong>Inquiries</strong> menu.</li>
+<li><strong>Does not apply to:</strong> families of enrolled children. Automations work with inquiries only.</li>
+</ul>
+<h2>How an automation works from start to finish</h2>
+<p>An automation always follows this chain:</p>
+<ol>
+<li><strong>The school chooses a trigger.</strong> This is the event that starts it: a stage change, a booked tour or a submitted form.</li>
+<li><strong>The school adds conditions,</strong> if only some families should get it, for example one program.</li>
+<li><strong>The school adds actions,</strong> such as an email and a task, and chooses when each one runs.</li>
+<li><strong>The school publishes it.</strong> From then on it is <strong>Active</strong> and runs for every inquiry that matches.</li>
+<li><strong>The event happens.</strong> Illumine runs the actions, at once or after the delay. Families from before the automation was published get nothing.</li>
+<li><strong>Illumine writes it down.</strong> The email or task is in the <strong>Activity</strong> list of the inquiry with "Created By: System generated".</li>
+<li><strong>The school switches it off</strong> with <strong>Mark as inactive</strong> when it is no longer needed.</li>
+</ol>
+<h2>How schools describe automations, and what each one means</h2>
+<p>Schools use their own words for automations:</p>
+<ul>
+<li><strong>"Auto-reply", "drip", "workflow", "sequence" or "automatic email":</strong> these mean an automation.</li>
+<li><strong>"A family got an email that I did not send":</strong> an active automation sent it. The <strong>Activity</strong> list of the inquiry shows the email with "System generated".</li>
+<li><strong>"The new family got the email although nobody changed the stage":</strong> a new inquiry in a stage counts as reaching this stage. An automation for the first stage also runs for each new inquiry.</li>
+<li><strong>"I moved 40 families and all of them got an email":</strong> an automation for this stage was active. Switch it off before you move many inquiries.</li>
+<li><strong>"I don't see Insert form link":</strong> <strong>Insert form link</strong> is a button in the email editor of an automation, not on the <strong>Forms</strong> page. Click <strong>Inquiries</strong> in the left menu, click <strong>Marketing</strong>, stay on the tab <strong>Automations</strong>, open or create the automation, and click the action <strong>Send Email</strong>. The button is in this email, and it is also in the email of a campaign and in an email template. It adds the link of one of your inquiry forms. For a form of an enrolled child, share the form with the child instead, because Illumine then emails the link.</li>
+<li><strong>"It does not send":</strong> the automation is <strong>Inactive</strong>, a condition does not match, or the inquiry has no parent email.</li>
+<li><strong>"A template should send itself":</strong> a template alone sends nothing. An automation uses the template.</li>
+</ul>
+<h2>How to create an automation</h2>
+<p>You create an automation on the <strong>Automations</strong> tab of the <strong>Marketing</strong> page:</p>
+<p><img alt="Automations tab with three automations and the three-dot menu open" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/automations-menu.png" /></p>
+<p>Screenshot: This shows the <strong>Automations</strong> tab with the three-dot menu of one automation.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Marketing</strong>. The <strong>Automations</strong> tab opens first.</li>
+<li>Click <strong>Create Automation</strong>.</li>
+<li>Choose <strong>Start from Scratch</strong> or a ready-made one, and click <strong>Create</strong>.</li>
+<li><strong>Trigger:</strong> choose the event and its details, and click <strong>Continue</strong>.</li>
+<li><strong>Actions:</strong> click an action, fill it in, choose when it runs, and click <strong>Save Action</strong>. Add more actions if you need them.</li>
+<li><strong>Review:</strong> read the summary and click <strong>Publish Automation</strong>.</li>
+</ol>
+<ul>
+<li>The ready-made ones are <strong>Welcome New Admission</strong>, <strong>New Lead Immediate Follow-Up</strong>, <strong>Waitlist Nurture</strong> and <strong>Re-engage After a Tour</strong>. You can change everything in them.</li>
+<li>The pencil icon next to the name changes the name.</li>
+<li>The review says "Once published, this automation will run automatically for all matching inquiries. You can pause or edit it anytime."</li>
+<li><strong>Closing the page before you publish loses your work.</strong> Illumine does not warn you.</li>
+</ul>
+<h3>Which events can start an automation</h3>
+<p>The trigger of an automation is one of three events:</p>
+<table>
+<thead>
+<tr>
+<th>Trigger</th>
+<th>When it starts</th>
+<th>What you choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Stage Change</strong></td>
+<td>An inquiry reaches a stage, or a new inquiry is created in it</td>
+<td>The stage</td>
+</tr>
+<tr>
+<td><strong>Tour Booked</strong></td>
+<td>A family or staff member books a tour</td>
+<td>Nothing more</td>
+</tr>
+<tr>
+<td><strong>Form Submission</strong></td>
+<td>A family submits an inquiry form</td>
+<td>The form</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>+ Add form as source</strong> limits a stage change to families who came from one form.</li>
+<li>If no form is chosen, Illumine shows "Please select a form."</li>
+</ul>
+<h3>How to limit an automation to some families</h3>
+<p><strong>+ Add Condition</strong> in the trigger step limits an automation:</p>
+<ul>
+<li>Conditions can use the child's name, the school, gender, source, sub-source, program, expected start date and date of birth.</li>
+<li>With two or more conditions, all of them must match.</li>
+<li>Example: the stage <strong>Interested</strong> and the program Preschool. Only new Preschool families then get the email. Each school uses its own stage and program names.</li>
+<li>There is no condition for "has not answered" or "has not booked a tour".</li>
+<li><strong>For an email after a tour, use Stage Change and the stage for completed tours,</strong> for example Toured. There is no trigger for a completed tour.</li>
+</ul>
+<h3>What an automation can do</h3>
+<p>An automation can have several actions, and they all run when the event happens:</p>
+<ul>
+<li><strong>Send Email:</strong> choose a template or write the email. <strong>Insert form link</strong> adds a form and <strong>Insert tour calendar link</strong> adds the link for booking a tour. Add the subject and the <strong>Reply To</strong> address, which gets the parents' answers.</li>
+<li><strong>Create Task:</strong> choose the staff member, the description and, under <strong>Task Due (After Creation)</strong>, how long after the event the task is due.</li>
+<li><strong>Schedule Tour:</strong> books a tour for the family.</li>
+<li><strong>Share Form:</strong> sends one of your inquiry forms.</li>
+<li><strong>Send SMS:</strong> sends a text. It uses your school's SMS credits and needs a parent phone number.</li>
+</ul>
+<p><strong>An automation can't send an enrollment packet.</strong> The list of actions has no packet, and an automation doesn't share the forms of a packet either. The nearest ways are:</p>
+<ul>
+<li><strong>Send the forms one by one:</strong> add one <strong>Share Form</strong> action for each form of the packet. The family gets one email for each form.</li>
+<li><strong>Remind a colleague to send the packet:</strong> add <strong>Create Task</strong>, for example "Send the enrollment packet". The colleague opens the inquiry, clicks the <strong>Forms</strong> tab and clicks <strong>Send Enrollment Packet</strong>.</li>
+</ul>
+<p>For each action, choose <strong>Immediately</strong> or <strong>After a delay</strong>. A delay has a number of days and a time. Example: 1 day later at 8:00 AM. Without a time, a delayed action runs at 8:00 AM in the time of your center.</p>
+<ul>
+<li>If the subject of an email is empty, Illumine shows "Please enter all values: subject".</li>
+<li>An email can have attachments of up to 20 MB together.</li>
+<li>Each action has a switch to turn it off, a pencil icon and a trash icon.</li>
+<li><strong>An automation can't stop itself, and a delayed action still runs when things have changed.</strong> If the family books a tour in the meantime, the delayed email still goes out. Use a task instead when a person should decide first.</li>
+<li>After publishing, Illumine can show "Attachment upload successful" although nothing was attached. This is not an error.</li>
+</ul>
+<h2>How to see that an automation ran for a family</h2>
+<p>What an automation did is in the <strong>Activity</strong> list of the inquiry:</p>
+<p><img alt="Inquiry page with a task that an automation created, marked System generated" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/automation-task.png" /></p>
+<p>Screenshot: This shows an inquiry with a task that an automation created. <strong>Created By</strong> says "System generated".</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Inquiries</strong> in the list under it.</li>
+<li>Click the child's name.</li>
+<li>Look in the <strong>Activity</strong> list for an email or task with "Created By: System generated".</li>
+</ol>
+<ul>
+<li>An email shows the parent's address with its status. Example: "Delivered".</li>
+<li>The subject in the list keeps the tags, such as {{schoolName}}. The family got the real name.</li>
+<li>The list shows that Illumine did it, but not the name of the automation.</li>
+</ul>
+<h2>How to stop, change or delete an automation</h2>
+<p>You stop an automation with its three-dot menu (⋮):</p>
+<p><img alt="Automation with the red tag Inactive and the message Automation rule status updated successfully" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/automation-inactive.png" /></p>
+<p>Screenshot: This shows an automation right after it was switched off.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Marketing</strong>.</li>
+<li>Click the three-dot menu (⋮) of the automation.</li>
+<li>Click <strong>Mark as inactive</strong>. Illumine shows "Automation rule status updated successfully", and the tag changes to <strong>Inactive</strong>.</li>
+</ol>
+<ul>
+<li>An inactive automation stays in the list and does nothing until it is switched on again from the same menu.</li>
+<li>The pencil icon opens the automation to change it. The change counts for events from then on.</li>
+<li><strong>Delete</strong> removes the automation for good. Emails that were sent stay in the <strong>Activity</strong> lists.</li>
+<li><strong>Search Rule</strong> finds an automation by its name.</li>
+</ul>
+<h2>How to change the automatic email that goes out when an inquiry reaches a stage</h2>
+<p>An automatic email for a stage, such as the email that goes out when a family reaches your stage "Ready to Enroll" or "Waitlisted", is saved inside its automation. Your school chooses the names of its stages. To change that automatic email:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Marketing</strong>. The tab <strong>Automations</strong> opens first.</li>
+<li>Find the automation. Its row names the stage: "Automated Sequence will be triggered when a status changes to [stage]".</li>
+<li>Click the pencil icon on the row.</li>
+<li>Click <strong>Continue</strong> to go to <strong>Set Up Actions</strong>.</li>
+<li>Click the pencil icon on the row <strong>Send Email</strong>. <strong>Configure Send Email</strong> opens with the saved subject and text.</li>
+<li>Change <strong>Subject Line</strong>, <strong>Reply To</strong>, <strong>Email Body</strong>, the attachments or the time the email goes out.</li>
+<li>Click <strong>Save Action</strong>.</li>
+<li>Click <strong>Continue</strong>, and on the review step click <strong>Publish Automation</strong>. Without this step the change is lost.</li>
+</ol>
+<p>Changing the template under <strong>Manage Templates</strong> or <strong>Email Templates</strong> does not change the email of an automation. <strong>Start from a template</strong> copies the template into the automation once, and the automation then sends its own copy. Emails that were already sent stay as they were.</p>
+<p>No automation names the stage? Then no automatic email goes out for that stage. Create one with <strong>Create Automation</strong> and the trigger <strong>Stage Change</strong>.</p>
+<h2 id="p1228-same-name-template-automation">The same name, such as "Ready to Enroll", is under Manage Templates and also in Marketing</h2>
+<p>When the same name shows under <strong>Manage Templates</strong> and in the list of automations on <strong>Marketing</strong>, these are two different things. Each school chooses the names, for example "Ready to Enroll".</p>
+<ul>
+<li><strong>The template</strong> under <strong>Manage Templates</strong> is only a saved text. It sends nothing by itself. Staff choose it when they write an email or build an automation.</li>
+<li><strong>The automation</strong> on the <strong>Automations</strong> tab of <strong>Marketing</strong> sends the email by itself when its trigger happens, for example when a family reaches the stage with that name.</li>
+</ul>
+<p>The automation keeps its own copy of the text. Changing the template does not change the email that the automation sends. To change what families get, click <strong>Inquiries</strong>, click <strong>Marketing</strong>, and click the pencil icon on the automation.</p>
+<h2>How to make SMS templates and find the email templates</h2>
+<p><strong>Manage Templates</strong> on the <strong>Automations</strong> tab opens the templates for emails and texts:</p>
+<p><img alt="Manage Templates menu with Email Templates and SMS Templates" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/manage-templates-menu.png" /></p>
+<p>Screenshot: This shows the <strong>Manage Templates</strong> menu.</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Marketing</strong>.</li>
+<li>Click <strong>Manage Templates</strong>, and then <strong>SMS Templates</strong> or <strong>Email Templates</strong>.</li>
+<li>For a text, click <strong>Create new SMS template</strong>, type the name and the message, and save.</li>
+</ol>
+<p><img alt="SMS Templates page with one template and its Edit, Duplicate and Delete icons" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/sms-templates.png" /></p>
+<p>Screenshot: This shows the <strong>SMS Templates</strong> page with its templates.</p>
+<ul>
+<li>A text can have up to 420 characters. Its tags are {{schoolName}}, {{studentName}} and {{parentName}}.</li>
+<li>The icons on a row edit, copy and delete the template.</li>
+<li><strong>Actions</strong> at the top copies all email templates, all SMS templates or both to your other centers.</li>
+<li>The email templates are the same ones as on the <strong>Email Templates</strong> tab in <strong>Setup</strong>.</li>
+</ul>
+<h2>How automations connect to other parts of Illumine</h2>
+<p>The rules in this list show how automations work with other parts of Illumine:</p>
+<ul>
+<li><strong>Depends on Setup:</strong> the stages in a trigger come from <strong>Setup</strong>. If a stage is deleted there, its automation has nothing to react to. If a stage is renamed there, the automation keeps the old name: click its pencil icon, choose the new stage name, and publish it again.</li>
+<li><strong>Keeps its own copy of the email:</strong> a template only fills in the email when the automation is made. If you change the template later, the automation still sends its own saved text, so change the text inside the automation too.</li>
+<li><strong>Depends on Inquiry Forms:</strong> a form that is unpublished no longer starts its automation.</li>
+<li><strong>Changing several stages at once:</strong> a bulk <strong>Change Stage</strong> can start the automation for each inquiry, so check <strong>Marketing</strong> first.</li>
+<li><strong>Tour Management:</strong> the confirmations and reminders for booked tours are sent by <strong>Tour Management</strong>. An automation comes on top of them, so the family can get two emails.</li>
+<li><strong>Does not change the stage or the owner:</strong> an automation has no action for these. Create a task for a staff member instead.</li>
+<li><strong>Where the line is:</strong> an automation reacts to an event of one inquiry; a campaign is one email that staff send to many families.</li>
+<li><strong>Read more:</strong> "Tour Management: choose and edit tour emails and texts" explains the emails that tours send by themselves.</li>
+</ul>
+<h2>Automation settings: what the school chooses and what is fixed</h2>
+<p>The table shows what a school can change about automations:</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Name, trigger, conditions, actions and delay</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>The three kinds of trigger</td>
+<td>No</td>
+</tr>
+<tr>
+<td>The five kinds of action</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Active or inactive</td>
+<td>Yes, at any time</td>
+</tr>
+</tbody>
+</table>
+<h2>When an automation doesn't work as expected</h2>
+<h3>The automatic email did not arrive</h3>
+<p>If a family did not get an automatic email, check these points in this order:</p>
+<ol>
+<li>The automation has the tag <strong>Active</strong>.</li>
+<li>The event fits: the right stage or form, and all conditions match the inquiry. If the stage was renamed in <strong>Setup</strong>, the automation still has the old name; choose the new one.</li>
+<li>The inquiry has a parent email.</li>
+<li>The event happened after the automation was published.</li>
+<li>The <strong>Activity</strong> list shows the email. If it does, ask the family to look in the spam folder for noreply@myillumine.com.</li>
+</ol>
+<h3>Families get the same email twice</h3>
+<p>A family gets two similar emails when an automation and <strong>Tour Management</strong> both write about the tour, or when two automations react to the same event. Switch one of them off.</p>
+<h2>Questions about automations this article does not answer</h2>
+<ul>
+<li>Which events will Illumine add as triggers later?</li>
+</ul>
+</body>
+</html>

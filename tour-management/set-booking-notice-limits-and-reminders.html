@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: set booking notice, limits and reminders</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a7-tour-management-set-booking-notice-limits-and-reminders">Tour Management: set booking notice, limits and reminders</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-29<br />
+Owns: The Booking rules section: minimum notice, advance limit, reminder schedule and booking on staff holidays<br />
+See also: Tour Management: why parents can't see dates or times; Tour Management: choose and edit tour emails and texts; Tour Management: close days with block-offs, holidays and time off</p>
+<p>Use this article to stop last-minute bookings, limit how far ahead families can book, and choose when reminders go out. It is for US school staff who set up tour calendars.</p>
+<h2 id="a7-customer-questions-about-tour-booking-rules">Customer questions about tour booking rules</h2>
+<p>School staff ask these questions about tour booking rules:</p>
+<ul>
+<li>"How do I stop parents from booking a tour for the same day?"</li>
+<li>"Someone booked a tour 30 minutes from now."</li>
+<li>"How do I stop people booking months ahead?"</li>
+<li>"When do reminder emails go out?"</li>
+<li>"Can I send a reminder three days before?"</li>
+<li>"Why is tomorrow gray?"</li>
+</ul>
+<h2 id="a7-short-answer-about-tour-booking-rules">Short answer about tour booking rules</h2>
+<p>Tour booking rules are in the <strong>Booking rules</strong> section of each calendar. <strong>Minimum booking notice</strong> hides times that start too soon (1 hour by default), <strong>Advance booking limit</strong> hides dates too far ahead (off by default), and <strong>Reminder schedule</strong> sets up to 3 reminders (1 day and 1 hour before by default). To stop same-day tours, set the notice to 24 hours.</p>
+<h2 id="a7-who-can-use-the-tour-booking-rules-and-where">Who can use the tour booking rules and where</h2>
+<ul>
+<li><strong>Applies to:</strong> a role with <strong>Edit appointment calendar</strong>, or <strong>Add appointment calendar</strong> for a new one, on the website, in the US region.</li>
+<li><strong>Does not apply to:</strong> a single family. The rules are the same for each family, and they also apply when staff book with <strong>Add Appointment</strong>.</li>
+</ul>
+<h2 id="a7-how-tour-booking-rules-work">How tour booking rules work</h2>
+<p>Tour booking rules hide times; they don't show a message. A family who books too late sees a gray date or a shorter list of times. In <strong>Add Appointment</strong> staff see the same times as families at first. For a single visit, staff can tick <strong>Book a time outside the available slots</strong> and book any time from today on, also inside the notice period.</p>
+<p>Example: with a notice of 24 hours, at 10:00 AM on Monday the first time a family can pick is 10:00 AM on Tuesday.</p>
+<h2 id="a7-how-the-booking-rules-section-works-from-start-to-finish">How the Booking rules section works from start to finish</h2>
+<p>Tour booking rules always follow this chain:</p>
+<ol type="1">
+<li><strong>The school sets the rules</strong> on the calendar and saves it.</li>
+<li><strong>Illumine compares each time with the current time.</strong> Times inside the notice, and dates past the limit, are not offered.</li>
+<li><strong>A family books a time that is left.</strong> Reminders are planned for that tour from the calendar's schedule.</li>
+<li><strong>A reminder whose time has already passed is skipped.</strong> A tour booked 3 hours ahead gets the 1-hour reminder and not the 1-day one.</li>
+<li><strong>Reminders stop</strong> when the tour is canceled, completed or marked No Show.</li>
+</ol>
+<h2 id="a7-how-to-set-the-tour-booking-rules">How to set the tour booking rules</h2>
+<p>Set the tour booking rules in the calendar form.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the <strong>Calendars</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the calendar and click <strong>Edit</strong>.</li>
+<li>Go to <strong>Booking rules</strong>.</li>
+<li>Change the notice, the limit and the reminders.</li>
+<li>Click <strong>Save Calendar</strong>. The message "Calendar saved successfully" appears.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/14-booking-rules-section.png" alt="Booking rules section with advance limit, minimum notice and reminder schedule" /></p>
+<p>Screenshot: This shows the <strong>Booking rules</strong> section of the calendar form, reached by clicking <strong>+ Create Calendar</strong>, or <strong>Edit</strong> on a saved calendar.</p>
+<ul>
+<li><strong>Advance booking limit</strong> is how many days ahead families can book. It is off by default. With 30 days, only the coming 30 days are open, and one more day opens each day. Repeating appointments booked by staff are not affected by this limit.</li>
+<li><strong>Minimum booking notice</strong> is how many hours before a tour the booking closes. It is on by default at 1 hour. It is set in hours, so type 48 for two days.</li>
+<li><strong>Reminder schedule</strong> is when the reminder email and text go. Type a number and choose days or hours.</li>
+<li><strong>Add reminder</strong> adds one more. It disappears at 3 reminders. The minus icon (⊖) removes one.</li>
+<li><strong>Allow appointments on staff holidays</strong> opens tours on days from the <strong>Staff Holidays</strong> page. It is off by default.</li>
+<li>Example: this picture shows a limit of 60 days and a notice of 24 hours; each school types its own numbers.</li>
+</ul>
+<h2 id="a7-how-schools-describe-tour-booking-rule-problems-and-what-each-one-means">How schools describe tour booking rule problems, and what each one means</h2>
+<p>Schools use their own words for tour booking rule problems:</p>
+<ul>
+<li><strong>"A family booked for this afternoon and we weren't ready":</strong> the notice is still 1 hour. Raise it to 24 or 48.</li>
+<li><strong>"Tomorrow is gray but we have time":</strong> the notice is longer than the time left. Lower it, or offer another day.</li>
+<li><strong>"I can't book the walk-in who is standing here":</strong> the notice hides the time in the list. In <strong>Add Appointment</strong>, tick <strong>Book a time outside the available slots</strong>, choose today and type the time. The calendar's settings can stay as they are.</li>
+<li><strong>"Parents say there's nothing in March":</strong> the advance limit hides it, or the calendar ends before then.</li>
+<li><strong>"The family says no reminder came":</strong> the tour was booked after the reminder time, the reminder is off in the templates, there is no email address on the tour, or it is in spam.</li>
+<li><strong>"Two reminders came at the same time":</strong> the same reminder was added twice. Remove one.</li>
+<li><strong>"We want tours on a day the staff is off":</strong> tick <strong>Allow appointments on staff holidays</strong>.</li>
+</ul>
+<h2 id="a7-how-the-booking-rules-section-connects-to-other-parts-of-illumine">How the Booking rules section connects to other parts of Illumine</h2>
+<p>These rules show how tour booking rules work with other features:</p>
+<ul>
+<li><strong>Applies to Add Appointment:</strong> the notice, the limit, block-offs and holidays also limit the list of times staff see in <strong>Add Appointment</strong>. With <strong>Book a time outside the available slots</strong> staff can book past them. Repeating appointments can go past the advance limit, but they don't have this box.</li>
+<li><strong>Applies to rescheduling:</strong> a family who uses the <strong>Reschedule</strong> link sees only times that pass the calendar's rules.</li>
+<li><strong>Uses the reminder template:</strong> the schedule decides when reminders go, and the <strong>Reminder</strong> card in <strong>Email &amp; SMS Templates</strong> decides whether they go and what they say.</li>
+<li><strong>Reads the Staff Holidays page:</strong> staff holidays close tours unless the calendar allows them. A holiday on the School Calendar does not close tours.</li>
+<li><strong>Where the line is:</strong> a rule applies each day, while a block-off closes chosen dates.</li>
+</ul>
+<h2 id="a7-tour-booking-rule-settings-what-the-school-chooses-and-what-is-fixed">Tour booking rule settings: what the school chooses and what is fixed</h2>
+<p>The table below shows the tour booking rules and their defaults.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Setting</th>
+<th>Default</th>
+<th>What it changes</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Minimum booking notice</td>
+<td>On, 1 hour</td>
+<td>Latest time to book</td>
+<td>Yes, in hours</td>
+</tr>
+<tr class="even">
+<td>Advance booking limit</td>
+<td>Off</td>
+<td>Furthest date to book</td>
+<td>Yes, in days</td>
+</tr>
+<tr class="odd">
+<td>Reminders</td>
+<td>1 day and 1 hour before</td>
+<td>When reminders go</td>
+<td>Yes, up to 3 in days or hours</td>
+</tr>
+<tr class="even">
+<td>Allow appointments on staff holidays</td>
+<td>Off</td>
+<td>Tours on staff holidays</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a7-tour-booking-rule-limits-and-workarounds">Tour booking rule limits and workarounds</h2>
+<p>Tour booking rules have these limits:</p>
+<ul>
+<li>There are at most 3 reminders per calendar.</li>
+<li>A family can't skip the rules on the booking page. Staff can, for a single visit: tick <strong>Book a time outside the available slots</strong> in <strong>Add Appointment</strong>.</li>
+<li>There is no limit on how many tours one family can book.</li>
+<li>There is no maximum number of tours per day. Shorten the hours, or lower <strong>Max capacity per slot</strong>.</li>
+<li>There is no separate notice for moving or canceling. A family can still open the links in the email when the tour is already inside the notice time.</li>
+</ul>
+<h2 id="a7-when-tour-booking-rules-dont-work-as-expected">When tour booking rules don't work as expected</h2>
+<h3 id="a7-a-family-can-still-book-too-close-to-the-tour">A family can still book too close to the tour</h3>
+<p>A family can still book too close to the tour when the notice was changed on another calendar or the form was not saved. Go to <strong>Tour Management</strong>, click <strong>Calendars</strong> and read <strong>Minimum booking notice</strong> on the card of the calendar whose link the family used.</p>
+<h2 id="a7-questions-about-tour-booking-rules-this-article-does-not-answer">Questions about tour booking rules this article does not answer</h2>
+<ul>
+<li>Can a reminder be sent by hand for one tour?</li>
+</ul>
+</body>
+</html>

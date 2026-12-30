@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Reports: Why is my report empty, too short, or missing children, columns or rooms?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="empty">Reports: Why is my report empty, too short, or missing children, columns or rooms?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: causes of missing rows, columns, children, rooms and wrong numbers, and how a status or room change shows in reports</p>
+<p>See also: Reports: How do I make a report, and which dates, rooms and columns can I choose?; Reports: Who can see which reports?; Reports: What does each message on the Reports page mean?</p>
+<p>Use this article when a report was made, but something is missing or looks wrong. It is for school staff in the US on the Illumine website.</p>
+<h2>Customer questions about missing data in reports</h2>
+<p>School staff ask these questions about missing data:</p>
+<ul>
+<li>My allergy report shows only a few children. Why?</li>
+<li>Children who graduated are missing in the report of last month.</li>
+<li>The report does not show the center name.</li>
+<li>Why does my colleague get more rows than I do?</li>
+<li>The balance report still shows families with zero.</li>
+</ul>
+<h2>Short answer about missing data in reports</h2>
+<p>A report is made of your saved records, cut down by the form and by your access. So check four things in this order: the <strong>dates</strong>, the <strong>Student Status</strong> (it starts with <strong>Active</strong>), the <strong>room or center</strong>, and the <strong>Columns</strong> (the form remembers your last choice). If these are right, the detail is missing in Illumine itself, for example on the child's profile. Correct it there and make the report again.</p>
+<h2>Who can use these checks and where</h2>
+<ul>
+<li><strong>Applies to:</strong> every report on the tab <strong>Excel Reports</strong> on the Illumine website.</li>
+</ul>
+<h2>How a report works with your data from start to finish</h2>
+<p>A row is only in a report when it passes each of these steps:</p>
+<ol>
+<li><strong>The record exists.</strong> An allergy that a parent only wrote in a message is not a record on the profile.</li>
+<li><strong>The date is in the period.</strong> For billing reports, the kind of date matters too: raised, created, billing period or voided.</li>
+<li><strong>The status is chosen.</strong> A child who is <strong>Withdrawn</strong>, <strong>Graduated</strong>, <strong>On Hold</strong> or <strong>Inactive</strong> is left out while <strong>Student Status</strong> is <strong>Active</strong>.</li>
+<li><strong>The room or center is chosen.</strong> An empty room box means all rooms you have access to.</li>
+<li><strong>You have access.</strong> Rooms and centers that your account can't open are never in your file.</li>
+<li><strong>The column is chosen.</strong> With <strong>Custom</strong>, only the ticked columns are in the file.</li>
+</ol>
+<h2>How schools describe missing data, and what each one means</h2>
+<p>The table shows what schools say, the usual cause and what solves it:</p>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>Usual cause</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"Showing 0 of 0 rows"</td>
+<td>Nothing was recorded in this period, or the period is the last 7 days</td>
+<td>Choose a longer period</td>
+</tr>
+<tr>
+<td>Only a few children in <strong>Students Allergy Report</strong></td>
+<td>The report lists only children with an allergy on the profile, one line for each allergy</td>
+<td>Add the allergy on the child's profile</td>
+</tr>
+<tr>
+<td>Children who left are missing</td>
+<td><strong>Student Status</strong> is <strong>Active</strong></td>
+<td>Add <strong>Withdrawn</strong>, <strong>Graduated</strong> and <strong>Inactive</strong>, or choose <strong>All</strong></td>
+</tr>
+<tr>
+<td>A new child is missing</td>
+<td>The status is <strong>Signed up</strong></td>
+<td>Add <strong>Signed up</strong> under <strong>Student Status</strong></td>
+</tr>
+<tr>
+<td>A column is missing</td>
+<td>The form remembered an old <strong>Custom</strong> choice</td>
+<td>Set <strong>Columns</strong> to <strong>All Columns</strong></td>
+</tr>
+<tr>
+<td>The name of the center is missing</td>
+<td>The column <strong>Center Name</strong> or <strong>Campus Name</strong> is not ticked</td>
+<td>Choose <strong>All Columns</strong></td>
+</tr>
+<tr>
+<td>One child is in two or more lines</td>
+<td>One line for each allergy, contact, program, payer or check-in, or the child is in two rooms</td>
+<td>This is correct. Remove duplicates in Excel if you count children</td>
+</tr>
+<tr>
+<td>A colleague has more rows</td>
+<td>The colleague can open more rooms or centers</td>
+<td>Ask an admin to check your rooms and your role</td>
+</tr>
+<tr>
+<td>Absent children are missing in <strong>Absentees Report</strong></td>
+<td>The children were never marked absent</td>
+<td>Mark them absent in the <strong>Attendance</strong> menu</td>
+</tr>
+<tr>
+<td>An invoice from an inquiry form is missing</td>
+<td>It belongs to an inquiry and not to a student</td>
+<td>Use the report <strong>Inquiry Invoices</strong></td>
+</tr>
+<tr>
+<td>Two billing reports have different totals</td>
+<td>One counts invoices, the other counts payments, or the kind of date is different</td>
+<td>Compare reports that count the same thing for the same dates</td>
+</tr>
+<tr>
+<td>Only 500 rows on the screen</td>
+<td><strong>View</strong> shows the first 500 rows</td>
+<td>Download the file</td>
+</tr>
+</tbody>
+</table>
+<h2>When a report shows one child two or three times</h2>
+<p>A report that shows the same child several times is usually correct, because many reports have one line for each record and not one line for each child:</p>
+<ul>
+<li><strong>Students Allergy Report:</strong> one line for each allergy.</li>
+<li><strong>Student Balance:</strong> one line for each payer, so a child with two parents has two lines.</li>
+<li><strong>Invoices:</strong> one line for each payment of an invoice, unless <strong>Show a single row for invoices with multiple payment records</strong> is ticked.</li>
+<li><strong>Program Students Report:</strong> one line for each program of the child.</li>
+<li><strong>Monthly Attendance:</strong> one line for each month.</li>
+<li><strong>Daily Time Card:</strong> one line for each check-in or room.</li>
+</ul>
+<p>To count children, remove the duplicates in Excel by the name or the student ID. Nothing has to be changed on the child's profile. Only if the page <strong>Students</strong> also lists the child twice, the child has two profiles.</p>
+<h2>Which reports include withdrawn, graduated, inactive and on-hold children</h2>
+<p>A child who withdrew, graduated or is on hold stays in the reports for the time at the school. Whether you see the child depends on the report, because not every report has the field <strong>Student Status</strong>:</p>
+<ul>
+<li><strong>Starts with Active, and you can change it:</strong> Students Report, Attendance Summary, Check-In/Check-Out Form Records, Child Care Facility Roster (LIC 9040), Immunization Report, Student Status Report, Program Students Report, Line Item, Customer Statement, Auto-Pay Report, Student Program Billing Info, and Invoicing &amp; Payment Summary.</li>
+<li><strong>Starts with every status:</strong> Refund Report.</li>
+<li><strong>Has no status field and includes children who are not Active:</strong> Monthly Attendance, Student Balance and Invoices. Their forms have no <strong>Student Status</strong>. The status of the child is a column in the file, so filter it in Excel, for example by <strong>On Hold</strong> or <strong>Withdrawn</strong>.</li>
+<li>
+<p><strong>Is about children who left:</strong> Withdrawal Report, Graduated Students Report, Transfer Campus List Report and Transfer Campus List With Programs.</p>
+</li>
+<li>
+<p><strong>Shows Active children only:</strong> Students Age Report, Students Allergy Report and Students Emergency Contacts. For a child with another status, open the profile, or use <strong>Students Report</strong> with that status.</p>
+</li>
+<li><strong>Lists each record, whatever the status of the child is:</strong> Payment Report, Authorised Pickups and Student Notes.</li>
+</ul>
+<p><strong>Hours or absences of children who graduated or left:</strong> use <strong>Monthly Attendance</strong>. It includes them without any setting, and the column <strong>Total Worked Hours</strong> has the hours. <strong>Attendance Summary</strong> shows only the days, and you must add <strong>Graduated</strong> or <strong>Withdrawn</strong> under <strong>Student Status</strong>.</p>
+<h2>What a change of room, status or center does to a report</h2>
+<p>A report shows the profile as it is on the day you make the report:</p>
+<ul>
+<li><strong>The child changed room:</strong> the column <strong>Rooms</strong> or <strong>Assigned Rooms</strong> has today's rooms, also for a period in the past. To see where the child really was, use the column <strong>Check-In Room</strong> in the time cards, or <strong>Filter By</strong> with <strong>Attendance Room</strong>.</li>
+<li><strong>The child has a new status:</strong> the old check-ins and invoices stay in Illumine. Choose the new status in the form to see them.</li>
+<li><strong>The child moved to another center:</strong> the transfer reports in the tab <strong>Admissions</strong> show the day, the old and the new center.</li>
+<li><strong>A record was deleted or reset:</strong> it is not in new reports. A file you downloaded before still has it.</li>
+<li><strong>An invoice was voided:</strong> it stays in <strong>Invoices</strong> and <strong>Payment Report</strong> with the status <strong>Voided</strong>. Leave these lines out when you add up amounts.</li>
+</ul>
+<h2>How to check a report that looks wrong</h2>
+<p>Work through these steps to find the reason:</p>
+<ol>
+<li>Click <strong>Reports</strong> in the left menu, and open the finished file with <strong>View</strong> in the box <strong>Reports generated today</strong>.</li>
+<li>Search for one child you know, and close the panel.</li>
+<li>If the child is missing, make the report again: click its tab, for example <strong>Billing</strong>, and click the name of the report. The form opens. Set <strong>Student Status</strong> to <strong>All</strong> if the report has it, and leave the room empty.</li>
+<li>Choose a period in which you know that something was recorded.</li>
+<li>Set <strong>Columns</strong> to <strong>All Columns</strong>.</li>
+<li>Click <strong>Generate Report</strong> and search for the child again.</li>
+<li>If the child is there but a detail is empty, open the child's profile and add the detail. Then make the report again.</li>
+<li>If the detail is on the profile and still not in the report, the Illumine support team can check it and needs the name of the report, the dates, the filters and the name of the child.</li>
+</ol>
+<h2>When the Student Balance report still shows families with zero</h2>
+<p><strong>Student Balance</strong> has a choice for this under <strong>Report Filter</strong>. It starts with <strong>Show students with zero balance</strong>:</p>
+<ol>
+<li>Open <strong>Student Balance</strong> in the tab <strong>Billing</strong>.</li>
+<li>Under <strong>Report Filter</strong>, choose <strong>Do not show students with zero balance</strong>.</li>
+<li>Click <strong>Generate Report</strong>.</li>
+</ol>
+<p>The report has one line for each payer. A child with two parents has two lines, and one parent can owe money while the other owes nothing.</p>
+<h2>When the Monthly Aging Report is empty</h2>
+<p>If the <strong>Monthly Aging Report</strong> has no rows although families have unpaid invoices, use the <strong>Invoice Ageing Report</strong> in the same group. It lists each overdue invoice with the days since the due date. If the <strong>Monthly Aging Report</strong> stays empty with a longer period too, the Illumine support team can check it and needs the dates.</p>
+<h2>How missing data connects to other parts of Illumine</h2>
+<p>These rules show where to correct a record:</p>
+<ul>
+<li><strong>Names, birthdays, allergies, contacts, pickups and vaccines:</strong> on the child's profile in <strong>Center Management</strong> or <strong>Campus Management</strong>.</li>
+<li><strong>Check-ins and absences:</strong> on <strong>Student Attendance</strong> or <strong>Staff Attendance</strong>.</li>
+<li><strong>Invoices, payments and credit:</strong> in <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>Stages, sources and programs of inquiries:</strong> on the inquiry.</li>
+<li><strong>Access to rooms and reports:</strong> by an admin, on the staff profile and in <strong>Access Control</strong>.</li>
+</ul>
+<h2>Questions about missing data this article does not answer</h2>
+<ul>
+<li>Can a deleted record be put back into a report? A report can't bring back a deleted record. The Illumine support team can check it if something important was deleted.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Center Management: add many children from a file, and upload rooms or allergies</title>
+<style>
+*{box-sizing:border-box} html{background:#fff} body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff} h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25} h2{font-size:24px;font-weight:700;margin:44px 0 12px} h3{font-size:19px;font-weight:700;margin:30px 0 8px} p,li{color:#000}li{margin:4px 0} a{color:#000} hr{border:0;border-top:1px solid #ddd;margin:40px 0} table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px} th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999} td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top} img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd} code{font-family:inherit;font-size:inherit}
+
+</style>
+</head>
+<body>
+<h1 id="a5-upload">Center Management: add many children from a file, and upload rooms or allergies</h1>
+<p>Region: US<br />
+App version: web 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: the student file, the room file, the allergy file and the inquiry file on Bulk Onboarding, with their columns, messages and result files<br />
+See also: Center Management: add many staff from a file; Center Management: record vaccines, exemptions and overdue doses; Calendar: add many School Calendar dates at once from a file; Center Management: add one child</p>
+<p>Use this article to bring many children with their parents into Illumine from one file, and to understand the result file. It is for school staff on the Illumine website (us.illumine.app) in the US region.</p>
+<h2 id="a5-customer-questions-about-uploading-children">Customer questions about uploading children</h2>
+<p>School staff ask these questions about uploading children:</p>
+<ul>
+<li>"Can we upload all our students from Excel?"</li>
+<li>"The file says Invalid for the birth dates."</li>
+<li>"It said the upload worked, but some children are missing."</li>
+<li>"It says classroom name mismatch."</li>
+<li>"Can we upload the class rooms too?"</li>
+<li>"Can I upload the allergies of all children?"</li>
+<li>"Can I upload my inquiries or leads from a spreadsheet?"</li>
+<li>"The inquiry upload says Invalid Status."</li>
+<li>"The file I downloaded says DD/MM/YYYY. Which date format is right?"</li>
+<li>"Can I put blood group, medication and admission date in the student file?"</li>
+</ul>
+<h2 id="a5-short-answer-about-uploading-children">Short answer about uploading children</h2>
+<p>Yes, you can add many children with their parents from one CSV file. On <strong>Students</strong>, click <strong>Actions</strong>, then <strong>Bulk Onboarding</strong>, download the format, fill in one row for each child and drop the file on the page. After <strong>Save</strong>, open the file that Illumine downloads: it says for each row what was added and what failed. The message on the screen shows even when some rows failed.</p>
+<h2 id="a5-who-can-use-bulk-onboarding-and-where">Who can use Bulk Onboarding and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in the US region whose role has the permission <strong>Manage data onboarding</strong>.</li>
+<li><strong>Does not apply to:</strong> changing children who already exist with the student file, because it adds a new record for each row. The files for allergies and vaccines are for children who exist.</li>
+</ul>
+<h2 id="a5-how-uploading-children-works-from-start-to-finish">How uploading children works from start to finish</h2>
+<p>An upload follows this chain:</p>
+<ol>
+<li><strong>Rooms exist first.</strong> The file names the room of each child, and the name must be the same as on the <strong>Rooms</strong> page.</li>
+<li><strong>You download the format.</strong> It has the column names, also for your school's own fields.</li>
+<li><strong>You fill in one row for each child.</strong> Parents, address, allergies, emergency contacts and pickup people are in the same row.</li>
+<li><strong>Illumine shows a preview.</strong> A red exclamation mark marks an empty cell. It is a hint and doesn't stop the upload.</li>
+<li><strong>You click Save.</strong> Illumine adds the rows it can use and skips the others.</li>
+<li><strong>A result file is downloaded.</strong> It lists each child with what was added, what failed and why.</li>
+<li><strong>You repair the failed rows and upload only those.</strong> Uploading the same row twice adds the child twice, because Illumine doesn't look for duplicates.</li>
+</ol>
+<h2 id="a5-how-schools-describe-problems-with-uploading-children-and-wh">How schools describe problems with uploading children, and what each one means</h2>
+<p>Schools describe uploading children in their own words. Each line gives the words of a school, what they mean and what solves it:</p>
+<ul>
+<li><strong>"It says Invalid but I used the right date":</strong> the preview can show "Invalid" for a date such as 03/15/2024 although it is saved correctly. Check one child after the upload.</li>
+<li><strong>"Some children are missing":</strong> their rows failed. Open the result file and look at the error column.</li>
+<li><strong>"Classroom name mismatch":</strong> the room in the file is not on the <strong>Rooms</strong> page, or is spelled in another way.</li>
+<li><strong>"The allergy failed":</strong> the message "Missing mandatory fields: allergyName, allergyCategory, or severity" also shows when the allergy columns were left empty on purpose. Then it means nothing.</li>
+<li><strong>"All children are in twice":</strong> the file was uploaded twice. Delete the extra records that have no history.</li>
+<li><strong>"The parents got no email":</strong> an upload doesn't send the app invites. Tick the children on <strong>Students</strong> and use <strong>Send Invite</strong>.</li>
+<li><strong>"The parents were refused":</strong> both parents in the row have the same email or phone number.</li>
+</ul>
+<h2 id="a5-how-uploaded-children-connect-to-other-parts-of-illumine">How uploaded children connect to other parts of Illumine</h2>
+<p>Each rule names one connection between uploaded children and another feature:</p>
+<ul>
+<li><strong>Depends on rooms:</strong> the <strong>classroom</strong> column must hold a room name from the <strong>Rooms</strong> page.</li>
+<li><strong>Links siblings:</strong> two children whose rows have the same parent email are linked as siblings.</li>
+<li><strong>Does not enroll children:</strong> programs have their own files on <strong>Bulk Onboarding</strong>, for example <strong>Student to Program Mapping</strong>.</li>
+<li><strong>Does not send invites:</strong> app invites are sent afterwards with <strong>Send Invite</strong> on <strong>Students</strong>.</li>
+<li><strong>Works with own fields:</strong> the format has a column for each profile field the school made, so make the fields before you download it.</li>
+</ul>
+<h2 id="a5-how-to-upload-children-from-a-file">How to upload children from a file</h2>
+<p>The page <strong>Bulk upload / Student</strong> takes one file with one row for each child.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click <strong>Actions</strong> next to <strong>+ Add Student</strong>.</li>
+<li>Click <strong>Bulk Onboarding</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/student-upload.png" alt="Bulk upload Student page with Download Format, the upload box and the instructions" /></p>
+<p>Screenshot: This shows the page <strong>Bulk upload / Student</strong> with the rules for the file.</p>
+<ul>
+<li><strong>Back arrow:</strong> goes back to the page before.</li>
+<li><strong>Download Format:</strong> downloads a CSV file with the column names. Don't change or delete the header row.</li>
+<li><strong>Drop or Browse file here to upload:</strong> takes the finished file.</li>
+<li><strong>Date rule:</strong> dates of birth are written as MM/DD/YYYY.</li>
+<li><strong>Parent rule:</strong> the two parents of a child can't have the same email or phone number.</li>
+<li><strong>Several pickup people or contacts:</strong> add the same set of columns again with the number 2, 3 and so on.</li>
+</ul>
+<ol start="5">
+<li>Click <strong>Download Format</strong> and fill in one row for each child.</li>
+<li>Drop the file on the box. The page <strong>Data Preview</strong> opens.</li>
+<li>Check the rows and click <strong>Save</strong>. <strong>Cancel</strong> adds nothing.</li>
+<li>The message "Student data processed. Check the downloaded sheet for details" shows. Open the downloaded file.</li>
+</ol>
+<h2 id="a5-which-columns-of-the-student-file-are-needed">Which columns of the student file are needed</h2>
+<p>The table below shows what happens when a value is missing or wrong in the student file.</p>
+<table><thead><tr><th>Column</th><th>Needed</th><th>What happens without it</th></tr></thead><tbody><tr><td><strong>classroom</strong></td><td>Yes, the exact room name</td><td>The row fails with "Classroom name mismatch"</td></tr><tr><td><strong>studentName</strong></td><td>Yes</td><td>The child is not added</td></tr><tr><td><strong>gender</strong></td><td>Yes</td><td>The child is not added</td></tr><tr><td><strong>birthDate</strong></td><td>No</td><td>The child is added. Vaccine dates are counted from today, with a warning, until you add it</td></tr><tr><td>Parent columns</td><td>No</td><td>The child is added without parents</td></tr><tr><td>Allergy columns</td><td>No, but name, category and severity belong together</td><td>The child is added, and the result file says that the allergy failed</td></tr></tbody></table>
+<h2 id="a5-all-columns-of-the-student-file">All columns of the student file</h2>
+<p>The student file has these groups of columns. "(Optional)" in a header means that the cell can stay empty.</p>
+<ul>
+<li><strong>The child:</strong> classroom, studentName, gender, birthDate, admissionDate, registrationDate, bloodGroup, medication and address.</li>
+<li><strong>The parents:</strong> for parent one and parent two, the name, relation, email, country code and phone number.</li>
+<li><strong>The school's own fields:</strong> one column for each profile field that the school made, with the name that the school gave it. These columns are different in each school.</li>
+<li><strong>Allergies 1 and 2:</strong> allergy name, allergy category, severity, symptoms, notes and treatment plan.</li>
+<li><strong>Emergency contacts 1 and 2:</strong> name, relation, country code, phone number, email, address and primary.</li>
+<li><strong>Authorized pickups 1 and 2:</strong> name, relation, country code, phone number, email and address.</li>
+<li><strong>centerIds:</strong> the center that gets the child. Fill it in for each row or for none.</li>
+</ul>
+<h2 id="r250-parent-phones">The parents' phone numbers are missing after an upload</h2>
+<p>The parents' names, phone numbers and emails come from the same student file as the children. They are missing when their columns were empty. For parent one and parent two, the student file has a column for the name, the relation, the email, the country code and the phone number.</p>
+<ul>
+<li><strong>Fill in two cells for each phone number:</strong> the country code, for example +1 for the United States, and the number in the phone number column.</li>
+<li><strong>A child is added without parents</strong> when the parent columns are empty. The upload shows no error for it.</li>
+<li><strong>To see which numbers are missing:</strong> make the <strong>Students Report</strong> on the <strong>Student Info</strong> tab of <strong>Reports</strong>, and look at <strong>Parent One Number</strong> and <strong>Parent Two Number</strong>.</li>
+</ul>
+<p>To add a missing number to one child:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Students</strong> and click the name of the child.</li>
+<li>Edit the parent, enter the country code and the phone number, and click <strong>Save</strong>.</li>
+</ol>
+<h2 id="a5-the-downloaded-file-says-dd-mm-yyyy">The downloaded file says DD/MM/YYYY and not MM/DD/YYYY</h2>
+<p>The file from <strong>Download Format</strong> can have the wrong date order in its header when the upload page was only just opened or refreshed. In a US school the header must say MM/DD/YYYY, for example birthDate(MM/DD/YYYY). If it says DD/MM/YYYY:</p>
+<ol>
+<li>Don't fill in this file.</li>
+<li>Wait a few seconds on the upload page, until it has loaded completely.</li>
+<li>Click <strong>Download Format</strong> again.</li>
+<li>Check the header, and write each date with the month first, for example 05/03/2022 for May 3.</li>
+</ol>
+<p>This happens in the student, staff, inquiry and schedule files. Check it before you fill in the rows, because a date such as 05/03/2022 can be read as May 3 or as March 5.</p>
+<h2 id="a5-how-to-upload-rooms-allergies-and-other-lists">How to upload rooms, allergies and other lists</h2>
+<p>The page <strong>Bulk Onboarding</strong> has one tile for each kind of file.</p>
+<ol>
+<li>Click your profile picture at the right end of the bar across the page header.</li>
+<li>Click <strong>Onboarding</strong>. The page <strong>Bulk Onboarding</strong> opens with one tile for each kind of file.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/onboarding-tiles.png" alt="Bulk Onboarding page with tiles such as Student, Staff, Holiday, Program and Charges" /></p>
+<p>Screenshot: This shows the page <strong>Bulk Onboarding</strong> with its tiles.</p>
+<ul>
+<li><strong>Tiles for people:</strong> <strong>Student</strong>, <strong>Staff</strong>, <strong>Student Allergies</strong>, <strong>Student Immunization Records</strong>, <strong>Inquiry</strong>.</li>
+<li><strong>Tiles for the center:</strong> <strong>Room</strong>, <strong>Holiday</strong>, <strong>School Calendar</strong>, <strong>Schedule</strong>, <strong>Program</strong>.</li>
+<li><strong>Tiles for billing:</strong> <strong>Charges</strong>, <strong>Discount</strong>, <strong>Tax</strong>, <strong>Credit</strong>, <strong>Deposit</strong>, <strong>Tuition Plan</strong>.</li>
+<li><strong>Tiles that connect records:</strong> <strong>Program to Tuition Plan Mapping</strong> and <strong>Student to Program Mapping</strong>.</li>
+<li>A click on a tile opens its page with <strong>Download Format</strong>, the upload box and the rules for that file.</li>
+</ul>
+<h3 id="a5-the-room-file">The room file</h3>
+<p>The room file adds many rooms at once. <strong>name</strong> (up to 100 characters) and <strong>capacity</strong> (a whole number) are needed, the ages are optional, and <strong>addToAllStaffs</strong> with "Yes" gives each staff member access to the room. After <strong>Save</strong> the message is "Rooms were added successfully. Check downloaded excel sheet for status details of each entry", also when a row failed. The result file says, for example, 'name "Toddler Room" already exists in the school, please choose a unique name' or "capacity cannot be empty".</p>
+<p>Other reasons in the result file of rooms, and what to do:</p>
+<ul>
+<li><strong>"name cannot have special characters":</strong> take brackets and other signs out of the room name.</li>
+<li><strong>"capacity column has value …, which is not a natural number":</strong> write a whole number above 0.</li>
+<li><strong>"minAgeMonths(Optional) cannot be greater than 11":</strong> write 1 year and 1 month, not 13 months.</li>
+<li><strong>"minAge … cannot be greater than maxAge":</strong> the youngest age is higher than the oldest age.</li>
+<li><strong>"addToAllStaffs column has value …, but the value should be out of these options: [yes,no]":</strong> write Yes or No.</li>
+<li><strong>"Please fill campus IDs for all rows or leave them all empty.":</strong> the column <strong>centerIds</strong> is filled in some rows only. Fill it in each row or in none.</li>
+<li><strong>"Error in onboarding rooms":</strong> no room could be added. Correct the rows and upload the file again.</li>
+</ul>
+<h3 id="a5-other-files">Program, charges, credit and other files</h3>
+<p>The other tiles of <strong>Bulk Onboarding</strong> work in the same way: download the format, fill in the rows, upload, and read the result file. "Programs: Create a program with + Add Program, its four steps, defaults and limits" explains the program file, and "Tuition &amp; Billing: Tuition plans, charges, discounts, tax rates and financial aid providers" the charges, discount, tax and tuition plan files. Write dates in each file as the header of the downloaded format says.</p>
+<h3 id="a5-the-allergy-file">The allergy file</h3>
+<p>The allergy file adds allergies to children who are already in Illumine. Each row needs the <strong>Student ID</strong>, and for each allergy a name, a category and a severity. For a third allergy, add another set of columns with the number 3.</p>
+<p>The format of the allergy file has one example row only. To get the <strong>Student ID</strong> of your children, click the tile <strong>Student Immunization Records</strong> and then <strong>Download Format</strong>: this file lists each active child with the ID. Copy it exactly. The result file can say "Yes" for an ID that doesn't exist, so check one or two children under <strong>Allergy Information</strong> on their profile after the upload. "No allergies found in row" means that the name, category or severity is missing.</p>
+<h3 id="a5-the-inquiry-file">The inquiry file (leads)</h3>
+<p>Yes, inquiries can be added from a spreadsheet, for example a list of families from another system. The tile <strong>Inquiry</strong> on <strong>Bulk Onboarding</strong> opens the page <strong>Bulk upload / Lead</strong>. "Lead" and "inquiry" mean the same here: a family that is interested and not enrolled yet. The same page also opens from the <strong>Inquiries</strong> page: click <strong>Actions</strong> at the top, next to <strong>Add Inquiry</strong>, and click <strong>Import</strong>.</p>
+<ol>
+<li>Click your profile picture at the right end of the bar across the page header.</li>
+<li>Click <strong>Onboarding</strong>.</li>
+<li>Click <strong>Inquiry</strong>.</li>
+<li>Click <strong>Download Format</strong>. The file has one example row. Replace it with your own rows.</li>
+<li>Fill in one row for each child, and keep the header row as it is.</li>
+<li>Drop the file on <strong>Drop or Browse file here to upload</strong>, check the preview and click <strong>Save</strong>. A red exclamation mark in the preview marks an empty cell. It doesn't stop the upload.</li>
+<li>The message "Inquiries file uploaded" shows, and the families are on the <strong>Inquiries</strong> page.</li>
+</ol>
+<p>Columns of the inquiry file:</p>
+<ul>
+<li><strong>The child:</strong> Student name, Preferred Name, Gender, birthDate, School (the school before) and Address.</li>
+<li><strong>The inquiry:</strong> Lead status, Source, Sub Source, Assign to (a staff member), Program, Expected Start Date, Additional Note and Created Date. Write statuses, sources, staff names and programs with the same spelling as in Illumine.</li>
+<li><strong>The parents:</strong> for parent one and parent two, the name, phone, email, company and country code, such as +1.</li>
+<li><strong>Emergency contact:</strong> name, number and country code.</li>
+<li><strong>Your own questions:</strong> a column that starts with "Lead" or "Student" and then the name of a field, for example "Lead How did you hear about us?". These columns come from the fields that your school made, so they are different in each school. Make the fields before you download the format.</li>
+</ul>
+<p>"Invalid Status, does not match with Inquiry Statuses available in the account." means that <strong>Lead status</strong> in at least one row of the inquiry file is not one of your school's own stages. One wrong status stops the whole file, so no inquiry was added:</p>
+<ol>
+<li>Look at the column <strong>Stage</strong> on the <strong>Inquiries</strong> page for the names that your school uses, for example Interested. Each school can have its own stages.</li>
+<li>Correct <strong>Lead status</strong> in each row of the file. "No Stage" is a filter on the page and not a stage, so it is refused too.</li>
+<li>Upload the whole file again. No family is in twice, because nothing was saved the first time.</li>
+</ol>
+<p>Upload one or two rows first and open them under <strong>Inquiries</strong>, before you upload a long list. For children who are already enrolled, use the student file and not the inquiry file.</p>
+<h2>See a child's age in months</h2>
+<p>The page <strong>Students</strong> shows the age in years and months, for example "2 Years 10 Months", under each child's name:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Find the child with <strong>Search</strong> or with the room filter. The age is under the name, and the list also has the column <strong>Age</strong>.</li>
+</ol>
+<p>Illumine works the age out from the birth date. If there is no age or it is wrong, correct the birth date on the child's profile. For a list of all ages, use the report <strong>Students Age Report</strong> in the tab <strong>Student Info</strong> of <strong>Reports</strong>.</p>
+<h2 id="a5-uploading-children-limits-and-workarounds">Uploading children limits and workarounds</h2>
+<ul>
+<li>The file must be a CSV file made from the format. Save an Excel file as CSV first.</li>
+<li>An upload can't be taken back in one step. Extra records are deleted on the <strong>Students</strong> page.</li>
+<li>An upload adds new children. To change many children who exist, tick them on <strong>Students</strong> and use <strong>Actions</strong>.</li>
+</ul>
+<h2 id="a5-when-an-upload-doesn-t-work-as-expected">When an upload doesn't work as expected</h2>
+<h3 id="a5-no-data-to-parse">"No data to parse"</h3>
+<p>"No data to parse" shows when the file has only the header row. Add at least one row.</p>
+<h3 id="a5-the-tile-page-opens-instead-of-the-upload-page">The tile page opens instead of the upload page</h3>
+<p>After an upload, the address of the upload page can lead to the tiles of <strong>Bulk Onboarding</strong>. Click the tile <strong>Student</strong>.</p>
+<h2 id="a5-questions-about-uploading-children-this-article-does-not-ans">Questions about uploading children this article does not answer</h2>
+<ul>
+<li>Can an upload change the parents of a child who already exists?</li>
+<li>Is there a highest number of rows for one file?</li>
+<li>What happens when a family in the inquiry file is already on the Inquiries page?</li>
+</ul>
+</body>
+</html>

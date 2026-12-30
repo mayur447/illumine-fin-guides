@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: change, delete or undo shifts, and manage breaks</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a15-calendar-change-delete-or-undo-shifts-and-manage-breaks">Calendar: change, delete or undo shifts, and manage breaks</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: Shift Details, Edit Schedule for one day or a date range, Delete Schedule, Undo, Show why, and Manage breaks<br /> See also: Calendar: add shifts, repeating shifts and breaks on Staff Schedule; Calendar: ask for and approve shift changes</p>
+<p>Use this article to change or remove a shift on one day or over many weeks, to undo a mistake, and to change the kinds of breaks. It is for school staff who plan shifts on the Illumine website at US schools.</p>
+<h2 id="a15-customer-questions-about-changing-shifts">Customer questions about changing shifts</h2>
+<p>School staff ask these questions about changing shifts:</p>
+<ul>
+<li>"How do I edit all shifts of a teacher from now on?"</li>
+<li>"It says 21 days were skipped, why?"</li>
+<li>"How do I delete the shifts of the holiday week?"</li>
+<li>"I deleted the wrong shift, can I get it back?"</li>
+<li>"Can I add our own kind of break?"</li>
+</ul>
+<h2 id="a15-short-answer-about-changing-shifts">Short answer about changing shifts</h2>
+<p>Click a shift on the <strong>Staff Schedule</strong> and choose <strong>Edit Schedule</strong> or <strong>Delete Schedule</strong>. <strong>This day only</strong> changes one day, and <strong>A date range</strong> changes the days in a range that have the same staff member, room, program, time and breaks. Right after a change, the dark box at the bottom right has an <strong>Undo</strong> link; the box closes by itself after about 10 seconds, and then there is no undo.</p>
+<h2 id="a15-who-can-use-shift-changes-and-where">Who can use shift changes and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with <strong>Add, update or delete other staff members schedule</strong>, or <strong>Add, update or delete my own schedule</strong> for their own shifts.</li>
+<li><strong>Does not apply to:</strong> a role with only <strong>View staff schedule</strong>. <strong>Shift Details</strong> opens for it without <strong>Edit Schedule</strong> and <strong>Delete Schedule</strong>.</li>
+</ul>
+<h2 id="a15-how-changing-shifts-works">How changing shifts works</h2>
+<p>Illumine compares shifts by their pattern: staff member, room, program, time and breaks. A change over a date range reaches the days with the same pattern as the shift you opened. Days with another pattern are left alone and are counted as skipped.</p>
+<h2 id="a15-how-changing-a-shift-works-from-start-to-finish">How changing a shift works from start to finish</h2>
+<p>Changing a shift follows this chain:</p>
+<ol type="1">
+<li><strong>Staff click the shift.</strong> <strong>Shift Details</strong> opens with the room, program, hours and date.</li>
+<li><strong>Staff click Edit Schedule and choose the reach.</strong> <strong>This day only</strong> leaves the other days alone. <strong>A date range</strong> starts on the day of the shift and ends 4 weeks later, and both dates can be changed.</li>
+<li><strong>Staff save.</strong> The dark box says how many shifts were changed and how many were skipped, for example "Updated 6 of 27 shifts".</li>
+<li><strong>Staff can click Show why.</strong> The list names each skipped day and the reason, for example "different program".</li>
+<li><strong>Staff can click Undo.</strong> The change is taken back, and the box says "Undone".</li>
+<li><strong>When the box closes, the change stays.</strong> To go back, edit or add the shifts again.</li>
+</ol>
+<h2 id="a15-how-schools-describe-problems-with-changing-shifts-and-what-each-one-means">How schools describe problems with changing shifts, and what each one means</h2>
+<p>Schools use their own words when they change shifts:</p>
+<ul>
+<li><strong>"Only some days changed":</strong> the other days have another room, program, time or break. Click <strong>Show why</strong>, then open one of those days and change it as a range too.</li>
+<li><strong>"I changed one Monday and wanted all":</strong> <strong>This day only</strong> was chosen. Use <strong>A date range</strong>.</li>
+<li><strong>"I need undo and the box is gone":</strong> the box closes by itself after about 10 seconds. Change the shifts back by hand.</li>
+<li><strong>"She still has shifts next month":</strong> the range ends 4 weeks after the shift at the start. Choose a later <strong>Apply through</strong> date.</li>
+<li><strong>"I removed the break type and it is still on shifts":</strong> old shifts keep it.</li>
+<li><strong>"Break isn't there when I add a shift":</strong> it was removed in <strong>Manage breaks</strong>.</li>
+</ul>
+<h2 id="a15-how-changing-shifts-connects-to-other-parts-of-illumine">How changing shifts connects to other parts of Illumine</h2>
+<p>These rules show how changing shifts affects other features:</p>
+<ul>
+<li><strong>Leaves worked hours alone:</strong> deleting a shift doesn't delete check-ins or timecards in <strong>Attendance</strong>.</li>
+<li><strong>Leaves tours alone:</strong> a tour in <strong>Tour Management</strong> stays with the person when the shift is deleted.</li>
+<li><strong>Works with requests:</strong> approving a cancellation in <strong>Requests</strong> deletes the shift, and that can't be undone from there.</li>
+<li><strong>Leaves holidays and leave alone:</strong> deleting a shift on a closed day doesn't change <strong>Staff Holidays</strong> or a leave.</li>
+</ul>
+<h2 id="n59-change-the-staff-schedule-on-a-tablet">Change the staff schedule on a tablet, iPad or phone</h2>
+<p>Yes, the staff schedule can be changed on a tablet, without a desktop computer. Use the website in the browser of the tablet, because the steps for changing a shift are on the website. The role needs a permission to change schedules:</p>
+<ol type="1">
+<li>Open the browser of the tablet, for example Safari or Chrome.</li>
+<li>Go to us.illumine.app and sign in with your staff email.</li>
+<li>Go to <strong>Calendar</strong> and tap <strong>Staff Schedule</strong>.</li>
+<li>Tap the shift, and then <strong>Edit Schedule</strong>.</li>
+<li>Choose <strong>This day only</strong> or <strong>A date range</strong>, make the change and save.</li>
+</ol>
+<p>Turn the tablet sideways, because the week is a wide page. The staff app on the tablet can add a shift: tap <strong>Calendar</strong> on Home, tap the tab <strong>Schedule</strong>, tap <strong>+</strong>, choose <strong>Staff</strong> and <strong>Room</strong>, set the times and tap <strong>Save shift</strong>. A shift saved in the app is on the website too.</p>
+<h2 id="a15-how-to-open-a-shift">How to open a shift</h2>
+<p>To open a shift:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click the shift.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/wldvrt.png" alt="Shift Details with classroom, program, time range, date, hours and the buttons Delete Schedule and Edit Schedule" /></p>
+<p>Screenshot: This shows <strong>Shift Details</strong>, reached by clicking a shift on <strong>Staff Schedule</strong>.</p>
+<ul>
+<li><strong>Classroom and Program:</strong> where the person works, and the program of the shift.</li>
+<li><strong>Time range and Date:</strong> the hours and the day.</li>
+<li><strong>Hours this day:</strong> the length of the shift with its breaks. The weekly total on the page leaves breaks out.</li>
+<li><strong>"No classroom coverage conflicts detected":</strong> Illumine found no conflict for the room.</li>
+<li><strong>Delete Schedule:</strong> deletes this shift after a question.</li>
+<li><strong>Edit Schedule:</strong> opens the choice between one day and a range.</li>
+</ul>
+<h2 id="a15-how-to-change-a-shift-on-one-day-or-over-a-range">How to change a shift on one day or over a range</h2>
+<p>To change a shift:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click the shift.</li>
+<li>Click <strong>Edit Schedule</strong>.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can change a shift on one day on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Home</strong>, tap <strong>Calendar</strong>, tap <strong>Schedule</strong>, tap the shift, and tap <strong>Edit schedule</strong>. A range of days is changed only on the website. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/d93nst.png" alt="Edit schedule window with This day only and A date range" /></p>
+<p>Screenshot: This shows the <strong>Edit schedule</strong> window, reached by clicking <strong>Edit Schedule</strong> in <strong>Shift Details</strong>.</p>
+<ul>
+<li><strong>This day only:</strong> changes the day that is named. Other days stay.</li>
+<li><strong>A date range:</strong> changes each day in a range with the same staff member, room, time and breaks. The program must be the same too, although the window doesn't name it.</li>
+</ul>
+<ol start="5" type="1">
+<li>Click <strong>This day only</strong> or <strong>A date range</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/cvcms0.png" alt="Edit shifts in a date range form with staff, room, times, Apply from, Apply through and breaks" /></p>
+<p>Screenshot: This shows the <strong>Edit shifts in a date range</strong> form, reached by clicking <strong>A date range</strong>.</p>
+<ul>
+<li><strong>Blue text at the top:</strong> says that days with a different pattern are left untouched.</li>
+<li><strong>Staff, Room, Shift Name, Program, Lesson and times:</strong> the new values for the matching days.</li>
+<li><strong>Apply from and Apply through:</strong> the first and last day of the change.</li>
+<li><strong>Breaks:</strong> the breaks of the matching days.</li>
+<li><strong>Further down, Delete in date range:</strong> deletes the matching shifts in the range instead.</li>
+<li><strong>Further down, Save changes:</strong> saves the matching days.</li>
+</ul>
+<ol start="6" type="1">
+<li>Make the change and click <strong>Save changes</strong>. The dark box counts the shifts.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/wjfwls.png" alt="Dark box Updated 6 of 27 shifts with Undo, Show why and a list of skipped days" /></p>
+<p>Screenshot: This shows the result box after a change over a range, reached by clicking <strong>Save changes</strong> and then <strong>Show why</strong>.</p>
+<ul>
+<li><strong>"Updated 6 of 27 shifts":</strong> an example: 6 shifts matched and were changed.</li>
+<li><strong>Skipped days:</strong> shifts with another pattern. They were not changed.</li>
+<li><strong>Overlapping days:</strong> days that were changed and now overlap another shift. Check them.</li>
+<li><strong>Undo:</strong> takes the whole change back.</li>
+<li><strong>Show why:</strong> lists each skipped day with its reason, such as "different program".</li>
+<li><strong>Close icon:</strong> closes the box. It also closes by itself after about 10 seconds, and then there is no undo.</li>
+</ul>
+<h2 id="a15-how-to-delete-one-shift">How to delete one shift</h2>
+<p>To delete a shift:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click the shift.</li>
+<li>Click <strong>Delete Schedule</strong>.</li>
+<li>Click <strong>Delete shift</strong>. The box "Shift deleted" shows with <strong>Undo</strong>.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can delete one shift on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Home</strong>, tap <strong>Calendar</strong>, tap <strong>Schedule</strong>, tap the shift, and tap <strong>Delete</strong>. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/r8iuyo.png" alt="Question Delete this shift with Cancel and Delete shift" /></p>
+<p>Screenshot: This shows the question before a shift is deleted, reached by clicking <strong>Delete Schedule</strong> in <strong>Shift Details</strong>.</p>
+<ul>
+<li><strong>Text:</strong> names the room and the day, and says that the deletion can be undone from the box right after.</li>
+<li><strong>Cancel:</strong> keeps the shift.</li>
+<li><strong>Delete shift:</strong> deletes the shift of that day.</li>
+</ul>
+<h2 id="a15-how-to-delete-shifts-over-a-range-for-example-a-holiday-week">How to delete shifts over a range, for example a holiday week</h2>
+<p>To delete the shifts of one person over many days:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click a shift in the range.</li>
+<li>Click <strong>Edit Schedule</strong>.</li>
+<li>Click <strong>A date range</strong>.</li>
+<li>Set <strong>Apply from</strong> and <strong>Apply through</strong>.</li>
+<li>Click <strong>Delete in date range</strong>.</li>
+<li>Click <strong>Delete matching shifts</strong> at "Delete shifts in this range?". The box counts the shifts, for example "Deleted 5 of 26 shifts".</li>
+</ol>
+<p>Do this for each staff member, and for each shift pattern of that person, because the range belongs to one person and one pattern.</p>
+<h2 id="a15-how-to-add-or-remove-a-kind-of-break">How to add or remove a kind of break</h2>
+<p>To change the kinds of breaks:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>Actions</strong>.</li>
+<li>Click <strong>Manage breaks</strong>.</li>
+<li>Type a name under <strong>Add a break</strong>, choose a color and click <strong>Add break</strong>. The message "Break added" shows.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/wgoc2a.png" alt="Manage breaks window with Lunch, AM Break, PM Break, a name box, colors and an error" /></p>
+<p>Screenshot: This shows the <strong>Manage breaks</strong> window, reached by clicking <strong>Actions</strong> and then <strong>Manage breaks</strong>.</p>
+<ul>
+<li><strong>List:</strong> the kinds of breaks. <strong>Lunch</strong>, <strong>AM Break</strong> and <strong>PM Break</strong> are there at the start.</li>
+<li><strong>Trash icon on a break:</strong> removes it for new shifts. Illumine asks first, and existing shifts keep the break.</li>
+<li><strong>Add a break:</strong> the name of the new break.</li>
+<li><strong>Colors:</strong> the color on the page. A color that is in use can't be chosen again.</li>
+<li><strong>"A break with this name already exists.":</strong> shows when the name is taken, and <strong>Add break</strong> stays gray.</li>
+</ul>
+<h2 id="a15-shift-change-limits-and-workarounds">Shift change limits and workarounds</h2>
+<ul>
+<li><strong>Undo</strong> is on the dark box, and there is no list of past changes. Read the box before you close it.</li>
+<li>One range changes one person. Repeat it for each staff member.</li>
+<li>A removed break type stays on old shifts. Example: 'Remove "Tea"? Existing shifts that use this break keep it — it just won't be available for new breaks.'</li>
+</ul>
+<h2 id="a15-when-changing-a-shift-doesnt-work-as-expected">When changing a shift doesn't work as expected</h2>
+<h3 id="a15-days-were-skipped-when-i-changed-the-shifts">"Days were skipped when I changed the shifts"</h3>
+<p>Skipped days on the <strong>Staff Schedule</strong> have another pattern than the shift you opened, for example another program. Click <strong>Show why</strong> to see them. Then click one of the skipped shifts, click <strong>Edit Schedule</strong>, click <strong>A date range</strong> and make the same change.</p>
+<h2 id="a15-questions-about-changing-shifts-this-article-does-not-answer">Questions about changing shifts this article does not answer</h2>
+<ul>
+<li>Does the staff member get a message about the change? The form has no box for it.</li>
+</ul>
+</body>
+</html>

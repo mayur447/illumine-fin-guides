@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: open, edit, reschedule, complete or cancel a tour</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a16-tour-management-open-edit-reschedule-complete-or-cancel-a-tour">Tour Management: open, edit, reschedule, complete or cancel a tour</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-29<br />
+Owns: The tour details panel and its actions: Edit, Reschedule, Mark completed, No Show, Cancel, Delete from calendar, and the same actions for repeating tours<br />
+See also: Tour Management: before you click an action that can't be undone; Tour Management: what each tour action changes and where; Tour Management: how families book, move or cancel a tour</p>
+<p>Use this article to change a booked tour: correct the family's details, give it to another staff member, move it, record whether the family came, or cancel it. It is for US school staff.</p>
+<h2 id="a16-customer-questions-about-changing-a-booked-tour">Customer questions about changing a booked tour</h2>
+<p>School staff ask these questions about changing a booked tour:</p>
+<ul>
+<li>"How do I move a tour to another day?"</li>
+<li>"How do I mark that the family came?"</li>
+<li>"I clicked No Show by mistake. How do I undo it?"</li>
+<li>"How do I cancel without emailing the parent?"</li>
+<li>"How do I change who gives the tour?"</li>
+<li>"Where do I write notes about the family?"</li>
+<li>"How do I cancel all the weekly meetings at once?"</li>
+</ul>
+<h2 id="a16-short-answer-about-changing-a-booked-tour">Short answer about changing a booked tour</h2>
+<p>To change a booked tour, go to <strong>Tour Management</strong> and click the tour on the <strong>Appointments</strong> tab. <strong>Edit</strong> changes details, notes and staff without telling the family; <strong>Reschedule</strong>, <strong>Cancel</strong>, <strong>No Show</strong> and <strong>Mark completed</strong> each send the family a message when that message is on. <strong>Mark completed</strong> and <strong>No Show</strong> save at once without a question and have no undo; before the visit, rescheduling the tour puts it back to <strong>Scheduled</strong>.</p>
+<h2 id="a16-who-can-use-the-actions-on-a-booked-tour-and-where">Who can use the actions on a booked tour and where</h2>
+<ul>
+<li><strong>Applies to:</strong> a role with <strong>Edit appointments</strong>, on the website, in the US region. This one permission covers each action on a tour.</li>
+<li><strong>Does not apply to:</strong> roles with only <strong>View tour management page</strong>, which can open the tour and read it.</li>
+</ul>
+<h2 id="a16-how-the-tour-statuses-work">How the tour statuses work</h2>
+<p>A tour has one of four statuses. The table below explains each one and the buttons it offers.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Status</th>
+<th>Meaning</th>
+<th>Buttons on the tour</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Scheduled</strong></td>
+<td>Booked, and nobody has recorded the result. A rescheduled tour is Scheduled too.</td>
+<td>Edit, Cancel, Reschedule, No Show, Mark completed</td>
+</tr>
+<tr class="even">
+<td><strong>Completed</strong></td>
+<td>Someone recorded that the family came</td>
+<td>Edit, Cancel, Reschedule</td>
+</tr>
+<tr class="odd">
+<td><strong>No Show</strong></td>
+<td>Someone recorded that the family did not come</td>
+<td>Edit, Cancel, Reschedule</td>
+</tr>
+<tr class="even">
+<td><strong>Canceled</strong></td>
+<td>The visit will not happen</td>
+<td>Edit, Delete from calendar, Reschedule</td>
+</tr>
+</tbody>
+</table>
+<p>The word Rescheduled appears in the tour's <strong>History</strong> and is not a status of its own.</p>
+<h2 id="a16-how-changing-a-booked-tour-works-from-start-to-finish">How changing a booked tour works from start to finish</h2>
+<p>Changing a booked tour always follows this chain:</p>
+<ol type="1">
+<li><strong>The tour starts as Scheduled.</strong> It stays that way after its date until someone records the result.</li>
+<li><strong>Moving it</strong> keeps the same tour and adds a line to <strong>History</strong>. The old time opens for other families.</li>
+<li><strong>Recording the result</strong> sends the thank-you or the sorry-we-missed-you email at once and moves the inquiry when the automation is on.</li>
+<li><strong>Canceling it</strong> opens the time again and stops the reminders. The tour stays on the calendar, crossed out, unless <strong>Delete from calendar</strong> was ticked.</li>
+<li><strong>Rescheduling a Completed, No Show or Canceled tour</strong> makes it <strong>Scheduled</strong> again. The inquiry's stage does not always follow, so check it.</li>
+</ol>
+<h2 id="a16-how-to-open-and-read-a-booked-tour">How to open and read a booked tour</h2>
+<p>Open a booked tour from the <strong>Appointments</strong> tab.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the tour in the calendar or the list.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/39-tour-details-panel.png" alt="Appointment overview panel of a scheduled tour with details, history and action buttons" /></p>
+<p>Screenshot: This shows the details of a scheduled tour, reached by clicking the tour on the <strong>Appointments</strong> tab.</p>
+<ul>
+<li><strong>The label at the top</strong> is the calendar it was booked on.</li>
+<li><strong>View Inquiry</strong> opens the family's inquiry. For an enrolled child it says <strong>View Student</strong>. When there is no inquiry it says <strong>Create inquiry</strong>, which asks for a stage and makes one, with the message "Inquiry created successfully".</li>
+<li><strong>Edit</strong> changes the details.</li>
+<li><strong>The status</strong> is next to <strong>Edit</strong>.</li>
+<li><strong>Student details</strong> and <strong>Family details</strong> show who is coming and how to reach them.</li>
+<li><strong>Additional fields</strong> shows the answers to the calendar's own questions.</li>
+<li><strong>Assigned staff</strong> is who runs the tour.</li>
+<li><strong>History</strong> lists each new status and time with its date and staff member, and who canceled it. It does not say who moved a tour. Corrections made with <strong>Edit</strong> are not listed.</li>
+<li><strong>Cancel</strong>, <strong>Reschedule</strong>, <strong>No Show</strong> and <strong>Mark completed</strong> are the actions for a scheduled tour.</li>
+<li>The arrow next to <strong>Details</strong> folds that part away.</li>
+</ul>
+<h2 id="a16-how-to-edit-a-tour-add-notes-or-change-the-staff-member">How to edit a tour, add notes or change the staff member</h2>
+<p>Edit a tour with the <strong>Edit</strong> button on the tour.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Change the details, the staff member or the notes.</li>
+<li>Click <strong>Save</strong>. The message "The appointment has been saved successfully." appears.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/40-tour-edit-form.png" alt="Tour details in edit mode with family fields, assigned staff and notes" /></p>
+<p>Screenshot: This shows a tour in edit mode, reached by clicking <strong>Edit</strong> on the tour.</p>
+<ul>
+<li><strong>Name</strong>, <strong>Gender</strong>, <strong>Phone</strong> and <strong>Email</strong> can be corrected. Changing the parent's name on the tour also changes it on the inquiry.</li>
+<li><strong>Additional fields</strong> lets staff fill in or correct the calendar's own questions.</li>
+<li><strong>Assigned staff</strong> holds one person. Saving with a new person moves the tour to them.</li>
+<li><strong>Notes</strong> is for staff. Families don't see it.</li>
+<li><strong>Save</strong> keeps the changes and sends the family nothing. <strong>Cancel</strong> leaves them out.</li>
+<li>The date and time can't be changed here. Use <strong>Reschedule</strong>.</li>
+</ul>
+<h2 id="a16-how-to-reschedule-a-tour">How to reschedule a tour</h2>
+<p>Reschedule a tour with the <strong>Reschedule</strong> button.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>Reschedule</strong>.</li>
+<li>Pick a date with a dot and a time.</li>
+<li>Click <strong>OK</strong>.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/41-reschedule-window.png" alt="Reschedule Appointment window with month, open dates and times" /></p>
+<p>Screenshot: This shows the <strong>Reschedule Appointment</strong> window, reached by clicking <strong>Reschedule</strong> on a tour.</p>
+<ul>
+<li><strong>The dates with a dot</strong> have open times on the same calendar. A tour can't move to another calendar.</li>
+<li><strong>Time</strong> lists the open times of the chosen day. Clicking <strong>OK</strong> without a time shows "Please select a slot".</li>
+<li><strong>OK</strong> moves the tour and sends the family the <strong>Rescheduled</strong> email and text, when they are on.</li>
+<li><strong>Cancel</strong> closes the window and keeps the old time.</li>
+<li>Staff can reschedule a tour as often as needed. The limit of 3 is for families using their email link.</li>
+</ul>
+<h2 id="a16-how-to-record-that-a-family-came-or-didnt-come">How to record that a family came or didn't come</h2>
+<p>Record the result of a tour with <strong>Mark completed</strong> or <strong>No Show</strong>.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Check the family's name and the date.</li>
+<li>Click <strong>Mark completed</strong> if they came, or <strong>No Show</strong> if they didn't.</li>
+</ol>
+<p><strong>Mark completed</strong> and <strong>No Show</strong> save at once. There is no question first and no undo button. They also work on a tour that has not happened yet, and the family gets the email right away.</p>
+<h2 id="a16-how-to-undo-mark-completed-or-no-show-before-the-visit">How to undo Mark completed or No Show before the visit</h2>
+<p>Undo <strong>Mark completed</strong> or <strong>No Show</strong> on a tour that is still ahead by rescheduling it.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>Reschedule</strong>, pick the date and time and click <strong>OK</strong>. The tour is <strong>Scheduled</strong> again, and the family gets a rescheduled email.</li>
+<li>Click <strong>View Inquiry</strong> and look at the stage.</li>
+<li>If the stage is Toured, Tour No Show or Tour Cancelled, set it to Tour Scheduled by hand, because the automation does not move it back. The stage names here are the ones Illumine starts with; a school that renamed its inquiry stages picks the stage that has the same meaning.</li>
+</ol>
+<p>A completed or no-show tour still takes up its own time. On a calendar for one family per time, its original time is therefore not offered. To get the same time back, click <strong>Cancel</strong> on the tour, untick <strong>Send email to family</strong>, click <strong>Cancel appointment</strong> and <strong>Yes</strong>, then click <strong>Reschedule</strong> on the canceled tour and pick the original time.</p>
+<p>The email that was sent can't be taken back, so contact the family.</p>
+<h2 id="a16-how-to-correct-the-wrong-result-after-the-visit">How to correct the wrong result after the visit</h2>
+<p>Correct a wrong <strong>Mark completed</strong> or <strong>No Show</strong> after the visit on the inquiry, because a past tour can't go back to its old time and there is no button to switch between the two results.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>Edit</strong>, write the right result in <strong>Notes</strong> and click <strong>Save</strong>.</li>
+<li>Click <strong>View Inquiry</strong>.</li>
+<li>Click the stage under the child's name and choose the right one, such as Toured. The stage names here are the ones Illumine starts with; a school that renamed its inquiry stages picks the stage that has the same meaning.</li>
+<li>Contact the family, because they already got the wrong email.</li>
+</ol>
+<p>The tour keeps the wrong status in the list. Don't reschedule it only to change the status, because the family would get an email with a new date.</p>
+<h2 id="a16-how-to-cancel-a-tour">How to cancel a tour</h2>
+<p>Cancel a tour with the <strong>Cancel</strong> button.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>Cancel</strong>.</li>
+<li>Choose whether to delete it from the calendar and whether to email the family.</li>
+<li>Click <strong>Cancel appointment</strong>.</li>
+<li>Click <strong>Yes</strong> in the question "Proceed with this action?"</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/42-cancel-window.png" alt="Cancel appointment window with Delete from calendar, Send email to family and a note" /></p>
+<p>Screenshot: This shows the <strong>Cancel appointment</strong> window, reached by clicking <strong>Cancel</strong> on a tour.</p>
+<ul>
+<li><strong>Delete from calendar</strong> also removes the tour from <strong>Appointments</strong>. It is off by default. Leave it off to keep a record.</li>
+<li><strong>Send email to family</strong> sends the cancellation email. It is on by default. Untick it when you have already talked to the family. The box is about the email; to be sure no text message goes out, first switch <strong>SMS</strong> off on the <strong>Cancelled</strong> card in <strong>Email &amp; SMS Templates</strong>.</li>
+<li><strong>Include note to family (optional)</strong> adds your words to the email, such as the reason or another date.</li>
+<li><strong>Cancel appointment</strong> goes on to the last question.</li>
+<li><strong>The ✕</strong> closes the window and keeps the tour.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/43-cancel-second-question.png" alt="Second question Proceed with this action with No and Yes buttons" /></p>
+<p>Screenshot: This shows the last question before a tour is canceled.</p>
+<ul>
+<li><strong>Yes</strong> cancels the tour. The message "Appointment is successfully deleted" appears, even when the tour was only canceled and stays on the calendar.</li>
+<li><strong>No</strong> goes back without canceling.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/44-canceled-tour-panel.png" alt="Details of a canceled tour with Delete from calendar and Reschedule buttons" /></p>
+<p>Screenshot: This shows the details of a canceled tour.</p>
+<ul>
+<li><strong>Canceled</strong> in gray is the status. <strong>History</strong> says who canceled it.</li>
+<li><strong>Delete from calendar</strong> removes the tour from <strong>Appointments</strong> for good. It asks "Proceed with this action?" first; click <strong>Yes</strong> to delete it.</li>
+<li><strong>Edit</strong> still changes the details of a canceled tour.</li>
+<li><strong>Reschedule</strong> brings the tour back with a new time and makes it <strong>Scheduled</strong> again.</li>
+</ul>
+<h2 id="a16-how-to-change-or-cancel-a-repeating-tour">How to change or cancel a repeating tour</h2>
+<p>Change or cancel a repeating tour from any visit in the series.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click one visit of the series.</li>
+<li>Click <strong>Edit</strong>, <strong>Reschedule</strong> or <strong>Cancel this</strong>.</li>
+<li>Choose this visit only, or this visit and all the following ones.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/45-repeating-tour-panel.png" alt="Details of a repeating tour with the Recurring label and weekly days" /></p>
+<p>Screenshot: This shows the details of one visit in a repeating series.</p>
+<ul>
+<li><strong>Recurring</strong> next to the name marks a series, and the line with the arrows shows its weekdays.</li>
+<li><strong>Edit</strong> offers <strong>Edit this</strong> and <strong>Edit this and all the following</strong>.</li>
+<li><strong>Reschedule</strong> offers <strong>Reschedule this</strong>, with a new date and time, and <strong>Reschedule this and all the following</strong>, which changes the time and keeps the weekdays.</li>
+<li><strong>No Show</strong> and <strong>Mark completed</strong> record this one visit.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/46-cancel-repeating-window.png" alt="Cancel window of a repeating tour with Cancel this and Cancel this and all the following" /></p>
+<p>Screenshot: This shows the <strong>Cancel appointment</strong> window of a repeating tour.</p>
+<ul>
+<li><strong>Cancel this</strong> cancels one visit and keeps the rest.</li>
+<li><strong>Cancel this and all the following</strong> cancels this visit and the later ones. Earlier visits stay.</li>
+<li>The other choices are the same as for a single tour. The question "Proceed with this action?" follows both.</li>
+</ul>
+<h2 id="a16-how-schools-describe-problems-changing-a-booked-tour-and-what-each-one-means">How schools describe problems changing a booked tour, and what each one means</h2>
+<p>Schools use their own words for problems changing a booked tour:</p>
+<ul>
+<li><strong>"I marked the wrong family":</strong> if the visit is still ahead, reschedule the tour to make it <strong>Scheduled</strong> again. Correct the inquiry's stage and tell the family to ignore the email.</li>
+<li><strong>"I clicked No Show but they came yesterday":</strong> set the inquiry's stage to Toured by hand, write a note on the tour and contact the family. The tour itself keeps <strong>No Show</strong>.</li>
+<li><strong>"It says deleted but I only canceled it":</strong> the message is the same for both. Look on <strong>Appointments</strong>: a canceled tour is crossed out, and a deleted one is gone.</li>
+<li><strong>"The parent was told about the cancellation twice":</strong> the family got the email and the text. Switch one of them off if you want one.</li>
+<li><strong>"The time I want isn't there when I reschedule":</strong> it is full, blocked, a holiday, too soon, or outside the calendar's hours. <strong>Reschedule</strong> has no box for other times. Cancel the tour, and book it again with <strong>Add Appointment</strong> and <strong>Book a time outside the available slots</strong>.</li>
+<li><strong>"The family came later than planned":</strong> click <strong>Mark completed</strong>. There is no need to change the time first.</li>
+<li><strong>"The tour still says scheduled after the visit":</strong> nobody has recorded the result.</li>
+<li><strong>"The status went to completed but the inquiry didn't move":</strong> the automation or its <strong>Tour completed</strong> switch is off, or the inquiry was not in the stage Tour Scheduled. Set it by hand.</li>
+<li><strong>"The teacher is sick today":</strong> click <strong>Edit</strong> and choose another person. The family is not told, so mention it if needed.</li>
+</ul>
+<h2 id="a16-how-changing-a-booked-tour-connects-to-other-parts-of-illumine">How changing a booked tour connects to other parts of Illumine</h2>
+<p>These rules show how changing a booked tour works with other features:</p>
+<ul>
+<li><strong>Moves the inquiry:</strong> when Inquiry Status Automation is on, a change of the tour's status can change the inquiry's stage.</li>
+<li><strong>Sends messages:</strong> rescheduling, canceling, completing and marking no show each send the tour email that belongs to it; editing sends none.</li>
+<li><strong>Follows the calendar:</strong> rescheduling offers only open times of the calendar the tour was booked on.</li>
+<li><strong>Moves on Staff Schedule:</strong> changing the assigned person moves the blue tour block to that person's row.</li>
+<li><strong>Where the line is:</strong> completing a tour does not enroll the child, create an invoice or open an application; those steps start from the inquiry.</li>
+</ul>
+<h2 id="a16-tour-actions-what-staff-choose-and-what-is-fixed">Tour actions: what staff choose and what is fixed</h2>
+<p>The table below shows which tour actions ask first and which can be undone.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Asks first?</th>
+<th>Email to the family</th>
+<th>Can it be undone?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Edit</td>
+<td>No</td>
+<td>None</td>
+<td>Yes, edit again</td>
+</tr>
+<tr class="even">
+<td>Reschedule</td>
+<td>Window with <strong>OK</strong></td>
+<td>Rescheduled</td>
+<td>Yes, reschedule again</td>
+</tr>
+<tr class="odd">
+<td>Mark completed</td>
+<td>No</td>
+<td>Thank-you, at once</td>
+<td>Before the visit by rescheduling; afterwards only on the inquiry</td>
+</tr>
+<tr class="even">
+<td>No Show</td>
+<td>No</td>
+<td>Sorry we missed you, at once</td>
+<td>Before the visit by rescheduling; afterwards only on the inquiry</td>
+</tr>
+<tr class="odd">
+<td>Cancel</td>
+<td>Window and "Proceed with this action?"</td>
+<td>Canceled, unless unticked</td>
+<td>By rescheduling the canceled tour</td>
+</tr>
+<tr class="even">
+<td>Delete from calendar</td>
+<td>"Proceed with this action?"</td>
+<td>None by itself</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a16-tour-action-limits-and-workarounds">Tour action limits and workarounds</h2>
+<p>Changing a booked tour has these limits:</p>
+<ul>
+<li>Statuses can't be changed for many tours at once. Open each tour.</li>
+<li>A deleted tour can't be brought back. Book it again.</li>
+<li>A tour holds one assigned person after an edit, even if it had two before.</li>
+</ul>
+<h2 id="a16-when-changing-a-booked-tour-doesnt-work-as-expected">When changing a booked tour doesn't work as expected</h2>
+<h3 id="a16-there-are-no-buttons-on-the-tour">There are no buttons on the tour</h3>
+<p>There are no buttons on the tour when your role has no <strong>Edit appointments</strong> permission. Someone who manages roles goes to <strong>Settings</strong>, clicks <strong>Access Control</strong>, chooses your role, clicks <strong>Tour Management</strong>, ticks <strong>Edit appointments</strong> and clicks <strong>Save</strong>.</p>
+<h2 id="a16-questions-about-changing-a-booked-tour-this-article-does-not-answer">Questions about changing a booked tour this article does not answer</h2>
+<ul>
+<li>Can Illumine support change the status of a past tour?</li>
+</ul>
+</body>
+</html>

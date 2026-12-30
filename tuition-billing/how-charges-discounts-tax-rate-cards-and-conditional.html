@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: How charges, discounts, tax, rate cards and conditional charges add up on an invoice</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-how-charges-discounts-tax-rate-cards-and-conditional-charges-add-up-on-an-invoice">Tuition
+&amp; Billing: How charges, discounts, tax, rate cards and conditional
+charges add up on an invoice</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-23</p>
+<p>Owns: the order in which discounts and tax are worked out on an
+invoice line, the discount limit, charge categories
+(<strong>Recurring</strong>, <strong>One Time</strong>,
+<strong>Refundable</strong>), <strong>Rate Card</strong>,
+<strong>Conditional Charges</strong>, <strong>Registration Date Based
+Assignment</strong> and <strong>Invoice Notes</strong> on the plan
+page</p>
+<p>See also: Tuition &amp; Billing: Setting a tuition plan’s invoice
+date, billing period and billing in advance; Tuition &amp; Billing:
+Creating a one-time invoice; Tuition &amp; Billing: Tuition plans,
+charges, discounts, tax rates and financial aid providers</p>
+<p>Use this article to understand how an invoice total is worked out
+from its charges, discounts and tax, and to set future price changes and
+profile-based charges on a tuition plan. This charges and discounts
+article is for school staff who use the Illumine website in a US
+school.</p>
+<h2 id="customer-questions-about-charges-discounts-and-tax">Customer
+questions about charges, discounts and tax</h2>
+<p>School staff ask these questions about charges, discounts and
+tax:</p>
+<ul>
+<li><p>“If I apply a 10% discount and 8% tax to the same charge, is the
+tax worked out before or after the discount?”</p></li>
+<li><p>“Can a discount take an invoice below zero?”</p></li>
+<li><p>“If I add a 10% discount for the whole invoice, is it worked out
+before or after the line discounts?”</p></li>
+<li><p>“If two discounts are on one charge, does the second one apply to
+the reduced amount?”</p></li>
+<li><p>“A price increase starts on October 1. Where do I set
+it?”</p></li>
+<li><p>“Can one plan charge infants and toddlers different prices based
+on the child’s profile?”</p></li>
+<li><p>“Can a charge switch price automatically on the child’s 3rd
+birthday?”</p></li>
+<li><p>“Will a discount reduce the subsidy too?”</p></li>
+<li><p>“Do I raise the price now or from a future date?”</p></li>
+</ul>
+<h2 id="short-answer-about-charges-discounts-and-tax">Short answer about
+charges, discounts and tax</h2>
+<p>On an invoice line, Illumine works out every line discount from the
+line’s own price (a second discount is not taken from what the first one
+left), and works out tax on what is left after the discounts (an
+<strong>Invoice Discount</strong> included). Example: in the demo
+account a $500 charge with two discounts of $50 and 5% tax gave Total
+without tax $400, tax $20 and Total $420. An <strong>Invoice
+Discount</strong> is then worked out on the total left after the line
+discounts. A hand-made invoice can’t be saved below zero:
+<strong>Save</strong> on <strong>Create Invoice</strong> shows “Total
+amount can’t be negative”, and a <strong>Prorated Discount</strong>
+larger than the line shows “Discount amount should not be more than
+gross amount”. A price change that should start now is made by editing
+the charge; one that should start on a future date goes in <strong>Rate
+Card</strong>. Profile-based prices go in <strong>Conditional
+Charges</strong>. <strong>Rate Card</strong> and <strong>Conditional
+Charges</strong> are both under <strong>Advanced Settings</strong> on
+the plan page.</p>
+<h2 id="why-an-invoice-total-is-lower-or-higher-than-the-plan-price">Why an invoice total is lower or higher than the plan price</h2>
+<p>Compare the lines of the invoice with the plan. These are the reasons for a different total:</p>
+<table><thead><tr><th>What you see on the invoice</th><th>What it means</th></tr></thead><tbody>
+<tr><td><strong>Prorated Discount</strong> line</td><td>The child started or ended partway through the billing period</td></tr>
+<tr><td>A discount on a line, or <strong>Invoice Discount</strong></td><td>A discount of the plan, of the child's enrollment or of this invoice</td></tr>
+<tr><td>A line with a subsidy provider's name and a minus amount</td><td>The subsidy pays this part, and the parent pays the rest</td></tr>
+<tr><td>The total is right and only <strong>Amount Due</strong> is lower</td><td>A payment or credit was already used</td></tr>
+<tr><td><strong>Late fee</strong> line</td><td>The due date passed, and the fee was added</td></tr>
+<tr><td>An extra charge line</td><td>A one-time or conditional charge, for example a registration fee</td></tr>
+</tbody></table>
+<h2 id="who-can-use-charges-discounts-and-tax-and-where">Who can use
+charges, discounts and tax and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> school staff on the Illumine website
+(us.illumine.app) in a US school, on the plan page (<strong>Add
+Plan</strong> on the <strong>Tuition Plans</strong> tab of [program] in
+<strong>Program</strong> or <strong>Edit</strong>) and on <strong>Create
+Invoice</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Add or update charges</strong>,
+<strong>Add or update discount</strong>, <strong>Add taxes</strong>,
+<strong>Apply discount inTuition plan or invoice</strong> (written this
+way on screen) and <strong>Create and update tuition plan</strong>.
+Example: in the demo account the <strong>Teacher</strong> role has every
+Billing permission ticked, including those for charges and discounts;
+this is the demo school’s own choice, not a default, and each school
+sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> late fees, which Illumine
+adds on its own as a separate <strong>Late fee</strong> line.</p></li>
+<li><p><strong>Center or Campus wording for charges, discounts and
+tax:</strong> in a US school whose lesson <strong>Framework</strong> is
+set to Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For charges,
+discounts and tax, only those words change: the pages, buttons and steps
+are the same, so a school that sees “Campus” follows the same
+steps.</p></li>
+</ul>
+<h2 id="how-charges-discounts-and-tax-work">How charges, discounts and
+tax work</h2>
+<p>Each charge is a line with a <strong>Category</strong>:
+<strong>Recurring</strong> (billed every cycle), <strong>One
+Time</strong> (billed once) or <strong>Refundable</strong> (a refundable
+amount such as a deposit). Charges are priced <strong>Fixed</strong> or
+<strong>Per Day</strong>. A line can carry several discounts and one
+tax. Each line discount is worked out from the line’s own price, not
+from the price left after another discount. Example: in the demo
+account, on a $500.10 line, <strong>Sibling Discount</strong> (10%) took
+$50.01 and <strong>Scholarship (TEST)</strong> (100%) took the full
+$500.10, so <strong>Items Discount</strong> was $550.11 and the total
+showed $-50.01 until the second discount was removed; each school’s
+discounts and percentages are its own. Tax is worked out on the price
+after the line’s discounts, and lines without a tax are not taxed.</p>
+<ul>
+<li><p><strong>Discounts and a hand-made subsidy line:</strong> a
+subsidy added with <strong>Add Subsidy</strong> on <strong>Create Invoice</strong> is its own line, so
+discounts on the tuition line do not reduce it.</p></li>
+<li><p><strong>Discounts and a child’s plan subsidy:</strong> the
+subsidy calculator on the child’s <strong>Subsidy</strong> tab starts
+from the plan total after discounts (<strong>A. Tuition Plan Total
+Rate</strong>), so a discount on the plan lowers the subsidy amount the
+calculator gives. The full calculator is in Tuition &amp; Billing:
+Adding a subsidy to a child and using the subsidy calculator.</p></li>
+</ul>
+<h2 id="how-an-invoice-total-works-from-start-to-finish">How an invoice
+total works from start to finish</h2>
+<p>An invoice total follows this chain.</p>
+<ol type="1">
+<li><p><strong>The line price is set:</strong> quantity times
+<strong>Unit Price</strong>, or the plan’s <strong>Rate Card</strong>
+rate when the plan has rates with start dates.</p></li>
+<li><p><strong>Each discount on the line is taken off the line
+price.</strong> Example: in the demo account <strong>Sibling
+Discount</strong> and <strong>Counter (TEST)</strong> each took $50 off
+a $500 line, giving <strong>Items Discount</strong> - $100.</p></li>
+<li><p><strong>An Invoice Discount comes off the total left after the
+line discounts.</strong> Example: in the demo account, with $450.09 left
+after line discounts, <strong>Sibling Discount (10% Off)</strong> chosen
+as <strong>Invoice Discount</strong> took $45.01, leaving <strong>Total
+without tax</strong> $405.08.</p></li>
+<li><p><strong>Tax is added on what is left after all discounts, the
+Invoice Discount included.</strong> Example: in the demo account a saved
+$500 invoice with a 10% <strong>Invoice Discount</strong> and 5% tax
+showed $500, - $50, “Sales Tax (TEST) @ 5%” + $22.50 and <strong>Total
+Amount</strong> $472.50; its PDF says “Sales Tax (TEST) @ 5% on $
+450.00”. While <strong>Create Invoice</strong> is being filled, the
+<strong>Tax</strong> line can show tax before the <strong>Invoice
+Discount</strong>; the saved invoice and its PDF show the tax after it,
+which is what the family owes.</p></li>
+<li><p><strong>The totals on the form:</strong> <strong>Subtotal</strong>, the subsidies and discounts, then <strong>Tax</strong> when a tax is chosen, and <strong>Total</strong>. What does not follow by itself: <strong>Create
+Invoice</strong> lets the discounts add up to more than the lines while
+the form is being filled (the total then shows as a minus amount), but
+<strong>Save</strong> is refused with “Total amount can’t be negative”,
+so a hand-made invoice is never saved below zero.</p></li>
+</ol>
+<h2
+id="how-schools-describe-charge-and-discount-problems-and-what-each-one-means">How
+schools describe charge and discount problems, and what each one
+means</h2>
+<p>Schools use their own words for charges and discounts.</p>
+<ul>
+<li><p><strong>“Is tax on the full price?”:</strong> no; tax is worked
+out after the line’s discounts and any <strong>Invoice
+Discount</strong>.</p></li>
+<li><p><strong>“The tax on Create Invoice doesn’t match the saved
+invoice”:</strong> the totals box on the form can show tax before the
+<strong>Invoice Discount</strong>; the saved invoice and its PDF show
+tax after it, which is the amount the family owes.</p></li>
+<li><p><strong>“The Payers table shows less than the total”:</strong> on
+the invoice page the <strong>Payers</strong> <strong>Charges</strong>
+column shows the amount before tax. Example: in the demo account $450
+against <strong>Total Amount</strong> $472.50.</p></li>
+<li><p><strong>“The discount made the invoice negative” or “It won’t let
+me save the invoice”:</strong> the discounts add up to more than the
+charges; <strong>Save</strong> shows “Total amount can’t be negative”
+until a discount is removed or lowered.</p></li>
+<li><p><strong>“Two discounts gave less off than I expected” or “more
+off than I expected”:</strong> each line discount is taken from the full
+line price, so, Example: 10% and 15% on a $1,000 line take $100 and
+$150, leaving $750 before tax; an <strong>Invoice Discount</strong> is
+taken from what is left after the line discounts.</p></li>
+<li><p><strong>“The 10% discount also hit the deposit”:</strong>
+discounts sit on one line; add the discount only to the tuition line,
+not to the <strong>Refundable</strong> line.</p></li>
+<li><p><strong>“Price goes up next term”:</strong> add a rate with a
+<strong>Start date</strong> in <strong>Rate Card</strong>, so the new
+price starts on that date.</p></li>
+<li><p><strong>“Raise the price now for everyone”:</strong> edit the
+charge on the <strong>Charges</strong> tab of <strong>Tuition
+Plan</strong> in <strong>Tuition &amp; Billing</strong> and confirm
+<strong>Edit Everywhere</strong> (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Tuition Plan</strong>, open the
+<strong>Charges</strong> tab, edit the charge, then confirm <strong>Edit
+Everywhere</strong>); plans that use the charge change at once
+(installment plans keep their amount), as Tuition &amp; Billing: Tuition
+plans, charges, discounts, tax rates and financial aid providers
+explains.</p></li>
+<li><p><strong>“Infant and toddler prices on one plan”:</strong> use
+<strong>Conditional Charges</strong> with a profile field.</p></li>
+<li><p><strong>“Change price on the 3rd birthday”:</strong> a
+<strong>Conditional Charges</strong> rule compares every child’s
+<strong>Birth Date</strong> with one fixed date set on the rule, not
+with an age, so it can’t change one child’s price on that child’s own
+birthday; staff change the price for that child at the time.</p></li>
+<li><p><strong>“Only for families who registered this year”:</strong>
+use <strong>Registration Date Based Assignment</strong>.</p></li>
+<li><p><strong>“A charge only if the child attends more than 3 days a
+week”:</strong> <strong>Conditional Charges</strong> choose by profile
+fields, not by days per week. To charge by the days a child is enrolled,
+use a separate tuition plan for that schedule in the program, or a
+<strong>Per Day</strong> charge (priced per day) on a new plan; on an
+active plan with children, <strong>Per Day</strong> is greyed out on
+<strong>Edit plan</strong>. A <strong>Per Day</strong> charge counts the
+child’s enrolled days without School Calendar holidays, not the days the
+child attended.</p></li>
+</ul>
+<h2 id="how-a-per-day-charge-is-counted-on-a-tuition-plan-invoice">How
+a Per Day charge is counted on a tuition plan invoice</h2>
+<p>A <strong>Per Day</strong> charge on a tuition plan bills its unit
+price once for each day the child is enrolled in the program during the
+billing period, and it leaves out the holidays on the <strong>School
+Calendar</strong>. A <strong>Per Day</strong> charge does not look at
+attendance, so a day on which the child was marked absent is still
+billed. Schools use a <strong>Per Day</strong> charge for a daily rate,
+such as a meal or food charge for each school day.</p>
+<ul>
+<li><p><strong>What the invoice shows for a Per Day charge:</strong> the
+charge line states the count and the rate, in the form “[charge name]
+([number] days @ [price]/day)”, and the invoice has the columns
+<strong>Days</strong> and <strong>Per Day Fees</strong>.</p></li>
+<li><p><strong>Where Per Day is chosen:</strong> on a new plan, click
+<strong>Per Day</strong> next to <strong>Fixed</strong> above the
+plan’s charges. The price box then shows “/ Day”. With the
+<strong>Weekly</strong> billing cycle the total reads “/ day for weekly
+cycle”, and with the <strong>Monthly</strong> billing cycle it reads “/
+day for monthly cycle”. On an active plan with children, <strong>Per
+Day</strong> is greyed out on <strong>Edit plan</strong>.</p></li>
+<li><p><strong>Billing a period that has ended:</strong> the
+<strong>Billing Period</strong> list of a new plan also offers periods
+before the first invoice date, so a school can bill a week or a month
+after it has ended. The upcoming invoice then shows that period under
+<strong>Billing Period</strong>.</p></li>
+<li><p><strong>The amount before and after saving:</strong> the
+<strong>Review</strong> step of a new plan lists each child with the
+price of one day under <strong>Invoice amount</strong>, not the amount
+of the first invoice. After <strong>Save</strong> (“Tuition plan saved
+and students enrolled.”), the amount for the counted days shows on the
+child’s row under <strong>Next Invoice</strong> on the program’s
+<strong>Students</strong> tab and on <strong>Upcoming Invoices</strong>
+in <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p><strong>Children who should not get the charge:</strong> a plan
+bills only the children who are ticked for it, so leave a child unticked
+when the child does not use the service, for example the school’s
+meals.</p></li>
+</ul>
+<p>Example: in the demo account a weekly plan with a <strong>Per
+Day</strong> charge of $5 billed the period 12/21/2026 - 12/26/2026, and
+the <strong>School Calendar</strong> had holidays on 12/23 and 12/25. A
+child enrolled Monday to Friday got “3 days @ 5/day” and $15, a child
+enrolled Monday, Wednesday and Friday got 1 day and $5, and a child
+enrolled Thursday and Friday got 1 day and $5. The Monday-to-Friday
+child was marked absent on two of the 3 billed days. Each school sets
+its own price, enrolled days and holidays.</p>
+<p>To charge only for the days a child attended, use a one-time invoice
+with the number of days, because a <strong>Per Day</strong> charge
+counts enrolled days:</p>
+<ol type="1">
+<li>Go to <strong>Reports</strong> and open <strong>Monthly
+Attendance</strong> to read the number of days each child was
+present.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click <strong>Create Invoice</strong>.</li>
+<li>Tick the children who attended the same number of days.</li>
+<li>Add the daily charge with <strong>Add Charge</strong>, and type the number of days the children attended in <strong>Qty</strong>.</li>
+<li>Click <strong>Save</strong>. Each ticked child gets an own invoice
+for that number of days.</li>
+</ol>
+<p>Children with a different number of days need separate invoices,
+because one <strong>Create Invoice</strong> form gives every ticked
+child the same lines.</p>
+<h2
+id="how-charges-discounts-and-tax-connect-to-other-parts-of-illumine">How
+charges, discounts and tax connect to other parts of Illumine</h2>
+<p>These rules show how charges, discounts and tax work with other
+features.</p>
+<ul>
+<li><p><strong>Depends on:</strong> discounts and tax rates offered on a
+line come from the <strong>Discount</strong> and <strong>Tax
+Rate</strong> tabs of <strong>Tuition Plan</strong> in <strong>Tuition
+&amp; Billing</strong>.</p></li>
+<li><p><strong>Controls:</strong> a plan’s charges, discounts and tax
+decide the amounts on every invoice the plan creates, and
+<strong>Preview Invoice</strong> shows the result before
+saving.</p></li>
+<li><p><strong>When it changes:</strong> the subsidy calculator on the
+child’s <strong>Subsidy</strong> tab uses the plan total after discounts
+as <strong>A. Tuition Plan Total Rate</strong>.</p></li>
+<li><p><strong>Where the line is:</strong> <strong>Invoice Level
+Tax</strong> on <strong>Billing</strong> in <strong>Settings</strong> is
+a school-wide switch; with it on, <strong>Create Invoice</strong> offers
+one <strong>Tax</strong> for the whole invoice instead of a tax per
+line.</p></li>
+</ul>
+<p><strong>Discounts and split billing:</strong> a discount is not split between two parents. When a child’s invoices are split with family billing, discounts are taken off first and the parents’ percentages apply to what is left. The split is set on the child’s <strong>Split Billing</strong> tab, as “Tuition &amp; Billing: Splitting a child’s invoices between parents (family billing) and changing the primary payer” explains.</p>
+<h2 id="how-a-hand-made-invoice-shows-discounts-and-tax">How a hand-made
+invoice shows discounts and tax</h2>
+<p>This section covers only how <strong>Create Invoice</strong> adds up
+discounts and tax; the full form is in Tuition &amp; Billing: Creating a
+one-time invoice. On <strong>Create Invoice</strong>, <strong>Add
+Discount / Tax</strong> under a line opens <strong>Discount</strong> (a list plus <strong>+</strong> to add
+more) and <strong>Tax</strong>. Example: in the demo account the
+discounts offered were <strong>Sibling Discount</strong>, <strong>Early
+Pay (TEST)</strong>, <strong>Scholarship (TEST)</strong> and
+<strong>Counter (TEST)</strong>, and the tax was <strong>Sales Tax
+(TEST) (5%)</strong>; each school creates its own.</p>
+<ul>
+<li><p><strong>Subtotal:</strong> the sum of the charge lines before discounts and subsidies.</p></li>
+<li><p><strong>Items Discount:</strong> the total of the line
+discounts.</p></li>
+<li><p><strong>Invoice Discount:</strong> a discount on the whole
+invoice, chosen from the list and shown with its rate (for example
+“Sibling Discount (10% Off)”); it is worked out on the total after the
+line discounts, and <strong>Add another discount</strong> adds a second
+one.</p></li>
+<li><p><strong>Prorated Discount:</strong> <strong>Add Prorated Discount</strong> asks for <strong>Name</strong> and <strong>Discount
+Amount</strong>; an amount above the line shows “Discount amount should
+not be more than gross amount”.</p></li>
+<li><p><strong>Tax</strong> (for example “Sales Tax (TEST) @ 5 %”), which shows only when a tax is chosen, and <strong>Total</strong>.</p></li>
+<li><p><strong>Add as Deposit:</strong> its help says “Any payment for
+this line item will be added to the child’s deposit balance”; once that
+line is paid the amount shows in the child’s <strong>Deposit
+Balance</strong>.</p></li>
+<li><p><strong>Add Subsidy:</strong> adds a line for a subsidy provider with its own amount. The amount is taken off what the family pays, the provider owes it, and line discounts do not touch it.</p></li>
+</ul>
+<h2
+id="how-to-set-future-prices-and-profile-based-charges-on-a-plan">How to
+set future prices and profile-based charges on a plan</h2>
+<p>Future prices and profile-based charges are set under
+<strong>Advanced Settings</strong> on the plan page:</p>
+<ol type="1">
+<li><p>Go to <strong>Program</strong>.</p></li>
+<li><p>Click the program’s name.</p></li>
+<li><p>Click the <strong>Tuition Plans</strong> tab.</p></li>
+<li><p>Click <strong>Add Plan</strong>, then <strong>Create new
+plan</strong> (or click the three-dot menu (⋮) on an existing plan’s
+card, then <strong>Edit</strong>).</p></li>
+<li><p>Scroll down to <strong>Advanced Settings</strong>.</p></li>
+</ol>
+<p><img alt="The lower part of Advanced Settings on the Add Plan page ( Add Plan , then Create new plan , on the Tuition Plans tab of [program] in Program ), scrolled so the Rate Card rows ( Primary Charge , Base: $0 , Plan Rate , Start date , Add New Rate ), an empty Conditional Charges rule, Registration Date Based Assignment and Invoice Notes show; the Rate Card heading itself is just above the picture." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/48-plan-rate-card-conditional.png" /></p>
+<p>Screenshot: This shows the lower part of <strong>Advanced
+Settings</strong> on the <strong>Add Plan</strong> page (<strong>Add
+Plan</strong>, then <strong>Create new plan</strong>, on the
+<strong>Tuition Plans</strong> tab of [program] in
+<strong>Program</strong>), scrolled so the <strong>Rate Card</strong>
+rows (<strong>Primary Charge</strong>, <strong>Base: $0</strong>,
+<strong>Plan Rate</strong>, <strong>Start date</strong>, <strong>Add New
+Rate</strong>), an empty <strong>Conditional Charges</strong> rule,
+<strong>Registration Date Based Assignment</strong> and <strong>Invoice
+Notes</strong> show; the <strong>Rate Card</strong> heading itself is
+just above the picture.</p>
+<ul>
+<li><p><strong>Rate Card:</strong> “Schedule different amounts that take
+effect on future dates”. <strong>Add New Rate</strong> adds a
+<strong>Plan Rate</strong> with a <strong>Start date</strong> for the
+<strong>Primary Charge</strong>. Below the rates the screen notes “If no
+date match is found, $[Base] rate will be applied automatically.”, where
+the amount is the charge’s <strong>Base</strong> price: until a rate’s
+<strong>Start date</strong> is reached, the plan bills the
+<strong>Base</strong> price. Example: in the demo account a $100 charge
+showed “If no date match is found, $100 rate will be applied
+automatically.”; a new plan with no price yet shows $0.
+<strong>Base</strong> shows the charge’s current price (Example: $0 on a
+new plan with no price yet). The <strong>x</strong> next to a rate
+removes it.</p></li>
+<li><p><strong>Conditional Charges:</strong> “Apply charges only when a
+student profile field matches criteria”. <strong>+ Add Rule</strong>
+builds IF [field] [condition] THEN apply [charge]; in the picture the
+rule is still empty (“Select field…”, THEN apply <strong>Primary
+Charge</strong>), and the <strong>x</strong> removes the rule. Example:
+in the demo account the fields offered were <strong>Birth Date</strong>,
+<strong>Gender</strong>, <strong>Registration Date</strong>,
+<strong>Admission Date</strong>, <strong>Program</strong>,
+<strong>Student Group</strong>, the school’s custom fields and the
+parents’ <strong>Company Name</strong>.</p></li>
+<li><p><strong>Birth Date conditions:</strong> <strong>Before (excluding
+date)</strong>, <strong>After (excluding date)</strong>, <strong>Before
+(including date)</strong>, <strong>After (including date)</strong> and
+<strong>Equal to</strong>, each against a fixed date; there is no
+age-in-years condition. The one date applies to every child on the plan,
+so a rule can sort children born before or after a cut-off date but
+can’t follow each child’s own birthday.</p></li>
+<li><p><strong>Registration Date Based Assignment:</strong> “Only assign
+this plan to students registered within a date range”, with
+<strong>Registered From</strong> and <strong>Registered
+Till</strong>.</p></li>
+<li><p><strong>Invoice Notes:</strong> “These notes will appear on
+generated invoices”; <strong>+ Add School Notes (Not visible to
+parents)</strong> and <strong>+ Add Parent Notes (Visible to
+parents)</strong>.</p></li>
+</ul>
+<h2 id="n6-same-charge-twice-in-the-list">Why the same charge (fee component) is in the Charges list twice after a price was changed</h2>
+<p>Illumine makes a copy of a charge, earlier called a fee component, when its price is changed inside a tuition plan. Nobody added it by hand:</p>
+<ul>
+<li><strong>The price, name, category or deposit setting was changed inside one plan:</strong> Illumine creates a new charge on the <strong>Charges</strong> tab with the same name, the new price and an automatic Item Code of 4 characters. The old charge stays as it was, so that other plans keep their price. Newer charges are at the top of the list.</li>
+<li><strong>The Unit Price was changed on one invoice:</strong> only that invoice changes. An invoice that you make by hand does not put the child on a plan.</li>
+</ul>
+<p>The two charges in the list do not bill a family twice. A family is billed for the lines on its invoice. To see if a charge is in use, look at the column <strong>Total Plans Used</strong> on the Charges tab: a charge with 0 is in no plan. To avoid a copy, change the price with <strong>Edit</strong> on the Charges tab, which changes the plans that use the charge, or set the price of one child on the invoice.</p>
+<h2 id="charge-and-discount-limits-and-workarounds">Charge and discount
+limits and workarounds</h2>
+<ul>
+<li><p><strong>A Prorated Discount cannot be more than its line’s
+price</strong> (“Discount amount should not be more than gross amount”),
+and <strong>a hand-made invoice cannot be saved with a total below
+zero</strong> (“Total amount can’t be negative”).</p></li>
+<li><p><strong>Conditional Charges compare dates with one fixed date for
+the whole plan, not an age</strong>; a rule can’t change one child’s
+price on that child’s own birthday, so staff change the price for that
+child when the time comes.</p></li>
+<li><p><strong>Conditional Charges are checked against the child’s
+profile when each invoice is created.</strong> A change to the profile
+field changes the plan’s upcoming invoices straight away, and invoices
+already created keep their amount. A plan invoice is created and emailed
+in the same step (when <strong>Email invoices to parents
+automatically</strong> is on), so there is no second check when it is
+sent. A text field such as a custom profile field offers the conditions
+<strong>Match exactly</strong> and <strong>Does not match</strong>.
+Example: in the demo account a rule on Monthly (TEST), “Favorite snack
+(TEST)” <strong>Match exactly</strong> “Apple” THEN apply “TEST
+Conditional ($50)”, changed Sibling Check (TEST)’s upcoming invoice from
+$500 to $550 as soon as the field was set to Apple. The invoices already
+generated for that child stayed at $176.47.</p></li>
+<li><p><strong>Until a Rate Card rate’s Start date is reached, the plan
+bills the charge’s Base price</strong> (the note reads “If no date match
+is found, $[Base] rate will be applied automatically.”); a price rise
+therefore needs a rate with a <strong>Start date</strong>, and the
+<strong>Base</strong> price stays in use until then.</p></li>
+</ul>
+<h2 id="when-charges-discounts-and-tax-dont-work-as-expected">When
+charges, discounts and tax don’t work as expected</h2>
+<h3 id="the-tax-looks-too-low">“The tax looks too low”</h3>
+<p>Tax that looks too low is usually worked out on the discounted
+amount. Illumine adds tax after the line’s discounts, so, Example: in
+the demo account 5% on a $500 line with $100 of discounts is $20; each
+school’s tax rate is its own.</p>
+<h2
+id="questions-about-charges-discounts-and-tax-this-article-does-not-answer">Questions
+about charges, discounts and tax this article does not answer</h2>
+<ul>
+<li><p>Can an invoice that a tuition plan creates come out below zero
+when the plan’s discounts are larger than its charges?</p></li>
+<li><p>What happens to children registered outside the
+<strong>Registration Date Based Assignment</strong> range who are
+already on the plan?</p></li>
+<li><p>If a rate card increase starts on October 1 and the October
+invoice is created on September 25, which rate is used?</p></li>
+<li><p>If a plan is deleted and created again, are its one-time charges
+billed again?</p></li>
+</ul>
+</body>
+</html>

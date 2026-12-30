@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: What goes to QuickBooks, what a sync label means, and how to fix a failed sync</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="qb-what-goes-to-quickbooks">Tuition &amp; Billing: What goes to QuickBooks, what a sync label means, and how to fix a failed sync</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-25 (against the Illumine Help Center)</p>
+<p>Owns: which Illumine records go to QuickBooks and which don't, what a refund, a void and a split invoice do there, the sync labels, sync errors, and QuickBooks with several centers</p>
+<p>See also: Tuition &amp; Billing: Online payments setup and QuickBooks connection; Tuition &amp; Billing: Refunding a payment; Tuition &amp; Billing: Splitting a child’s invoices between parents (family billing) and changing the primary payer</p>
+<p>Use this article to know what your accountant will find in QuickBooks, to correct a payment without upsetting the books, and to send a record again that didn't arrive. It is for school staff in the US on the Illumine website whose school uses QuickBooks Online.</p>
+<h2>Customer questions about QuickBooks sync</h2>
+<p>School staff ask these questions about QuickBooks sync:</p>
+<ul>
+<li>"If I refund a parent, what happens in QuickBooks?"</li>
+<li>"Payment not synced. What do I do?"</li>
+<li>"Why can't I refund only a part of the payment?"</li>
+<li>"Invoices from before we connected are not in QuickBooks."</li>
+<li>"Does a split invoice for two parents go to QuickBooks?"</li>
+<li>"The accountant changed an invoice in QuickBooks. Why doesn't Illumine show it?"</li>
+<li>"The student is not synced with QuickBooks."</li>
+</ul>
+<h2>Short answer about QuickBooks sync</h2>
+<p>Illumine sends invoices and payments to QuickBooks Online by itself, usually within a minute, and nothing comes back from QuickBooks. A refund voids the payment in QuickBooks, and the invoice opens again there. While QuickBooks is connected, a payment can only be refunded in full. Invoices that are split between two parents, credit that is added to an account, deposits, chargebacks and payouts are not sent. A green label means that the record is in QuickBooks. A red label means that something is missing: fix the cause and click <strong>Sync</strong> on the record.</p>
+<h2>Who can use QuickBooks sync and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website in a US school that connected QuickBooks Online, with the permission <strong>Update Quickbooks configuration</strong>.</li>
+<li><strong>Does not apply to:</strong> parents, and the staff app. If <strong>Configure QuickBooks</strong> is not in the <strong>Tuition &amp; Billing</strong> menu, the Illumine support team can turn it on.</li>
+</ul>
+<h2>How QuickBooks sync works from start to finish</h2>
+<p>QuickBooks sync always follows this chain:</p>
+<ol>
+<li><strong>The school connects QuickBooks once for each center.</strong> Records from before that day are not sent by themselves.</li>
+<li><strong>Each child becomes a customer in QuickBooks.</strong> A child who isn't linked to a customer has no invoices in QuickBooks, because the invoice needs the customer first.</li>
+<li><strong>Staff create or change a record in Illumine.</strong> Illumine sends that one change, usually within a minute. There is no nightly run.</li>
+<li><strong>QuickBooks accepts or refuses it.</strong> An accepted record gets a green label. A refused record stays only in Illumine with a red label, and it is not sent again until somebody clicks <strong>Sync</strong>. If QuickBooks was only down or could not be reached for a short time, Illumine tries again by itself, so there is nothing to do unless a red label stays.</li>
+<li><strong>Changes made in QuickBooks stay there.</strong> They never reach Illumine, and the next change in Illumine overwrites them. So correct invoices and payments in Illumine.</li>
+</ol>
+<h2 id="r4-quickbooks-setup">How to set up QuickBooks after connecting: accounts, payment account, invoice numbers and children</h2>
+<p>Connecting QuickBooks is only the first step. Finish these QuickBooks settings before you create invoices, because Illumine starts sending new invoices as soon as the center is connected:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Configure QuickBooks</strong>.</li>
+<li>Click <strong>Connect to QuickBooks</strong>, sign in to Intuit with a QuickBooks Online admin login, choose the company and approve the access.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Import charges</strong>. Your Products/Services from QuickBooks become charges in Illumine.</li>
+<li>If the school charges tax, open the menu <strong>Actions</strong> and click <strong>Import Taxes</strong>.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Import Payment Methods</strong>.</li>
+<li>Choose the <strong>Default income account</strong>.</li>
+<li>Choose the <strong>Default account for payments</strong>.</li>
+<li>Switch <strong>Sync invoice number</strong> on or off.</li>
+<li>If several centers share one QuickBooks company, choose the <strong>Branch location</strong>. "Track locations" must be switched on in QuickBooks first.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Map students to contacts</strong>. Choose the QuickBooks customer of each child and click <strong>Save</strong>.</li>
+</ol>
+<h3 id="r4-quickbooks-payment-account">Which account payments go to in QuickBooks, and where to change it</h3>
+<p>Payments that Illumine sends to QuickBooks are booked in the account that is chosen as <strong>Default account for payments</strong>. This can be a bank account or Undeposited Funds. To change it, go to <strong>Tuition &amp; Billing</strong>, click <strong>Configure QuickBooks</strong> and choose another account in <strong>Default account for payments</strong>. For one single payment, staff can choose another account in <strong>Deposit to</strong> when they record it. This setting is only for the books in QuickBooks. It does not change the bank account that receives the payouts of online payments.</p>
+<h3 id="r4-quickbooks-invoice-numbers">Invoice numbers in QuickBooks are different from the invoice numbers in Illumine</h3>
+<p>The switch <strong>Sync invoice number</strong> on <strong>Configure QuickBooks</strong> decides which invoice number QuickBooks shows. When it is on, QuickBooks uses the invoice number from Illumine. When it is off, QuickBooks gives its own number. To make the numbers the same, go to <strong>Tuition &amp; Billing</strong>, click <strong>Configure QuickBooks</strong> and switch on <strong>Sync invoice number</strong>. The change is for invoices that are synced after it, so invoices that are already in QuickBooks keep their number. Changing <strong>Invoice Number Prefix</strong> or <strong>Invoice Counter</strong> in <strong>Settings</strong> does not make the numbers match while <strong>Sync invoice number</strong> is off.</p>
+<h2>What each billing action does in QuickBooks</h2>
+<p>The table below shows what QuickBooks gets for each action in Illumine:</p>
+<table>
+<tr><th>Action in Illumine</th><th>What happens in QuickBooks</th></tr>
+<tr><td>Add a child after QuickBooks is connected</td><td>A new customer with the child's name</td></tr>
+<tr><td>Create an invoice, also from a tuition plan</td><td>A new invoice</td></tr>
+<tr><td>Add a debit note</td><td>A new invoice</td></tr>
+<tr><td>Edit an invoice</td><td>The same invoice is changed</td></tr>
+<tr><td>Void an invoice</td><td>The invoice is voided and stays there with 0.00. An invoice that was never in QuickBooks is not sent when it is voided</td></tr>
+<tr><td>Record a payment</td><td>A payment (Receive Payment) on that invoice, so it shows as paid</td></tr>
+<tr><td>Void a payment</td><td>The payment is deleted</td></tr>
+<tr><td>Refund a payment</td><td>The payment is voided, and the invoice opens again</td></tr>
+<tr><td>Void a refund</td><td>A new payment of the same amount</td></tr>
+<tr><td>Add credit or a deposit to an account</td><td>Nothing. It is not sent</td></tr>
+<tr><td>Use credit to pay an invoice</td><td>A payment on that invoice. Don't enter it by hand too, or it counts twice</td></tr>
+</table>
+<h2>How to correct a payment without messing up QuickBooks</h2>
+<p>Correct a wrong payment in Illumine and not in QuickBooks, because Illumine sends the correction by itself:</p>
+<ul>
+<li><strong>The parent paid too much, and only a part goes back:</strong> a partial refund is not possible while QuickBooks is connected. Refund the whole payment, and then record a new payment for the amount that the school keeps. QuickBooks then shows the first payment as voided and the new payment on the invoice.</li>
+<li><strong>The payment was recorded by mistake:</strong> void it in Illumine. The payment in QuickBooks is deleted.</li>
+<li><strong>One parent was charged for the share of the other parent:</strong> a split invoice is not sent to QuickBooks, so moving the balance between the two parents in Illumine changes nothing there. If your accountant entered the invoice or the payments by hand, tell the accountant about the correction.</li>
+<li><strong>The money goes to credit and not back to the card:</strong> the refund voids the payment in QuickBooks. The credit itself is not sent, so your accountant enters it by hand if it is needed.</li>
+</ul>
+<h2>What does not go to QuickBooks</h2>
+<p>These records stay in Illumine, and your accountant enters them in QuickBooks by hand if they are needed:</p>
+<ul>
+<li><strong>Invoices split between parents:</strong> QuickBooks takes one customer for each invoice.</li>
+<li><strong>Credit that is added, deposits and credit notes,</strong> and refunds of credit.</li>
+<li><strong>Chargebacks (disputed payments) and payouts.</strong></li>
+<li><strong>Records from before the connection,</strong> until somebody clicks <strong>Sync</strong> on them.</li>
+<li><strong>Families as a group:</strong> each child is one customer. There is no customer for brothers and sisters together.</li>
+</ul>
+<h2>What the QuickBooks sync labels mean</h2>
+<p>Each record has a small colored label. You see it on the list on <strong>Invoices</strong> under the child's name, on payments inside an invoice, on debit notes, on the student list, and on charges and taxes:</p>
+<ul>
+<li><strong>Sync (green):</strong> the record is in QuickBooks.</li>
+<li><strong>Not synced (red):</strong> the record never arrived, or QuickBooks refused the last change.</li>
+<li><strong>Payment not synced (red):</strong> the invoice is in QuickBooks, but one of its payments isn't.</li>
+<li><strong>Refund not synced (red):</strong> the refund hasn't voided the payment in QuickBooks yet.</li>
+<li><strong>Payment and refund both are not synced (red):</strong> both are missing.</li>
+<li><strong>Refund could not be reconciled (red):</strong> QuickBooks can't match the refund. <strong>Sync</strong> doesn't clear it, so the Illumine support team has to do this one.</li>
+</ul>
+<h2>How to find and send a record that didn't sync</h2>
+<p>To send an invoice or its payments to QuickBooks again:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set the status filter to <strong>Not synced</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the invoice's row.</li>
+<li>Click <strong>Sync</strong>. The option shows only while something is missing.</li>
+<li>If a red message shows, it names the reason. Fix the cause and click <strong>Sync</strong> again.</li>
+</ol>
+<p>There is no button that sends all invoices at once. The filter doesn't list an invoice whose later change was refused, so look at the label of invoices that you edited.</p>
+<h2>How to bring older invoices into QuickBooks</h2>
+<p>Records from before the connection are not sent by themselves. First link the children, then send the invoices you need:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Configure QuickBooks</strong>.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Map students to contacts</strong>.</li>
+<li>Choose the customer for each child under <strong>Name as seen in QuickBooks</strong> and click <strong>Save</strong>. For a child who isn't a customer yet, open the child's profile and click <strong>Sync</strong>.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>, and click <strong>Sync</strong> in the three-dot menu (⋮) of each older invoice you want.</li>
+</ol>
+<p>Don't sync an invoice that somebody already typed into QuickBooks, because it would be there twice.</p>
+<h2 id="r4-quickbooks-logout-disconnect">Logout or Disconnect in QuickBooks: what each one does, and how to connect again</h2>
+<p><strong>Logout</strong> and <strong>Disconnect</strong> are in the menu <strong>Actions</strong> on <strong>Configure QuickBooks</strong>. Both stop the QuickBooks sync, and neither deletes anything in QuickBooks.</p>
+<table>
+<tr><th>Question</th><th>Logout</th><th>Disconnect</th></tr>
+<tr><td>Does it ask first?</td><td>No. It happens at once</td><td>Yes: "Disconnecting will unsync all the entities that are connected to QuickBooks". Click <strong>Yes</strong> to go on</td></tr>
+<tr><td>Links between Illumine and QuickBooks records</td><td>Kept</td><td>Removed for all children, invoices, payments, charges and taxes of this center</td></tr>
+<tr><td>QuickBooks settings in Illumine</td><td>Kept</td><td>Cleared</td></tr>
+<tr><td>Other centers on the same QuickBooks company</td><td>Signed out too. Each one has to connect again</td><td>Not affected</td></tr>
+<tr><td>When to use it</td><td>To sign in again</td><td>To stop using QuickBooks, or to change to another QuickBooks company</td></tr>
+</table>
+<h3 id="r4-quickbooks-after-logout">Invoices and payments made while QuickBooks was logged out</h3>
+<p>Invoices and payments that are created or changed while QuickBooks is logged out are not sent later by themselves, also not after you connect again. After <strong>Logout</strong>, send them like this:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Configure QuickBooks</strong>.</li>
+<li>Click <strong>Connect to QuickBooks</strong> and sign in to the same company.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Invoices</strong>.</li>
+<li>Set the status filter to <strong>Not synced</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the invoice's row and click <strong>Sync</strong>. Do this for each invoice from that time.</li>
+</ol>
+<p>The filter doesn't list an invoice that was already in QuickBooks and was only edited while logged out, so look at the label of the invoices you edited in that time.</p>
+<h3 id="r4-quickbooks-after-disconnect">How to connect QuickBooks again after Disconnect without getting everything twice</h3>
+<p>After <strong>Disconnect</strong>, Illumine no longer knows which children and invoices are already in QuickBooks. To connect to the same QuickBooks company again:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Configure QuickBooks</strong>.</li>
+<li>Click <strong>Connect to QuickBooks</strong> and choose the same company.</li>
+<li>Set up the accounts, the payment account and the invoice numbers again, because Disconnect cleared these settings.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Map students to contacts</strong>.</li>
+<li>Choose the customer that each child already has in QuickBooks and click <strong>Save</strong>. Don't click <strong>Sync</strong> on the profile of a child who is already a customer, because Illumine would then try to make a second customer.</li>
+<li>Don't click <strong>Sync</strong> on invoices that are already in QuickBooks, even if their label is <strong>Not synced</strong>, because they would be there twice.</li>
+</ol>
+<p>New invoices of the linked children then go to QuickBooks by themselves.</p>
+<h2>How schools describe QuickBooks problems, and what each one means</h2>
+<p>Schools use their own words for QuickBooks problems:</p>
+<ul>
+<li><strong>"QuickBooks shows the invoice as unpaid again":</strong> the payment was refunded in Illumine, so it was voided there.</li>
+<li><strong>"I fixed it in QuickBooks and it changed back":</strong> the next change in Illumine overwrote it. Make the correction in Illumine.</li>
+<li><strong>"The payment is in QuickBooks but not in Illumine":</strong> payments typed into QuickBooks never come to Illumine. Record the payment in Illumine.</li>
+<li><strong>"I can't refund a part":</strong> only full refunds are possible while QuickBooks is connected.</li>
+<li><strong>"I can't add a discount to one line":</strong> with QuickBooks connected, a discount goes on the whole invoice.</li>
+<li><strong>"Two centers have the same invoice number":</strong> give each center its own invoice prefix.</li>
+</ul>
+<h2>How QuickBooks sync connects to other parts of Illumine</h2>
+<p>These rules show how QuickBooks sync works with other billing features:</p>
+<ul>
+<li><strong>Depends on:</strong> each charge on <strong>Tuition Plan</strong> needs a <strong>QuickBooks Account</strong>, and each child needs a customer in QuickBooks.</li>
+<li><strong>Controls:</strong> a connected school can only refund a payment in full and can only discount the whole invoice.</li>
+<li><strong>Works with split billing:</strong> an invoice with two payers stays in Illumine only.</li>
+<li><strong>Works with several centers:</strong> each center connects on its own. <strong>Branch location</strong> marks the invoices of a center in a QuickBooks company that several centers share.</li>
+<li><strong>Where the line is:</strong> Illumine sends the records, and questions about tax or closed months belong to the school's accountant.</li>
+</ul>
+<h2>When QuickBooks sync doesn't work as expected</h2>
+<h3>"Student is not synced with QuickBooks. Please sync the student and try again"</h3>
+<p>The child has no customer in QuickBooks, usually because the child was added before the connection. Link the child with <strong>Map students to contacts</strong>, or click <strong>Sync</strong> on the child's profile. Then sync the invoice.</p>
+<h3>"Account Period Closed"</h3>
+<p>The date of the invoice or payment is in a month that is closed in QuickBooks. The accountant opens the month again in QuickBooks or books the record by hand. While the month is closed, QuickBooks refuses changes to an invoice in it, but a new payment with a date in an open month is still sent.</p>
+<h3>"Product/Service … has been deleted"</h3>
+<p>A charge points to an item that was deleted or made inactive in QuickBooks. Restore the item in QuickBooks, and click <strong>Sync</strong> again.</p>
+<h3>"The name supplied already exists"</h3>
+<p>QuickBooks already has a customer or item with this name. Rename one of the two, or link the child to the customer that exists.</p>
+<h3>"token and refresh token is expired please reconnect"</h3>
+<p>The connection to QuickBooks ended. This happens after about 100 days without any sync, or when somebody removed the Illumine app in QuickBooks. Connect again on <strong>Configure QuickBooks</strong>. <strong>Logout</strong> keeps the links between the records, and it signs out all centers that use the same QuickBooks company. <strong>Disconnect</strong> removes the links of this center, so use it only to stop or to change the company.</p>
+<h2>Limits of QuickBooks sync and workarounds</h2>
+<ul>
+<li>A payment can only be refunded in full. Refund it and record a new payment for the part you keep.</li>
+<li>Split invoices are not sent. The accountant enters them by hand.</li>
+<li>A school uses one accounting product at a time. <strong>QuickBooks</strong>, <strong>Xero</strong> or <strong>Zoho</strong> is chosen under <strong>Accounting integration</strong> on <strong>Billing</strong> in <strong>Settings</strong>.</li>
+</ul>
+<h2>Questions about QuickBooks sync this article does not answer</h2>
+<ul>
+<li>How should our school book credit, deposits or chargebacks in QuickBooks? That is a decision of the school's accountant.</li>
+</ul>
+</body>
+</html>

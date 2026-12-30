@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Creating a one-time invoice</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="tuition-billing-creating-a-one-time-invoice">Tuition &amp;
+Billing: Creating a one-time invoice</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the <strong>Create Invoice</strong> page (students, dates, due
+days, options, charge lines, discounts, subsidy lines, notes) and
+creating an invoice by hand</p>
+<p>See also: Tuition &amp; Billing: Finding invoices and reading invoice
+statuses; Tuition &amp; Billing: Editing, cloning or voiding an invoice;
+Tuition &amp; Billing: Tuition plans, charges, discounts, tax rates and
+financial aid providers</p>
+<p>Use this article to bill one or more children for something outside
+their tuition plan, such as a field trip, a registration fee or a missed
+month, by creating an invoice by hand on the Illumine website. This
+one-time invoice article is for school staff who use the Illumine
+website in a US school.</p>
+<h2 id="customer-questions-about-creating-a-one-time-invoice">Customer
+questions about creating a one-time invoice</h2>
+<p>School staff ask these questions about creating an invoice by
+hand:</p>
+<ul>
+<li><p>“I want to remove the supply fee from the tuition plan and just
+create a one-time invoice for the students who need to pay it.”</p></li>
+<li><p>“Where to pay the concert fees? There is no invoice raised for
+the concert fees.”</p></li>
+<li><p>“How do I add a charge to an individual student’s
+invoice?”</p></li>
+<li><p>“Can I bill several children for the same field trip at
+once?”</p></li>
+<li><p>“How do I make the invoice due immediately?”</p></li>
+<li><p>“Can I prorate the amount for a child who only came part of the
+month?”</p></li>
+</ul>
+<h2 id="short-answer-about-creating-a-one-time-invoice">Short answer
+about creating a one-time invoice</h2>
+<p>To create a one-time invoice, go to <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong> and click <strong>Create
+Invoice</strong>. Select one or more children on the left, set <strong>Billing Start</strong> and <strong>Billing End</strong>, add at least one charge line with <strong>Add Charge</strong>, and click <strong>Save</strong> in the bar at the bottom. The message “Invoice added” shows and the invoice
+appears on the <strong>Invoices</strong> tab with status
+<strong>DUE</strong> (or <strong>PARTIALLY DUE</strong> or
+<strong>PAID</strong> if the family’s credit was used). One invoice is
+created for each selected child.</p>
+<h2 id="who-can-use-create-invoice-and-where">Who can use Create Invoice
+and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the one-time invoice feature, for
+school staff on the Illumine website (us.illumine.app) in a US school.
+An admin user opens it from <strong>Create
+Invoice</strong> on <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Create invoice</strong>,
+<strong>Apply charges to invoice</strong> and <strong>Apply discount
+inTuition plan or invoice</strong> (written this way on screen).
+Example: in the demo account the <strong>Teacher</strong> role has every
+Billing permission ticked, including those for creating invoices; this
+is the demo school’s own choice, not a default, and each school sets its
+own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> the parent app. A one-time
+invoice does not put the child on a tuition plan.</p></li>
+<li><p><strong>Center or Campus wording for Create Invoice:</strong> in
+a US school whose lesson <strong>Framework</strong> is set to Montessori
+(<strong>Lesson Settings</strong> in <strong>Settings</strong>),
+Illumine says “Campus” everywhere it otherwise says “Center” (for
+example <strong>Campus Management</strong> for <strong>Center
+Management</strong> and <strong>Multi-Campus Dashboard</strong> for
+<strong>Multi-Center Dashboard</strong>), including campus pickers,
+messages and report titles. For Create Invoice, only those words change:
+the pages, buttons and steps are the same, so a school that sees
+“Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-create-invoice-works">How Create Invoice works</h2>
+<p><strong>Create Invoice</strong> builds an invoice from charge lines
+that the school picks. Each line is a charge from the school’s charge
+list (the <strong>Charges</strong> tab on <strong>Tuition Plan</strong>
+in <strong>Tuition &amp; Billing</strong>) or a new item typed on the
+spot. The invoice total is worked out on the page as lines, discounts
+and proration are added:</p>
+<ul>
+<li><p><strong>Subtotal</strong> is the sum of the charge lines. Subsidy lines are not in it: they have their own line <strong>Subsidies</strong> below it.</p></li>
+<li><p><strong>Items Discount</strong> is the total of discounts added
+to single lines.</p></li>
+<li><p><strong>Invoice Discount</strong> is a discount on the whole
+invoice.</p></li>
+<li><p><strong>Prorated Discount</strong> is a fixed amount taken off,
+for example for days the child did not attend.</p></li>
+<li><p><strong>Total</strong> is the amount the family owes. It is under the lines and also in the bar at the bottom, so you see it while you scroll. A line <strong>Tax</strong> shows above it when a tax is chosen.</p></li>
+</ul>
+<p>Example: in the demo account, one <strong>Registration
+Fee(REG-FEE)</strong> line fills <strong>Qty</strong> 1 and <strong>Unit Price</strong> 200.00, so <strong>Subtotal</strong> and <strong>Total</strong> each show $200; each school uses its own charges and prices.</p>
+<p>The invoice is not linked to a tuition plan, so its <strong>Tuition
+Plan</strong> column on the <strong>Invoices</strong> tab shows a dash,
+and the <strong>Billing Dashboard</strong> counts it in the
+<strong>Manual Invoices</strong> row.</p>
+<h2 id="how-create-invoice-works-from-start-to-finish">How Create
+Invoice works from start to finish</h2>
+<p>Creating an invoice by hand follows this chain:</p>
+<ol type="1">
+<li><p><strong>Staff pick the children and dates.</strong> Nothing is
+saved yet; the page can be left with <strong>Cancel</strong>.</p></li>
+<li><p><strong>Staff add charge lines.</strong> <strong>Save</strong>
+does not work until there is at least one line; the message “Please add
+at least one line item” shows otherwise.</p></li>
+<li><p><strong>Staff click Save.</strong> One invoice per selected child
+is created, the message “Invoice added” shows, and the page returns to
+the <strong>Invoices</strong> tab.</p></li>
+<li><p><strong>Options take effect.</strong> If <strong>Send invoice via
+email to parent</strong> is ticked, the invoice is emailed. If
+<strong>Always settle invoice with available credit</strong> is ticked,
+the family’s credit balance is used toward the invoice straight
+away.</p></li>
+<li><p><strong>The invoice shows up in the list</strong>, unless the
+<strong>Student Status</strong> filter hides it. A child who is not
+<strong>Active</strong> needs <strong>Student Status</strong> set to
+<strong>All</strong>.</p></li>
+<li><p><strong>Changes afterwards</strong> are made from the invoice’s
+three-dot menu (⋮) (<strong>Edit</strong>, <strong>Clone</strong>,
+<strong>Void Invoice</strong>), covered in “Tuition &amp; Billing:
+Editing, cloning or voiding an invoice”.</p></li>
+</ol>
+<p>Example: in the demo account a $200 invoice for a child whose family
+had $60 of credit was saved as <strong>PARTIALLY DUE</strong>, with
+<strong>Paid Amount</strong> 60 and <strong>Balance Amount</strong> 140,
+because <strong>Always settle invoice with available credit</strong> was
+ticked.</p>
+<h2
+id="how-schools-describe-one-time-invoice-problems-and-what-each-one-means">How
+schools describe one-time invoice problems, and what each one means</h2>
+<p>Schools use their own words for creating an invoice by hand. The list
+below maps them to the cause and fix:</p>
+<ul>
+<li><p><strong>“It won’t save”:</strong> a required field is missing.
+The messages are “Please add at least one line item”, “Please select
+start date” and “Please select end date”.</p></li>
+<li><p><strong>“The charge I want isn’t in the list”:</strong> choose
+<strong>Create New Item</strong> at the top of the list <strong>Select Item</strong> to type a new item, or add the charge to the
+<strong>Charges</strong> tab on <strong>Tuition Plan</strong> in
+<strong>Tuition &amp; Billing</strong> first.</p></li>
+<li><p><strong>“I made the invoice but can’t find it”:</strong> the
+child is not <strong>Active</strong>; set <strong>Student
+Status</strong> to <strong>All</strong> on the <strong>Invoices</strong>
+tab.</p></li>
+<li><p><strong>“Prorate the bill for the days she came”:</strong> click <strong>Add Prorated Discount</strong> and type the amount to take off, or edit the line’s quantity or price.</p></li>
+<li><p><strong>“Bill the whole class for the trip”:</strong> filter the
+student list by room, group or program and click <strong>Select
+All</strong>, then add the charge once.</p></li>
+<li><p><strong>“Copy last month’s invoice for one child”:</strong> use
+<strong>Clone</strong> in that invoice’s three-dot menu (⋮) on the
+<strong>Invoices</strong> tab. To copy the charges of a tuition plan
+instead, use <strong>Import charges</strong>.</p></li>
+<li><p><strong>“Can I apply a subsidy to a manual invoice?”:</strong>
+yes. On <strong>Create Invoice</strong>, click <strong>Add Subsidy</strong>, choose the provider and type the amount. Illumine puts the minus sign in front of it, so the parent’s share goes down on that invoice.</p></li>
+</ul>
+<h2 id="how-to-bill-drop-in-care-and-days-when-school-is-out">How to bill drop-in care and days when school is out</h2>
+<p>Drop-in care is billed after the family has used it, so it fits a one-time invoice better than a tuition plan. A tuition plan bills on its own schedule and does not look at attendance, so it would charge a family for days the child did not come.</p>
+<ul>
+<li><p><strong>The price:</strong> add a charge on the <strong>Charges</strong> tab of <strong>Tuition Plan</strong> in <strong>Tuition &amp; Billing</strong>, for example “Holiday Drop-In” with the price of one day. It is then in the list <strong>Select Item</strong> on <strong>Create Invoice</strong>.</p></li>
+<li><p><strong>The bill:</strong> on <strong>Create Invoice</strong>, tick the children who came, add the charge, and type the number of days in <strong>Qty</strong>. Children with a different number of days need separate invoices, because one form gives every ticked child the same lines.</p></li>
+<li><p><strong>A child who already gets a tuition invoice:</strong> the drop-in days can go on that invoice as a debit note instead.</p></li>
+<li><p><strong>The program:</strong> a child does not need a program to get a one-time invoice. A program without a tuition plan is still useful when the school wants the drop-in days planned: it bills nobody, and the child is expected in attendance on the enrolled days.</p></li>
+<li><p><strong>When a tuition plan fits:</strong> a family that comes on the same days every week, or a camp with fixed dates and a fixed price.</p></li>
+</ul>
+<h2>Charge by the hour for drop-in care</h2>
+<p>Illumine doesn't work out hourly fees from check-in and check-out times. You enter the hours on the invoice: the quantity is the number of hours and the price is the price of one hour. Set up the hourly price once:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Tuition Plan</strong>.</li>
+<li>Click the tab <strong>Charges</strong>, and click <strong>Add Charges</strong>.</li>
+<li>Type a name such as "Drop-in care, 1 hour", the price of one hour in <strong>Unit Price</strong>, choose <strong>One Time</strong>, enter an <strong>Item Code</strong> and click <strong>OK</strong>.</li>
+</ol>
+<p>Then bill the hours, for example at the end of each week:</p>
+<ol>
+<li>Look up the hours in the report <strong>Child Attendance Detail Report</strong> in the tab <strong>Student Attendance</strong> of <strong>Reports</strong>. It has the check-in and check-out times.</li>
+<li>Go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong> and click <strong>Create Invoice</strong>.</li>
+<li>Tick the child, and add the hourly charge with <strong>Add Charge</strong>.</li>
+<li>Type the number of hours in <strong>Qty</strong>. Example: 6 hours at $12 make $72.</li>
+<li>Save the invoice.</li>
+</ol>
+<p><strong>Half hours and quarter hours:</strong> <strong>Qty</strong> on an invoice takes whole numbers only. Illumine rounds a typed 0.5 to 1 and a typed 1.5 to 2 without a message, so the family would pay too much. To bill half hours, make the charge for the smallest time you bill, for example "Drop-in care, 30 minutes" with the price of 30 minutes in <strong>Unit Price</strong>, and type the number of half hours in <strong>Qty</strong>. Example: at $12 an hour, the 30-minute charge is $6, and one and a half hours are quantity 3, which makes $18. For a single invoice you can also leave <strong>Qty</strong> at 1 and type the full amount in <strong>Unit Price</strong>.</p>
+<p>Children with different hours need separate invoices, because one form gives each ticked child the same lines. For a child who already has a tuition invoice this month, a debit note can add the hours to it.</p>
+<h2 id="how-to-bring-unpaid-balances-from-another-system">How to bring unpaid balances and overdue invoices from another system</h2>
+<p>Old invoices can’t be uploaded: <strong>Bulk Onboarding</strong> has files for <strong>Charges</strong>, <strong>Discount</strong>, <strong>Tax</strong>, <strong>Credit</strong>, <strong>Deposit</strong> and <strong>Tuition Plan</strong>, and none for invoices. The files for <strong>Credit</strong> and <strong>Deposit</strong> are for money the school holds for a family, not for money a family owes.</p>
+<p>When the balances were not moved over, first check which kind of balance it is:</p>
+<ul>
+<li><strong>The family owes money:</strong> add it by hand with a one-time invoice, as below. Don't use a debit note for it. A debit note adds a charge to an invoice that is already in Illumine, and the old debt has no invoice here.</li>
+<li><strong>The school holds money for the family:</strong> add it with <strong>Add Credit Balance</strong>, on <strong>Student Balances</strong>, on the tab <strong>Credit Balance</strong>. For many children, use the <strong>Credit</strong> file of <strong>Bulk Onboarding</strong>.</li>
+</ul>
+<p>To add an old unpaid balance, make one one-time invoice for each child who owes money. On <strong>Create Invoice</strong>, click <strong>Add Charge</strong>, choose <strong>Create New Item</strong> in <strong>Select Item</strong>, type a name such as “Balance from previous system”, and type the amount owed. Before you save, know what a new invoice starts:</p>
+<ul>
+<li><p><strong>Email:</strong> the parent is emailed the invoice, unless <strong>Send invoice via email to parent</strong> is unticked. The invoice shows in the parent app in both cases.</p></li>
+<li><p><strong>Due date:</strong> after the due date the invoice is overdue, so late fees and automatic reminders of the school count for it too. A family with a payment agreement gets a later due date.</p></li>
+<li><p><strong>AutoPay:</strong> a parent with AutoPay on is charged the old balance on the due date.</p></li>
+<li><p><strong>Reports:</strong> the amount counts as billed in the period of the new invoice, not in the year when the debt began.</p></li>
+</ul>
+<p>For many families, or for a move of all billing records, the Illumine support team can help, so wait for their answer before you start.</p>
+<h2 id="how-create-invoice-connects-to-other-parts-of-illumine">How
+Create Invoice connects to other parts of Illumine</h2>
+<p>The rules below show how <strong>Create Invoice</strong> works with
+other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> the list <strong>Select Item</strong> shows the charges on the <strong>Charges</strong> tab of <strong>Tuition
+Plan</strong> in <strong>Tuition &amp; Billing</strong>, and the
+<strong>Invoice Discount</strong> list shows the discounts on the
+<strong>Discount</strong> tab that are still valid.</p></li>
+<li><p><strong>Depends on:</strong> <strong>Always settle invoice with
+available credit</strong> uses money on the family’s credit balance,
+which is managed on the <strong>Credit Balance</strong> tab of
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>.</p></li>
+<li><p><strong>Controls:</strong> <strong>Import charges</strong> copies
+charges from a tuition plan into this invoice only; the child is not
+added to that plan and future plan invoices are not affected.</p></li>
+<li><p><strong>When it changes:</strong> a one-time invoice raises the
+child’s balance on <strong>Student Balances</strong> and appears in the
+<strong>Manual Invoices</strong> row of the <strong>Billing
+Dashboard</strong> for its period.</p></li>
+<li><p><strong>Where the line is:</strong> a charge that repeats every
+billing cycle belongs on a tuition plan (set up from the <strong>Tuition
+Plans</strong> tab of [program] in <strong>Program</strong>);
+<strong>Create Invoice</strong> is for charges billed once.</p></li>
+<li><strong>What parents see:</strong> a saved one-time invoice shows at once in the Illumine parent app under <strong>PENDING</strong> and on the <strong>PENDING FEE</strong> card, with the notification "A new invoice raised for [child name]".</li>
+</ul>
+<h2 id="how-to-create-a-one-time-invoice">How to create a one-time
+invoice</h2>
+<p>To create a one-time invoice, open <strong>Create Invoice</strong> on <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>; each part of the form and the steps are listed in this section.</p>
+<p><img alt="The Create Invoice page with Select Students at the left, Invoice Details, Add Charge and the bar with Send invoice via email to parent, Total, Cancel and Save" src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/08-create-invoice.png" /></p>
+<p>Screenshot: This shows the <strong>Create Invoice</strong> page, reached from <strong>Create Invoice</strong> on <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>.</p>
+<ul>
+<li><strong>Select Students:</strong> the list of children with filters (<strong>All Classroom</strong>, a group filter and a program filter), <strong>Search by name</strong>, the count "[n] Selected" and <strong>Select all</strong>. One invoice is created per ticked child.</li>
+<li><strong>Invoice Date (required):</strong> the date the invoice is raised; default today.</li>
+<li><strong>Billing Start and Billing End (required):</strong> the dates the invoice covers. Leaving them empty shows "Please select start date" and "Please select end date".</li>
+<li><strong>An invoice for a time in the past:</strong> set <strong>Billing Start</strong> and <strong>Billing End</strong> to the past dates, for example last month, and keep today as <strong>Invoice Date</strong>. The invoice then says which time it is for. The place where a past date can’t be picked is the <strong>First invoice date</strong> of a tuition plan, because a plan never bills for past dates: make a one-time invoice for the past time instead. A due date in the past is greyed out too, and in a locked month no invoice can be made.</li>
+<li><strong>Due On (required):</strong> <strong>Immediately</strong>, <strong>After 5 days</strong>, <strong>After 10 days</strong> or <strong>Custom date/ days</strong>, counted from the invoice date. One of the choices is already filled in when <strong>Create Invoice</strong> opens, and it is not the same in every school, so check it before you click <strong>Save</strong>. <strong>Custom date/ days</strong> opens the window "Invoice Due on": choose <strong>Select due date</strong> and pick a date, or choose <strong>Select no of days</strong> and pick the number, and click <strong>Save</strong> in this window.</li>
+<li><strong>Always settle invoice with available credit:</strong> ticked by default; uses the family’s credit balance toward this invoice.</li>
+<li><strong>Import charges:</strong> opens a dialog to copy charges from an existing tuition plan.</li>
+<li><strong>Add Charge and Add Subsidy:</strong> two buttons. <strong>Add Charge</strong> adds a line that the family pays, and <strong>Add Subsidy</strong> adds a line that a subsidy provider pays.</li>
+<li><strong>Notes:</strong> <strong>Parent Note</strong> opens a box for a text that parents see on the invoice. <strong>School Note</strong> opens a box for staff only.</li>
+<li><strong>Bar at the bottom:</strong> <strong>Send invoice via email to parent</strong>, <strong>Total</strong>, <strong>Cancel</strong> and <strong>Save</strong>. The bar stays on the screen while you scroll. <strong>Send invoice via email to parent</strong> is ticked by default and emails the invoice to the parent when you save. Untick it before <strong>Save</strong> if the family should not get the email now.</li>
+</ul>
+<p>The steps are:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click <strong>Create Invoice</strong>.</li>
+<li>On the left, under <strong>Select Students</strong>, tick one or more children. Use <strong>All Classroom</strong>, the group and program filters, or <strong>Search by name</strong> to narrow the list, and <strong>Select all</strong> to tick every child shown.</li>
+<li>Check <strong>Invoice Date</strong> (default today) and set <strong>Billing Start</strong> and <strong>Billing End</strong>.</li>
+<li>In <strong>Due On</strong>, choose when the invoice is due.</li>
+<li>Click <strong>Add Charge</strong> and pick the item in <strong>Select Item</strong>. Check <strong>Qty</strong> and <strong>Unit Price</strong>. Repeat for each line.</li>
+<li>Add a subsidy, discounts or notes if needed.</li>
+<li>Look at <strong>Send invoice via email to parent</strong> in the bar at the bottom, and click <strong>Save</strong>.</li>
+<li>The message "Invoice added" shows and the <strong>Invoices</strong> tab opens. If the invoice is not in the list, set <strong>Student Status</strong> to <strong>All</strong>.</li>
+</ol>
+<p>To make an invoice for one child, you can also start from the child: go to <strong>Center Management</strong>, click <strong>Students</strong>, click the child’s name, click the tab <strong>Billing</strong>, click <strong>New Transaction</strong> and click <strong>Create Invoice</strong>. The child is then filled in at the top of the page, and two things are different: <strong>Add Subsidy</strong> fills in the amount of the subsidy that is saved for this child, and <strong>Add Financial Aid</strong> is on the page. After <strong>Save</strong>, the child’s <strong>Billing</strong> tab opens again.</p>
+<p><strong>Also in the staff app:</strong> you can create a one-time invoice on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Fees &amp; Payments</strong>, and tap <strong>New Invoice</strong>. "Staff App: invoices, payments and tuition plans on the phone" has the steps.</p>
+<p>Example: in the demo account the student list shows the school’s children, such as Aadhya Menon and Aarav Sharma; each school sees its own children. Ticking two children and saving one $200 line created two invoices, INV-81 and INV-82, one per child.</p>
+<h2
+id="how-to-add-charge-lines-discounts-and-subsidy-lines-to-an-invoice">How
+to add charge lines, discounts and subsidy lines to an invoice</h2>
+<p>On <strong>Create Invoice</strong> and <strong>Edit Invoice</strong>, a charge is added with the button <strong>Add Charge</strong> and a subsidy with the button <strong>Add Subsidy</strong>. The list below explains each part of a line:</p>
+<p><img alt="Lines of an invoice on Create Invoice: a charge with description, discount, tax and Add as Deposit, and a subsidy line with a minus amount" src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/08b-invoice-lines.png" /></p>
+<p>Screenshot: This shows the lines on <strong>Create Invoice</strong>, with one charge that has a discount and a tax, and one subsidy line.</p>
+<ul>
+<li><strong>Item:</strong> the charge, picked in <strong>Select Item</strong> from the school’s charges (for example <strong>Registration Fee(REG-FEE)</strong>). <strong>Create New Item</strong> at the top opens "Create new item" with <strong>Item Name</strong> and <strong>Description</strong>, then <strong>OK</strong>.</li>
+<li><strong>Qty, Unit Price, Tax and Amount:</strong> <strong>Qty</strong> and <strong>Unit Price</strong> are grey until an item is chosen. Choosing an item fills <strong>Qty</strong> 1 and the item’s price; <strong>Amount</strong> is quantity times price.</li>
+<li><strong>Description box:</strong> shows the charge’s description, which can be changed for this invoice. When the charge has none, <strong>Add Description</strong> opens the box.</li>
+<li><strong>Add Discount / Tax:</strong> opens <strong>Discount</strong> (<strong>Select discount</strong>, and the plus icon for one more) and <strong>Tax</strong> (<strong>Select tax</strong>) for that line only. The X next to a discount or a tax takes it off.</li>
+<li><strong>Add as Deposit:</strong> a switch on each charge line that marks the line as a deposit. Its help says "Any payment for this line item will be added to the child’s deposit balance". Choosing a deposit item turns it on by itself (Example: in the demo account picking <strong>Security Deposit</strong> switched it on). The saved invoice shows a <strong>Deposit</strong> tag under that line, and once the line is paid the amount is added to the child’s <strong>Deposit Balance</strong>. Example: in the demo account paying a $20 deposit invoice in cash changed the child’s page to <strong>Deposit Balance : $ 20</strong>, with "Deposit added" in the <strong>General Ledger</strong>.</li>
+<li><strong>Trash icon:</strong> removes that line from the invoice before saving; the totals update straight away.</li>
+<li><strong>Subsidy line:</strong> <strong>Select subsidy</strong> lists the subsidy providers created on <strong>Subsidy</strong> in <strong>Tuition &amp; Billing</strong> (Example: in the demo account Education board, State gov funds and TEST Agency). <strong>Unit Price</strong> is the part of the bill this provider pays. It shows as a minus amount in green.</li>
+</ul>
+<p>The totals are under the lines:</p>
+<p><img alt="Totals on the invoice form: Subtotal, Subsidies, Items Discount, Invoice Discount, Prorated Discount and Total, with Payer Details for financial aid below" src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/08e-invoice-totals.png" /></p>
+<p>Screenshot: This shows the totals on <strong>Create Invoice</strong> for one child, with <strong>Payer Details</strong> open after a click on <strong>Add Financial Aid</strong>.</p>
+<ul>
+<li><strong>Subtotal:</strong> the charges before any subsidy or discount.</li>
+<li><strong>Subsidies:</strong> the subsidy lines together. This line shows only when the invoice has a subsidy line. On the saved invoice, <strong>Sub Total</strong> already has the subsidy taken off.</li>
+<li><strong>Items Discount:</strong> the discounts of the single lines together.</li>
+<li><strong>Invoice Discount:</strong> a list of the school’s valid discounts for the whole invoice. Example: in the demo account it lists <strong>Sibling Discount (DISC-SIB)</strong>, <strong>Early Pay (TEST) (EP-TEST)</strong>, <strong>Scholarship (TEST) (6PB1)</strong> and <strong>Counter (TEST) (CNT-TEST)</strong>; an expired discount is not listed.</li>
+<li><strong>Add Prorated Discount:</strong> opens the window "Add Prorated Discount" with <strong>Name</strong> and <strong>Discount Amount</strong> (a fixed amount), then <strong>OK</strong>. The pencil icon changes it. The X removes it after the question "Are you sure? Once removed, this prorated discount can’t be reused and must be created again." with <strong>No</strong> and <strong>Yes, Delete</strong>.</li>
+<li><strong>Tax:</strong> shows when a line has a tax. When <strong>Invoice Level Tax</strong> is on (<strong>Billing</strong> in <strong>Settings</strong>), each line’s link reads <strong>Add Discount</strong> with no tax, and one <strong>Tax</strong> box in the totals counts for the whole invoice.</li>
+<li><strong>Add Financial Aid:</strong> opens <strong>Payer Details</strong> with <strong>Parent</strong>, <strong>Financial Aid Provider</strong> and <strong>Percentage</strong>, which can be switched from % to $. It is on the page when the invoice is made from one child’s <strong>Billing</strong> tab and on <strong>Edit Invoice</strong>. It is not there when children are ticked in <strong>Select Students</strong>.</li>
+<li><strong>School Note and Parent Note:</strong> open the boxes "School Notes (Not visible to parents)", for staff only, and "Parent Notes (Visible to parents)", which the parent sees.</li>
+</ul>
+<h2 id="d29-add-subsidy-to-invoice">How to add a subsidy to an invoice, and why no minus sign is needed</h2>
+<p>A subsidy on an invoice is the part that an agency or another provider pays. To add it on <strong>Create Invoice</strong> or <strong>Edit Invoice</strong>:</p>
+<ol type="1">
+<li>Click <strong>Add Subsidy</strong> under the lines.</li>
+<li>Choose the provider in <strong>Select subsidy</strong>.</li>
+<li>Type the amount in <strong>Unit Price</strong> as a plain number, for example 400. Illumine turns it into -400 by itself. A typed minus sign is fine too and gives the same result.</li>
+<li>Check <strong>Subsidies</strong> and <strong>Total</strong>, and click <strong>Save</strong>.</li>
+</ol>
+<p>What Illumine fills in depends on where you started:</p>
+<ul>
+<li><strong>From the child’s Billing tab (New Transaction, Create Invoice) and on Edit Invoice:</strong> choosing the provider fills in the amount of the subsidy that is saved for this child, for example -400. The amount is filled in also when the dates of the subsidy don’t fit the billing dates of the invoice, so compare them.</li>
+<li><strong>From the Invoices page, with children ticked in Select Students:</strong> the amount stays 0.00, also for one child with a saved subsidy. Type it yourself. The same line goes on the invoice of every ticked child, so make separate invoices when the amounts are different.</li>
+</ul>
+<p>What to know about the amount:</p>
+<ul>
+<li><strong>A subsidy line with 0.00 can’t be saved:</strong> "Please fill out all details" shows. Type an amount, or remove the line with the trash icon.</li>
+<li><strong>More subsidy than charges can’t be saved:</strong> "Total amount can’t be negative" shows.</li>
+<li><strong>After saving,</strong> the family owes the <strong>Total</strong>, and the provider is listed as its own payer under <strong>Payers</strong> on the invoice. Example: a $500 line with a $400 subsidy and a $20 prorated discount gave a <strong>Total</strong> of $80 for the parent and $400 for the agency.</li>
+</ul>
+<h2 id="d29-deposit-on-invoice">Create an invoice for the monthly fee and use the child’s deposit to pay part of it</h2>
+<p>A deposit does not pay an invoice by itself. Move the deposit to the family’s credit first, and the new invoice then uses the credit when you save it.</p>
+<p>First, move the deposit to credit:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Student Balances</strong>.</li>
+<li>Click the child’s name.</li>
+<li>Click the tab <strong>Deposit (USD [amount])</strong>.</li>
+<li>Click the three-dot menu (⋮) next to <strong>Add Deposit</strong> and click <strong>Transfer To Credit</strong>.</li>
+<li>Check <strong>Select Parent</strong> and <strong>Amount</strong>, and click <strong>Submit</strong>. "Transferred to credit" shows.</li>
+</ol>
+<p>Second, create the invoice with the monthly fee:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong> and click <strong>Create Invoice</strong>.</li>
+<li>Tick the child, and set <strong>Billing Start</strong>, <strong>Billing End</strong> and <strong>Due On</strong>.</li>
+<li>Click <strong>Add Charge</strong> and pick the monthly fee in <strong>Select Item</strong>.</li>
+<li>Keep <strong>Always settle invoice with available credit</strong> ticked.</li>
+<li>Click <strong>Save</strong>. The credit pays the invoice, and the family owes only the rest.</li>
+</ol>
+<p>When the invoice exists already, for example from a tuition plan, move the deposit to credit in the same way, open the invoice’s three-dot menu (⋮), click <strong>Record Payment</strong>, tick <strong>Use credit</strong> and click <strong>Record Payment</strong>.</p>
+<h2 id="d29-unsaved-invoice">What happens to an invoice when you leave the page without saving ("Discard unsaved changes?")</h2>
+<p><strong>Create Invoice</strong> and <strong>Edit Invoice</strong> ask before you lose your work. When something was changed and you click <strong>Cancel</strong>, the back arrow at the top or a page in the left menu, a window opens:</p>
+<p><img alt="Window Discard unsaved changes? with Cancel and Discard changes over the Create Invoice page" src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/08d-unsaved-changes.png" /></p>
+<p>Screenshot: This shows the window "Discard unsaved changes?" with the text "You have unsaved changes. If you close now they'll be lost."</p>
+<ul>
+<li><strong>Cancel:</strong> closes the window and keeps you on the invoice, with everything you filled in. Then click <strong>Save</strong> to keep the invoice.</li>
+<li><strong>Discard changes:</strong> leaves the page. A new invoice is not created, and an existing invoice stays as it was.</li>
+</ul>
+<p>No question comes when nothing was changed. Illumine has no draft for an invoice, so an invoice that you discard can’t be opened again. The form of an upcoming invoice on the tab <strong>Upcoming Invoices</strong> does not ask: there, <strong>Cancel</strong> closes at once and the changes are lost.</p>
+<h2 id="how-to-copy-charges-from-a-tuition-plan-into-an-invoice">How to
+copy charges from a tuition plan into an invoice</h2>
+<p>To copy charges from a tuition plan, click <strong>Import
+charges</strong> on the <strong>Create Invoice</strong> page.</p>
+<p><img alt="The “Import charges from an Existing Tuition Plan” dialog opened from Import charges on the Create Invoice page." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/09-import-charges.png" /></p>
+<p>Screenshot: This shows the “Import charges from an Existing Tuition
+Plan” dialog opened from <strong>Import charges</strong> on the
+<strong>Create Invoice</strong> page.</p>
+<ul>
+<li><p><strong>Select Tuition Plan:</strong> “Choose tuition plan to
+create invoice”; one or more plans can be picked, including paused
+plans.</p></li>
+<li><p><strong>Category (All / One Time / Recurring):</strong> limits
+the charges shown to one-time or recurring charges.</p></li>
+<li><p><strong>Charge list:</strong> each picked plan shows its charges
+with amounts and a checkbox, and “[n] Selected”.</p></li>
+<li><p><strong>Import ([n]):</strong> adds the ticked charges as lines
+on this invoice; <strong>Cancel</strong> closes without adding.</p></li>
+</ul>
+<h2 id="n4-invoice-from-the-middle-of-one-month-to-the-next">One invoice from the middle of one month to the middle of the next, for example Jan 15 to Feb 15</h2>
+<p>Yes, one invoice can cover January 15 to February 15 with the full monthly fee. Create it as a one-time invoice: go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>, click <strong>Create Invoice</strong>, tick the child, and set <strong>Billing Start</strong> to January 15 and <strong>Billing End</strong> to February 15. Click <strong>Add Charge</strong>, choose the item, enter the full monthly amount, and click <strong>Save</strong>. Illumine charges the amount you enter. It does not cut it to half a month.</p>
+<p>How this invoice shows when you download the <strong>Invoices</strong> report for January depends on the date you choose in the report:</p>
+<ul>
+<li><strong>Invoice Raised On:</strong> the invoice is only in the month of its invoice date. With the invoice date January 15, it is in January with its full amount, and not in February.</li>
+<li><strong>Billing Period:</strong> the report lists an invoice only when its whole period lies inside the dates of the report. The period January 15 to February 15 does not fit in January alone, and not in February alone, so the invoice is missing from both reports. It is listed when the dates of the report cover the whole period, for example January 1 to February 28. The report does not split the amount between the months.</li>
+</ul>
+<p>So use <strong>Invoice Raised On</strong> for monthly totals when your billing periods cross from one month into the next.</p>
+<p>To bill this way every month and not only once, give the tuition plan a <strong>First invoice date</strong> in the middle of the month, or change the child's next invoice under <strong>Upcoming Invoices</strong> before it is generated.</p>
+<h2 id="one-time-invoice-for-one-program">Bill something extra to all children of one program</h2>
+<p>To create a one-time invoice for the children of one program, start it from the program, because its list then has only these children:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program</strong>.</li>
+<li>Click the program's name.</li>
+<li>Click the tab <strong>Invoices</strong>.</li>
+<li>Click <strong>+ Create Invoice</strong>.</li>
+<li>Tick the children, or click <strong>Select all</strong>.</li>
+<li>Fill in the dates, and add the charge with <strong>Add Charge</strong>.</li>
+<li>Untick <strong>Send invoice via email to parent</strong> if the families should not get the invoice by email now. It is ticked when the form opens.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Each child gets an own invoice. The invoices belong to the program and are in its <strong>Generated</strong> list with a dash and the tag <strong>Manual</strong> in place of the plan name. The tuition plans of the program don't change. With <strong>Send invoice via email to parent</strong> ticked, families get an email as soon as you click <strong>Save</strong>.</p>
+
+<h2 id="n58-one-invoice-for-several-programs">One invoice with the fees of several programs</h2>
+<p>A child in two programs gets one invoice from the tuition plan of each program, and there is no option that joins these automatic invoices. A school that wants one bill for the family has two ways.</p>
+<p><strong>Once:</strong> create the invoice yourself. <strong>Import charges</strong> on <strong>Create Invoice</strong> takes several tuition plans at the same time, also from different programs:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong> in the left menu.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click <strong>Create Invoice</strong>.</li>
+<li>Under <strong>Select Students</strong>, click the child.</li>
+<li>Fill in <strong>Billing Start</strong>, <strong>Billing End</strong> and <strong>Due On</strong>.</li>
+<li>Click <strong>Import charges</strong> next to <strong>Add Charge</strong>.</li>
+<li>In <strong>Select Tuition Plan</strong>, choose the plan of the first program, and then the plan of the next program. Each plan shows as its own block with its charges and prices.</li>
+<li>Tick the plans, or single charges in them. The button counts them, for example <strong>Import (2)</strong>.</li>
+<li>Click <strong>Import</strong>. Each charge is a line on the invoice, and <strong>Total</strong> adds them up.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Importing charges doesn't put the child on a plan and doesn't stop a plan. If the child is also enrolled with these plans, the plans create their own invoices too, and the family is billed twice.</p>
+<p><strong>Every month:</strong> let one plan bill all the programs. Make a tuition plan with one charge for each program, put the child on this plan in the first program, and enroll the child in the other programs without a tuition plan. A child without a plan in a program gets no invoice from that program.</p>
+<h2 id="r250-import-or-add">Import charges or Add Charge: which one to use on a one-time invoice</h2>
+<p>Use <strong>Import charges</strong> when the amounts are already in a tuition plan, and <strong>Add Charge</strong> when the charge is new or happens once. Both add lines to this one invoice, and neither puts the child on a tuition plan.</p>
+<ul>
+<li><strong>Import charges:</strong> best for charges that a plan already has, for example a registration fee and a week of tuition. The names and amounts are copied, so nothing is typed again. A later change of the plan doesn't change this invoice.</li>
+<li><strong>Add Charge:</strong> best for a single charge, for example a drop-in day or a lost key card. You pick the item and check the amount yourself.</li>
+<li><strong>Both on one invoice:</strong> import the charges of the plan first, and then add the extra line with <strong>Add Charge</strong>. <strong>Import charges</strong> is on <strong>Create Invoice</strong> only. <strong>Edit Invoice</strong> has no <strong>Import charges</strong>, so add lines there with <strong>Add Charge</strong>.</li>
+</ul>
+<p>For a charge that comes back every week or month, put the child on a tuition plan, so that Illumine makes the invoices.</p>
+<h2 id="create-invoice-limits-and-workarounds">Create Invoice limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Create Invoice</strong> needs at least one line and both
+billing period dates before <strong>Save</strong> works.</p></li>
+<li><p>One invoice is created per child; a family with two children
+receives two invoices.</p></li>
+<li><p><strong>Import charges</strong> copies amounts at the time of
+import; later changes to the plan do not change this invoice.</p></li>
+<li><p>An expired discount is not offered under <strong>Invoice
+Discount</strong>; create or update the discount on the
+<strong>Discount</strong> tab first.</p></li>
+</ul>
+<p><strong>A subsidy line lowers the total.</strong> Click <strong>Add Subsidy</strong>, choose the provider and type the amount. Illumine adds the minus sign by itself on a new invoice, on <strong>Edit Invoice</strong> and on an upcoming invoice. Example: in the demo account a $1,000 TEST Tuition line with a TEST Agency line of -$400 gave <strong>Total</strong> $600.</p>
+<h2 id="when-create-invoice-doesnt-work-as-expected">When Create Invoice doesn’t work as expected</h2>
+<h3 id="d29-messages">Messages when you click Save on an invoice, and what each one means</h3>
+<ul>
+<li><strong>"Please select start date", "Please select end date" and "Please fill out all details":</strong> <strong>Billing Start</strong> or <strong>Billing End</strong> is empty.</li>
+<li><strong>"Please select students":</strong> no child is ticked in <strong>Select Students</strong>.</li>
+<li><strong>"Please select item" and "Please enter description":</strong> a line was added and has no item yet. Choose the item, or remove the line with the trash icon.</li>
+<li><strong>"Please fill out all details" with a subsidy line:</strong> the amount of the subsidy is 0.00, or no provider is chosen.</li>
+<li><strong>"Total amount can’t be negative":</strong> the subsidies and discounts are higher than the charges.</li>
+</ul>
+<h3 id="please-add-at-least-one-line-item">“Please add at least one line
+item”</h3>
+<p>When “Please add at least one line item” shows, the invoice has no line yet. Click <strong>Add Charge</strong> and pick an item. The message can also show before you ticked a child.</p>
+<h3 id="the-invoice-saved-but-the-parent-didnt-get-an-email">“The
+invoice saved but the parent didn’t get an email”</h3>
+<p>When a parent did not get the invoice email, check that <strong>Send
+invoice via email to parent</strong> was ticked before saving. To send
+it again, open the invoice’s three-dot menu (⋮) and use <strong>Email
+Invoice/Receipt</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Email Invoice/Receipt</strong>.</p></li>
+</ol>
+<h2
+id="questions-about-create-invoice-this-article-does-not-answer">Questions
+about Create Invoice this article does not answer</h2>
+<ul>
+
+<li><p>Can a one-time invoice be scheduled to send on a later
+date?</p></li>
+</ul>
+</body>
+</html>

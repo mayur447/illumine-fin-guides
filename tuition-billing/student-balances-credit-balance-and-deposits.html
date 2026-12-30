@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Student balances, credit balance and deposits</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-student-balances-credit-balance-and-deposits">Tuition
+&amp; Billing: Student balances, credit balance and deposits</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the <strong>Student Balances</strong> page (<strong>Student
+Balances</strong>, <strong>Credit Balance</strong> and
+<strong>Deposit</strong> tabs), <strong>Add Credit Balance</strong>,
+<strong>Add Deposit</strong>, <strong>Credit History</strong> and
+<strong>Deposit History</strong></p>
+<p>See also: Tuition &amp; Billing: Editing, cloning or voiding an
+invoice; Tuition &amp; Billing: Refunding a payment; Tuition &amp;
+Billing: Recording a payment and checking payments</p>
+<p>Use this article to see what each child owes, give a family credit
+(such as for an overpayment), record a deposit, and trace where a
+family’s credit came from and how it was used. This student balance,
+credit and deposit article is for school staff who use the Illumine
+website in a US school.</p>
+<h2 id="customer-questions-about-balances-and-credit">Customer questions
+about balances and credit</h2>
+<p>School staff ask these questions about student balances and
+credit:</p>
+<ul>
+<li><p>“Is there any report that can show the credit balance of all
+students?”</p></li>
+<li><p>“Will the credit be pulled automatically to pay the unpaid half
+of the current invoice?”</p></li>
+<li><p>“A parent paid more than the invoice. Where do I put the
+extra?”</p></li>
+<li><p>“When we select the email parent and admin option and add the
+credit, there is no email being sent.”</p></li>
+<li><p>“The family is leaving. Can the deposit settle their last
+invoice?”</p></li>
+<li><p>“Why does this family have a credit?”</p></li>
+</ul>
+<h2 id="short-answer-about-balances-and-credit">Short answer about
+balances and credit</h2>
+<p>This is the staff side of credit. A parent who asks about "the credit on my account" sees it in the parent app: tap <strong>Profile</strong>, tap <strong>Invoices</strong>, and read <strong>My Credit Balance</strong> and <strong>Credit History</strong>.</p>
+<p><strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong> shows each child’s <strong>Invoiced Amount</strong>,
+<strong>Paid Amount</strong>, <strong>Balance Amount</strong> and
+<strong>Credit Balance</strong>. The <strong>Credit Balance</strong> tab
+shows credit issued, used, refunded and left per child, with <strong>Add
+Credit Balance</strong> to give credit and <strong>Credit
+History</strong> to see every credit entry. The <strong>Deposit</strong>
+tab does the same for deposits, with <strong>Add Deposit</strong> and
+<strong>Deposit History</strong>. Credit is used to pay invoices that
+have <strong>Always settle invoice with available credit</strong> or the
+plan’s <strong>Auto-settle invoices with available credit</strong>
+turned on, or when staff tick <strong>Use credit</strong> on
+<strong>Record Payment</strong>, and each use is recorded in
+<strong>Credit History</strong> as “Amount withdrawn”.</p>
+<h2 id="who-can-use-student-balances-and-where">Who can use Student
+Balances and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the student balance, credit and
+deposit feature, for school staff on the Illumine website
+(us.illumine.app) in a US school, from <strong>Student Balances</strong>
+in <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Add credit balance</strong>,
+<strong>Refund credit balance</strong>, <strong>Void credit
+balance</strong>, <strong>Add deposit</strong>, <strong>Refund
+deposit</strong> and <strong>Void deposit</strong>. Example: in the demo
+account the <strong>Teacher</strong> role has every Billing permission
+ticked, including those for credit and deposits; this is the demo
+school’s own choice, not a default, and each school sets its own
+roles.</p></li>
+<li><p><strong>Does not apply to:</strong> the parent app, where parents
+do not see this page.</p></li>
+<li><p><strong>Center or Campus wording for Student Balances:</strong>
+in a US school whose lesson <strong>Framework</strong> is set to
+Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For Student
+Balances, only those words change: the pages, buttons and steps are the
+same, so a school that sees “Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-student-balances-credit-and-deposits-work">How student
+balances, credit and deposits work</h2>
+<p>The three tabs on <strong>Student Balances</strong> answer three
+different questions:</p>
+<ul>
+<li><p><strong>Student Balances tab (what is owed):</strong> for each
+child, everything invoiced, everything paid, and the difference.
+<strong>Time Range</strong> starts on <strong>Life Time</strong>, so the
+balance is all-time unless changed.</p></li>
+<li><p><strong>Credit Balance tab (money held for the family):</strong>
+credit is money the family can spend on future invoices. It comes from
+direct credit added by staff, a voided invoice’s payments, a refund to
+credit, or a deposit moved to credit. <strong>Time Range</strong> starts
+on <strong>This Month</strong>.</p></li>
+<li><p><strong>Deposit tab (money held as a deposit):</strong> a deposit
+is money the school holds, for example a security deposit, tracked apart
+from credit until it is used, refunded or moved to credit. <strong>Time
+Range</strong> starts on <strong>This Month</strong>.</p></li>
+</ul>
+<p>Example: in the demo account the <strong>Credit Balance</strong> tab
+for December 2026 shows <strong>Total Credit Issued</strong> $190.00 and
+<strong>Credit Used</strong> $2,735.00; each school sees its own
+amounts. Because the tab totals one period, <strong>Credit
+Balance</strong> can show a negative number when more credit was used in
+the period than issued in it.</p>
+<h2 id="how-credit-balance-works-from-start-to-finish">How credit
+balance works from start to finish</h2>
+<p>Credit on a family’s account follows this chain:</p>
+<ol type="1">
+<li><p><strong>Credit is added.</strong> Staff use <strong>Add Credit
+Balance</strong>, or Illumine adds it when an invoice is voided with the
+credit box ticked or a payment is refunded to credit. Each entry appears
+in <strong>Credit History</strong> with a description such as “Amount
+credited” or “Credit Balance added for void of invoice”.</p></li>
+<li><p><strong>Credit waits.</strong> It sits on the family’s account
+until an invoice uses it, or until staff tick <strong>Use
+credit</strong> on an invoice’s <strong>Record
+Payment</strong>.</p></li>
+<li><p><strong>Credit is used.</strong> An invoice created with
+<strong>Always settle invoice with available credit</strong>, or from a
+tuition plan with <strong>Auto-settle invoices with available
+credit</strong> switched on (shown as the tag <strong>Settle with
+credit</strong> on <strong>Tuition Plan Detail</strong>), takes the
+credit when it is created. Example: in the demo account a new $200
+invoice for a family with $60 of credit was created as <strong>PARTIALLY
+DUE</strong>, <strong>Paid Amount</strong> 60, <strong>Balance
+Amount</strong> 140. <strong>Credit History</strong> records “Amount
+withdrawn” with the reason “Used to settle invoice no. [number]”, and
+the payment shows with the mode <strong>Credit Balance</strong> on
+<strong>Payments</strong>.</p></li>
+<li><p><strong>Credit can be refunded.</strong> A single family’s credit
+is refunded from the child’s profile, <strong>Billing</strong> tab,
+<strong>Credit Balance</strong>, then the three-dot menu (⋮), then
+<strong>Refund credit amount</strong> (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Student Balances</strong>, click the
+child’s name, open the <strong>Credit Balance</strong> tab, click the
+three-dot menu (⋮) next to <strong>Add Credit Balance</strong>).
+<strong>Credit History</strong> can also show entries named “Credit
+balance refunded from bulk refund”; where a bulk refund is done is
+listed under the questions this article does not answer.</p></li>
+</ol>
+<p>Example: in the demo account, <strong>Add Credit Balance</strong> of
+$10 in <strong>Cash</strong> with the reason “TEST manual credit” for
+Payment Check (TEST) appeared in <strong>Credit History</strong> as
+“Amount credited”, <strong>Amount Added</strong> 10, <strong>Amount
+Used</strong> 0, “Recorded by: [staff name]”; each school sees its own
+entries.</p>
+<h2
+id="how-schools-describe-balance-and-credit-problems-and-what-each-one-means">How
+schools describe balance and credit problems, and what each one
+means</h2>
+<p>Schools use their own words for balances and credit. The list below
+maps them to the cause and fix:</p>
+<ul>
+<li><p><strong>“Overpayment”:</strong> a payment cannot be more than the
+invoice; record the invoice amount and put the extra on <strong>Add
+Credit Balance</strong>.</p></li>
+<li><p><strong>“Use their credit on this bill”:</strong> this is a step
+for school staff; a parent asks the school office to do it. For an
+invoice already created, staff open its <strong>Record Payment</strong> and tick
+<strong>Use credit</strong> (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Invoices</strong>, click the three-dot
+menu (⋮) at the end of the invoice’s row, click <strong>Record
+Payment</strong>); new invoices take credit by themselves when
+<strong>Always settle invoice with available credit</strong> (on
+<strong>Create Invoice</strong>) or <strong>Auto-settle invoices with
+available credit</strong> (on the plan) is on.</p></li>
+<li><p><strong>“Where did this credit come from?”:</strong>
+<strong>Credit History</strong> lists each entry with
+<strong>Description</strong>, <strong>Issued Against</strong>,
+<strong>Recorded By</strong> and <strong>Reason</strong>.</p></li>
+<li><p><strong>“Report of everyone’s credit”:</strong> the
+<strong>Credit Balance</strong> tab lists every child’s credit, and
+<strong>Credit History</strong> has <strong>Download
+Excel</strong>.</p></li>
+<li><p><strong>“Security deposit”:</strong> record it on the
+<strong>Deposit</strong> tab with <strong>Add Deposit</strong>, or mark
+an invoice line with <strong>Add as Deposit</strong>, so the amount goes
+to the <strong>Deposit Balance</strong> once that line is paid.</p></li>
+<li><p><strong>“Use the credit on this invoice”:</strong> these steps are for school staff. A parent can't use credit on a bill in the app and asks the school office to do it. Staff: open the
+invoice’s <strong>Record Payment</strong> and tick <strong>Use
+credit</strong>, as Tuition &amp; Billing: Recording a payment and
+checking payments explains:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+<li><p>Tick <strong>Use credit</strong>.</p></li><li><p>Check the amount in <strong>Credit Amount</strong>.</p></li>
+<li><p>Click <strong>Record Payment</strong>. The credit pays the invoice, and the family's <strong>Credit Balance</strong> goes down by the same amount.</p></li>
+</ol></li>
+<li><p><strong>“The balance looks wrong for this month”:</strong> check
+<strong>Time Range</strong>; <strong>Student Balances</strong> starts on
+<strong>Life Time</strong>, while the <strong>Credit Balance</strong>
+and <strong>Deposit</strong> tabs start on <strong>This
+Month</strong>.</p></li>
+<li><p><strong>“A parent overpaid. Will the credit apply automatically
+to the next invoice?”:</strong> an overpayment becomes credit balance on
+the family’s account. With <strong>Auto-settle invoices with available
+credit</strong> on the child’s tuition plan, the credit is used on each
+new invoice the plan creates; invoices that already exist do not take credit by
+themselves. A parent can't use credit on a bill in the parent app, so a
+parent asks the school office to do it. School staff use the credit with
+the invoice’s <strong>Record Payment</strong>, then <strong>Use
+credit</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+<li><p>Tick <strong>Use credit</strong>.</p></li><li><p>Check the amount in <strong>Credit Amount</strong>.</p></li>
+<li><p>Click <strong>Record Payment</strong>. The credit pays the invoice, and the family's <strong>Credit Balance</strong> goes down by the same amount.</p></li>
+</ol></li>
+<li><p><strong>“Issue a credit note” or “give the family a credit for a
+mistake”:</strong> use <strong>Issue Credit Note</strong> on the child’s
+<strong>Credit Note</strong> tab (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Student Balances</strong>, click the
+child’s name, open the <strong>Credit Note</strong> tab, click
+<strong>Issue Credit Note</strong>). The amount goes to the primary
+payer’s credit balance and is used later like any credit; it does not
+lower the invoice’s balance by itself.</p></li>
+</ul>
+<h2 id="how-student-balances-connects-to-other-parts-of-illumine">How
+Student Balances connects to other parts of Illumine</h2>
+<p>The rules below show how balances, credit and deposits work with
+other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> <strong>Balance Amount</strong> on
+the <strong>Student Balances</strong> tab comes from the child’s
+invoices on <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>, so voiding an invoice lowers the child’s balance by
+that invoice.</p></li>
+<li><p><strong>Controls:</strong> credit on the <strong>Credit
+Balance</strong> tab is what <strong>Always settle invoice with
+available credit</strong> and the plan’s <strong>Auto-settle invoices
+with available credit</strong> use to pay new invoices, and what
+<strong>Use credit</strong> on <strong>Record Payment</strong>
+spends.</p></li>
+<li><p><strong>When it changes:</strong> voiding an invoice with the
+credit box ticked adds a “Credit Balance added for void of invoice”
+entry in <strong>Credit History</strong>, issued against that
+invoice.</p></li>
+<li><p><strong>When it changes:</strong> a deposit moved to credit shows
+as <strong>Transferred To Credit</strong> on the
+<strong>Deposit</strong> tab and <strong>Transferred From
+Deposit</strong> on the <strong>Credit Balance</strong> tab.</p></li>
+<li><p><strong>Where the line is:</strong> the same credit and deposit
+records also appear on each child’s profile (<strong>Center
+Management</strong> (called <strong>Campus Management</strong> when the
+school has the Montessori framework turned on), then
+<strong>Students</strong>, then the child, then <strong>Billing</strong>
+tab), which is where a single family’s credit is refunded.</p></li>
+<li><strong>What parents see:</strong> credit that staff use on an invoice shows in the Illumine parent app as a line "Withdrawn" in <strong>Credit History</strong>, with the number of the bill.</li>
+</ul>
+<h2 id="how-to-read-the-student-balances-tab">How to read the Student
+Balances tab</h2>
+<p>To read the <strong>Student Balances</strong> tab, go to
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>. The list below explains it:</p>
+<ul>
+<li><p><strong>Filters:</strong> <strong>Time Range</strong> (default
+<strong>Life Time</strong>), <strong>Status</strong> (default
+<strong>All Status</strong>), <strong>Rooms</strong>,
+<strong>Groups</strong>, <strong>Programs</strong>,
+<strong>Search</strong>.</p></li>
+<li><p><strong>Totals:</strong> <strong>Invoiced Amount</strong>,
+<strong>Paid Amount</strong>, <strong>Pending Amount</strong>.</p></li>
+<li><p><strong>Columns:</strong> <strong>Student Name</strong> with ID,
+<strong>Invoiced Amount</strong>, <strong>Paid Amount</strong>,
+<strong>Balance Amount</strong>, <strong>Credit
+Balance</strong>.</p></li>
+<li><p><strong>Time Range options:</strong> <strong>This Month</strong>, <strong>Last Month</strong>, <strong>Last 6 Months</strong>, <strong>This Year</strong>, <strong>Life Time</strong> (the default) and <strong>Custom Date</strong>. The amounts in the list and in the three totals follow the chosen range.</p></li>
+<li><p><strong>Status options:</strong> <strong>All Status</strong> (the default), <strong>Active</strong>, <strong>Inactive</strong>, <strong>On Hold</strong>, <strong>Withdrawn</strong>, <strong>Signed up</strong>, <strong>Transferred</strong> and <strong>Graduated</strong>. Unlike the <strong>Invoices</strong> page, this page does not start on <strong>Active</strong>, so inactive children are listed until <strong>Status</strong> is changed. <strong>Rooms</strong>, <strong>Groups</strong> and <strong>Programs</strong> list each school’s own rooms, groups and programs, and <strong>Search</strong> finds a child by name.</p></li>
+<li><p><strong>How the amounts look:</strong> <strong>Invoiced Amount</strong> is in black, <strong>Paid Amount</strong> in green, and <strong>Balance Amount</strong> in red when the child still owes money and in grey when it is $0. Example: Pari Jadhav showed $2,800 invoiced, $2,150 paid and $650 balance.</p></li>
+<li><p><strong>Sorting:</strong> every column header except <strong>Student Name</strong> has up and down arrows; the hover text says “Click to sort descending” or ascending, and a click re-orders the whole list by that column, for example by <strong>Balance Amount</strong> to see who owes the most.</p></li>
+</ul>
+<h2>What the balance in the General Ledger means, and why a family shows credit or a negative amount</h2>
+<p>The <strong>General Ledger</strong> of a child lists every charge, payment and credit of one payer, with the newest line first. To open it:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Student Balances</strong>.</li>
+<li>Click the child's name. The tab <strong>General Ledger</strong> opens.</li>
+</ol>
+<p>How to read the General Ledger:</p>
+<ul>
+<li><strong>Viewing for:</strong> the parent whose lines you see. A child with split billing has a ledger for each payer, so switch the parent if a line is missing.</li>
+<li><strong>Balance Due:</strong> what this parent still owes.</li>
+<li><strong>Balance, the column on the right:</strong> the amount owed after each line. An invoice (type <strong>Charge</strong>) raises it and a payment lowers it.</li>
+<li><strong>Credit lines:</strong> a line of the type <strong>Credit</strong> adds money to <strong>Credit Balance</strong> at the top of the page. It does not lower the <strong>Balance</strong> column until the credit is used on an invoice.</li>
+<li><strong>Struck-through lines:</strong> voided invoices, payments or refunds. They no longer count.</li>
+<li><strong>Start Date and End Date:</strong> only lines between these dates show, so widen the dates if the numbers don't add up.</li>
+</ul>
+<p>A family that paid more than it owed has money left with the school, not a debt. This happens after an overpayment, a voided invoice that was already paid, or a credit note. Look at <strong>Credit Balance</strong> at the top. The credit can be used on the next invoice or refunded. A minus on the tile <strong>Credit Balance</strong> of the tab <strong>Credit Balance</strong> most often comes from the filter <strong>Time Range</strong>: more credit was used in that period than was given in it. Set <strong>Time Range</strong> to <strong>Life Time</strong> to see the total since the start.</p>
+<h2 id="how-to-add-credit-to-a-familys-account">How to add credit to a
+family’s account</h2>
+<p>To add credit, go to the <strong>Credit Balance</strong> tab of
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong> and click <strong>Add Credit Balance</strong>; the
+dialog’s fields and the steps are listed in this section.</p>
+<h3 id="the-credit-balance-tab">The Credit Balance tab</h3>
+<p>The <strong>Credit Balance</strong> tab on <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong> shows credit
+per child and holds <strong>Add Credit Balance</strong>.</p>
+<p><img alt="The Credit Balance tab on Student Balances in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/15-student-balances-credit.png" /></p>
+<p>Screenshot: This shows the <strong>Credit Balance</strong> tab on
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>.</p>
+<ul>
+<li><p><strong>Filters:</strong> <strong>Time Range</strong> (default
+<strong>This Month</strong>), <strong>Status</strong>,
+<strong>Rooms</strong>, <strong>Groups</strong>,
+<strong>Programs</strong>, <strong>Search</strong>.</p></li>
+<li><p><strong>Credit History:</strong> opens a page listing every
+credit entry, added or used, for all students.</p></li>
+<li><p><strong>Add Credit Balance:</strong> opens the “Select student
+and add credit” dialog to give credit to one or more children.</p></li>
+<li><p><strong>Total Credit Issued</strong>, <strong>Credit
+Used</strong>, <strong>Credit Refunded</strong>, <strong>Credit
+Balance:</strong> totals for the period.</p></li>
+<li><p><strong>Columns:</strong> <strong>Student</strong>,
+<strong>Direct Credit Issued</strong>, <strong>Transferred From
+Deposit</strong>, <strong>Credit Used</strong>, <strong>Credit
+Refunded</strong>, <strong>Credit Balance</strong>.</p></li>
+</ul>
+<h3 id="the-select-student-and-add-credit-dialog">The Select student and
+add credit dialog</h3>
+<p>The “Select student and add credit” dialog opens with <strong>Add
+Credit Balance</strong> on the <strong>Credit Balance</strong> tab.</p>
+<p><img alt="The “Select student and add credit” dialog opened with Add Credit Balance ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/16-add-credit-balance.png" /></p>
+<p>Screenshot: This shows the “Select student and add credit” dialog
+opened with <strong>Add Credit Balance</strong>.</p>
+<ul>
+<li><p><strong>Credit (required):</strong> the amount of credit to add
+to each ticked child.</p></li>
+<li><p><strong>Date:</strong> the date of the credit entry; default
+today.</p></li>
+<li><p><strong>Approved By:</strong> a staff member who approved the
+credit.</p></li>
+<li><p><strong>Payment Mode (required):</strong> how the money came in, picked from the school’s own <strong>Billing Modes</strong> list. For example: each school makes its own list, for example Cash, Check and Bank Transfer.</p></li>
+<li><p><strong>Classification:</strong> why the credit exists. Its
+question-mark help says “Choose how this credit should be recorded”:
+<strong>Payment</strong> (default) is “Money received from the family
+outside illumine.”, <strong>Discount</strong> is “A discount or credit
+given to the family.” and <strong>Adjustment</strong> is “A credit added
+to correct or adjust the family’s balance.”</p></li>
+<li><p><strong>Item Type:</strong> <strong>Charge</strong>,
+<strong>Discount</strong> or <strong>Tax</strong>; what kind of item the
+credit relates to.</p></li>
+<li><p><strong>Reason:</strong> the explanation, shown in the
+<strong>Reason</strong> column of <strong>Credit
+History</strong>.</p></li>
+<li><p><strong>Send email to parent and admin:</strong> a checkbox, off
+by default. When ticked, Illumine emails the family with the subject
+“New credit balance created by [school name] of amount [amount] for
+[child name]!”, a short note to find the attached credit balance and
+contact the school with questions, and creditBalance.pdf attached;
+copies go to the cc addresses on <strong>Billing</strong> in
+<strong>Settings</strong>. Saving shows the same “Amount credited”
+message either way. Adding credit does not pay open invoices by
+itself.</p></li>
+<li><p><strong>Showing students to add amount:</strong> <strong>Search
+by student</strong>, <strong>Select All</strong>, “[n]student(s)
+selected”; the same amount is added to each ticked child.</p></li>
+<li><p><strong>Cancel</strong> closes without adding credit;
+<strong>Submit</strong> adds the credit and closes the dialog.</p></li>
+</ul>
+<h3 id="steps-to-add-credit">Steps to add credit</h3>
+<p>The steps to add credit are:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the <strong>Credit Balance</strong> tab.</p></li>
+<li><p>Click <strong>Add Credit Balance</strong>.</p></li>
+<li><p>Fill <strong>Credit</strong>, <strong>Payment Mode</strong> and
+<strong>Reason</strong>, and choose the other fields if needed.</p></li>
+<li><p>Under <strong>Showing students to add amount</strong>, use
+<strong>Search by student</strong> and tick one or more
+children.</p></li>
+<li><p>Click <strong>Submit</strong>. The entry appears at the top of
+<strong>Credit History</strong>.</p></li>
+</ol>
+<h2 id="how-to-trace-credit-with-credit-history">How to trace credit
+with Credit History</h2>
+<p>To trace credit, click <strong>Credit History</strong> on the
+<strong>Credit Balance</strong> tab.</p>
+<p><img alt="The Credit History page opened from Credit History on the Credit Balance tab of Student Balances ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/17-credit-history.png" /></p>
+<p>Screenshot: This shows the <strong>Credit History</strong> page
+opened from <strong>Credit History</strong> on the <strong>Credit
+Balance</strong> tab of <strong>Student Balances</strong>.</p>
+<ul>
+<li><p><strong>Download Excel:</strong> downloads the credit history as
+a spreadsheet, for a report of all credit.</p></li>
+<li><p><strong>Student:</strong> the child and the date of the
+entry.</p></li>
+<li><p><strong>Description:</strong> for example “Amount credited”,
+“Credit Balance added for void of invoice”, “Credit balance refunded
+from bulk refund” or “Amount withdrawn”.</p></li>
+<li><p><strong>Issued Against:</strong> the invoice the entry relates
+to, or a dash.</p></li>
+<li><p><strong>Amount Added</strong> and <strong>Amount Used:</strong>
+credit added or taken by the entry.</p></li>
+<li><p><strong>Recorded By / Approved By:</strong> the staff member, or
+“API” when Illumine used the credit automatically.</p></li>
+<li><p><strong>Reason</strong> and <strong>Classification:</strong> the
+reason typed or created by Illumine (Example: in the demo account, “Used
+to settle invoice no. INV-74”) and the classification.</p></li>
+</ul>
+<h2 id="how-to-record-a-deposit">How to record a deposit</h2>
+<p>To record a deposit, go to the <strong>Deposit</strong> tab of
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong> and click <strong>Add Deposit</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the <strong>Deposit</strong> tab.</p></li>
+<li><p>Click <strong>Add Deposit</strong>.</p></li>
+</ol>
+<p>The dialog “Select student and add deposit” has <strong>Deposit
+Amount</strong> (required), <strong>Approved By</strong>,
+<strong>Date</strong>, <strong>Payment Mode</strong>,
+<strong>Description</strong>, <strong>Send email to parent and
+admin</strong>, and the student picker, then <strong>Cancel</strong> and
+<strong>Submit</strong>. The <strong>Deposit</strong> tab shows
+<strong>Deposit Issued</strong>, <strong>Deposit Used</strong>,
+<strong>Deposit Refunded</strong> and <strong>Deposit Balance</strong>,
+with the columns <strong>Student</strong>, <strong>Deposit
+Issued</strong>, <strong>Transferred To Credit</strong>, <strong>Deposit
+Used</strong>, <strong>Deposit Refunded</strong> and <strong>Deposit
+Balance</strong>. <strong>Deposit History</strong> opens a page with
+<strong>Download Excel</strong> and the columns <strong>Student
+Transaction</strong>, <strong>Amount Added</strong>, <strong>Amount
+Used</strong>, <strong>Recorded By</strong> and
+<strong>Description</strong>.</p>
+<h2 id="what-the-actions-button-on-student-balances-offers">What the
+Actions button on Student Balances offers</h2>
+<p>The <strong>Actions</strong> button on <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong> starts the
+most common money tasks without opening a child first.</p>
+<p><img alt="The Student Balances tab with its Actions menu open, reached from Student Balances in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/43-student-balances-actions.png" /></p>
+<p>Screenshot: This shows the <strong>Student Balances</strong> tab with
+its <strong>Actions</strong> menu open, reached from <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong>.</p>
+<ul>
+<li><p><strong>Create Invoice:</strong> opens the <strong>Create
+Invoice</strong> page.</p></li>
+<li><p><strong>Add Credit:</strong> opens “Select student and add
+credit” for one or several children.</p></li>
+<li><p><strong>Add Deposit:</strong> opens the deposit dialog.</p></li>
+<li><p><strong>Create Debit:</strong> opens the <strong>Issue Debit
+Note</strong> page.</p></li>
+<li><p><strong>Tiles:</strong> <strong>Invoiced Amount</strong>,
+<strong>Paid Amount</strong> and <strong>Pending Amount</strong> for the
+children that match the filters.</p></li>
+<li><p><strong>Clicking a child’s name</strong> opens the child’s
+billing page with <strong>Record Payment</strong>, <strong>New
+Transaction</strong> (<strong>Create Invoice</strong>, <strong>Add
+Credit Balance</strong>, <strong>Add Deposit</strong>) and the tabs
+<strong>General Ledger</strong>, <strong>Generated Invoice</strong>,
+<strong>Credit Balance</strong>, <strong>Credit Note</strong>,
+<strong>Debit</strong>, <strong>Deposit</strong>, <strong>Upcoming
+invoice</strong>, <strong>Tuition Plan</strong>,
+<strong>Subsidy</strong>, <strong>Financial Aid</strong> and
+<strong>Split Billing</strong>.</p></li>
+</ul>
+<h2 id="how-to-add-credit-for-one-child-from-the-childs-profile">How to
+add credit for one child from the child’s profile</h2>
+<p>Credit for one child can also be added from the child’s billing page
+(<strong>Center Management</strong> (called <strong>Campus
+Management</strong> when the school has the Montessori framework turned
+on), then <strong>Students</strong>, then [child name], then
+<strong>Billing</strong> tab, or click the child’s name on
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>), then the <strong>Credit Balance</strong> tab, then
+<strong>Add Credit Balance</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Credit Balance</strong> tab.</p></li>
+<li><p>Click <strong>Add Credit Balance</strong>.</p></li>
+</ol>
+<p>Another way to open the same billing page: go to <strong>Center
+Management</strong> (called <strong>Campus Management</strong> when the
+school has the Montessori framework turned on), click
+<strong>Students</strong>, click the child, then click the
+<strong>Billing</strong> tab.</p>
+<p>The <strong>Add Credit Balance</strong> dialog on the child’s billing
+page is titled <strong>Add Credit Balance</strong>, has the same fields
+as “Select student and add credit” without the student list, adds
+<strong>Issued Against</strong> (a list of that child’s invoices, for
+linking the credit to one invoice) and says “Amount will be credited to
+the primary payer”, meaning the child’s main paying parent. Example: in
+the demo account $5 added this way with <strong>Cash</strong> showed
+<strong>Credit Balance : $ 5</strong> at once.</p>
+<h2 id="how-to-refund-a-familys-credit">How to refund a family’s
+credit</h2>
+<p>Refunding credit is done from the child’s profile: on the
+<strong>Credit Balance</strong> tab of <strong>Student Balances</strong>
+in <strong>Tuition &amp; Billing</strong>, click the child’s name to
+open the child’s billing page (the same page as <strong>Center
+Management</strong> (called <strong>Campus Management</strong> when the
+school has the Montessori framework turned on), then
+<strong>Students</strong>, then [child name], then
+<strong>Billing</strong> tab), then the <strong>Credit Balance (USD
+[amount])</strong> tab, then the three-dot menu (⋮) next to <strong>Add
+Credit Balance</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Credit Balance (USD [amount])</strong>
+tab.</p></li>
+<li><p>Click the three-dot menu (⋮) next to <strong>Add Credit
+Balance</strong>.</p></li>
+<li><p>Click <strong>Refund credit amount</strong>.</p></li>
+</ol>
+<p><strong>Refund credit amount</strong> only records the refund. It
+does not send money.</p>
+<p>The same profile opens from <strong>Students</strong> in
+<strong>Center Management</strong> (called <strong>Campus
+Management</strong> when the school has the Montessori framework turned
+on). The three-dot menu (⋮) next to <strong>Add Credit Balance</strong>
+has <strong>Transfer Credit Between Parents</strong>, <strong>Download
+Excel</strong> and <strong>Refund credit amount</strong>.</p>
+<h3 id="choosing-the-credit-to-refund">Choosing the credit to
+refund</h3>
+<p>Choosing the credit to refund starts with the three-dot menu (⋮),
+then <strong>Refund credit amount</strong> on the <strong>Credit
+Balance</strong> tab of the child’s profile.</p>
+<p><img alt="The Credit Balance tab of the child’s profile ( Billing in Student Profile ) after the three-dot menu (⋮), then Refund credit amount is clicked." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/45-refund-credit-select.png" /></p>
+<p>Screenshot: This shows the <strong>Credit Balance</strong> tab of the
+child’s profile (<strong>Billing</strong> in <strong>Student
+Profile</strong>) after the three-dot menu (⋮), then <strong>Refund
+credit amount</strong> is clicked.</p>
+<ul>
+<li><p><strong>Available Balance</strong> (on the credit refund screen):
+the credit that can be refunded. Example: in the demo account USD 5. The
+<strong>Record Parent Payment</strong> box of the same name means
+something else (what the family owes).</p></li>
+<li><p><strong>Selected Amount:</strong> the total of the ticked credit
+entries, with the count. Example: in the demo account, with one $5 entry
+ticked it read “USD 5 (1 Selected)”; the screenshot shows the moment
+before ticking (USD 0).</p></li>
+<li><p><strong>Only showing non-refunded credit balance
+entries:</strong> entries already refunded are hidden in this
+mode.</p></li>
+<li><p><strong>Cancel</strong> leaves refund mode;
+<strong>Refund</strong> (active once an entry is ticked) opens the
+refund dialog.</p></li>
+</ul>
+<h3 id="the-refund-dialog-for-credit">The Refund dialog for credit</h3>
+<p>The <strong>Refund</strong> dialog for credit opens with
+<strong>Refund</strong> once at least one credit entry is ticked.</p>
+<p><img alt="The Refund dialog opened with Refund after ticking credit entries." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/46-refund-credit-dialog.png" /></p>
+<p>Screenshot: This shows the <strong>Refund</strong> dialog opened with
+<strong>Refund</strong> after ticking credit entries.</p>
+<ul>
+<li><p><strong>Date:</strong> today by default.</p></li>
+<li><p><strong>Refund Amount:</strong> filled with the ticked amount,
+with “Refundable amount: $ [amount]” below it.</p></li>
+<li><p><strong>Reason</strong> and <strong>Payment Mode:</strong> both
+optional here; <strong>Record Refund</strong> works with them
+empty.</p></li>
+<li><p><strong>Cancel</strong> or <strong>Record Refund.</strong> The
+message “credit refunded successfully” shows, a line “Amount withdrawn”
+with a minus amount is added, and the refunded entry shows “Refunded:
+USD [amount]”.</p></li>
+</ul>
+<p>Example: in the demo account $5 of credit refunded this way brought
+<strong>Credit Balance</strong> back to $0.</p>
+<h3 id="moving-credit-between-parents">Moving credit between
+parents</h3>
+<p><strong>Transfer Credit Between Parents</strong> in the same
+three-dot menu (⋮) opens “Transfer Funds Between Parents” with
+<strong>Amount</strong>, <strong>Transfer From</strong>,
+<strong>Transfer To</strong> (all required; <strong>Transfer To</strong>
+opens after <strong>Transfer From</strong> is chosen), <strong>Approved
+By</strong>, <strong>Reason</strong> and <strong>Notify Parents via
+Email</strong>, then <strong>Cancel</strong> or
+<strong>Transfer</strong>. It is for moving credit from one parent of
+the child to another.</p>
+<h2 id="move-credit-to-a-sibling">Move credit from one child to a brother or sister: void or refund the credit, then add it to the other child</h2>
+<p>Credit belongs to one child, and Illumine has no button that moves it to a brother or sister. Take the credit off the first child, and add the same amount to the second child. No money moves, because both steps only change Illumine's records.</p>
+<p>Void is the simpler way, and it works for credit that staff added. Credit that came from an extra payment has no void, so it is refunded on its row. The description of the credit shows which one it is:</p>
+<ul>
+<li><strong>"Amount credited":</strong> use <strong>Void credit balance</strong>.</li>
+<li><strong>"Credit balance added for pre payment [receipt number]"</strong> or <strong>"Credit balance restored due to payment void against [invoice number]":</strong> use <strong>Refund</strong>. This refund is only a record, and the family gets an email about it, so tell them that the money moves to the other child.</li>
+</ul>
+<p>To take the credit off the first child:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Student Balances</strong>.</li>
+<li>Click the first child's name.</li>
+<li>Click the <strong>Credit Balance (USD [amount])</strong> tab.</li>
+<li>Click the three-dot menu (⋮) at the end of the credit's row.</li>
+<li>Click <strong>Void credit balance</strong>, and click <strong>Yes</strong>. The row shows <strong>Voided</strong>. If the menu has only <strong>Refund</strong>, click it, fill in <strong>Payment Mode</strong> and <strong>Reason</strong>, and click <strong>Record Refund</strong>.</li>
+</ol>
+<p>To add it to the second child:</p>
+<ol>
+<li>Click <strong>Student Balances</strong> again, and click the second child's name.</li>
+<li>Click the <strong>Credit Balance (USD [amount])</strong> tab.</li>
+<li>Click <strong>Add Credit Balance</strong>, enter the same amount and save it.</li>
+</ol>
+<p><strong>Transfer Credit Between Parents</strong> only moves credit between two parents of the same child, not between children.</p>
+<h2
+id="how-to-move-a-deposit-to-credit-refund-it-or-use-it-on-an-invoice">How
+to move a deposit to credit, refund it, or use it on an invoice</h2>
+<p>A child’s deposit is managed on the child’s billing page ([child
+name] on <strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>, or <strong>Center Management</strong> (called
+<strong>Campus Management</strong> when the school has the Montessori
+framework turned on), then <strong>Students</strong>, then [child name],
+then <strong>Billing</strong> tab), on the <strong>Deposit (USD
+[amount])</strong> tab:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Deposit (USD [amount])</strong> tab.</p></li>
+<li><p>Click the three-dot menu (⋮) next to <strong>Add
+Deposit</strong>.</p></li>
+<li><p>Click <strong>Refund Deposit Amount</strong> to record that the
+deposit was given back, or <strong>Transfer To Credit</strong> to move
+it to credit balance.</p></li>
+</ol>
+<p>The three-dot menu (⋮) next to <strong>Add Deposit</strong> has
+<strong>Download Excel</strong>, <strong>Refund Deposit Amount</strong>
+and <strong>Transfer To Credit</strong>; each deposit row’s own
+three-dot menu (⋮) has <strong>View Receipt</strong>.</p>
+<ul>
+<li><p><strong>Transfer To Credit:</strong> moves deposit money into the
+family’s credit balance, for example when a family leaves and the
+deposit should pay its last invoice. The dialog has
+<strong>Date</strong> (today), <strong>Select Parent</strong>,
+<strong>Amount</strong> (filled with the deposit balance),
+<strong>Description</strong> and <strong>Notify Parents via
+Email</strong>, then <strong>Cancel</strong> or <strong>Submit</strong>.
+<strong>Submit</strong> shows “Transferred to credit”, adds a “Deposit
+Withdrawn” row (“Transferred to credit”) and raises the credit balance
+by the same amount. Example: in the demo account a $20 deposit changed
+the child’s page to <strong>Credit Balance : $ 20 • Deposit Balance : $
+0</strong>.</p></li>
+<li><p><strong>Using it on an invoice:</strong> once the deposit is
+credit, open the invoice’s <strong>Record Payment</strong> and tick
+<strong>Use credit</strong>, as Tuition &amp; Billing: Recording a
+payment and checking payments explains:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+<li><p>Tick <strong>Use credit</strong>.</p></li><li><p>Check the amount in <strong>Credit Amount</strong>.</p></li>
+<li><p>Click <strong>Record Payment</strong>. The credit pays the invoice, and the family's <strong>Credit Balance</strong> goes down by the same amount.</p></li>
+</ol></li>
+<li><p><strong>Refund Deposit Amount:</strong> records that the deposit
+was given back to the family; the row then reads “Deposit refunded”. It
+does not send money to a card or bank account: the school pays the
+family outside Illumine (for example by check), and the refund only
+keeps the record.</p></li>
+</ul>
+<p><strong>Refund Deposit Amount</strong> only records the refund. It
+does not send money.</p>
+<ul>
+<li><strong>A deposit taken on an invoice line:</strong> a line marked
+<strong>Add as Deposit</strong> adds its payment to the deposit balance,
+shown as “Deposit Added” with the invoice number under <strong>Issued
+Against</strong>. The deposit is created only when that invoice is fully
+paid, and voiding or refunding that payment takes the deposit away
+again.</li>
+</ul>
+<h2 id="g2-credit-note-cant">I can't add a credit note: where the button is, and what to check</h2>
+<p>A credit note is added on the billing page of one child. There is no button for it on <strong>Invoices</strong> or on the <strong>Credit Balance</strong> tab of all students, and that is why it is easy to miss. To find it:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Student Balances</strong>.</li>
+<li>Click the name of the child.</li>
+<li>Open the <strong>Credit Note</strong> tab.</li>
+<li>Click <strong>Issue Credit Note</strong>.</li>
+<li>Fill in <strong>Credit</strong> and <strong>Payment Mode</strong>, which are both required, and click <strong>Submit</strong>. The message is “Amount credited”.</li>
+</ol>
+<p>When <strong>Issue Credit Note</strong> is missing, the role has no permission to add a credit note. An admin ticks <strong>Add a credit note</strong> for the role: go to <strong>Settings</strong>, click <strong>Access Control</strong>, choose the role in <strong>Select Role</strong>, click <strong>Billing</strong>, open the group <strong>Invoice</strong>, tick <strong>Add a credit note</strong> and click <strong>Save</strong>. The person then signs out and in again.</p>
+<p>A credit note does not lower the invoice. It adds credit, and the credit is then used on an invoice with <strong>Record Payment</strong> and <strong>Use credit</strong>.</p>
+<h2 id="how-to-issue-a-credit-note">How to issue a credit note</h2>
+<p>A credit note gives a family credit for a mistake or adjustment
+without changing the invoice; it is issued from the child’s billing
+page, then the <strong>Credit Note</strong> tab, then <strong>Issue
+Credit Note</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Credit Note</strong> tab.</p></li>
+<li><p>Click <strong>Issue Credit Note</strong>.</p></li>
+</ol>
+<p>The <strong>Issue Credit Note</strong> form has these fields:</p>
+<ul>
+<li><p><strong>Credit (required):</strong> the amount; it goes to the
+primary payer’s credit balance (“Amount will be credited to the primary
+payer”).</p></li>
+<li><p><strong>Date:</strong> today by default.</p></li>
+<li><p><strong>Approved By:</strong> the staff member who approved it,
+from the school’s staff list.</p></li>
+<li><p><strong>Payment Mode (required):</strong> a mode from the
+school’s <strong>Billing Modes</strong> (Example: in the demo account
+Cash, Check, Credit Card).</p></li>
+<li><p><strong>Classification:</strong> <strong>Payment</strong>,
+<strong>Discount</strong> or <strong>Adjustment</strong>.</p></li>
+<li><p><strong>Issued Against:</strong> the invoice or debit note the
+credit relates to (Example: INV-79).</p></li>
+<li><p><strong>Item Type:</strong> <strong>Charge</strong>,
+<strong>Discount</strong> or <strong>Tax</strong>; choosing
+<strong>Charge</strong> adds a required <strong>Item Code</strong> (the
+charge’s code, for example 0H8E).</p></li>
+<li><p><strong>Credit Note Category:</strong> the school’s reasons list
+(Example: in the demo account Deferment, Double Invoice, Mistake,
+Student Termination, Transfer Campus).</p></li>
+<li><p><strong>Reason</strong> and <strong>Send email to parent and
+admin</strong> (unticked by default).</p></li>
+<li><p><strong>Submit</strong> shows “Amount credited”. The credit note
+gets a number (Example: CN-2) and a row on the <strong>Credit
+Note</strong> tab; the child’s <strong>Credit Balance</strong> goes up
+by the amount, the child’s <strong>General Ledger</strong> shows “Credit
+Balance added by [staff name]”, and the invoice’s balance due does not
+change until the credit is used. On the <strong>Credit Note</strong> tab
+the credit note’s three-dot menu (⋮) offers only <strong>View
+Receipt</strong>.</p></li>
+<li><p><strong>Taking a credit note back:</strong> on the <strong>Credit
+Balance</strong> tab, the credit note’s row (the same number as on the
+ledger, for example CB-48, with the invoice under <strong>Issued
+Against</strong>) has a three-dot menu (⋮) with <strong>Void credit
+balance</strong>, <strong>Refund</strong>, <strong>View Receipt</strong>
+and <strong>Edit</strong>. <strong>Void credit balance</strong> asks
+“Proceed with this action? This will deduct the amount from the credit
+balance and remove the note if it exists.” and <strong>Yes</strong>
+takes the amount off the <strong>Credit Balance</strong>, marks both the
+credit row and the credit note <strong>Voided</strong>, and adds a
+struck-through “Credit Voided” row to the <strong>General
+Ledger</strong>. Example: in the demo account voiding the $1 credit note
+CN-2 took the credit balance from $22 back to $21.</p></li>
+</ul>
+<h2 id="balance-credit-and-deposit-limits-and-workarounds">Balance,
+credit and deposit limits and workarounds</h2>
+<ul>
+<li><p><strong>Refunding credit or a deposit moves no money;</strong> it
+records that the school gave the money back outside Illumine, so the
+school still pays the family itself.</p></li>
+<li><p><strong>Add Credit Balance</strong> adds the same amount to every
+ticked child; for different amounts, add them one child at a
+time.</p></li>
+<li><p>A single family’s credit is refunded from the child’s profile;
+the <strong>Student Balances</strong> page has no refund button. The
+steps are: go to <strong>Tuition &amp; Billing</strong>, click
+<strong>Student Balances</strong>, click the child’s name, open the
+<strong>Credit Balance</strong> tab, click the three-dot menu (⋮) next
+to <strong>Add Credit Balance</strong>, and click <strong>Refund credit
+amount</strong>.</p></li>
+<li><p><strong>Credit belongs to the child it was added for;</strong> it
+can’t pay a brother’s or sister’s invoice, even when both children have
+the same parents. This includes the part of a credit note that is larger
+than the open invoice, which stays as credit on that child. To use it
+for the other child, void the credit on the first child (credit from an extra payment is refunded instead) and add the same amount to the second child with <strong>Add Credit
+Balance</strong>. Example: in the demo account Sibling Check (TEST) had
+credit from Raj Patel (TEST), while Maya Patel (TEST), who has the same
+two parents, showed <strong>Credit Balance : $ 0</strong> and
+<strong>Credit Balance (USD 0)</strong>. <strong>Access Control</strong>
+in <strong>Settings</strong> lists a permission named <strong>Transfer
+credit balance to sibling</strong>, but no sibling transfer is offered. Example: in the demo account, for a child who has a sibling, the
+three-dot menu (⋮) next to <strong>Add Credit Balance</strong> showed
+only <strong>Transfer Credit Between Parents</strong>, <strong>Download
+Excel</strong> and <strong>Refund credit amount</strong>.</p></li>
+</ul>
+<h2 id="when-balances-and-credit-dont-work-as-expected">When balances
+and credit don’t work as expected</h2>
+<h3 id="the-credit-wasnt-used-on-the-new-invoice">“The credit wasn’t
+used on the new invoice”</h3>
+<p>When credit was not used on a new invoice, one cause is that the
+invoice was created without credit settlement. Credit is taken only when
+an invoice is created with <strong>Always settle invoice with available
+credit</strong> ticked (hand-made invoices) or from a plan with
+<strong>Auto-settle invoices with available credit</strong> on; to use
+the credit on an invoice that already exists, school staff open its three-dot menu
+(⋮) and click <strong>Record Payment</strong> and tick <strong>Use
+credit</strong>, as Tuition &amp; Billing: Recording a payment and
+checking payments explains. A parent can't do this step: the parent app has no button that uses credit on a bill. When a parent asks, only the school can use the credit, so the parent asks the school office to use it for the open bill, before the due date when AutoPay is on.</p>
+<h3 id="the-credit-balance-total-is-negative">“The Credit Balance total
+is negative”</h3>
+<p>A negative <strong>Credit Balance</strong> tile on the <strong>Credit
+Balance</strong> tab comes from the <strong>Time Range</strong> filter:
+the tiles count only credit issued, used and refunded in that period.
+Example: in the demo account with <strong>This Month</strong> the tile
+showed $-2,545.00 ($190.00 issued minus $2,735.00 used), because more
+credit was used this month than was issued this month. Set <strong>Time
+Range</strong> to <strong>Life Time</strong> to see the totals since the
+start; some children can still show a minus balance on <strong>Life
+Time</strong>. This happens when the child’s credit came from an
+automatic <strong>Adjustment</strong> entry (Example: in the demo
+account a $2,480 entry “Credit created for total pending invoices and
+debits”): that entry is not counted under <strong>Direct Credit
+Issued</strong>, while spending it is counted under <strong>Credit
+Used</strong>, so the row shows -2,480. The child’s own page still shows
+the real figure (<strong>Credit Balance : $ 0</strong> in that example),
+so check the child’s billing page, then <strong>Credit Balance</strong>
+tab for the true balance.</p>
+<h2 id="n279025-a-deposit-says-refundable-but-it-should-not-be-refundable">A deposit says "Refundable" but it should not be refundable</h2>
+<p>The word <strong>Refundable</strong> is the category of the charge. It says that the money is held as a deposit for the family and can be given back later. For a fee you keep, use the category <strong>One Time</strong> without <strong>Add as Deposit</strong>. What to do depends on where the word is:</p>
+<p><strong>The invoice is not paid yet.</strong> Correct the line on the invoice:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong> in the left menu.</li>
+<li>Click <strong>Invoices</strong>. If the child isn't active, set <strong>Student Status</strong> to <strong>All</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the invoice's row, and click <strong>Edit</strong>.</li>
+<li>Take the tick out of <strong>Add as Deposit</strong> on the line, or remove the line and add the fee again as a normal charge.</li>
+<li>Save the invoice. The parent gets a notification about the change.</li>
+</ol>
+<p><strong>The invoice is paid.</strong> The money is on the child's tab <strong>Deposit</strong> and stays there until you move or refund it. If you want to keep it as payment for later bills, click the three-dot menu (⋮) on the tab <strong>Deposit</strong> and click <strong>Transfer To Credit</strong>. The credit then pays the next invoices. A paid invoice can't be turned into another kind of fee.</p>
+<p><strong>For the next families.</strong> Change the charge itself: go to <strong>Tuition &amp; Billing</strong>, click <strong>Tuition Plan</strong>, open the tab <strong>Charges</strong>, and edit the charge. On a tuition plan, change the category of the line from <strong>Refundable</strong> to <strong>One Time</strong>.</p>
+<p>Which deposits have to be refunded depends on your contract with the family and the rules of your state.</p>
+<h2
+id="how-to-upload-credit-or-deposits-of-many-children-from-a-file">How to upload credit balances or deposits of many children from a file</h2>
+<p>Credit balances and deposits of many children can be added from a spreadsheet, for example when a school moves to Illumine from another system. The tiles <strong>Credit</strong> and <strong>Deposit</strong> on <strong>Bulk Onboarding</strong> take one file each, and your role needs the permission <strong>Manage data onboarding</strong>:</p>
+<ol type="1">
+<li>Click your profile picture at the right end of the bar across the page header.</li>
+<li>Click <strong>Onboarding</strong>.</li>
+<li>Click <strong>Student Immunization Records</strong>, and then <strong>Download Format</strong>. This file lists each active child with the <strong>Student ID</strong> that you need.</li>
+<li>Go back, and click <strong>Credit</strong> or <strong>Deposit</strong>.</li>
+<li>Click <strong>Download Format</strong>, and fill in one row for each child: <strong>studentId</strong>, <strong>amount</strong>, <strong>date</strong> and, if you like, a <strong>reason</strong>.</li>
+<li>Leave <strong>parentId</strong> empty. The money then goes to the child's primary payer.</li>
+<li>Drop the file on the box, check <strong>Data Preview</strong> and click <strong>Save</strong>.</li>
+<li>Open the downloaded file, and compare one or two children on the <strong>Billing</strong> tab of their profile.</li>
+</ol>
+<p>An upload of credit or deposits only records an amount in Illumine. It doesn't move money.</p>
+<ul>
+<li><strong>"Credits were uploaded successfully" or "Deposits were uploaded successfully":</strong> shows even when some rows failed. The downloaded file says which ones.</li>
+<li><strong>"Student not found":</strong> the <strong>studentId</strong> is wrong.</li>
+<li><strong>"Amount can't be empty or zero":</strong> write an amount above 0.</li>
+<li><strong>A wrong parentId is not refused:</strong> the credit is saved anyway, so leave this column empty.</li>
+<li><strong>The same file uploaded twice adds the money twice.</strong> Upload only the failed rows again. An amount that was added by mistake is voided on the child's profile.</li>
+</ul>
+<h2
+id="questions-about-balances-and-credit-this-article-does-not-answer">Questions
+about balances and credit this article does not answer</h2>
+<ul>
+<li><p>Where is a bulk credit refund done (the source of “Credit balance
+refunded from bulk refund” entries)?</p></li>
+<li><p>When does Illumine create a “Credit created for total pending
+invoices and debits” entry?</p></li>
+</ul>
+</body>
+</html>

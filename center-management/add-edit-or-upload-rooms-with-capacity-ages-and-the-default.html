@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Center Management: add, edit or upload rooms, with capacity, ages and the default room</title>
+<style>
+*{box-sizing:border-box} html{background:#fff} body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff} h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25} h2{font-size:24px;font-weight:700;margin:44px 0 12px} h3{font-size:19px;font-weight:700;margin:30px 0 8px} p,li{color:#000}li{margin:4px 0} a{color:#000} hr{border:0;border-top:1px solid #ddd;margin:40px 0} table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px} th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999} td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top} img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd} code{font-family:inherit;font-size:inherit}
+
+</style>
+</head>
+<body>
+<h1 id="a23-rooms">Center Management: add, edit or upload rooms, with capacity, ages and the default room</h1>
+<p>Region: US<br />
+App version: web 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: the Rooms page, Add Room, Edit Room, capacity, over capacity, ages and the default room<br />
+See also: Center Management: delete a room, and move children or staff to another room; Programs: Check Availability, and why program capacity and room capacity differ; Attendance: Student Staff Ratio and low staff alerts; Center Management: add many children from a file, and upload rooms or allergies</p>
+<p>Use this article to add a classroom, rename it, change its capacity, and understand why Illumine lets more children in than the capacity says. It is for school staff on the Illumine website (us.illumine.app) in the US region.</p>
+<h2 id="a23-customer-questions-about-rooms">Customer questions about rooms</h2>
+<p>School staff ask these questions about rooms:</p>
+<ul>
+<li>"I'm trying to create a classroom. It says action failed."</li>
+<li>"We have to change our classroom names, because the age groups changed."</li>
+<li>"121 children are showing in a classroom of 16."</li>
+<li>"Does the capacity stop us from adding a child?"</li>
+<li>"What is the room with the clock icon?"</li>
+<li>"I'm setting up the next location. How do I copy classes?"</li>
+</ul>
+<h2 id="a23-short-answer-about-rooms">Short answer about rooms</h2>
+<p>Click <strong>+ Add Room</strong> on the <strong>Rooms</strong> page, type a name and a capacity, choose who can access the room and click <strong>Submit</strong>. The name can't have special characters and must be new in this center. Capacity is a number for planning and reports. It doesn't stop anyone from adding more children. Renaming a room changes the name for everyone in it.</p>
+<h2 id="a23-who-can-use-rooms-and-where">Who can use rooms and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in the US region whose role has <strong>Create rooms</strong>, <strong>Rename rooms</strong> or <strong>Delete rooms</strong>.</li>
+<li><strong>Does not apply to:</strong> a role without them. <strong>+ Add Room</strong> and the three-dot menu are then missing.</li>
+</ul>
+<h2 id="a23-how-a-room-works-from-start-to-finish">How a room works from start to finish</h2>
+<p>A room follows this chain:</p>
+<ol>
+<li><strong>You add the room.</strong> Name and capacity are enough. The message is "Room added".</li>
+<li><strong>You choose who has access.</strong> By role or by name. Super Admins and you are always in.</li>
+<li><strong>The room is empty.</strong> Children and staff are added on their own profiles, or for many at once on the lists.</li>
+<li><strong>The room is used.</strong> In attendance, ratios, posts, messages, schedules, menus and programs.</li>
+<li><strong>Capacity is compared, not enforced.</strong> The numbers show that a room is too full, and saving a child still works.</li>
+<li><strong>A new name is used everywhere.</strong> The children and staff stay in the room.</li>
+<li><strong>A deleted room moves its people.</strong> You choose the room they go to.</li>
+</ol>
+<h2 id="a23-how-schools-describe-problems-with-rooms-and-what-each-one-m">How schools describe problems with rooms, and what each one means</h2>
+<p>Schools describe rooms in their own words. Each line gives the words of a school, what they mean and what solves it:</p>
+<ul>
+<li><strong>"The class is over the limit and nobody stopped us":</strong> capacity is a planning number. Check the number of active children on <strong>Rooms</strong>.</li>
+<li><strong>"121 children in a room for 16":</strong> many children were given all rooms, and capacity never blocks a child. To take them out: go to <strong>Center Management</strong>, click <strong>Students</strong>, tick the children, click <strong>Actions</strong> next to <strong>Columns</strong>, then click <strong>Remove Room</strong>, tick the wrong room and click <strong>Remove from [number] Students</strong>.</li>
+<li><strong>"Creating a classroom says action failed":</strong> the name has a special character or exists already, the capacity is empty or 0, or your role has no <strong>Create rooms</strong>.</li>
+<li><strong>"It doesn't take the name":</strong> the name has a character such as a bracket, a dash or a slash. Use letters, numbers and spaces.</li>
+<li><strong>"The room exists but I can't see it in the list":</strong> the search box still has a text. Clear it.</li>
+<li><strong>"The new teacher room is only visible to the admin":</strong> add the room on the profile of each teacher.</li>
+<li><strong>"The class got older":</strong> rename the room and change its ages. Don't delete it.</li>
+<li><strong>"The room with the clock icon":</strong> this is the default room for children without a class. It can't be deleted.</li>
+</ul>
+<h2 id="a23-how-rooms-connect-to-other-parts-of-illumine">How rooms connect to other parts of Illumine</h2>
+<p>Each rule names one connection between rooms and another feature:</p>
+<ul>
+<li><strong>Controls who sees whom:</strong> staff see the children of their rooms.</li>
+<li><strong>Controls the ratio:</strong> children and staff who are checked in are counted for each room.</li>
+<li><strong>Works with programs:</strong> a program needs a room, and <strong>Check Availability</strong> compares enrollments with the room's capacity.</li>
+<li><strong>Works with the Calendar:</strong> schedules and menus are made for a room by its name.</li>
+<li><strong>Where the line is:</strong> a room is a place, a group is a set of children from any rooms, and a program is days and fees.</li>
+</ul>
+<h2 id="a23-how-to-read-the-rooms-list">How to read the Rooms list</h2>
+<p>The <strong>Rooms</strong> page lists each room with its numbers.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Rooms</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/rooms-list.png" alt="Rooms page with children, staff, capacity and ages for each room, and the menu Edit Room and Delete Room" /></p>
+<p>Screenshot: This shows the <strong>Rooms</strong> page with the three-dot menu of one room open.</p>
+<ul>
+<li><strong>+ Add Room:</strong> adds a room.</li>
+<li><strong>Search by Room:</strong> finds a room. It keeps its text when you go to <strong>Students</strong> or <strong>Staff</strong>.</li>
+<li><strong>Students and Staff:</strong> <strong>active</strong> is the number who are Active now. <strong>total</strong> also counts people with another status, for example Signed up or Withdrawn.</li>
+<li><strong>Capacity:</strong> the number of places. <strong>Over Capacity</strong> is under it when it is set.</li>
+<li><strong>Age Range:</strong> the ages in years and months. "0y 0m - 0y 0m" or a line means that no ages were entered.</li>
+<li><strong>Clock icon with a round arrow next to a name:</strong> the default room. Its text is "This is a default room where students are placed until they are assigned to a specific room."</li>
+<li><strong>Edit Room and Delete Room:</strong> the options of the three-dot menu (⋮). The default room has only <strong>Edit Room</strong>.</li>
+</ul>
+<h2 id="a23-how-to-add-a-room">How to add a room</h2>
+<p><strong>+ Add Room</strong> opens the window <strong>Add Room</strong>.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Rooms</strong>.</li>
+<li>Click <strong>+ Add Room</strong>.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can add a room on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Rooms</strong>, and tap <strong>New Room</strong>. Renaming a room or changing its capacity is only on the website. "Staff App: rooms, groups, inquiries, bus, cameras and shared files" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/add-room.png" alt="Add Room window with name, capacity, over capacity, ages and who can access the room" /></p>
+<p>Screenshot: This shows the window <strong>Add Room</strong>.</p>
+<ul>
+<li><strong>Name:</strong> required. Letters, numbers and spaces.</li>
+<li><strong>Capacity:</strong> required. The number of children the room holds, 1 or more.</li>
+<li><strong>Over Capacity:</strong> optional. The highest number of children you accept in total. Example: capacity 10 and over capacity 15. Illumine doesn't check that it is higher than the capacity.</li>
+<li><strong>Min. Age and Max. Age:</strong> optional, in years and months. Illumine doesn't check that the maximum is higher than the minimum.</li>
+<li><strong>By role:</strong> each person with the chosen roles gets the room. <strong>Super Admin</strong> is filled in.</li>
+<li><strong>Specific staff:</strong> opens <strong>Search staff by name</strong>, to choose single people.</li>
+<li><strong>Note under the box:</strong> "Super admins and you always have access."</li>
+</ul>
+<ol start="4">
+<li>Fill in the fields and click <strong>Submit</strong>. The message is "Room added".</li>
+<li>Look at the <strong>Staff</strong> number of the new room, to see that the right people have access.</li>
+</ol>
+<h2 id="n64-capacity-and-staff-number-of-each-room">Rooms with different numbers of children and staff: for example 12 children with 2 teachers, and 16 children with 2 teachers</h2>
+<p>Each room has its own capacity and its own target ratio, also when the rooms belong to the same program. The two numbers are set on two pages. First, set how many children fit in each room:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on) and click <strong>Rooms</strong>.</li>
+<li>Click the three-dot menu (⋮) in the column <strong>Actions</strong> of the room and click <strong>Edit Room</strong>.</li>
+<li>Type the number of children in <strong>Capacity</strong>, for example 12 or 16, and click <strong>Submit</strong>.</li>
+</ol>
+<p>Second, set how many children one staff member may have in this room. Divide the children by the staff: 12 children with 2 teachers is 1:6, and 16 children with 2 teachers is 1:8.</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> and click <strong>Student Staff Ratio</strong>.</li>
+<li>Click the gear icon at the top right, and then the gear icon on the room's row.</li>
+<li>Under <strong>Set Ratio Intervals</strong>, type the number in <strong>Expected students per staff ratio (1:X)</strong> for each time of the day, for example 6 or 8.</li>
+<li>Click <strong>Save Settings</strong>, and repeat this for the other rooms.</li>
+</ol>
+<p>The page Student Staff Ratio then compares the children and staff who are checked in with the target of each room. Neither number stops anybody from adding or checking in a child. The program has a capacity of its own, so make sure that it is at least the sum of its rooms, for example 40 for 12, 12 and 16.</p>
+<h2 id="a23-how-to-rename-a-room-or-change-its-capacity">How to edit a class or classroom: rename a room or change its capacity</h2>
+<p>A class or classroom is called a room in Illumine. <strong>Edit Room</strong> changes the name, the capacity and the ages. The days, the times and the price of a class belong to its program, and they are changed on the page <strong>Program</strong>.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Rooms</strong>.</li>
+<li>Click the three-dot menu (⋮) on the room's row.</li>
+<li>Click <strong>Edit Room</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/edit-room.png" alt="Edit Room window with name, capacity, over capacity and ages" /></p>
+<p>Screenshot: This shows the window <strong>Edit Room</strong>.</p>
+<ul>
+<li><strong>Name:</strong> the note under it says "Renaming also updates everyone assigned to this room."</li>
+<li><strong>Capacity and Over Capacity:</strong> the numbers for planning.</li>
+<li><strong>Min. Age and Max. Age:</strong> years in the left box, months in the right box.</li>
+<li><strong>No access part:</strong> who can see the room is changed on the staff profiles.</li>
+<li><strong>Cancel:</strong> closes the window without a change.</li>
+</ul>
+<ol start="5">
+<li>Change the fields and click <strong>Submit</strong>.</li>
+</ol>
+<h2 id="a23-announcements-missing-after-renaming-a-room">Announcements are missing after a room was renamed</h2>
+<p>Renaming a room deletes nothing, and the children and staff stay in the room. But an announcement that was posted to the whole room (mode <strong>Room</strong>) keeps the old room name. After the room is renamed, this announcement is no longer in the list on <strong>Activities</strong>: not under the new name, not under <strong>All Rooms</strong> and not with the filter for one child. The announcement is hidden and not deleted.</p>
+<p>To see these announcements again, give the room its old name back:</p>
+<ol>
+<li>Go to <strong>Center Management</strong>.</li>
+<li>Click <strong>Rooms</strong>.</li>
+<li>Click the three-dot menu (⋮) on the room's row, and click <strong>Edit Room</strong>.</li>
+<li>Type the old name in <strong>Name</strong>, exactly as it was, and click <strong>Submit</strong>.</li>
+<li>Go to <strong>Parent Communication</strong> and click <strong>Activities</strong>.</li>
+<li>Change the date filter from <strong>Today</strong> to <strong>This Month</strong> or <strong>Custom Date</strong>. The old announcements are in the list again.</li>
+</ol>
+<p>Save the text you need, or print the posts, before you rename the room again. If you need the new name and the old announcements together, ask Illumine support, and send the old name, the new name and the day of the change.</p>
+<p>A new room with a similar name, for example Room 6 MT next to Room 6 TT, starts empty. It never had the posts of the old room.</p>
+<h2 id="a23-how-to-set-up-the-same-rooms-in-another-center">How to set up the same rooms in another center</h2>
+<p>Rooms belong to one center, and there is no copy button on <strong>Rooms</strong>. To set up the next location:</p>
+<ol>
+<li>Switch to the new center with the center name in the bar across the page header.</li>
+<li>Click your profile picture, then <strong>Onboarding</strong>, and click the tile <strong>Room</strong>.</li>
+<li>Download the format, type the rooms and upload the file.</li>
+</ol>
+<p>A school with the Control Panel, a paid extra for groups, can share one set of rooms with several centers.</p>
+<h2 id="n41-reserve-a-space">Can staff book or reserve a meeting room or another space?</h2>
+<p>No. Illumine has no booking of spaces, so staff can't reserve a meeting room for a time, and Illumine does not check whether a space is already taken. A <strong>Room</strong> in <strong>Center Management</strong> is a class with children and staff, with a capacity and an age range. If you add a meeting room there, it appears in every list of rooms, for example in attendance, posts and programs.</p>
+<p>The nearest way to keep a list of who uses a space is a <strong>School Calendar</strong> entry that only staff can see:</p>
+<ol>
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>School Calendar</strong>.</li>
+<li>Click <strong>Add</strong>.</li>
+<li>Type the space and the person in the name, for example "Meeting room: Anna".</li>
+<li>Choose the date, and the start and end time, for example 2:00 PM to 3:00 PM.</li>
+<li>Tick <strong>Staff Only</strong>, so that parents don't see the entry.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Staff can add these entries themselves when their role may add to the calendar. Look at the day on the <strong>School Calendar</strong> first to see whether somebody already wrote down the space for that time. A booking calendar in <strong>Tour Management</strong> is for families who book a visit, not for staff who share a space. A shift in <strong>Staff Schedule</strong> is a person's working time, not a booking of a room.</p>
+<h2 id="a23-room-settings-what-the-school-chooses-and-what-is-fixed">Room settings: what the school chooses and what is fixed</h2>
+<p>The table below shows what a school decides about a room.</p>
+<table><thead><tr><th>Setting</th><th>Starts as</th><th>What it changes</th><th>Can the school change it</th></tr></thead><tbody><tr><td>Name</td><td>Empty</td><td>The name on each page</td><td>Yes, with <strong>Edit Room</strong></td></tr><tr><td>Capacity</td><td>Empty, required</td><td>Planning numbers and <strong>Check Availability</strong></td><td>Yes</td></tr><tr><td>Over Capacity</td><td>Empty</td><td>A note under the capacity</td><td>Yes</td></tr><tr><td>Ages</td><td>Empty</td><td>The age range on the list</td><td>Yes</td></tr><tr><td>Access</td><td>Super Admin</td><td>Who sees the room</td><td>When it is added, later on the staff profile</td></tr><tr><td>Default room</td><td>One room in each center</td><td>Where children without a class are</td><td>It can be renamed, not deleted</td></tr></tbody></table>
+<h2 id="a23-rooms-limits-and-workarounds">Rooms limits and workarounds</h2>
+<ul>
+<li>Capacity never blocks a child. A full room still accepts children.</li>
+<li>Two rooms in one center can't have the same name.</li>
+<li>A child and a staff member can have several rooms. A child in two rooms is counted in both.</li>
+</ul>
+<h2 id="a23-when-a-room-can-t-be-saved">When a room can't be saved</h2>
+<h3 id="a23-room-name-can-t-contain-special-characters">"Room name can't contain special characters"</h3>
+<p>Use letters, numbers and spaces in the name. An uploaded file accepted a dash, but <strong>Add Room</strong> doesn't.</p>
+<h3 id="a23-room-with-the-same-name-already-exists">"Room with the same name already exists"</h3>
+<p>A room with this name is in the center. Clear the search box to see it, or choose another name.</p>
+<h3 id="a23-strength-should-be-greater-than-0">"Strength should be greater than 0"</h3>
+<p>The capacity is 0. Type 1 or more.</p>
+<h3 id="a23-please-enter-name-or-please-enter-capacity">"Please enter name" or "Please enter capacity"</h3>
+<p>A required field is empty. "Please fill out all details" shows at the same time.</p>
+<h3 id="a23-no-classrooms-found">"No Classrooms Found"</h3>
+<p>"No Classrooms Found / Create your first classroom to get started." also shows when the search text fits no room. Clear the search box first.</p>
+<h2 id="a23-questions-about-rooms-this-article-does-not-answer">Questions about rooms this article does not answer</h2>
+<ul>
+<li>Does Illumine know the state rules for a room with mixed ages?</li>
+</ul>
+</body>
+</html>

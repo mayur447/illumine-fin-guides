@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Setting a tuition plan’s invoice date, billing period and billing in advance</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-setting-a-tuition-plans-invoice-date-billing-period-and-billing-in-advance">Tuition
+&amp; Billing: Setting a tuition plan’s invoice date, billing period and
+billing in advance</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-21</p>
+<p>Owns: the billing cycle, <strong>First invoice date</strong>,
+<strong>Billing Period</strong>, <strong>Payment Due</strong> and the
+five plan billing switches on the plan page reached with <strong>Add
+Plan</strong> on the <strong>Tuition Plans</strong> tab of [program] in
+<strong>Program</strong> or a plan’s three-dot menu (⋮), then
+<strong>Edit</strong>; how a late joiner is invoiced; changing the billing period or billing cycle of a plan that has children; Custom Terms plans</p>
+<p>See also: Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period; Tuition &amp; Billing: Pausing, resuming or stopping a tuition plan’s billing, and the plan card’s other options; Tuition &amp; Billing: Moving a child to another tuition plan or deleting a tuition plan; Tuition &amp; Billing: How charges, discounts, tax, rate
+cards and conditional charges add up on an invoice; Tuition &amp;
+Billing: Tuition plans, charges, discounts, tax rates and financial aid
+providers; Tuition &amp; Billing: Changing billing settings, late fees,
+payment modes and switching billing off</p>
+<p>Use this article to set when a tuition plan creates its invoices,
+which month each invoice bills for (including billing a month in
+advance), and when the invoice is due. This tuition plan dates article
+is for school staff who use the Illumine website in a US school.</p>
+<h2 id="customer-questions-about-tuition-plan-billing-dates">Customer
+questions about tuition plan billing dates</h2>
+<p>School staff ask these questions about tuition plan billing
+dates:</p>
+<ul>
+<li><p>“We bill in advance: invoices go out on the 20th for the
+following month. How do I set that up?”</p></li>
+<li><p>“Where do I set the day the invoice is created and the day it is
+due?”</p></li>
+<li><p>“Why can’t I change the billing period on an existing
+plan?”</p></li>
+<li><p>“A child joins after this month’s invoices went out. Will they
+get an invoice?”</p></li>
+<li><p>“Why does it warn me that students will be billed on different
+days?”</p></li>
+<li><p>“Where do I create a new tuition plan?”</p></li>
+</ul>
+<h2 id="short-answer-about-tuition-plan-billing-dates">Short answer
+about tuition plan billing dates</h2>
+<p>A tuition plan’s dates are set on the plan page inside the program,
+reached with <strong>Add Plan</strong>, then <strong>Create new
+plan</strong>, on the <strong>Tuition Plans</strong> tab of [program] in
+<strong>Program</strong>. <strong>First invoice date</strong> sets the
+day the plan creates its first invoice, <strong>Billing Period</strong>
+sets which month that invoice bills for, and <strong>Payment
+Due</strong> sets the due date. To bill in advance, pick a first invoice
+date such as the 20th and choose the following month in <strong>Billing
+Period</strong>; on an active plan with children enrolled,
+<strong>Billing Period</strong> can still be changed on <strong>Edit
+plan</strong> without pausing the plan or removing any child (see
+“Changing the billing period or billing cycle on a plan that has
+children” in this article). When a child starts or ends partway through
+a billing period, the plan’s two proration switches decide whether that
+invoice is reduced to the share of the child’s enrollment days, with
+School Calendar holidays left out.</p>
+<h2 id="who-can-use-tuition-plan-billing-dates-and-where">Who can use
+tuition plan billing dates and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> school staff on the Illumine website
+(us.illumine.app) in a US school, inside a program on the
+<strong>Tuition Plans</strong> tab.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Create and update tuition
+plan</strong> and <strong>View tuition plans</strong>. Deleting a plan needs <strong>Delete tuition plan</strong> in the same <strong>Billing</strong> group. In the group <strong>Program Based Billing</strong>, <strong>Manage tuition plan assignment to programs</strong> and <strong>Pause or resume student billing</strong> are two more permissions about tuition plans, as named on screen. Example: in the
+demo account the <strong>Teacher</strong> role has every Billing
+permission ticked, including those for tuition plans; this is the demo
+school’s own choice, not a default, and each school sets its own
+roles.</p></li>
+<li><p><strong>Does not apply to:</strong> <strong>Tuition Plan</strong>
+in <strong>Tuition &amp; Billing</strong>, which lists existing plans
+for reference; new plans are made inside a program.</p></li>
+<li><p><strong>Center or Campus wording for tuition plan billing
+dates:</strong> in a US school whose lesson <strong>Framework</strong>
+is set to Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For tuition plan
+billing dates, only those words change: the pages, buttons and steps are
+the same, so a school that sees “Campus” follows the same
+steps.</p></li>
+</ul>
+<h2 id="how-tuition-plan-billing-dates-work">How tuition plan billing
+dates work</h2>
+<p>A tuition plan creates invoices on a repeating schedule set by its
+<strong>Billing Cycle</strong> (<strong>Weekly</strong>,
+<strong>Bi-Weekly</strong>, <strong>Semi-Monthly</strong>,
+<strong>Monthly</strong>, <strong>Quarterly</strong>, <strong>Half
+Yearly</strong>, <strong>Yearly</strong>, <strong>Custom Terms</strong>
+or <strong>Installments</strong>). <strong>First invoice date</strong>
+is the day the first invoice is created, and later invoices follow the
+cycle from that day. <strong>Billing Period</strong> is the period each
+invoice charges for, chosen separately from the invoice date, so an
+invoice created on 01/20 can bill for February. <strong>Payment
+Due</strong> is either <strong>Days after invoice date</strong> (a
+number of days) or <strong>Fixed day of billing period</strong>. The
+five switches at the bottom of the plan decide what happens to each
+invoice the plan creates.</p>
+<h2
+id="how-the-tuition-plan-billing-schedule-works-from-start-to-finish">How
+the tuition plan billing schedule works from start to finish</h2>
+<p>The tuition plan billing schedule follows this chain.</p>
+<ol type="1">
+<li><p><strong>Staff create the plan in a program and pick a Billing
+Cycle.</strong> Before a cycle is picked, only the five switches show;
+after picking <strong>Monthly</strong>, <strong>First invoice
+date</strong> appears.</p></li>
+<li><p><strong>Staff pick the First invoice date.</strong> If it differs
+from the first plan already in that program, a warning says students on
+different plans in the same program will be billed on different days;
+the plan still saves.</p></li>
+<li><p><strong>Staff pick the Billing Period and Payment Due.</strong>
+<strong>Billing Period</strong> lists the months around the invoice
+date, so the school decides whether the invoice bills for the current
+month or a later one.</p></li>
+<li><p><strong>The plan creates invoices on schedule for every child on
+the plan.</strong> Each invoice shows the billing period and due date
+chosen here.</p></li>
+<li><p><strong>Proration, only for a child who starts or ends partway
+through a period:</strong> if the plan’s matching proration switch is
+on, Illumine counts the child’s enrollment days in the period (holidays
+left out) and adds a <strong>Prorated Discount</strong> line for the
+days not charged. A child enrolled for the whole period is billed the
+full plan amount, whatever their enrollment days are.</p></li>
+<li><p><strong>What does not follow by itself:</strong> on <strong>Edit
+plan</strong> of an active plan with children, <strong>Custom
+Terms</strong>, <strong>Installments</strong> and <strong>Per
+Day</strong> are greyed out, but <strong>Billing Period</strong> and the
+<strong>Weekly</strong> to <strong>Yearly</strong> billing cycles can be
+changed. A change moves every child on the plan to the new schedule from
+the next invoice; invoices already generated are not changed, and
+Illumine does not fill in a period that the new schedule skips.</p></li>
+</ol>
+<h2
+id="how-schools-describe-tuition-plan-date-problems-and-what-each-one-means">How
+schools describe tuition plan date problems, and what each one
+means</h2>
+<p>Schools use their own words for tuition plan dates.</p>
+<ul>
+<li><p><strong>“We bill in advance on the 20th”:</strong> set
+<strong>First invoice date</strong> to the 20th and choose the next
+month in <strong>Billing Period</strong>.</p></li>
+<li><p><strong>“Billing For / Next period option is missing”:</strong>
+the plan page has no field with that name; the month billed is chosen in
+<strong>Billing Period</strong>. On <strong>Tuition Plan</strong> in
+<strong>Tuition &amp; Billing</strong>, click the plan to open
+<strong>Tuition Plan Detail</strong>; its <strong>Tuition Plan
+Overview</strong> shows the choice as a tag. Example: in the demo
+account <strong>Monthly (TEST)</strong>, whose first invoice date and
+billing month are both in December 2026, shows <strong>Billing Period :
+Current</strong>.</p></li>
+<li><p><strong>“I can’t change the billing period” or “how do I change
+the billing period without double or missing invoices”:</strong> on
+<strong>Edit plan</strong> of an active plan, <strong>Billing
+Period</strong> can be changed while children are enrolled; the school
+does not pause the plan, remove children or re-enroll them (re-enrolling
+a child can bill the plan’s one-time charges again). Before clicking
+<strong>Save Changes</strong>, click <strong>View upcoming
+invoices</strong> and check that the first “For” dates start straight
+after the period of the last invoice already generated. Only
+<strong>Custom Terms</strong>, <strong>Installments</strong> and
+<strong>Per Day</strong> are greyed out on an existing plan.</p></li>
+<li><p><strong>“Invoices go out on different days in one
+program”:</strong> plans in the same program have different
+<strong>First invoice date</strong> values; the warning on the plan page
+points this out.</p></li>
+<li><p><strong>“A late joiner didn’t get an invoice”:</strong> the section “Children who join a tuition plan after its invoices have gone out” explains each case; first check
+<strong>Immediately invoice students who join after the invoices have
+already gone out</strong> on the plan.</p></li>
+<li>“Invoices go out before the 1st and are due by the 7th” or “tuition is due on the 5th of each month”: this is set on the plan, with a billing cycle of <strong>Monthly</strong>:
+<ol>
+<li>On the plan page, choose <strong>Monthly</strong> under <strong>Billing Cycle</strong>.</li>
+<li>In <strong>First invoice date</strong>, choose the day the invoice should go out, for example December 25. The fields for the billing period and the due date appear after this.</li>
+<li>In <strong>Billing Period</strong>, choose the month that is billed, for example January.</li>
+<li>Under <strong>Payment Due</strong>, choose <strong>Fixed day of billing period</strong>, not <strong>Days after invoice date</strong>, and enter the day itself, for example 7. The invoice for January is then due on January 7, and each later invoice on the 7th of its month.</li>
+</ol></li>
+<li>“Can one family pay on the 1st and the 15th?” or “split the monthly tuition in two payments”: make a second plan for this child. The section “Two payments a month for one child, for example on the 1st and the 15th” has the steps. A <strong>Semi-Monthly</strong> plan bills on the 1st and the 16th.</li>
+<li><p><strong>“A child didn’t get an invoice”:</strong> a tuition plan
+creates no invoice for a child who has no primary payer, whose status is
+not <strong>Active</strong> or <strong>Signed up</strong>, whose
+enrollment dates are outside the billing period, whose plan is paused or
+ended, or when the month is locked. Check each of these for the
+child.</p></li>
+<li><p><strong>“Where do I make a new plan?”:</strong> inside the
+program on <strong>Add Plan</strong> in <strong>Tuition Plans</strong>,
+not on <strong>Tuition Plan</strong> in <strong>Tuition &amp;
+Billing</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Program</strong>.</p></li>
+<li><p>Click the program’s name.</p></li>
+<li><p>Click the <strong>Tuition Plans</strong> tab.</p></li>
+<li><p>Click <strong>Add Plan</strong>, then <strong>Create new
+plan</strong>.</p></li>
+</ol></li>
+<li><p><strong>“Bill October on an invoice dated in July” (billing in
+advance):</strong> set <strong>First invoice date</strong> in July and
+choose <strong>Oct</strong> in <strong>Billing Period</strong>; the list
+offers months around the invoice date (Example: in the demo account an
+invoice date of 01/20/2027 offered <strong>Oct 2026</strong> to
+<strong>Apr 2027</strong>), so a July invoice can bill October.</p></li>
+<li><p><strong>“Change a plan from monthly to weekly mid-year”:</strong>
+on <strong>Edit plan</strong> of an active plan,
+<strong>Weekly</strong>, <strong>Bi-Weekly</strong>,
+<strong>Semi-Monthly</strong>, <strong>Monthly</strong>,
+<strong>Quarterly</strong>, <strong>Half Yearly</strong> and
+<strong>Yearly</strong> can be clicked; <strong>Custom Terms</strong>,
+<strong>Installments</strong> and <strong>Per Day</strong> are greyed
+out. Choosing <strong>Weekly</strong> adds <strong>Week starting
+on</strong> (a weekday) and resets <strong>Billing Period</strong> to a
+week. <strong>Save Changes</strong> then shows the <strong>Billing
+schedule changed</strong> dialog with <strong>Cancel</strong> and
+<strong>Save</strong>; its wording is in “Changing the billing period or
+billing cycle on a plan that has children” in this article. After
+<strong>Save</strong>, every child on the plan moves to the new schedule
+at the same price: the plan card shows the price “/ weekly” and a new
+<strong>Next Billing</strong>, and each child’s <strong>Next
+Invoice</strong> on the program’s <strong>Students</strong> tab moves to
+the new date. The plan’s name and charge prices do not change, so lower
+the price (or rename the plan) in the same edit if the weekly amount
+should differ. Example: in the demo account a $900 monthly plan switched
+to <strong>Weekly</strong> on 12/18/2026 showed “$ 900.00 / weekly”,
+<strong>Next Billing</strong> 12/22/2026 (weeks starting Tuesday), and
+the children’s next invoice moved from 01/08/2027 to 12/22/2026;
+switching back to <strong>Monthly</strong> restored 01/08/2027. A school
+that wants only some children on weekly billing uses a separate weekly
+plan and <strong>Edit Enrollment</strong> instead.</p></li>
+<li><p><strong>“Copy a tuition plan to another center or
+campus”:</strong> inside one center, <strong>Save as Template</strong>
+on the plan card and <strong>Add Plan</strong>, then <strong>Use
+template</strong> reuse a plan in another program. <strong>Copy to
+multiple campuses</strong> (on the program row’s three-dot menu (⋮) on
+<strong>Program</strong>) copies only the program itself to the rooms
+chosen in other centers (campuses when the Montessori framework is on):
+its name, days, times and duration, with no children and no tuition
+plans, and it shows “Program is saved successfully in all the selected
+campuses”. The tuition plans must then be added in each center with
+<strong>Add Plan</strong>. Example: in the demo account a program with
+one tuition plan and 2 children, copied to another center’s After-School
+room, arrived with <strong>Tuition Plan Count</strong> 0, “No Tuition
+Plans” and “No students assigned yet”.</p></li>
+</ul>
+<h2
+id="how-tuition-plan-billing-dates-connect-to-other-parts-of-illumine">How
+tuition plan billing dates connect to other parts of Illumine</h2>
+<p>These rules show how a tuition plan’s dates work with other
+features.</p>
+<ul>
+<li><p><strong>Depends on:</strong> a tuition plan is created inside a
+program, on <strong>Add Plan</strong> on the <strong>Tuition
+Plans</strong> tab of [program] in <strong>Program</strong>.</p></li>
+<li><p><strong>Controls:</strong> the plan’s <strong>First invoice
+date</strong>, <strong>Billing Period</strong> and <strong>Payment
+Due</strong> decide the invoice date, billing period and due date of
+every invoice the plan creates for the children on it.</p></li>
+<li><p><strong>When it changes:</strong> <strong>Update tuition
+plans</strong> on <strong>Billing</strong> in <strong>Settings</strong>
+overwrites the five plan switches on every plan except installment
+plans, but it does not change any plan’s dates.</p></li>
+<li><p><strong>When it changes:</strong> <strong>Switch off
+billing</strong> on the program’s <strong>Tuition Plans</strong> tab
+stops that program’s invoices, while <strong>Switch off Billing across
+all Programs</strong> on <strong>Billing</strong> in
+<strong>Settings</strong> stops every program.</p></li>
+<li><p><strong>Depends on:</strong> a prorated amount depends on the
+child’s enrollment <strong>Days</strong> (on the program’s
+<strong>Students</strong> tab) and on the <strong>Holiday</strong>
+entries for the child’s room on <strong>School Calendar</strong> in
+<strong>Calendar</strong>, so changing either one changes the upcoming
+invoice but not an invoice already created. A child enrolled for the
+whole billing period is billed the full plan amount, so
+<strong>Days</strong> and holidays change only a prorated first or last
+invoice.</p></li>
+<li><p><strong>Where the line is:</strong> a change to <strong>Billing
+Period</strong> or <strong>Billing Cycle</strong> on <strong>Edit
+plan</strong> applies to every child on the plan, so a school that wants
+a different schedule for only some children uses a separate plan and
+<strong>Edit Enrollment</strong>; a plan cannot be switched to or from
+<strong>Custom Terms</strong> or <strong>Installments</strong>, which
+need a new plan.</p></li>
+</ul>
+<h2 id="n60-set-up-recurring-bills">How to set up recurring bills: invoices that repeat every week or month by themselves</h2>
+<p>Recurring bills come from a tuition plan. A tuition plan belongs to a program, holds the charges and makes an invoice for each child on the plan in every billing cycle. To set up recurring bills on the website:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu and click <strong>Program</strong>.</li>
+<li>Click the name of the program.</li>
+<li>Click the tab <strong>Tuition Plans</strong>.</li>
+<li>Click <strong>+ Add Plan</strong> and then <strong>Create new plan</strong>.</li>
+<li>Type the name of the plan and choose the <strong>Billing Cycle</strong>, for example <strong>Weekly</strong> or <strong>Monthly</strong>.</li>
+<li>Choose the <strong>First invoice date</strong>, the <strong>Billing Period</strong> and the <strong>Payment Due</strong>. Later invoices follow the billing cycle from the first invoice date.</li>
+<li>Add at least one charge with a price. A charge with the category <strong>Recurring</strong> is on every invoice, and a <strong>One Time</strong> charge is billed once.</li>
+<li>Click <strong>Next</strong>. On the page to enroll students, tick the children who get these bills.</li>
+<li>Click <strong>Next</strong>. If an invoice will be made at once, tick the box "I have reviewed [number] invoice that will be generated now". <strong>Save</strong> stays grey until you do.</li>
+<li>Click <strong>Save</strong>. "Tuition plan saved and students enrolled." shows.</li>
+</ol>
+<p>The next recurring bill of each child is on <strong>Tuition &amp; Billing</strong>, <strong>Invoices</strong>, tab <strong>Upcoming Invoices</strong>. A recurring bill asks the family to pay. It takes the money by itself only when the parent has AutoPay on.</p>
+<h2 id="how-a-fee-that-repeats-once-a-year-is-billed">How a fee that repeats once a year is billed, for example an annual registration fee</h2>
+<p>A fee that repeats every year is a tuition plan with the <strong>Billing Cycle</strong> <strong>Yearly</strong> and a <strong>Recurring</strong> charge. The <strong>First invoice date</strong> belongs to the plan and not to the child, so one Yearly plan bills all its children on the same day each year. There is no setting that bills each child in the month the child enrolled.</p>
+<ul>
+<li><p><strong>Same month for everyone:</strong> make one Yearly plan and put every child on it.</p></li>
+<li><p><strong>Each child in the own enrollment month:</strong> make one Yearly plan for each month in which children enroll, for example “Registration – March” with a <strong>First invoice date</strong> in March, and put each child on the plan of the right month. A program can hold up to 4 tuition plans while it is being created. More plans are added after the program is saved, with <strong>+ Add Plan</strong> on its <strong>Tuition Plans</strong> tab. The child’s normal tuition plan stays as it is, because a child can be on two plans.</p></li>
+<li><p><strong>Few children:</strong> make a one-time invoice for each child when the fee is due.</p></li>
+<li><p><strong>A One Time charge does not repeat:</strong> a registration fee with the category <strong>One Time</strong> on the normal tuition plan is billed once and not again next year.</p></li>
+</ul>
+<h2>Charge a registration fee to all new children automatically</h2>
+<p>Yes, Illumine can bill a registration fee to each new child by itself. Put the fee as a <strong>One Time</strong> charge in the tuition plan. A <strong>One Time</strong> charge is billed once for each child, on the first invoice of that plan, and not again on the next ones. To set it up:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program</strong>.</li>
+<li>Click the program's name, and click the tab <strong>Tuition Plans</strong>.</li>
+<li>Open the plan to edit it, or click <strong>+ Add Plan</strong> for a new one.</li>
+<li>Under <strong>Charges</strong>, add the registration fee and set its category to <strong>One Time</strong>.</li>
+<li>Save the plan.</li>
+</ol>
+<p>What to know about a registration fee in a tuition plan:</p>
+<ul>
+<li>Do this in each tuition plan that new children get.</li>
+<li>Look at <strong>Upcoming Invoices</strong> before the next billing date. If the fee shows on the invoice of a child who paid it long ago, take the line out there.</li>
+<li>A fee for a family that is not enrolled yet doesn't come from a tuition plan. Use a fee in the form, or a one-time invoice.</li>
+<li>For a fee for a few children only, use <strong>Create Invoice</strong> and tick those children.</li>
+</ul>
+<h2 id="n14-monthly-charge-for-two-children">Add a charge or line item to every monthly invoice of only one or two children</h2>
+<p>A line item that one child pays every month is not added to the invoice by hand each time. A charge that is added to the tuition plan is billed to every child on the plan. For a monthly charge that only one or two children pay, for example extra meals or transport, make a small second plan in the same program and tick it only for these children. First, make the plan:</p>
+<ol>
+<li>Go to <strong>Program</strong>, click <strong>Program</strong>, and click the name of the children's program.</li>
+<li>Click the tab <strong>Tuition Plans</strong> and click <strong>+ Add Plan</strong>.</li>
+<li>Give the plan a name, choose <strong>Monthly</strong> under <strong>Billing Cycle</strong>, and choose the same <strong>First invoice date</strong> and <strong>Billing Period</strong> as on the tuition plan.</li>
+<li>Under <strong>Charges</strong>, add only this charge, with the category <strong>Recurring</strong> and the price for one month. Save the plan.</li>
+</ol>
+<p>Then put the children on it, one after the other:</p>
+<ol>
+<li>Click the tab <strong>Students</strong> of the same program.</li>
+<li>Click the three-dot menu (⋮) on the child's row and click <strong>Edit Enrollment</strong>.</li>
+<li>Tick the new plan and leave the tuition plan ticked too. Click <strong>Save Changes</strong>.</li>
+</ol>
+<p>The child is now on two plans and gets two invoices each month: one for the tuition and one for this charge. The other children are not billed for it. To stop the charge, untick the second plan in <strong>Edit Enrollment</strong>.</p>
+<p><strong>For one month only:</strong> open the child's upcoming invoice with <strong>Edit</strong> and add the charge there. A change on one upcoming invoice is not repeated the next month.</p>
+<p><strong>On the same invoice as the tuition:</strong> use <strong>Conditional Charges</strong> in <strong>Advanced Settings</strong> of the tuition plan, with a rule on <strong>Student Group</strong>. Put the children in one group first. The charge is then added only for the children of this group.</p>
+<h2 id="n14-end-date-and-last-invoice">A child's program ends on the 24th: is the invoice on the 22nd still created?</h2>
+<p>It depends on the <strong>Billing Period</strong> of that invoice, and not on the invoice date. The end date of the child's enrollment is compared with the dates that the invoice pays for:</p>
+<ul>
+<li><strong>The invoice is for the month in which the child leaves:</strong> it is created. Example: the enrollment ends on June 24 and the invoice of June 22 is for June.</li>
+<li><strong>The invoice is for the month after the child leaves:</strong> it is not created, although its date is before the end date. Example: the enrollment ends on June 24 and the invoice of June 22 is for July.</li>
+</ul>
+<p>To see which month an invoice pays for, open the program, click the tab <strong>Invoices</strong> and then <strong>Upcoming</strong>. The list shows <strong>Billing Date</strong>, <strong>Billing Period</strong> and <strong>Amount</strong> for each child. A child who gets no more invoices is not in this list.</p>
+<p><strong>Is the last month charged in full?</strong> The switch <strong>Prorate last invoice based on student's end date</strong> on the tuition plan lowers the last invoice to the days until the end date. It is off on a new plan. Check the amount in <strong>Upcoming</strong> before the invoice date. An invoice that was created before the end date was entered stays: change or void it yourself.</p>
+<p>Plans with the billing cycle <strong>Installments</strong> are different: for payments that fall after the end date, <strong>Edit Enrollment</strong> asks if you want to keep billing them.</p>
+<h2>Two payments a month for one child, for example on the 1st and the 15th</h2>
+<p>A child can pay twice a month while the other children stay on the monthly plan. The shared plan doesn't change: make a new plan in the same program, and move only this child. There are two ways:</p>
+<ul>
+<li><strong>One Semi-Monthly plan.</strong> It bills two periods each month, the 1st to the 15th and the 16th to the end of the month. With a <strong>First invoice date</strong> on the 1st, the invoices go out on the 1st and on the <strong>16th</strong>, not on the 15th. With 0 days in <strong>Payment Due</strong>, each invoice is due on the day it goes out. Example: a plan with the first invoice on 01/01/2027 showed 01/01, 01/16 and 02/01 as the next three invoice dates.</li>
+<li><strong>Two Monthly plans, when the second payment must be due exactly on the 15th.</strong> Each plan has half of the price. Under <strong>Payment Due</strong>, choose <strong>Fixed day of billing period</strong>, with day 1 on the first plan and day 15 on the second plan. The child is on both plans and gets two invoices a month. Add the second plan with <strong>+ Add Plan</strong> on the program's <strong>Tuition Plans</strong> tab.</li>
+</ul>
+<p>The <strong>Installments</strong> cycle is for a total that is paid in parts. While a program is being created, it must be the only plan. On a program that is already saved, it can be added next to the monthly plan with <strong>+ Add Plan</strong> on the <strong>Tuition Plans</strong> tab. It bills a fixed total and then stops, so it does not fit a monthly fee that goes on.</p>
+<p>To change one child without a second January invoice:</p>
+<ol>
+<li>Go to <strong>Program</strong>, and click the program's name.</li>
+<li>Click the <strong>Tuition Plans</strong> tab, <strong>Add Plan</strong> and <strong>Create new plan</strong>. Make the new plan. Its price is for one payment, so for half a month and not for the whole month.</li>
+<li>Click <strong>View upcoming invoices</strong> on the plan page and check the dates before you save.</li>
+<li>Click <strong>Tuition &amp; Billing</strong>, <strong>Invoices</strong> and the <strong>Upcoming Invoices</strong> tab, and look when the old plan makes the child's next invoice. Do the next steps before that day.</li>
+<li>Go back to the program, and click the <strong>Students</strong> tab.</li>
+<li>Click the three-dot menu (⋮) at the end of the child's row, and click <strong>Edit Enrollment</strong>.</li>
+<li>Tick the new plan, untick the old plan, click <strong>Remove</strong>, and then click <strong>Save Changes</strong>.</li>
+<li>Open the <strong>Upcoming Invoices</strong> tab again. The child has an invoice from the new plan and none from the old plan.</li>
+</ol>
+<p>What changes for the child:</p>
+<ul>
+<li>The upcoming invoice of the old plan disappears when the old plan is unticked. A child who stays ticked on both the old and the new plan is billed twice.</li>
+<li>Invoices that already exist stay. If the old plan's January invoice is already made, void or edit it, so that the family isn't billed twice for the same days.</li>
+<li>Discounts and the subsidy of the old plan don't move with the child. Add them on the new plan, with the amount for one payment.</li>
+<li>Edits on the old upcoming invoice are lost with it.</li>
+</ul>
+
+<h2
+id="how-to-set-the-first-invoice-date-and-billing-period-of-a-new-plan">How
+to set the first invoice date and billing period of a new plan</h2>
+<p>To set a new plan’s dates, open the <strong>Tuition Plans</strong>
+tab of [program] in <strong>Program</strong>, click <strong>Add
+Plan</strong>, then <strong>Create new plan</strong>, and pick a
+<strong>Billing Cycle</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Program</strong>.</p></li>
+<li><p>Click the program’s name.</p></li>
+<li><p>Click the <strong>Tuition Plans</strong> tab.</p></li>
+<li><p>Click <strong>Add Plan</strong>.</p></li>
+<li><p>Click <strong>Create new plan</strong>.</p></li>
+<li><p>Pick a <strong>Billing Cycle</strong>.</p></li>
+</ol>
+<p><img alt="The Add Plan page after Monthly is chosen and a First invoice date of 01/20/2027 is picked, reached from Add Plan , then Create new plan , on the Tuition Plans tab of [program] in Program ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/47-plan-first-invoice-date.png" /></p>
+<p>Screenshot: This shows the <strong>Add Plan</strong> page after
+<strong>Monthly</strong> is chosen and a <strong>First invoice
+date</strong> of 01/20/2027 is picked, reached from <strong>Add
+Plan</strong>, then <strong>Create new plan</strong>, on the
+<strong>Tuition Plans</strong> tab of [program] in
+<strong>Program</strong>.</p>
+<ul>
+<li><p><strong>Plan name (top, “Tuition Plan 0”):</strong> a placeholder
+name for a new plan; staff type the plan’s own name there.</p></li>
+<li><p><strong>Add charge button</strong> (dashed box below the charge
+row): adds another charge row to the plan.</p></li>
+<li><p><strong>Cancel</strong> and <strong>Next</strong> (top right):
+<strong>Cancel</strong> leaves the page (with unsaved changes it asks
+“Exit without saving? Your unsaved changes on this page will be
+discarded. This can’t be undone.” with <strong>Cancel</strong> and
+<strong>Cancel &amp; Exit</strong>); <strong>Next</strong> moves on to
+save the plan.</p></li>
+<li><p><strong>Billing Cycle:</strong> how often the plan bills.
+<strong>Custom Terms</strong> and <strong>Installments</strong> are set
+up differently and are greyed out when an existing plan is
+edited.</p></li>
+<li><p><strong>First invoice date (required):</strong> the day the plan
+creates its first invoice. The warning “This invoice date doesn’t match
+the first tuition plan’s invoice date ([date]). Students on different
+plans within the same program will be billed on different days.” shows
+when another plan in the program uses another date. The plan still saves; the warning only tells the school that children on different plans of the same program receive invoices on different days. Example: in the demo account the first plan's date was 12/08/2026 and a second plan set to 12/28/2026 showed the warning.</p></li>
+<li><p><strong>Billing Period starting after today:</strong> when the Billing Period begins after today, a yellow warning reads “Billing starts after [date]. It will not generate invoices for the stretch in between, pick an earlier billing period to cover it.” The days between today and the start of that period are not invoiced by this plan. Example: in the demo account a plan with the Billing Period <strong>Jan 2027</strong> created on 12/21/2026 showed the warning; the plan's first invoice date was 12/28/2026 and it billed 01/01/2027 to 01/31/2027.</p></li>
+<li><p><strong>Billing Period (required):</strong> the month the invoice
+bills for. Example: in the demo account an invoice date of 01/20/2027
+offered <strong>Oct 2026</strong> to <strong>Apr 2027</strong>; choosing
+<strong>Feb 2027</strong> bills February on 20 January.</p></li>
+<li><p><strong>Payment Due (required):</strong> <strong>Days after
+invoice date</strong> with a number of <strong>Days</strong>, or
+<strong>Fixed day of billing period</strong>.</p></li>
+<li><p><strong>CHARGES:</strong> the plan’s charges, one row each.
+<strong>Fixed</strong> / <strong>Per Day</strong> sets whether the price
+is for the whole period or per day. A <strong>Per Day</strong> price is
+billed once for each day the child is enrolled in the program during the
+billing period, without the holidays on the <strong>School
+Calendar</strong>, and it does not look at attendance. <strong>Charge Name</strong>
+(example placeholder “e.g. Tuition”), <strong>Description
+(optional)</strong>, <strong>Category</strong>
+(<strong>Recurring</strong> by default, or <strong>One Time</strong> or
+<strong>Refundable</strong>) and <strong>Unit Price</strong> describe
+the charge; <strong>+ Discount</strong> and <strong>+ Tax Rate</strong>
+add a discount or tax to that charge. How these add up is in Tuition
+&amp; Billing: How charges, discounts, tax, rate cards and conditional
+charges add up on an invoice.</p></li>
+</ul>
+<p>Example: in the demo account the plan <strong>Monthly (TEST)</strong>
+has <strong>First invoice date</strong> 12/08/2026 and its next invoice
+on 01/08/2027; each school sets its own dates.</p>
+<h2 id="what-the-five-plan-billing-switches-do">What the five plan
+billing switches do</h2>
+<p>The five plan billing switches sit at the bottom of the plan page and
+apply to every invoice the plan creates. Example: the defaults below
+were seen on a new plan in the demo account; each school checks its own
+plan’s switches.</p>
+<ul>
+<li><p><strong>Auto-settle invoices with available credit:</strong> on
+by default on a new plan. When on, each invoice the plan creates uses
+the family’s credit balance at once.</p></li>
+<li><p><strong>Email invoices to parents automatically:</strong> on by
+default; each new invoice is emailed to the parent.</p></li>
+<li><p><strong>Prorate first invoice based on student’s start date
+(holidays don’t count toward proration):</strong> off by default. When
+on, a child whose start date is after the start of the billing period
+gets a first invoice with a <strong>Prorated Discount</strong> line, so
+the family pays only for the child’s enrollment days from the start
+date; how the days are counted is in Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period.</p></li>
+<li><p><strong>Prorate last invoice based on student’s end date
+(holidays don’t count toward proration):</strong> off by default. When
+on, a child whose end date is before the end of the billing period gets
+a last invoice with a <strong>Prorated Discount</strong> line, so the
+family pays only for the child’s enrollment days up to the end date; the
+day counting is in Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period.</p></li>
+<li><p><strong>Immediately invoice students who join after the invoices
+have already gone out:</strong> on by default, with the note “Only
+applies to the current or upcoming period — invoices are never created
+for periods that have already passed.”</p></li>
+</ul>
+<p>The same five switches can be set for every plan at once from
+<strong>Billing</strong> in <strong>Settings</strong>, whose
+<strong>Update tuition plans</strong> overwrites them on every plan
+except installment plans, as Tuition &amp; Billing: Changing billing
+settings, late fees, payment modes and switching billing off
+explains.</p>
+<h2 id="children-who-join-a-tuition-plan-after-its-invoices-have-gone-out">Children who join a tuition plan after its invoices have gone out</h2>
+<p>A late joiner is a child enrolled on a tuition plan after the plan’s invoice date for the current period has passed. What Illumine does depends on two switches of the plan, <strong>Immediately invoice students who join after the invoices have already gone out</strong> and <strong>Prorate first invoice based on student’s start date</strong>. Both are set on the plan page, so they apply to every child of the plan and not to one child.</p>
+<p><strong>Immediate-invoice switch on (the default):</strong> With the switch on, enrolling a child after the plan’s invoice date creates the child’s invoice at once, prorated when <strong>Prorate first invoice based on student’s start date</strong> is on. The enrollment page says “Immediate invoice shared for [period] as child is being enrolled after invoice date”. The review step asks staff to tick “I have reviewed 1 invoice that will be generated now”, whose help says “These invoices are created and shared with parents as soon as you confirm. Review the amounts before continuing.” Saving shows “Students assigned successfully”.</p>
+<p><strong>Immediate-invoice switch off:</strong> With the switch off, enrolling a child after the plan’s invoice date creates no invoice at once: the review step shows no “Immediate invoice shared” note and no “I have reviewed 1 invoice” tick, the child’s <strong>Next invoice date</strong> is the plan’s next invoice date, and the program’s <strong>Generated</strong> count does not change. The child’s first invoice then comes on that next invoice date. The switch’s own note says it “only applies to the current or upcoming period — invoices are never created for periods that have already passed”, so the days between the child’s start and the next invoice period are not billed. Example: in the demo account, with the switch off on a Monthly plan whose invoice date was 12/08/2026, a child enrolled on 12/21/2026 got no invoice that day, and the review step showed a $900.00 invoice with next invoice date 01/08/2027.</p>
+<p><strong>Immediate-invoice switch on and proration off:</strong> With the immediate-invoice switch on and <strong>Prorate first invoice based on student’s start date</strong> off, the late joiner’s invoice is created at once for the full plan amount, not a prorated one, because the first-invoice proration is not applied. Example: in the demo account, with the proration switch off on a $900.00 Monthly plan, a child enrolled on 12/21/2026 showed $900.00 with <strong>Next invoice date</strong> “Today” on the review step, and after the staff member ticked “I have reviewed 1 invoice that will be generated now” and saved, the <strong>Generated</strong> list showed a $900.00 <strong>Pending</strong> invoice with invoice date 12/21/2026, billing period 12/21/2026 to 12/31/2026 and due date 12/26/2026. A school that wants only the child’s days billed turns the proration switch on before enrolling the child; the switch is a setting of the plan, so it applies to the plan and not to one child.</p>
+<h2
+id="changing-the-billing-period-or-billing-cycle-on-a-plan-that-has-children">Changing
+the billing period or billing cycle on a plan that has children</h2>
+<p>A tuition plan’s <strong>Billing Period</strong> and <strong>Billing
+Cycle</strong> can be changed while children are enrolled in the plan;
+the school does not need to pause the plan, end enrollments or re-enroll
+children. The change is made on the <strong>Tuition Plans</strong> tab
+of [program] in <strong>Program</strong>, then the plan’s three-dot menu
+(⋮), then <strong>Edit</strong>, and it applies to every child on the
+plan.</p>
+<p>How to change the billing period or billing cycle on an active plan,
+in a safe order:</p>
+<ol type="1">
+<li><p>Go to <strong>Program</strong>.</p></li>
+<li><p>Click the program’s name.</p></li>
+<li><p>Click the <strong>Tuition Plans</strong> tab.</p></li>
+<li><p>Click the three-dot menu (⋮) on the plan’s card and click
+<strong>Edit</strong>.</p></li>
+<li><p>On <strong>Edit plan</strong>, note the period of the last
+invoice the plan has already generated (the <strong>For</strong> dates
+on that invoice, or the plan’s <strong>First invoice date</strong> and
+<strong>Billing Period</strong> before the change).</p></li>
+<li><p>Change <strong>Billing Period</strong> (which month or period an
+invoice bills for) or click a different <strong>Billing Cycle</strong>
+(<strong>Weekly</strong>, <strong>Bi-Weekly</strong>,
+<strong>Semi-Monthly</strong>, <strong>Monthly</strong>,
+<strong>Quarterly</strong>, <strong>Half Yearly</strong> or
+<strong>Yearly</strong>). <strong>Custom Terms</strong>,
+<strong>Installments</strong> and <strong>Per Day</strong> are greyed
+out on an existing plan.</p></li>
+<li><p>Before saving, click <strong>View upcoming invoices</strong>. The
+panel lists the next 3 invoices with “To generate on”, “For” (the period
+billed) and “Payment Due”. Check that the first “For” period starts the
+day after the last period already invoiced, so no period is billed twice
+and none is skipped.</p></li>
+<li><p>Click <strong>Save Changes</strong>. A <strong>Billing schedule
+changed</strong> dialog says “You have changed the billing schedule of
+this tuition plan. Future invoices may cover different periods or be
+raised on different dates. Invoices already generated are not affected.”
+Click <strong>Save</strong>; the toast “Tuition plan saved.”
+appears.</p></li>
+<li><p>If the new schedule skips a period, bill that period with a
+one-time invoice on <strong>Create Invoice</strong> on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong> (go
+to <strong>Tuition &amp; Billing</strong>, click
+<strong>Invoices</strong>, then click <strong>Create Invoice</strong>).
+If the new schedule bills a period that an existing invoice already
+covers, edit that upcoming invoice or void the duplicate once it is
+generated.</p></li>
+</ol>
+<p>What changing the billing period or billing cycle does and does not
+change:</p>
+<ul>
+<li><p><strong>Invoices already generated are not changed</strong>, so
+the change only affects invoices the plan creates from the next invoice
+date onwards.</p></li>
+<li><p><strong>Illumine does not fill in a skipped period.</strong>
+Example: in the demo account, a monthly plan whose December invoice had
+already been generated was moved from <strong>Billing Period</strong>
+“Dec 2026” to “Jan 2027”; <strong>View upcoming invoices</strong> then
+showed the 01/08/2027 invoice billing 02/01/2027 - 02/28/2027, so
+January would not be billed unless the school invoices it. Moving the
+same kind of plan from <strong>Monthly</strong> to
+<strong>Quarterly</strong> set <strong>Billing Period</strong> to
+“Dec-Feb 2026/27” and the next invoice to 03/01/2027 for 03/01/2027 -
+05/31/2027, so January and February would not be billed. Each school’s
+dates depend on its own plan.</p></li>
+<li><p><strong>Removing and re-enrolling children is not needed and can
+cause problems:</strong> removing a child cancels that child’s future
+invoices, and re-enrolling bills the plan’s one-time charges again on
+the first invoice.</p></li>
+<li><p><strong>The change applies to every child on the plan.</strong> A
+school that wants a different schedule for only some children creates a
+separate plan and moves those children with <strong>Edit
+Enrollment</strong>.</p></li>
+</ul>
+<p>Example: a school that bills monthly in arrears and wants to start
+billing in advance from the new year changes <strong>Billing
+Period</strong> to the following month, on <strong>Edit plan</strong>,
+checks <strong>View upcoming invoices</strong>, sees that one month
+would no longer be billed, saves, and creates a one-time invoice for
+that month so no family misses a month’s tuition.</p>
+<h2 id="custom-terms-plans-a-different-amount-for-each-term">Custom
+Terms plans: a different amount for each term</h2>
+<p>A <strong>Custom Terms</strong> plan bills by terms that the school
+sets one by one, so each term can have its own dates and its own
+amount.</p>
+<ul>
+<li><p><strong>Setting up terms:</strong> choose <strong>Custom
+Terms</strong> under <strong>Billing Cycle</strong> on <strong>Add
+Plan</strong>, then <strong>Create first term</strong>. Each term has
+<strong>SERVICE FROM</strong>, <strong>SERVICE TO</strong>,
+<strong>INVOICE DATE</strong> and <strong>PAYMENT DUE</strong>, its own
+<strong>CHARGES</strong> (with <strong>Fixed</strong> or <strong>Per
+Day</strong>, <strong>+ Discount</strong> and <strong>+ Tax
+Rate</strong>), and its own <strong>Rate Card</strong> and
+<strong>Conditional Charges</strong>. <strong>+ Add Term</strong> adds
+the next term. The plan card then shows the total of all terms, for
+example “$ 2,100.00 / 2 terms”, and lists each term with its dates and
+amount.</p></li>
+<li><p><strong>Proration inside a term:</strong> with <strong>Prorate
+first invoice based on student’s start date</strong> on, a child who
+starts during a term pays the term amount × the child’s scheduled days
+from the start date to the end of the term ÷ the scheduled days in the
+whole term. A child who started before the term pays the full term
+amount.</p></li>
+</ul>
+<p>Example: a school bills $900 for a winter term (December to February)
+and $1,200 for a spring term (March to May). A child who joins in
+mid-December pays only for the days left in the winter term, and the
+spring term is billed in full on its own invoice date.</p>
+<p>Example: in the demo account a TEST plan with Term 1 (12/01/2026 to
+02/28/2027, $900) and Term 2 (03/01/2027 to 05/31/2027, $1,200) gave a
+child enrolled Monday to Friday from 12/18/2026 a first invoice of
+$717.19: 51 of the term’s 64 weekdays, $900 × 51 ÷ 64.</p>
+<h2 id="custom-terms-billed-again-next-year">Custom Terms are billed again the next year</h2>
+<p>Each term of a <strong>Custom Terms</strong> plan makes one invoice for each child, on the invoice date of the term, however long the term is. "Programs: Change, extend or add a term on a Custom Terms plan" has the steps to change a term. A <strong>Custom Terms</strong> plan does not end after its last term. Illumine bills each term again one year later, on the same date, as long as the child stays on the plan and has no end date in the program. Example: in the demo account a term with the invoice date 12/28/2026 showed again under upcoming invoices with the billing date 12/28/2027.</p>
+<p>To bill the terms for one year only, give the child an <strong>End Date</strong> in <strong>Edit Enrollment</strong>, untick the plan there, or pause the plan with <strong>Pause this plan</strong> before next year's invoice date.</p>
+<h2>An annual plan paid in 10 installments, or in another number of payments</h2>
+<p>Yes, a yearly price can be split into 10 payments, or into another number. Use the billing cycle <strong>Installments</strong>. It can be chosen only when a tuition plan is created, so make a new plan for it:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program</strong>.</li>
+<li>Click the program's name, and click the tab <strong>Tuition Plans</strong>.</li>
+<li>Click <strong>+ Add Plan</strong> and create a new plan.</li>
+<li>Under <strong>Billing Cycle</strong>, click <strong>Installments</strong>.</li>
+<li>Fill in <strong>Start Date</strong> and <strong>End Date</strong> under <strong>Billing Period</strong>, for example the first and the last day of the school year.</li>
+<li>Under <strong>Charges</strong>, add the price of the whole year, not the price of one payment.</li>
+<li>Open <strong>Select installment schedule</strong>. It shows only after both dates are filled in.</li>
+<li>Choose a schedule. For 10 payments, type 10 in the number box next to <strong>Add custom schedule</strong> and click <strong>Add</strong>.</li>
+<li>Save the plan and assign it to the children.</li>
+</ol>
+<p>The list of ready-made schedules depends on the length of the billing period. For a full year it has <strong>Monthly</strong> (12 payments), <strong>6 installments</strong> (every 2 months), <strong>4 installments</strong> (every 3 months), <strong>3 installments</strong> (every 4 months), <strong>2 installments</strong> (every 6 months) and <strong>One time</strong> (1 payment). A shorter period has fewer choices.</p>
+<p><strong>Set all installment dates at once:</strong> after a schedule is chosen, pick <strong>First invoice date</strong> in the box <strong>Installment Schedules</strong>. The other invoices follow monthly on the same date. For <strong>Due Date</strong>, type a number of days after the invoice date or tick <strong>Last day of month</strong>. Each date and amount can still be changed in the table. When the payments should be more than a month apart, change the dates by hand, because <strong>First invoice date</strong> always sets one invoice each month.</p>
+<p><strong>A discount for one child on one installment:</strong> click <strong>+ Add Discount</strong> in the <strong>Discount</strong> column of the plan in <strong>Edit Enrollment</strong>, choose the discount in the row of the installment, or use <strong>Apply to all</strong>, and click <strong>Save Discounts</strong>. An installment that is already billed can't be changed there. The Programs guide has the steps in "Installments: give one child a discount on one payment or on all payments".</p>
+<p> An installment plan keeps the amount it was made with, so a later price change of the charge does not change it.</p>
+<h2
+id="tuition-plan-dates-what-the-school-chooses-and-what-is-fixed">Tuition
+plan dates: what the school chooses and what is fixed</h2>
+<p>The table below shows which plan dates each school chooses.</p>
+<table>
+<thead>
+<tr><th>Setting</th><th>Default on a new plan</th><th>What it
+changes</th><th>Can the school change it later?</th></tr>
+</thead>
+<tbody>
+<tr><td>Billing Cycle</td><td>None picked</td><td>How often invoices
+are created</td><td><strong>Custom Terms</strong> and
+<strong>Installments</strong> are greyed out on <strong>Edit
+plan</strong> of an active plan</td></tr>
+<tr><td>First invoice date</td><td>Empty (required)</td><td>The
+first invoice’s date</td><td>The box can be opened on <strong>Edit
+plan</strong>; the effect of changing it on an active plan is listed
+under questions this article does not answer</td></tr>
+<tr><td>Billing Period</td><td>Empty (required)</td><td>The month
+each invoice bills for</td><td>Can be changed on an active plan with children;
+applies to every child from the next invoice</td></tr>
+<tr><td>Payment Due</td><td>Days after invoice date</td><td>The due
+date</td><td>The boxes can be opened on <strong>Edit plan</strong></td></tr>
+</tbody>
+</table>
+<h2 id="tuition-plan-date-limits-and-workarounds">Tuition plan date
+limits and workarounds</h2>
+<ul>
+<li><p><strong>Billing Period can be changed on an active plan with
+children enrolled</strong>, and the change applies to every child on the
+plan from the next invoice; invoices already generated stay as they are,
+and a period the new schedule skips is not billed unless the school
+creates an invoice for it.</p></li>
+<li><p><strong>Invoices are never created for periods that have already
+passed</strong>, even with <strong>Immediately invoice students who join
+after the invoices have already gone out</strong> switched on.</p></li>
+<li><p><strong>A plan’s dates are per plan</strong>; two plans in one
+program can bill on different days, and the plan page warns when they
+do.</p></li>
+</ul>
+<h2 id="when-tuition-plan-dates-dont-work-as-expected">When tuition plan
+dates don’t work as expected</h2>
+<h3 id="i-cant-find-a-billing-for-or-next-period-option">“I can’t find a
+Billing For or Next period option”</h3>
+<p>A missing “Billing For” option is expected: the plan page has no
+field with that name. The billed month is chosen in <strong>Billing
+Period</strong> when the plan is created.</p>
+<h2 id="plan-first-invoice-date-29-30-31">First invoice date on the 29th, 30th or 31st: which dates the next invoices get</h2>
+<p>The day of the first invoice decides the days of all later invoices. At the end of the month the later dates can move, because months have different lengths, and the 29th, the 30th and the 31st do not work the same way. <strong>View upcoming invoices</strong> on the plan page lists the next three invoices with their exact dates before the plan is saved.</p>
+<table border="1" cellpadding="6" style="border-collapse:collapse">
+<thead><tr><th>Cycle and first invoice date</th><th>Dates of the first three invoices</th><th>What this means</th></tr></thead>
+<tbody>
+<tr><td>Monthly, 01/31/2027 for February</td><td>01/31, 02/28, 03/31</td><td>Always the last day of the month before. This is the safe choice for "the last day of each month".</td></tr>
+<tr><td>Monthly, 01/30/2027 for February</td><td>01/30, 02/27, 03/30</td><td>The second last day in most months, so not always the 30th.</td></tr>
+<tr><td>Monthly, 01/29/2027 for February</td><td>01/29, 03/01, 03/29</td><td>February gets no invoice and March gets two.</td></tr>
+<tr><td>Semi-Monthly, 01/31/2027 for February 1 to 15</td><td>01/31, 02/16, 03/03</td><td>The dates move, because each invoice comes the same number of days after the start of the half month before.</td></tr>
+<tr><td>Semi-Monthly, 02/01/2027 for February 16 to 28</td><td>02/01, 02/16, 03/01</td><td>Always the 1st and the 16th.</td></tr>
+</tbody>
+</table>
+<p>For the last day of every month, choose the 31st. For a Semi-Monthly plan, choose the 1st or the 16th. For every other date, open <strong>View upcoming invoices</strong> and check the three dates before you save the plan.</p>
+<p>When the <strong>First invoice date</strong> is changed on the plan page, the <strong>Billing Period</strong> can move along with it. Example: changing the date from 01/31/2027 to 02/01/2027 changed the period from "Feb 1-15, 2027" to "Feb 16-28, 2027". Check <strong>Billing Period</strong> again after each change of the date.</p>
+<h2
+id="questions-about-tuition-plan-billing-dates-this-article-does-not-answer">Questions
+about tuition plan billing dates this article does not answer</h2>
+<ul>
+
+<li><p>What happens in the month a school changes its invoice generation
+date: can that month get two invoices or none?</p></li>
+<li><p>If the <strong>First invoice date</strong> of an active plan is
+changed on <strong>Edit plan</strong>, which invoices move to the new
+date?</p></li>
+</ul>
+</body>
+</html>

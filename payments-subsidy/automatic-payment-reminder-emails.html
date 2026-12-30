@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Automatic payment reminder emails</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="tuition-billing-automatic-payment-reminder-emails">Tuition &amp;
+Billing: Automatic payment reminder emails</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the <strong>Payment Reminders</strong> page (<strong>Setup
+Automation</strong> rules, <strong>Add Email</strong>,
+<strong>Active</strong> / <strong>Inactive</strong>, and the
+<strong>Email Templates</strong> tab with merge tags)</p>
+<p>See also: Tuition &amp; Billing: Editing, cloning or voiding an
+invoice; Tuition &amp; Billing: Finding invoices and reading invoice
+statuses; Parents and the school website: which emails Illumine sends to parents</p>
+<p>Use this article to set up, change or stop the automatic emails that
+remind parents about invoices, and to write the templates those emails
+use. This payment reminder article is for school staff who use the
+Illumine website in a US school.</p>
+<h2 id="customer-questions-about-payment-reminders">Customer questions
+about payment reminders</h2>
+<p>School staff ask these questions about payment reminders:</p>
+<ul>
+<li><p>“How can I stop fee reminder?”</p></li>
+<li><p>“I don’t need an email every time an invoice is created. How do I
+disable only that feature?”</p></li>
+<li><p>“Can I send a reminder only to the families I pick?”</p></li>
+<li><p>“Can the reminder show how much they owe?”</p></li>
+<li><p>“When do reminders go out?”</p></li>
+</ul>
+<h2 id="short-answer-about-payment-reminders">Short answer about payment
+reminders</h2>
+<p>Automatic reminders are on <strong>Setup Automation</strong> on
+<strong>Payment Reminders</strong> in <strong>Tuition &amp;
+Billing</strong>. Each reminder is a rule that sends an email a set
+number of days (<strong>Immediate</strong> or 1 to 30 days) after the
+<strong>Invoice creation date</strong> or the <strong>Invoice Due
+Date</strong>. To stop one rule, open its <strong>Actions</strong> menu
+and click <strong>Inactive</strong>; the tag changes to
+<strong>INACTIVE</strong> at once, with no confirmation question, and
+<strong>Actions</strong>, then <strong>Active</strong> turns it back on
+with the message “Status changed”. New rules are added with <strong>Add
+Email</strong>, and templates are written on <strong>Email
+Templates</strong>.</p>
+<h2 id="who-can-use-payment-reminders-and-where">Who can use payment
+reminders and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the payment reminder feature, for
+school staff on the Illumine website (us.illumine.app) in a US school,
+from <strong>Payment Reminders</strong> in <strong>Tuition &amp;
+Billing</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Send reminders</strong>. Example:
+in the demo account the <strong>Teacher</strong> role has every Billing
+permission ticked, including those for payment reminders; this is the
+demo school’s own choice, not a default, and each school sets its own
+roles.</p></li>
+<li><p><strong>Does not apply to:</strong> one-off reminders for a
+single invoice, which are sent with <strong>Send Payment
+Reminder</strong> in the invoice’s three-dot menu (⋮).</p></li>
+<li><p><strong>Center or Campus wording for payment reminders:</strong>
+in a US school whose lesson <strong>Framework</strong> is set to
+Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For payment
+reminders, only those words change: the pages, buttons and steps are the
+same, so a school that sees “Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-payment-reminders-work">How payment reminders work</h2>
+<p>A reminder rule counts days from each invoice’s creation date or due
+date. When an invoice reaches the rule’s timing, the rule emails the
+parent. Each rule card shows:</p>
+<ul>
+<li><p><strong>Title</strong> and <strong>subject</strong> of the email,
+which is what parents see;</p></li>
+<li><p>“Email will be sent after[N] Day”: how many days after the
+reference date;</p></li>
+<li><p>“Applied On [Invoice creation date / Invoice Due Date]”: which
+date the count starts from;</p></li>
+<li><p><strong>ACTIVE</strong> (the rule sends) or
+<strong>INACTIVE</strong> (the rule is paused).</p></li>
+</ul>
+<p>Each reminder that goes out is recorded on the invoice’s detail page
+under <strong>Payment Reminder History</strong>, for example “Reminder
+sent on 12/14/2026 at 6:09 AM by Fee Automation”.</p>
+<p>Example: in the demo account there are three rules: “Upcoming tuition
+payment” (5 days after invoice creation), “Awaiting on Tuition payment”
+(5 days after the due date) and “Fees Overdue” (1 day after the due
+date); each school sets its own rules.</p>
+<h2 id="how-a-payment-reminder-works-from-start-to-finish">How a payment
+reminder works from start to finish</h2>
+<p>A reminder follows this chain:</p>
+<ol type="1">
+<li><p><strong>The school creates a rule</strong> with <strong>Add
+Email</strong>: title, template or message, reply-to address, subject,
+timing and reference date.</p></li>
+<li><p><strong>The rule is active.</strong> New cards are
+<strong>ACTIVE</strong>.</p></li>
+<li><p><strong>An invoice reaches the timing.</strong> The rule emails
+the parent and records it under <strong>Payment Reminder
+History</strong> “by Fee Automation”.</p></li>
+<li><p><strong>Staff can pause the rule</strong> with
+<strong>Actions</strong>, then <strong>Inactive</strong>, which stops
+that rule only; other rules keep sending.</p></li>
+<li><p><strong>Staff can change or remove it</strong> with
+<strong>Actions</strong>, then <strong>Edit</strong> or
+<strong>Delete</strong>.</p></li>
+</ol>
+<h2
+id="how-schools-describe-reminder-problems-and-what-each-one-means">How
+schools describe reminder problems, and what each one means</h2>
+<p>Schools use their own words for reminders. The list below maps them
+to the cause and fix:</p>
+<ul>
+<li><p><strong>“Stop the fee reminders”:</strong> set each rule to
+<strong>Inactive</strong> in its <strong>Actions</strong> menu.</p></li>
+<li><p><strong>“Only stop the email when an invoice is
+created”:</strong> set <strong>Inactive</strong> only on the rule
+“Applied On Invoice creation date”; rules on the due date keep
+sending.</p></li>
+<li><p><strong>“Remind just a few families”:</strong> reminder rules are
+not set per family; for one family, use <strong>Send Payment
+Reminder</strong> in that invoice’s three-dot menu (⋮).</p></li>
+<li><p><strong>“Show the amount owed”:</strong> add the tag
+{{pendingAmount}} in the message, and the email shows the amount still
+due.</p></li>
+<li><p><strong>“Parents reply to the wrong address”:</strong> change
+<strong>Reply To</strong> on the rule, or <strong>Reply-to
+email</strong> on the template.</p></li>
+<li>“Stop sending me the payment emails”, “I get every parent’s bill” or “our old director still gets the invoices” (said by staff): the address is in <strong>Emails to cc on billing emails</strong>. Only this list sends copies to staff, and families keep getting their own emails:
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Billing</strong>.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Take the address out of <strong>Emails to cc on billing emails</strong>, and save.</li>
+</ol><p>Do not switch the reminder rule to <strong>Inactive</strong> for this, because then the families of the school no longer get the reminder.</p></li>
+</ul>
+<h2 id="how-payment-reminders-connects-to-other-parts-of-illumine">How
+Payment Reminders connects to other parts of Illumine</h2>
+<p>The rules below show how reminders work with other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> a reminder rule counts its days from
+each invoice’s creation date or due date, as shown on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>, so
+a rule on the due date depends on the due date set when the invoice was
+created (<strong>Billing Details</strong> on <strong>Create
+Invoice</strong>, or the tuition plan).</p></li>
+<li><p><strong>Controls:</strong> <strong>Choose Template</strong> on a
+rule lists the templates on the <strong>Email Templates</strong>
+tab.</p></li>
+<li><p><strong>When it changes:</strong> setting a rule
+<strong>Inactive</strong> stops only that rule; manual <strong>Send
+Payment Reminder</strong> on an invoice still works.</p></li>
+<li><p><strong>Where the line is:</strong> the top
+<strong>Actions</strong> menu on <strong>Invoices</strong> (<strong>Send
+Reminder For Overdue Invoices</strong>, <strong>Send Reminder For All
+Unpaid Invoices</strong>) sends reminders on demand, apart from the
+automatic rules.</p></li>
+<li><strong>What parents see:</strong> a payment reminder sent from an invoice also gives the parent the notification "Reminder to complete payment for invoice [number]" in the Illumine parent app.</li>
+<li><strong>Read more:</strong> "Parents and the school website: which emails Illumine sends to parents" explains every email Illumine sends to parents.</li>
+</ul>
+<p><strong>Billing switched off:</strong> <strong>Switch off Billing across all Programs</strong> stops new invoices only. Payment reminders keep going out for invoices that already exist.</p>
+<h2 id="how-to-turn-a-reminder-rule-on-or-off">How to turn a reminder
+rule on or off</h2>
+<p>To turn a reminder rule on or off, go to <strong>Payment
+Reminders</strong> in <strong>Tuition &amp; Billing</strong>, open the
+rule’s <strong>Actions</strong> menu, and click
+<strong>Inactive</strong> or <strong>Active</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Payment Reminders</strong>.</p></li>
+<li><p>On the rule’s card, click <strong>Actions</strong>.</p></li>
+<li><p>Click <strong>Inactive</strong> or
+<strong>Active</strong>.</p></li>
+</ol>
+<p><img alt="The Setup Automation tab on Payment Reminders in Tuition & Billing ." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/22-payment-reminders.png" /></p>
+<p>Screenshot: This shows the <strong>Setup Automation</strong> tab on
+<strong>Payment Reminders</strong> in <strong>Tuition &amp;
+Billing</strong>.</p>
+<ul>
+<li><p><strong>Setup Automation</strong> and <strong>Email
+Templates:</strong> the rules and the templates.</p></li>
+<li><p><strong>Add Email:</strong> opens the “Fee automation / Send
+Email” form to create a new rule.</p></li>
+<li><p><strong>Rule card:</strong> title, subject, “Email will be sent
+after[N] Day”, “Applied On …”, and <strong>ACTIVE</strong> or
+<strong>INACTIVE</strong>.</p></li>
+<li><p><strong>Actions:</strong> <strong>Edit</strong> (change the
+rule), <strong>Inactive</strong> or <strong>Active</strong> (stop or
+restart the rule), <strong>Delete</strong> (remove the rule).</p></li>
+</ul>
+<h2 id="how-to-add-a-reminder-rule">How to add a reminder rule</h2>
+<p>To add a reminder rule, click <strong>Add Email</strong> on
+<strong>Setup Automation</strong>.</p>
+<p><img alt="The “Fee automation / Send Email” form opened with Add Email ." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/23-add-reminder-email.png" /></p>
+<p>Screenshot: This shows the “Fee automation / Send Email” form opened
+with <strong>Add Email</strong>.</p>
+<ul>
+<li><p><strong>Title (required):</strong> the rule’s name, shown on its
+card on <strong>Setup Automation</strong>.</p></li>
+<li><p><strong>Choose Template:</strong> fills the email from a template
+on <strong>Email Templates</strong> (for example “Friendly Reminder!
+Fees Due Tomorrow”, “Upcoming Payment Reminder”, “Due Today Reminder”,
+“Gentle Reminder! Payment Pending”, “Second Reminder”).</p></li>
+<li><p><strong>Reply To (required):</strong> the email address that
+receives parents’ replies.</p></li>
+<li><p><strong>Subject (required)</strong> and <strong>Description
+(required):</strong> the email; the hint says “Add {{pendingAmount}} to
+specify the invoice amount in the email”.</p></li>
+<li><p><strong>When (required):</strong> <strong>Immediate</strong> or
+<strong>1 day</strong> to <strong>30 days</strong>.</p></li>
+<li><p><strong>Generate For:</strong> <strong>Invoice creation
+date</strong> (default) or <strong>Invoice Due Date</strong>.</p></li>
+<li><p><strong>Send push notification:</strong> off by default; when
+ticked, it asks Illumine to send a push notification as well as the
+email.</p></li>
+<li><p><strong>Save:</strong> an empty form shows “Please enter name”,
+“Please add email”, “Please enter subject” and “Please enter when to
+create the task”.</p></li>
+</ul>
+<h2 id="how-to-write-an-email-template">How to write an email
+template</h2>
+<p>To write a template, open <strong>Email Templates</strong> and click
+<strong>Add Template</strong>.</p>
+<p><img alt="The “New email template” page opened from Email Templates , then Add Template ." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/24-new-email-template.png" /></p>
+<p>Screenshot: This shows the “New email template” page opened from
+<strong>Email Templates</strong>, then <strong>Add
+Template</strong>.</p>
+<ul>
+<li><p><strong>Template Name (required)</strong>, <strong>Label</strong>
+(optional), <strong>Subject (required)</strong>, <strong>Reply-to email
+(required)</strong> (“Set email address where parents will send their
+replies”).</p></li>
+<li><p><strong>Message:</strong> the email body; type / to insert a
+tag.</p></li>
+<li><p><strong>Merge tags:</strong> {{schoolName}} (school’s name),
+{{studentName}} (child’s name), {{invoiceNumber}}, {{dueDate}},
+{{pendingAmount}} (amount still due), {{lateFee}} (late fee, if
+configured). The note says “Late charge is optional and only used if you
+have configured a late charge in your school.”</p></li>
+<li><p><strong>Cancel</strong> or <strong>Save</strong>; an empty save
+shows “Add template name”, “Please add subject” and “Please add
+email”.</p></li>
+</ul>
+<p>The <strong>Email Templates</strong> list shows <strong>Template
+Name</strong>, <strong>Subject</strong>, <strong>Label</strong>,
+<strong>Template Type</strong> (for example “System generated”) and
+<strong>Updated By</strong>, and each row has a three-dot menu (⋮). The menu depends on who made the template:</p>
+<ul>
+<li><strong>A “System generated” template</strong> has <strong>Use it</strong> and <strong>Preview</strong>. <strong>Use it</strong> opens <strong>New email template</strong> with a copy of the text. Fill in the <strong>Reply-to email</strong>, change the text, and click <strong>Save</strong>; the message is “Email template saved”. The original template stays as it is.</li>
+<li><strong>A template your school made</strong> has <strong>Preview</strong>, <strong>Edit</strong>, <strong>Copy to multiple campuses</strong> and <strong>Delete</strong>. After <strong>Edit</strong> and <strong>Save</strong> the message is “Template updated”.</li>
+</ul>
+<h3>Changing an email template does not change the reminder rules that use it</h3>
+<p>A reminder rule copies the text of the template at the moment the template is chosen in the rule. When the template is edited later, the rule keeps sending the old text. To change what parents get, change the text in the rule itself:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Payment Reminders</strong>.</li>
+<li>On <strong>Setup Automation</strong>, find the card of the rule and open its <strong>Actions</strong> menu.</li>
+<li>Click <strong>Edit</strong>, change the text or choose the template again, and save.</li>
+</ol>
+<p>The <strong>Actions</strong> menu of a reminder rule has <strong>Edit</strong>, <strong>Inactive</strong> (or <strong>Active</strong>) and <strong>Delete</strong>. A new rule is <strong>ACTIVE</strong> as soon as it is saved, so switch it to <strong>Inactive</strong> if it should not send yet.</p>
+<h2 id="what-the-payment-reminder-email-looks-like-to-parents">What the
+payment reminder email looks like to parents</h2>
+<p>Payment reminder emails come from noreply@myillumine.com with the
+school’s name as the sender name, and a copy goes to every address in
+<strong>Emails to cc on billing emails</strong>
+(<strong>Billing</strong> in <strong>Settings</strong>). The email has two layouts:</p>
+<ul>
+<li><p><strong>One open invoice for the child:</strong> the
+<strong>Payment reminder email</strong> template, with the subject
+“Gentle reminder of Fee by [school name] of amount $ [amount] for [child
+name]” and the text “This is a gentle reminder regarding the fee payment
+of [child name] which is due on [due date] for Invoice No: [invoice
+number]”, then the total due.</p></li>
+<li><p><strong>Several open invoices for the child (bulk
+reminders):</strong> one email with the subject “Gentle reminder of Fee
+by [school name] for [child name]”, a table of <strong>Invoice
+ID</strong>, <strong>Due Date</strong>, <strong>Status</strong> and
+<strong>Pending Amount</strong>, the <strong>Total Pending
+Amount</strong>, the line “Late Fee : $ 20 per day after due date”
+(Example: the demo account’s late fee), the note “Late fees are only
+applicable on overdue invoices and will be displayed on the payment
+screen.” and “The invoices are available for download in the Illumine
+app.”</p></li>
+<li><p><strong>Automatic rule emails</strong> use the rule’s own
+template. Example: in the demo account the rule “Upcoming tuition
+payment” sent “Upcoming Tuition Payment” saying “Invoice #[number] for $
+[amount] is due on [date]. To avoid a late fee of $ 20 per day after
+due…”.</p></li>
+</ul>
+<p>Payment reminders, automatic and manual, go only to families with an
+open (unpaid or part-paid) invoice; a paid invoice gets no reminder.
+Example: in the demo account paid invoices were not in the bulk
+“Students list to send fee reminder”.</p>
+<h2 id="who-gets-each-billing-email">Who gets each billing email: one parent, both parents, and staff copies</h2>
+<p>Billing emails go to the parent email addresses on the child’s profile. Staff get a copy only when their address is in <strong>Emails to cc on billing emails</strong> on <strong>Billing</strong> in <strong>Settings</strong>.</p>
+<ul>
+<li><strong>New invoice, payment received, and automatic payment reminders:</strong> one email with both parents in the “To” line, so both parents can see that the other one got it.</li>
+<li><strong>Split billing:</strong> “Updated Invoice from [school name]” goes to each parent in a separate email, with that parent’s own share. “Invoice split ratio updated for [child name]” also goes to each parent, without a copy to staff.</li>
+<li><strong>Refund emails</strong> (“Refund recorded for [child name]” and “Refund Added to Credit Balance for [child name]”) go to one parent, not to both.</li>
+</ul>
+<p><strong>Why a parent gets two reminders on the same morning:</strong> a reminder rule sends one email for each unpaid invoice, so a child with two unpaid invoices gets two emails. A reminder for several invoices that staff send by hand is one email with a table of all the invoices. A parent also gets more than one email when two reminder rules are <strong>ACTIVE</strong> and both reach their timing.</p>
+<h2 id="payment-reminder-limits-and-workarounds">Payment reminder limits
+and workarounds</h2>
+<ul>
+<li><p><strong>When</strong> offers only <strong>Immediate</strong> or 1 day to 30 days, and it always counts forward from the date chosen in <strong>Generate For</strong> (<strong>Invoice creation date</strong> or <strong>Invoice Due Date</strong>). So a reminder can go out up to 30 days after the invoice was created or after it fell due, and there is no option to send a reminder a number of days before the due date. Example: a rule with <strong>When</strong> 5 days and <strong>Generate For</strong> <strong>Invoice Due Date</strong> goes out 5 days after the due date; to remind families before the due date, use <strong>Invoice creation date</strong> with a shorter <strong>When</strong>, because the reminder is then counted from the day the invoice was created.</p></li>
+<li><p><strong>A reminder email and a late fee are separate.</strong> A parent can get an overdue reminder and no late fee, because the late fee starts only after <strong>Late fee grace period (days)</strong> on <strong>Billing</strong> in <strong>Settings</strong>, and each school sets its own number of grace days (5 days is only an example). A payment recorded before a rule’s <strong>When</strong> time is reached stops that reminder, because a paid invoice gets no reminder.</p></li>
+<li><p>A rule is not set per family; for a single family, use
+<strong>Send Payment Reminder</strong> on the invoice (go to
+<strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>,
+click the three-dot menu (⋮) at the end of the invoice’s row, then click
+<strong>Send Payment Reminder</strong>).</p></li>
+<li><p><strong>Inactive</strong> takes effect at once and asks no
+question; use <strong>Active</strong> to restore it.</p></li>
+</ul>
+<h2 id="when-payment-reminders-dont-work-as-expected">When payment
+reminders don’t work as expected</h2>
+<h3 id="parents-still-get-a-reminder-after-i-turned-one-off">“Parents
+still get a reminder after I turned one off”</h3>
+<p>When parents still get reminders, another rule is still
+<strong>ACTIVE</strong> (for example the due-date rule), or a staff
+member sent one by hand. Check every card on <strong>Setup
+Automation</strong> and the invoice’s <strong>Payment Reminder
+History</strong>.</p>
+<h2
+id="questions-about-payment-reminders-this-article-does-not-answer">Questions
+about payment reminders this article does not answer</h2>
+<ul>
+<li><p>At what time of day do automatic reminders go out?</p></li>
+<li><p>What does <strong>Send push notification</strong> send, and to
+which app?</p></li>
+</ul>
+</body>
+</html>

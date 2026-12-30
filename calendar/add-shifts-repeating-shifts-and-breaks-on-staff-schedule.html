@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: add shifts, repeating shifts and breaks on Staff Schedule</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a14-calendar-add-shifts-repeating-shifts-and-breaks-on-staff-schedule">Calendar: add shifts, repeating shifts and breaks on Staff Schedule</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Add Staff Schedule form: fields, repeat, breaks, conflict warning, and its messages<br /> See also: Calendar: change, delete or undo shifts, and manage breaks; Calendar: import shifts from Excel; Calendar: read, filter and export the Staff Schedule</p>
+<p>Use this article to give a staff member a shift for one day or for each week, with breaks, and to understand the conflict warning. It is for school staff who plan shifts on the Illumine website at US schools.</p>
+<h2 id="a14-customer-questions-about-adding-shifts">Customer questions about adding shifts</h2>
+<p>School staff ask these questions about adding shifts on the <strong>Staff Schedule</strong>:</p>
+<ul>
+<li>"How do I add the shift time from Monday to Friday?"</li>
+<li>"Can I set the schedule for the whole year?"</li>
+<li>"Can I copy and paste a weekly schedule to next week?"</li>
+<li>"How do I add a lunch break?"</li>
+<li>"It says potential scheduling conflict."</li>
+</ul>
+<h2 id="a14-short-answer-about-adding-shifts">Short answer about adding shifts</h2>
+<p>To add a shift, go to <strong>Calendar</strong>, click <strong>Staff Schedule</strong>, click <strong>+ Add Schedule</strong>, choose the staff member, room, times and date, and click <strong>Save Schedule</strong>. Switch on <strong>Repeat weekly</strong> to use the shift on chosen weekdays until an end date of up to 6 months after the start. A conflict warning does not stop the save.</p>
+<h2 id="a14-who-can-use-the-add-staff-schedule-form-and-where">Who can use the Add Staff Schedule form and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with <strong>Add, update or delete other staff members schedule</strong> for all staff, or <strong>Add, update or delete my own schedule</strong> for their own shifts. With the second one, the <strong>Staff</strong> list holds only their own name.</li>
+<li><strong>Does not apply to:</strong> a role with only <strong>View staff schedule</strong>, which has no <strong>+ Add Schedule</strong> button.</li>
+</ul>
+<h2 id="a14-how-adding-shifts-works">How adding shifts works</h2>
+<p>A shift on the <strong>Staff Schedule</strong> belongs to one person, one room and one day. A repeating shift is saved as one shift per day, so each day can later be changed alone. Breaks cut the shift into pieces and are left out of the weekly hours.</p>
+<h2 id="a14-how-adding-a-shift-works-from-start-to-finish">How adding a shift works from start to finish</h2>
+<p>Adding a shift follows this chain:</p>
+<ol type="1">
+<li><strong>Staff fill in the person, room and times.</strong> The form starts with 8:00 AM to 1:00 PM and today's date.</li>
+<li><strong>Staff choose one day or a repeat.</strong> With <strong>Repeat weekly</strong> on, they pick weekdays and an end date. An end date is required, because each day is saved separately.</li>
+<li><strong>Illumine checks for overlaps.</strong> A yellow box names the days on which the person already has a shift. It is a warning.</li>
+<li><strong>Staff click Save Schedule.</strong> A dark box at the bottom right says how many days were created, for example "Schedule created — 1 day".</li>
+<li><strong>The shifts are on the page.</strong> Other staff with access see them. Holidays and approved leave don't block them, and no warning about them shows.</li>
+<li><strong>At the end date the shifts stop.</strong> Add the next period before that day, because nothing renews by itself.</li>
+</ol>
+<h2 id="a14-how-schools-describe-problems-with-adding-shifts-and-what-each-one-means">How schools describe problems with adding shifts, and what each one means</h2>
+<p>Schools use their own words when they add shifts:</p>
+<ul>
+<li><strong>"Copy this week to the next":</strong> there is no copy button. Use <strong>Repeat weekly</strong>, or import a file.</li>
+<li><strong>"I can't pick an end date in June":</strong> the end date can be at most 6 months after the start. Add a second repeat for the rest of the year.</li>
+<li><strong>"It let me book her twice":</strong> the conflict box is only a warning. Read it before you save.</li>
+<li><strong>"It let me put her on during her vacation":</strong> the form gives no warning for leave or for a staff holiday.</li>
+<li><strong>"I can't find the teacher in the list":</strong> the person is inactive. Inactive staff are not in the list.</li>
+<li><strong>"The lesson box is gray":</strong> choose a <strong>Lesson Category</strong> first.</li>
+<li><strong>"Does she get a message about the shift?":</strong> the form has no box to notify the person, so tell staff yourself.</li>
+<li><strong>"The date looks wrong":</strong> this form writes the day first. Example: 04/01/2027 is January 4.</li>
+</ul>
+<h2 id="a14-how-adding-shifts-connects-to-other-parts-of-illumine">How adding shifts connects to other parts of Illumine</h2>
+<p>These rules show how shifts work with other features:</p>
+<ul>
+<li><strong>Depends on staff and rooms:</strong> the form lists active staff and the rooms of the center.</li>
+<li><strong>Is separate from worked hours:</strong> a shift doesn't check anyone in, and worked hours come from <strong>Staff Attendance</strong>.</li>
+<li><strong>Is separate from the Late tag:</strong> <strong>Shift Start Time</strong> on the staff profile decides when a check-in is late in <strong>Attendance</strong>, so change it there too.</li>
+<li><strong>Is separate from the ratio:</strong> ratio pages in <strong>Attendance</strong> and <strong>Program</strong> have their own sources, which "Attendance: Student Staff Ratio and low staff alerts" explains.</li>
+<li><strong>Does not follow holidays:</strong> a repeat that runs over a staff holiday puts shifts on that day.</li>
+<li><strong>Read more:</strong> "Center Management: give staff access to rooms, and change many staff at once" explains how a person gets a room. A shift in a room does not give access to its children.</li>
+</ul>
+<h2 id="a14-how-to-add-one-shift">How to add one shift</h2>
+<p>To add a shift for one day:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>+ Add Schedule</strong>.</li>
+<li>Choose the <strong>Staff</strong> member and the <strong>Room</strong>.</li>
+<li>Set the <strong>Start Time</strong> and <strong>End Time</strong>.</li>
+<li>Pick the <strong>Date</strong>.</li>
+<li>Click <strong>Save Schedule</strong>. A dark box says "Schedule created — 1 day".</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can add a shift on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Home</strong>, tap <strong>Calendar</strong>, tap <strong>Schedule</strong>, and tap the plus sign. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/rcpekj.png" alt="Add Staff Schedule form with staff, room, shift name, program, lesson, times, repeat, date and breaks" /></p>
+<p>Screenshot: This shows the <strong>Add Staff Schedule</strong> form, reached by clicking <strong>+ Add Schedule</strong> on the <strong>Staff Schedule</strong> page.</p>
+<ul>
+<li><strong>Staff:</strong> the person. Required.</li>
+<li><strong>Room:</strong> where the person works. Required.</li>
+<li><strong>Shift Name:</strong> your own name for the shift, such as "Opening". Optional.</li>
+<li><strong>Program:</strong> links the shift to a program. <strong>No program</strong> is chosen at the start.</li>
+<li><strong>Lesson Category and Lesson:</strong> link a lesson. <strong>Lesson</strong> is gray until a category is chosen.</li>
+<li><strong>Start Time and End Time:</strong> the hours of the shift. Required.</li>
+<li><strong>Repeat weekly:</strong> off for one day, on for each week until the end date.</li>
+<li><strong>Date:</strong> the day, written as DD/MM/YYYY.</li>
+<li><strong>+ Lunch, + AM Break and + PM Break:</strong> add a break. Breaks that the school has made itself show here too.</li>
+<li><strong>Cancel:</strong> closes the form. If something was filled in, Illumine asks "Discard unsaved changes?".</li>
+<li><strong>Save Schedule:</strong> saves the shift.</li>
+</ul>
+<h2 id="a14-how-to-add-a-break-to-a-shift">How to add a break to a shift</h2>
+<p>To add a break while you add a shift:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>+ Add Schedule</strong> and fill in the shift.</li>
+<li>Click <strong>+ Lunch</strong>, <strong>+ AM Break</strong> or <strong>+ PM Break</strong>.</li>
+<li>Set the start and end of the break.</li>
+<li>Click <strong>Save Schedule</strong>. The shift shows in pieces around the break.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/1vfzhp.png" alt="Add Staff Schedule form with a lunch break, its times and the trash icon" /></p>
+<p>Screenshot: This shows a lunch break in the <strong>Add Staff Schedule</strong> form, reached by clicking <strong>+ Lunch</strong> under <strong>Breaks</strong>.</p>
+<ul>
+<li><strong>Break list:</strong> changes the kind of break.</li>
+<li><strong>Two times:</strong> the start and end. Both must be inside the shift.</li>
+<li><strong>Trash icon next to the break:</strong> removes it.</li>
+<li><strong>+ Lunch in gray:</strong> each kind of break can be used once per shift.</li>
+</ul>
+<h2 id="a14-how-to-add-a-shift-for-each-week">How to add a shift for each week</h2>
+<p>To repeat a shift, for example from Monday to Friday:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>+ Add Schedule</strong>.</li>
+<li>Choose the <strong>Staff</strong> member, the <strong>Room</strong> and the times.</li>
+<li>Switch on <strong>Repeat weekly</strong>.</li>
+<li>Click the days under <strong>Days of Week</strong>.</li>
+<li>Pick the <strong>Effective Start Date</strong> and the <strong>Effective End Date</strong>, at most 6 months later.</li>
+<li>Read the yellow box if one shows.</li>
+<li>Click <strong>Save Schedule</strong>. The dark box counts the days that were created and the days that overlap.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can add a shift for each week on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Home</strong>, tap <strong>Calendar</strong>, tap <strong>Schedule</strong>, tap the plus sign, and choose the days under <strong>Repeats on</strong>. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/fjewt7.png" alt="Repeat weekly switched on with weekdays, start and end date, a break and a conflict warning" /></p>
+<p>Screenshot: This shows a repeating shift in the <strong>Add Staff Schedule</strong> form, reached by switching on <strong>Repeat weekly</strong>.</p>
+<ul>
+<li><strong>Days of Week:</strong> click each day on which the shift repeats. Blue means chosen.</li>
+<li><strong>Effective Start Date and Effective End Date:</strong> the first and last day. The end date is required.</li>
+<li><strong>Potential scheduling conflict:</strong> names the person and the days with an overlapping shift. You can still save.</li>
+</ul>
+<h2 id="n42-tell-staff-about-shifts">Do staff get a notification when their schedule or shift is posted?</h2>
+<p>Don't count on it. The <strong>Add Staff Schedule</strong> form has no box to notify the person, so tell staff yourself when a new schedule is ready. Staff can look at their shifts on <strong>Staff Schedule</strong> in the <strong>Calendar</strong> menu when their role has the permission <strong>View staff schedule</strong>. To tell everyone at once:</p>
+<ol type="1">
+<li>Go to <strong>Messages</strong>.</li>
+<li>Click <strong>Staff Announcement</strong>.</li>
+<li>Click <strong>+ Post Announcement</strong>.</li>
+<li>Choose the staff, and write for example "The schedule for next week is ready".</li>
+<li>Click <strong>Post Now</strong>.</li>
+</ol>
+<h2 id="n42-schedule-templates">Schedule templates for staff shifts: can I save or edit one?</h2>
+<p><strong>Staff Schedule</strong> has no saved templates, so there is no template to edit. These two do the same job:</p>
+<ul>
+<li><strong>The same shifts each week:</strong> switch on <strong>Repeat weekly</strong> when you add a shift, choose the days, and pick an end date up to 6 months later.</li>
+<li><strong>Many shifts at once:</strong> click <strong>Actions</strong> on <strong>Staff Schedule</strong> and click <strong>Import from Excel</strong>. The "template" there is an empty Excel file. Fill it in, keep your own copy, change the dates in the copy for the next period, and upload it again.</li>
+</ul>
+<p>A menu template is something else: it is on the tab <strong>Templates</strong> of <strong>Meal Planner</strong> and holds the food of a week.</p>
+<h2 id="a14-shift-settings-what-the-school-chooses-and-what-is-fixed">Shift settings: what the school chooses and what is fixed</h2>
+<p>The table below shows what is fixed in the <strong>Add Staff Schedule</strong> form:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Item</th>
+<th>Value</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Longest repeat</td>
+<td>6 months</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Kinds of breaks</td>
+<td><strong>Lunch</strong>, <strong>AM Break</strong>, <strong>PM Break</strong></td>
+<td>Yes, with <strong>Manage breaks</strong></td>
+</tr>
+<tr class="odd">
+<td>Break per shift</td>
+<td>Each kind once</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>Date format in the form</td>
+<td>DD/MM/YYYY</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Times at the start</td>
+<td>8:00 AM to 1:00 PM</td>
+<td>No, change them on each shift</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a14-shift-limits-and-workarounds">Shift limits and workarounds</h2>
+<ul>
+<li>A repeat can run for at most 6 months. For a school year, add two repeats one after the other.</li>
+<li>A shift can't cross rooms. Add one shift per room.</li>
+<li>One person can have several shifts on a day, in different rooms or in the same room. Illumine only warns when the times overlap.</li>
+<li>Illumine doesn't stop two shifts at the same time, a shift on leave or a shift on a staff holiday. Check the week after you save.</li>
+</ul>
+<h2 id="a14-when-adding-a-shift-doesnt-work-as-expected">When adding a shift doesn't work as expected</h2>
+<h3 id="a14-fix-2-fields-to-save">"Fix 2 fields to save"</h3>
+<p>The message "Fix 2 fields to save: Pick a staff member. Pick a classroom." names what is missing in the <strong>Add Staff Schedule</strong> form. The number and the text follow the empty fields. Fill them in and click <strong>Save Schedule</strong> again.</p>
+<h3 id="n57-schedule-goes-back-to-the-current-week">"Every time I add a staff schedule, it goes back to the current week"</h3>
+<p>The <strong>Date</strong> in the <strong>Add Staff Schedule</strong> form starts at today each time the form opens, also when a later week is open on the <strong>Staff Schedule</strong> page. If the date is not changed, the shift is saved on today and not in the week you were looking at. The page itself stays on the open week after <strong>Save Schedule</strong>.</p>
+<ul>
+<li><strong>One shift in a later week:</strong> click <strong>Date</strong> in the form and choose the day before you click <strong>Save Schedule</strong>. The form writes the day first, so 14/01/2027 is January 14.</li>
+<li><strong>The same shift on several days or weeks:</strong> don't add the days one by one. Switch on <strong>Repeat weekly</strong> in the form, click the days under <strong>Days of Week</strong>, choose the <strong>Effective Start Date</strong> and the <strong>Effective End Date</strong> (at most 6 months later), and click <strong>Save Schedule</strong> one time.</li>
+<li><strong>Shifts saved on the wrong day:</strong> go to the current week with the arrows, click the shift, click <strong>Delete Schedule</strong>, and add it again with the right date.</li>
+</ul>
+<h3 id="a14-lunch-must-fall-within-the-shift">"Lunch must fall within the shift"</h3>
+<p>A message such as "Lunch (2:15 AM – 9:30 AM) must fall within the shift (8:00 AM – 1:00 PM)." means that the break starts before the shift or ends after it. Look at AM and PM first.</p>
+<h2 id="a14-questions-about-adding-shifts-this-article-does-not-answer">Questions about adding shifts this article does not answer</h2>
+<ul>
+<li>Can a shift be added in the staff app? "Calendar: where each Calendar page is in the staff app" explains it.</li>
+</ul>
+</body>
+</html>

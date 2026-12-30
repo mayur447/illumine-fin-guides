@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: what changes where when you add, change or delete something</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a26-calendar-what-changes-where-when-you-add-change-or-delete-something">Calendar: what changes where when you add, change or delete something</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: One table per Calendar page: which records an action changes, what parents see, and what stays the same<br /> See also: Calendar: before you click, Calendar actions you can't undo; Calendar: staff holidays and school holidays are two lists</p>
+<p>Use this article to see what else changes when you add, change or delete something under <strong>Calendar</strong>, and what does not. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a26-customer-questions-about-effects-of-calendar-changes">Customer questions about effects of Calendar changes</h2>
+<p>School staff ask these questions about the effects of Calendar changes:</p>
+<ul>
+<li>"If I add a holiday, do the shifts go away?"</li>
+<li>"When I change a date, does it go to parents automatically?"</li>
+<li>"Does deleting a shift delete the hours she worked?"</li>
+<li>"If I archive a food, what happens to the menu?"</li>
+<li>"Does a holiday change the invoices?"</li>
+</ul>
+<h2 id="a26-short-answer-about-effects-of-calendar-changes">Short answer about effects of Calendar changes</h2>
+<p>A change on one <strong>Calendar</strong> page stays on that page, with a few exceptions. A <strong>Holiday</strong> entry on the <strong>School Calendar</strong> also counts for prorated invoices, a staff holiday also closes tour times and protects leave days, and a planned menu also fills the <strong>Food</strong> post. No Calendar action changes attendance or worked hours.</p>
+<h2 id="a26-who-can-use-this-overview-of-calendar-changes">Who can use this overview of Calendar changes</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the Illumine website who add or change records under <strong>Calendar</strong>.</li>
+</ul>
+<h2 id="a26-how-calendar-changes-work">How Calendar changes work</h2>
+<p>Each Calendar page has its own records. Other pages read some of these records, for example invoices read the <strong>Holiday</strong> entries. When a page reads a record, it uses the state at that moment, so an invoice that is already created doesn't change after a new holiday, and an upcoming invoice, which isn't created yet, can. A normal full invoice doesn't depend on holidays. Staff leave is different: a staff holiday that is added or deleted later changes the leave days at once, also for approved leave.</p>
+<h2 id="a26-how-a-calendar-change-works-from-start-to-finish">How a Calendar change works from start to finish</h2>
+<p>A change under <strong>Calendar</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>Staff save the change.</strong> The record changes at once on its own page.</li>
+<li><strong>Parents see it if the record is for them.</strong> Entries, room plans and menus are in the parent app at once. Shifts, staff holidays and birthday lists are not.</li>
+<li><strong>Parents get an alert in one case.</strong> That is a <strong>School Calendar</strong> entry with <strong>Send notification to parents</strong> ticked.</li>
+<li><strong>Pages that read the record use it from then on.</strong> Example: the next prorated invoice leaves out the new holiday.</li>
+<li><strong>Other Calendar pages stay as they are.</strong> Staff change them by hand.</li>
+</ol>
+<h2 id="a26-how-schools-describe-surprises-after-a-calendar-change-and-what-each-one-means">How schools describe surprises after a Calendar change, and what each one means</h2>
+<p>Schools use their own words for unexpected effects:</p>
+<ul>
+<li><strong>"I added the holiday and nothing else moved":</strong> that is how it works. Shifts, routines and menus need their own change.</li>
+<li><strong>"The holiday changed an upcoming invoice":</strong> it is a prorated first or last invoice, which leaves out holidays of the child's room.</li>
+<li><strong>"We closed for a week and the invoices are the same":</strong> a full invoice is not lowered by a holiday. Edit the invoice or add credit if you want to give money back.</li>
+<li><strong>"I deleted the shift and her hours are still there":</strong> worked hours come from check-ins.</li>
+<li><strong>"I archived the food and lunch is empty next week":</strong> archiving removes the food from menus after today.</li>
+<li><strong>"I changed the template, not the menu":</strong> a template and the weeks it filled are separate.</li>
+</ul>
+<h2 id="a26-how-calendar-changes-connect-to-other-parts-of-illumine">How Calendar changes connect to other parts of Illumine</h2>
+<p>These rules show which Calendar records other features read:</p>
+<ul>
+<li><strong>Tuition &amp; Billing reads School Calendar:</strong> <strong>Holiday</strong> entries of the child's room are left out of prorated first and last invoices that aren't created yet.</li>
+<li><strong>Attendance reads Staff Holidays:</strong> days on the <strong>Holiday Calendar</strong> and weekend days don't use up staff leave.</li>
+<li><strong>Tour Management reads Staff Holidays:</strong> tour times close on these days, unless the tour calendar allows appointments on staff holidays.</li>
+<li><strong>Parent Communication reads Meal Planner:</strong> the <strong>Menu</strong> in a <strong>Food</strong> post is the planned meal of the room and day.</li>
+<li><strong>The parent app reads three pages:</strong> <strong>School Calendar</strong>, <strong>Student Schedule</strong> and <strong>Meal Planner</strong>.</li>
+</ul>
+<h2 id="a26-what-changes-when-you-change-the-school-calendar">What changes when you change the School Calendar</h2>
+<p>The table below shows the effect of each action on the <strong>School Calendar</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Parents</th>
+<th>Invoices</th>
+<th>What stays the same</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Add a <strong>Holiday</strong></td>
+<td>See it in the chosen rooms; an alert if the box is ticked</td>
+<td>New prorated invoices leave out the day</td>
+<td>Shifts, routines, menus, staff holidays, tours, attendance</td>
+</tr>
+<tr class="even">
+<td>Add an <strong>Event</strong> or <strong>Important Date</strong></td>
+<td>The same</td>
+<td>No change</td>
+<td>The same</td>
+</tr>
+<tr class="odd">
+<td>Move an entry</td>
+<td>See the new date; an alert if the box is ticked</td>
+<td>Prorated invoices created later use the new date</td>
+<td>Copies in Google, Outlook or Apple Calendar</td>
+</tr>
+<tr class="even">
+<td>Tick <strong>Staff Only</strong></td>
+<td>No longer see it</td>
+<td>No change</td>
+<td>Staff still see it</td>
+</tr>
+<tr class="odd">
+<td>Delete an entry</td>
+<td>No longer see it, and get no alert</td>
+<td>Prorated invoices created later count the day</td>
+<td>Invoices that exist</td>
+</tr>
+<tr class="even">
+<td>Create a new room</td>
+<td>Families of the new room see no older entries</td>
+<td>No change</td>
+<td>Older entries keep their rooms</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a26-what-changes-when-you-change-staff-holidays">What changes when you change Staff Holidays</h2>
+<p>The table below shows what a change on <strong>Staff Holidays</strong> does:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>What changes</th>
+<th>What stays the same</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Add a day on <strong>Holiday Calendar</strong></td>
+<td>Leave over this day uses fewer days, also approved leave; tour times close</td>
+<td>Shifts, booked tours, the <strong>School Calendar</strong>, invoices, what parents see</td>
+</tr>
+<tr class="even">
+<td>Delete a day on <strong>Holiday Calendar</strong></td>
+<td>Leave over this day uses the day again</td>
+<td>Shifts and the <strong>School Calendar</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="a26-what-changes-when-you-change-student-schedule">What changes when you change Student Schedule</h2>
+<p>The table below shows the effect of each action on <strong>Student Schedule</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>Parents</th>
+<th>What stays the same</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Add an item</td>
+<td>See it on the <strong>Schedule</strong> page of the room, without an alert</td>
+<td>Shifts, menus, attendance</td>
+</tr>
+<tr class="even">
+<td>Change one day</td>
+<td>See the new plan of that day</td>
+<td>The other days of the series</td>
+</tr>
+<tr class="odd">
+<td>Change multiple days</td>
+<td>See the new plan</td>
+<td>The weekdays of the series</td>
+</tr>
+<tr class="even">
+<td>Delete a <strong>Food</strong> item</td>
+<td>No longer see it on <strong>Schedule</strong></td>
+<td>The menu in <strong>Meal Planner</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="a26-what-changes-when-you-change-staff-schedule">What changes when you change Staff Schedule</h2>
+<p>The table below shows the effect of each action on <strong>Staff Schedule</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>What changes</th>
+<th>What stays the same</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Add or change a shift</td>
+<td>The plan and the scheduled hours</td>
+<td>Check-ins, worked hours, the <strong>Late</strong> tag, tour times</td>
+</tr>
+<tr class="even">
+<td>Delete a shift</td>
+<td>The plan and the scheduled hours</td>
+<td>Check-ins, timecards, tours of the person</td>
+</tr>
+<tr class="odd">
+<td>Approve a transfer</td>
+<td>The shift is on the colleague's row</td>
+<td>The hours already worked</td>
+</tr>
+<tr class="even">
+<td>Approve a cancellation</td>
+<td>The shift is deleted</td>
+<td>The leave balance</td>
+</tr>
+<tr class="odd">
+<td>Remove a kind of break</td>
+<td>It can't be chosen for new shifts</td>
+<td>Breaks on existing shifts</td>
+</tr>
+<tr class="even">
+<td>Approve a leave in <strong>Attendance</strong></td>
+<td><strong>TIME OFF</strong> shows on the row</td>
+<td>The shift stays and counts</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a26-what-changes-when-you-change-meal-planner">What changes when you change Meal Planner</h2>
+<p>The table below shows the effect of each action in <strong>Meal Planner</strong>:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Action</th>
+<th>What changes</th>
+<th>What stays the same</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Plan a meal</td>
+<td>Parents see it, the <strong>Food</strong> post offers it, and it can be recorded</td>
+<td>Other rooms and weeks</td>
+</tr>
+<tr class="even">
+<td>Clear a week or month</td>
+<td>The menu of the chosen rooms is empty</td>
+<td>Templates, foods, and meals that were already recorded or claimed</td>
+</tr>
+<tr class="odd">
+<td>Change a template</td>
+<td>The template</td>
+<td>Weeks filled with it before</td>
+</tr>
+<tr class="even">
+<td>Archive a food</td>
+<td>It leaves menus after today, templates, and its combos are archived</td>
+<td>Menus of today and earlier</td>
+</tr>
+<tr class="odd">
+<td>Restore a food</td>
+<td>It can be used again, and its combos come back</td>
+<td>Future menus and templates stay without it</td>
+</tr>
+<tr class="even">
+<td>Tick a meal as served</td>
+<td>It can be claimed, and it counts in the reports</td>
+<td><strong>Food</strong> posts to parents</td>
+</tr>
+<tr class="odd">
+<td>Claim a meal</td>
+<td>It is locked on <strong>Record Meals Served</strong> and counts as claimed</td>
+<td>Invoices of the family</td>
+</tr>
+<tr class="even">
+<td>Change a child's <strong>Food Program</strong></td>
+<td>The claim is allowed or blocked, and the rate changes</td>
+<td>The meals that were served</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a26-limits-of-calendar-changes-and-workarounds">Limits of Calendar changes and workarounds</h2>
+<ul>
+<li>There is no button that clears a closed day on all pages. "Calendar: staff holidays and school holidays are two lists" has the steps.</li>
+<li>A change in one center doesn't change the other centers. "Calendar: use the Calendar pages with several centers" explains it.</li>
+</ul>
+<h2 id="a26-when-a-calendar-change-has-an-effect-you-didnt-expect">When a Calendar change has an effect you didn't expect</h2>
+<h3 id="a26-an-invoice-changed-after-i-added-a-holiday">"An invoice changed after I added a holiday"</h3>
+<p>An upcoming invoice that changed after a <strong>Holiday</strong> entry is a first or last invoice of a tuition plan that prorates. Holidays are left out of the count, so the day is no longer charged for a child who starts or ends in that period. Invoices that are already created stay the same. If the day should be charged, change the entry from <strong>Holiday</strong> to <strong>Event</strong> or <strong>Important Date</strong>.</p>
+<h2 id="a26-questions-about-effects-of-calendar-changes-this-article-does-not-answer">Questions about effects of Calendar changes this article does not answer</h2>
+<ul>
+<li>How is the prorated amount worked out? "Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period" explains it.</li>
+</ul>
+</body>
+</html>

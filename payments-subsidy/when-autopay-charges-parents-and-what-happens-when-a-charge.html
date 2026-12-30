@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: When AutoPay charges parents, and what happens when a charge fails</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-when-autopay-charges-parents-and-what-happens-when-a-charge-fails">Tuition
+&amp; Billing: When AutoPay charges parents, and what happens when a
+charge fails</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-23</p>
+<p>Owns: when and how AutoPay charges a parent’s saved card or bank
+account, which bills it charges, failed AutoPay charges and retries, and
+what turns AutoPay off</p>
+<p>See also: Tuition &amp; Billing: Parent payment methods, processing
+fees and online payment statuses; Tuition &amp; Billing: When the school
+receives online payments (payouts); Tuition &amp; Billing: Splitting a
+child’s invoices between parents (family billing) and changing the
+primary payer; Tuition &amp; Billing: Online payment settings, the
+Refund Pool, payouts and transaction reports; Parent App: pay online and AutoPay</p>
+<p>Use this article to tell a school when AutoPay will charge a parent,
+which bills it charges, why a bill was or was not charged, and what
+happens after a failed charge. This AutoPay article is for school staff
+in a US school that takes online payments through Illumine. Schools and
+parents also call AutoPay “autopay”, “auto pay”, “automatic payments”,
+“auto-debit” or “recurring payment”.</p>
+<h2 id="customer-questions-about-autopay">Customer questions about
+AutoPay</h2>
+<p>School staff ask these questions about AutoPay:</p>
+<ul>
+<li><p>“When will autopay charge the parent?”</p></li>
+<li><p>“The parent turned on autopay and was charged straight away.
+Why?”</p></li>
+<li><p>“Autopay didn’t charge this invoice. Why?”</p></li>
+<li><p>“Autopay failed. Will it try again?”</p></li>
+<li><p>“Can autopay charge on the 1st of the month, or 3 days before the
+due date?”</p></li>
+<li><p>“A parent can’t turn off autopay. How do I turn it off?”</p></li>
+<li><p>“Mom turned on autopay and got charged for dad’s overdue part
+too. What happened?”</p></li>
+<li><p>“A parent has two children and sees two charges.”</p></li>
+</ul>
+<h2 id="short-answer-about-autopay">Short answer about AutoPay</h2>
+<p>AutoPay charges a parent’s default saved card or bank account on the
+invoice’s due date, in one daily run that starts at 3:30 PM UTC, which
+is the morning of the same day in the US (10:30 AM Eastern or 7:30 AM
+Pacific in winter, one hour later in summer). The run charges every
+unpaid bill that is due that day or earlier, judged in the school’s own
+time zone. If a charge fails, the parent is emailed, AutoPay stays on,
+and the charge is tried again every 2 days, up to 10 times. There is no
+setting to charge a set number of days before the due date; to charge on
+another day, the school changes the invoice’s due date.</p>
+<h2 id="who-can-use-autopay-and-where">Who can use AutoPay and
+where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> parents of a US school with online
+payments, who turn AutoPay on in the Illumine parent app on the page <strong>My Payment Profile</strong> after saving a card or bank account. The page opens with <strong>View</strong> on the <strong>PENDING FEE</strong> card on <strong>Home</strong>, or with <strong>Profile</strong> and then <strong>Invoices</strong>.
+AutoPay is set for each child separately. School staff see whether AutoPay is on for a child on the <strong>Payment Methods</strong> tab of the child’s billing. Go to <strong>Center Management</strong>, click <strong>Students</strong>, click the child’s name, click the <strong>Billing</strong> tab, and click <strong>Payment Methods</strong> in the second row of tabs. The switch <strong>Auto Charge</strong> in the box with the parent's name shows if AutoPay is on for that parent. The tab <strong>Payment Methods</strong> is there only after the parent has saved a card or bank account.</p></li>
+<li><p><strong>School control:</strong> <strong>Do not allow parent to
+disable auto pay</strong> on <strong>Billing</strong> in
+<strong>Settings</strong> stops parents from turning AutoPay off and
+from deleting their default payment method; staff can still turn AutoPay off for that parent on the <strong>Payment Methods</strong> tab of the child’s billing. Go to <strong>Center Management</strong>, click <strong>Students</strong>, click the child’s name, click the <strong>Billing</strong> tab, and click <strong>Payment Methods</strong> in the second row of tabs. In the box with that parent's name, switch <strong>Auto Charge</strong> off. The tab <strong>Payment Methods</strong> is there only after the parent has saved a card or bank account.</p></li>
+<li><p><strong>Does not apply to:</strong> schools without online
+payments, whose <strong>Billing</strong> in <strong>Settings</strong>
+shows “Contact support to configure online payments”; and subsidy or
+agency shares of a bill, which AutoPay never charges.</p></li>
+<li><p><strong>Center or Campus wording for AutoPay:</strong> in a US
+school whose lesson <strong>Framework</strong> is set to Montessori
+(<strong>Lesson Settings</strong> in <strong>Settings</strong>),
+Illumine says “Campus” everywhere it otherwise says “Center” (for
+example <strong>Campus Management</strong> for <strong>Center
+Management</strong> and <strong>Multi-Campus Dashboard</strong> for
+<strong>Multi-Center Dashboard</strong>), including campus pickers,
+messages and report titles. For AutoPay, only those words change: the
+pages, buttons and steps are the same, so a school that sees “Campus”
+follows the same steps.</p></li>
+</ul>
+<h2 id="how-autopay-works">How AutoPay works</h2>
+<p>AutoPay is a daily run that charges parents’ saved payment methods
+for bills that have come due. The rules behind AutoPay are:</p>
+<ul>
+<li><p><strong>Time of the daily AutoPay run:</strong> the run starts at
+3:30 PM UTC every day. In the US that is the morning of the same
+calendar day, so a bill due today is charged this morning. Schools are
+processed one after another, so a school’s charges can land a little
+after the start time.</p></li>
+<li><p><strong>Which bills AutoPay charges:</strong> invoices and debit
+notes that still have an unpaid amount, whose due date is today or
+earlier in the school’s time zone, for children whose status is
+<strong>Active</strong> or <strong>Signed up</strong>. Overdue bills
+that are still unpaid are charged in the same run, so AutoPay catches up
+on older bills too.</p></li>
+<li><p><strong>Which share AutoPay charges:</strong> only the parent’s
+share of each bill. Subsidy and agency shares are never charged by
+AutoPay.</p></li>
+<li><p><strong>Which payment method AutoPay uses:</strong> the parent’s
+payment method marked as default. AutoPay does not try another saved
+method when the default one fails.</p></li>
+<li><p><strong>How AutoPay groups bills:</strong> all due bills of one
+child for one parent are charged together as one charge. A parent with
+two children gets two charges on the same day, one per child, because
+each child’s bills are kept separately.</p></li>
+<li><p><strong>AutoPay with split billing:</strong> each parent is
+charged only their own share, with their own saved method and their own
+AutoPay setting. With family billing off, the whole bill sits with the
+primary payer, and turning on AutoPay can make that parent the primary
+payer; the parent app warns about this.</p></li>
+<li><p><strong>Turning AutoPay on:</strong> when a parent turns AutoPay
+on, any bills already due or overdue are charged straight away. Later
+bills are charged on their due dates.</p></li>
+<li><p><strong>No “days before due” setting:</strong> AutoPay charges
+each bill on its due date, or later if the bill was already overdue when
+AutoPay was turned on; it never charges before the due date. A school
+that wants charges on another day changes the due date (the plan’s
+<strong>Payment Due</strong>, or the invoice’s <strong>Invoice Due
+on</strong>).</p></li>
+</ul>
+<p>The following table gives the start of the daily AutoPay run in each
+US time zone:</p>
+<table>
+<thead>
+<tr><th>US time zone</th><th>Winter (standard time)</th><th>Summer
+(daylight saving time)</th></tr>
+</thead>
+<tbody>
+<tr><td>Eastern (New York)</td><td>10:30 AM</td><td>11:30 AM</td></tr>
+<tr><td>Central (Chicago, Dallas)</td><td>9:30 AM</td><td>10:30 AM</td></tr>
+<tr><td>Mountain (Denver)</td><td>8:30 AM</td><td>9:30 AM</td></tr>
+<tr><td>Arizona (no daylight saving time)</td><td>8:30 AM</td><td>8:30 AM</td></tr>
+<tr><td>Pacific (Los Angeles)</td><td>7:30 AM</td><td>8:30 AM</td></tr>
+<tr><td>Alaska</td><td>6:30 AM</td><td>7:30 AM</td></tr>
+<tr><td>Hawaii (no daylight saving time)</td><td>5:30 AM</td><td>5:30 AM</td></tr>
+</tbody>
+</table>
+<h2 id="how-autopay-works-from-start-to-finish">How AutoPay works from
+start to finish</h2>
+<p>AutoPay follows this chain for every bill.</p>
+<ol type="1">
+<li><p><strong>The parent saves a payment method and turns AutoPay on
+for a child.</strong> Any bills already due or overdue are charged at
+once, so a parent may see a charge the moment AutoPay is turned
+on.</p></li>
+<li><p><strong>A new bill reaches its due date.</strong> Nothing is
+charged before the due date, because AutoPay has no “charge early”
+option.</p></li>
+<li><p><strong>The daily AutoPay run reaches the school.</strong> The
+run starts at 3:30 PM UTC (the US morning) and charges the parent’s
+share of every due bill for that child with the default method. The bill
+shows “Payment processing” for a few minutes, then <strong>PAID</strong>
+when the bank confirms. If the parent paid more than the bill, the extra
+becomes credit balance.</p></li>
+<li><p><strong>If the charge fails, the bill goes back to
+unpaid.</strong> The parent gets a “Payment Failed – Action Required”
+email saying the charge will be retried in 2 days, and the school gets
+an email about the failed payment too. AutoPay stays on, and later runs
+skip the bill until 2 days have passed.</p></li>
+<li><p><strong>AutoPay retries the failed charge every 2 days, up to 10
+times.</strong> The parent can update the card or pay manually at any
+time; paying manually stops the retries for that bill. When a new bill
+for the same child and parent comes due, it joins the group and the
+2-day wait can start again.</p></li>
+<li><p><strong>What AutoPay does not do by itself:</strong> a bank (ACH)
+payment that later bounces is voided and the bill is due again, the
+method is blocked and AutoPay is turned off, so the parent must add a
+new method and turn AutoPay back on. Tuition &amp; Billing: Parent
+payment methods, processing fees and online payment statuses explains
+bank returns.</p></li>
+</ol>
+<h2 id="n27-staff-switch-autopay-on">Can staff switch AutoPay on for a parent, or does the parent have to do it?</h2>
+<p>Both can do it, but only after a card or bank account is saved. The parent adds the card or bank account in the parent app. After that, the parent can turn AutoPay on in the app, or staff can switch it on for one parent and one child on the website:</p>
+<ol>
+<li>Ask the parent first. With AutoPay on, the default card or bank account is charged by itself for unpaid bills.</li>
+<li>Go to <strong>Center Management</strong>.</li>
+<li>Click <strong>Students</strong>, and click the child's name.</li>
+<li>Click the <strong>Billing</strong> tab, and click <strong>Payment Methods</strong> in the second row of tabs.</li>
+<li>In the box with the parent's name, switch on AutoPay. The switch is called <strong>Auto Charge</strong> or <strong>Auto-Pay</strong>.</li>
+</ol>
+<p>The switch is there only when the parent has a saved card or bank account. AutoPay belongs to one child, so do the same on the profile of a brother or sister. No switch turns AutoPay on for all families at once.</p>
+<h2 id="n27-ask-parents-to-set-up-autopay">Remind parents to set up AutoPay or to add a card</h2>
+<p>Illumine has no automatic reminder that asks parents to set up AutoPay. The emails on <strong>Payment Reminders</strong> are about unpaid invoices, but you can add a sentence about AutoPay to their text. To ask only the families who don't use AutoPay:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Billing Dashboard</strong>.</li>
+<li>Find <strong>Autopay Coverage</strong> under <strong>Payments Health</strong> and click <strong>View list</strong>. The card <strong>Missing payment method</strong> lists the families without a card or bank account.</li>
+<li>Write to these families with an announcement or a message. To post an announcement, go to <strong>Parent Communication</strong>, click <strong>Activities</strong>, click <strong>Post Activity</strong>, choose <strong>Announcement</strong>, choose the children and click <strong>Post Now</strong>.</li>
+</ol>
+<p>Tell the parents what to do in the parent app:</p>
+<ol>
+<li>Tap <strong>Profile</strong>.</li>
+<li>Tap <strong>Invoices</strong>.</li>
+<li>Add a card or bank account.</li>
+<li>Switch on <strong>Enable AutoPay</strong>.</li>
+</ol>
+<p>AutoPay belongs to one child. A parent with two children does this for each child.</p>
+<h2 id="how-school-staff-turn-autopay-off-for-one-parent">How school staff turn AutoPay off or cancel it for one parent</h2>
+<p>School staff can cancel AutoPay for a parent on the website, also when the parent can't do it in the app. On the child's <strong>Billing</strong> tab, the switch for AutoPay is called <strong>Auto Charge</strong>. To turn AutoPay off for one parent:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> in the left menu.</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Billing</strong> tab.</li>
+<li>Click <strong>Payment Methods</strong> in the second row of tabs. Each parent has a box there, with the parent's name and the saved bank accounts and credit or debit cards.</li>
+<li>In the box with the right parent's name, switch <strong>Auto Charge</strong> off. If Illumine asks you to confirm, confirm it.</li>
+<li>If the parent pays for more than one child at the school, open <strong>Payment Methods</strong> of each other child too, and check that <strong>Auto Charge</strong> is the way the parent wants it.</li>
+</ol>
+<p>With <strong>Auto Charge</strong> off, AutoPay does not charge the parent's bills on the due date any more. Bills that are open stay open, and the parent pays them by hand. The saved card or bank account stays saved. Turning AutoPay off does not give back money that was already charged.</p>
+<h3 id="stop-autopay-from-charging-one-credit-card-or-bank-account">Stop AutoPay from charging one credit card or bank account, and keep AutoPay on</h3>
+<p><strong>Auto Charge</strong> belongs to the parent, and not to a single credit card or bank account. AutoPay charges only the payment method with the tag <strong>Default</strong>. So a second saved card, for example an AMEX card, is not charged by AutoPay while another method is the default. When the credit card that should not be charged is the default, school staff make another saved method the default:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> in the left menu.</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Billing</strong> tab.</li>
+<li>Click <strong>Payment Methods</strong> in the second row of tabs.</li>
+<li>Click the three-dot menu (⋮) next to the bank account or credit card that AutoPay should use.</li>
+<li>Click <strong>Set as Default</strong>, and confirm.</li>
+</ol>
+<p>Leave <strong>Auto Charge</strong> on. Switching <strong>Auto Charge</strong> off stops AutoPay for all saved cards and bank accounts of that parent. When mother and father both pay, each has an own box and an own <strong>Auto Charge</strong> switch.</p>
+<h3 id="why-staff-cant-turn-autopay-off-for-a-parent">Why staff can't turn AutoPay off for a parent</h3>
+<p>If a staff member can't turn AutoPay off for a parent, check these causes:</p>
+<ul>
+<li><strong>The tab Payment Methods is not there:</strong> no parent of the child has saved a card or bank account, so there is no AutoPay to turn off.</li>
+<li><strong>The staff member may not change it:</strong> the role needs the permission <strong>Configure parent's bank account details</strong>, in the group <strong>Payment</strong> of the area <strong>Billing</strong> on <strong>Access Control</strong>. Deleting a saved card or bank account needs another permission, <strong>Delete parent payment methods</strong>.</li>
+</ul>
+<h3 id="py-remove-bank-details-when-a-child-leaves">How a family's bank details are removed when the child is withdrawn</h3> <p>The order matters when a family leaves and wants the saved card or bank account removed:</p> <ul> <li><strong>Before the child is set to Withdrawn:</strong> the parent can delete the card or bank account in the parent app, on <strong>My Payment Profile</strong>. The parent can't delete the default one when the school has <strong>Do not allow parent to disable auto pay</strong> switched on.</li> <li><strong>After the child is set to Withdrawn:</strong> the parent is signed out of the parent app and can't delete anything there. A staff member whose role has the permission <strong>Delete parent payment methods</strong> removes it for the family. A parent whose other child stays at the school signs in again and can still delete it in the app.</li> <li><strong>No more automatic charges:</strong> AutoPay charges only children who are <strong>Active</strong> or <strong>Signed up</strong>, so a Withdrawn child is not charged, also while the card is still saved.</li> </ul>
+<p>Parents turn AutoPay off themselves in the Illumine parent app, on <strong>My Payment Profile</strong>. They can't do this when the school has <strong>Do not allow parent to disable auto pay</strong> switched on.</p>
+<h2
+id="how-schools-describe-autopay-problems-and-what-each-one-means">How
+schools describe AutoPay problems, and what each one means</h2>
+<p>Schools and parents use their own words for AutoPay.</p>
+<ul>
+<li><p><strong>“Autopay didn’t charge this bill”:</strong> check, in
+this order: has today’s run happened yet (it starts at 3:30 PM UTC, the
+US morning); is the due date today or earlier; is AutoPay on for this
+parent and this child (it is set per child); does the parent have a
+default payment method; was there a failed attempt in the last 2 days;
+has the method been blocked after chargebacks; are the school’s online
+payments paused because the school was made inactive.</p></li>
+<li><p><strong>“I turned on autopay and was charged right
+away”:</strong> turning AutoPay on charges bills that were already due
+or overdue; future bills are charged on their due dates.</p></li>
+<li><p><strong>“Autopay failed” or “the card was declined”:</strong> the
+parent got a “Payment Failed – Action Required” email; AutoPay stays on
+and retries every 2 days, up to 10 times; the parent can update the card
+or pay manually.</p></li>
+<li><p><strong>“I can’t turn off autopay” (parent):</strong> the school
+has <strong>Do not allow parent to disable auto pay</strong> on; school staff can turn AutoPay off for that parent on the <strong>Payment Methods</strong> tab of the child’s billing. Go to <strong>Center Management</strong>, click <strong>Students</strong>, click the child’s name, click the <strong>Billing</strong> tab, and click <strong>Payment Methods</strong> in the second row of tabs. In the box with that parent's name, switch <strong>Auto Charge</strong> off. The tab <strong>Payment Methods</strong> is there only after the parent has saved a card or bank account. The school can also switch the setting off for all parents on <strong>Billing</strong> in <strong>Settings</strong>
+(go to <strong>Settings</strong>, click <strong>Billing</strong>, click
+<strong>Edit</strong>).</p></li>
+<li><p><strong>“Autopay turned itself off”:</strong> the parent receives
+an email that AutoPay was disabled. AutoPay turns off after a chargeback
+or dispute, after a bank (ACH) payment is returned by the bank, or when
+the parent deletes their default or last payment method. A normal card
+decline does not turn it off.</p></li>
+<li><p><strong>“Mom was charged for dad’s part”:</strong> with family
+billing off, the bill sits with the primary payer, and turning on
+AutoPay can make that parent the primary payer, so all due bills are
+charged to that parent. Split billing (Tuition &amp; Billing: Splitting
+a child’s invoices between parents (family billing) and changing the
+primary payer) charges each parent only their share.</p></li>
+<li><p><strong>“Two charges for one parent”:</strong> the parent has two
+children; AutoPay charges each child’s bills separately.</p></li>
+<li><p><strong>“Can autopay run on the 1st, or 3 days before
+due?”:</strong> AutoPay cannot charge before the due date; to charge on
+the 1st, set the bill’s due date to the 1st.</p></li>
+<li><p><strong>“The parent says it’s pending but it shows due for
+us”:</strong> the charge may still be processing; “Payment processing”
+normally changes within a few minutes to <strong>PAID</strong>, or back
+to unpaid if it fails.</p></li>
+<li><strong>“It has said Payment processing for days” (parent):</strong> these words show on the invoice in the parent app while the bank confirms. With a card it takes a few minutes; a bank account payment can take about 5 to 6 business days. The parent should not pay a second time while it shows.</li>
+<li>“The child says <strong>Disabled</strong> but the child is active”: on <strong>Autopay Coverage</strong> of the <strong>Billing Dashboard</strong>, <strong>Enabled</strong> and <strong>Disabled</strong> say if AutoPay is on for the family. <strong>Disabled</strong> means that the parent has not switched AutoPay on. It says nothing about the child’s status.</li>
+</ul>
+<h2 id="how-autopay-connects-to-other-parts-of-illumine">How AutoPay
+connects to other parts of Illumine</h2>
+<p>AutoPay works with other billing features by these rules.</p>
+<ul>
+<li><p><strong>Depends on:</strong> AutoPay needs the school’s online
+payments to be set up and active, and a parent’s saved payment method
+marked as default, so a parent with no saved method is never
+charged.</p></li>
+<li><p><strong>Controls:</strong> the due date on an invoice or debit
+note (set by the tuition plan’s <strong>Payment Due</strong> or edited
+on the invoice) decides the day AutoPay charges that bill.</p></li>
+<li><p><strong>When it changes:</strong> a chargeback, a returned bank
+payment or deleting the default or last payment method turns AutoPay off
+for that parent and child, while a declined card leaves AutoPay on and
+retries every 2 days.</p></li>
+<li><p><strong>When it changes:</strong> making a school inactive stops
+online payments and AutoPay straight away, and the school’s remaining
+online balance is held for 29 days before it is paid out.</p></li>
+<li><p><strong>Where the line is:</strong> AutoPay charges only the
+parent’s share of a bill, so subsidy and agency shares must still be
+paid by the provider and recorded on <strong>Subsidy</strong> in
+<strong>Tuition &amp; Billing</strong>.</p></li>
+<li><strong>Read more:</strong> "Parent App: pay online and AutoPay" explains how a parent switches AutoPay on or off.</li>
+</ul>
+<h2
+id="autopay-settings-what-the-school-chooses-and-what-is-fixed">AutoPay
+settings: what the school chooses and what is fixed</h2>
+<p>The following table shows which AutoPay rules each school chooses and
+which are the same for every US school:</p>
+<table>
+<thead>
+<tr><th>AutoPay rule</th><th>Default</th><th>Can the school change
+it?</th></tr>
+</thead>
+<tbody>
+<tr><td>Parents can turn AutoPay off</td><td>Yes, unless
+<strong>Do not allow parent to disable auto pay</strong> is on</td><td>Yes, on
+<strong>Billing</strong> in <strong>Settings</strong></td></tr>
+<tr><td>Day AutoPay charges</td><td>The bill’s due date</td><td>Only
+by changing the due date</td></tr>
+<tr><td>Time of the daily run</td><td>3:30 PM UTC (US morning)</td><td>No</td></tr>
+<tr><td>Retry after a failed charge</td><td>Every 2 days, up
+to 10 times</td><td>No</td></tr>
+<tr><td>Method charged</td><td>The parent’s default method</td><td>The parent chooses the default</td></tr>
+</tbody>
+</table>
+<p><strong>Billing switched off:</strong> <strong>Switch off Billing across all Programs</strong> stops new invoices only. AutoPay keeps charging invoices that already exist.</p>
+<h2>What a school can customize for payments and subsidy</h2>
+<p>The school decides these parts of payments and subsidy:</p>
+<ul>
+<li><strong>Payment modes for payments that staff record,</strong> such as Cash or Check: <strong>Billing Modes</strong> on <strong>Billing</strong> in <strong>Settings</strong>.</li>
+<li><strong>Whether parents can turn AutoPay off:</strong> <strong>Do not allow parent to disable auto pay</strong> on the same page.</li>
+<li><strong>Whether a refund includes the processing fee:</strong> <strong>Refund processing fee to parents</strong> on the same page.</li>
+<li><strong>Names of subsidy providers and financial aid:</strong> typed by the school when it adds them.</li>
+<li><strong>Prefix and counter of receipts:</strong> <strong>Invoice Receipt Prefix</strong> and <strong>Receipt Counter</strong> on <strong>Billing</strong> in <strong>Settings</strong>.</li>
+<li><strong>Which staff can record, void or refund payments:</strong> <strong>Access Control</strong> in <strong>Settings</strong>.</li>
+</ul>
+<p>Fixed for every school: the names of the payment statuses and the messages of the bank.</p>
+<h2 id="how-autopay-works-with-credit-balance">How AutoPay works with credit balance</h2>
+<p>AutoPay charges only what is still unpaid on a bill on its due date, so credit lowers an AutoPay charge only when the credit has been used on that bill before the charge.</p>
+<ul>
+<li><p><strong>Credit used when the bill is created:</strong> this happens when <strong>Auto-settle invoices with available credit</strong> is on for the child’s tuition plan, or <strong>Always settle invoice with available credit</strong> is ticked on <strong>Create Invoice</strong>. AutoPay then charges the rest. Example: a $200 bill for a child with $60 of credit is created with $140 left, so AutoPay charges $140. A bill that credit covers in full leaves nothing to charge.</p></li>
+<li><p><strong>Credit added after the bill was created:</strong> the bill does not take it by itself. Staff use it before the due date: open the bill's <strong>Record Payment</strong>, tick <strong>Use credit</strong> and click <strong>Record Payment</strong> to save. Without this, the card or bank account is charged the full unpaid amount and the credit stays on the account. A parent can't do this step: the parent app has no button that uses credit on a bill. When a parent asks, only the school can use the credit, so the parent asks the school office to use it for the open bill, before the due date when AutoPay is on.</p></li>
+<li><p><strong>Credit of a brother or sister:</strong> credit belongs to one child, so it does not lower the AutoPay charge of another child.</p></li>
+</ul>
+<h2 id="g2-bank-other-name">How a parent pays from another person's bank account, or changes the name on a saved account</h2>
+<p>When payments should come from another account, for example from the account of a wife or husband, or from the same account under another name, save it as a new payment method and remove the old one in the parent app:</p>
+<ol>
+<li>Tap <strong>Home</strong>, and tap <strong>View</strong> on the <strong>PENDING FEE</strong> card. When the card isn't there, tap <strong>Profile</strong> and then <strong>Invoices</strong>.</li>
+<li>Add the new bank account or card with the details and the name of its owner.</li>
+<li>Make the new account the default.</li>
+<li>Remove the old account.</li>
+<li>Check that <strong>Enable AutoPay</strong> is still on, if you use it.</li>
+</ol>
+<p>When the invoice itself should be in the name of the other parent, the school changes the primary payer or splits the invoices between both parents.</p>
+<h2 id="autopay-limits-and-workarounds">AutoPay limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Run Payment charges one invoice now:</strong> staff can
+charge the primary payer’s saved payment method for a single invoice
+straight away with <strong>Run Payment</strong>, instead of waiting for
+the daily AutoPay run; it is tied to the primary payer’s
+account.</p></li>
+<li><p><strong>AutoPay charges once a day, starting at 3:30 PM
+UTC;</strong> a bill due today is not charged before that run. A parent
+who wants to pay earlier pays manually in the parent app.</p></li>
+<li><p><strong>AutoPay retries a failed charge every 2 days, up to 10
+times;</strong> after the 10th failed try the bill stays unpaid until
+the parent pays manually or updates the method.</p></li>
+<li><p><strong>AutoPay has no “days before due” option;</strong> change
+the due date instead.</p></li>
+<li><p><strong>AutoPay charges each child separately;</strong> a parent
+with several children sees one charge per child.</p></li>
+<li><p><strong>AutoPay never charges subsidy or agency
+shares.</strong></p></li>
+</ul>
+<h2 id="when-autopay-doesnt-work-as-expected">When AutoPay doesn’t work
+as expected</h2>
+<h3 id="autopay-charged-the-parent-on-the-wrong-day">“Autopay charged
+the parent on the wrong day”</h3>
+<p>An AutoPay charge on an unexpected day usually means the bill’s due
+date was earlier than the parent expected, or AutoPay was just turned on
+and charged bills already due. AutoPay charges on the due date judged in
+the school’s time zone, so check the invoice’s due date on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>.</p>
+<h3 id="autopay-keeps-failing">“Autopay keeps failing”</h3>
+<p>A repeated AutoPay failure means the parent’s default method keeps
+being declined. The parent receives a “Payment Failed – Action Required”
+email each time; they should update the card or bank in the parent app
+or pay manually, which stops the retries for that bill.</p>
+<h2 id="questions-about-autopay-this-article-does-not-answer">Questions
+about AutoPay this article does not answer</h2>
+<ul>
+<li><p>Which permission lets staff turn AutoPay off for a parent on the
+child’s billing page?</p></li>
+<li><p>What are the steps for <strong>Run Payment</strong>, the staff
+option that charges a parent’s saved method for one invoice straight
+away?</p></li>
+</ul>
+</body>
+</html>

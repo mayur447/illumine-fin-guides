@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Programs: How Programs connect to rooms, attendance and other pages</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="programs-how-programs-connect-to-rooms-attendance-and-other-pages">Programs:
+How Programs connect to rooms, attendance and other pages</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-17</p>
+<p>Owns: how a program depends on rooms, the three capacity and age
+numbers that are easy to confuse, how programs decide who is Pending or
+Not Scheduled in attendance, and which other pages have no documented
+link to programs</p>
+<p>See also: Programs: Check Availability, and why program capacity and room capacity differ; Programs: Problems with enrollment, attendance status and missing children; Attendance: settings that change how attendance works</p>
+<p>Use this article to explain how programs relate to rooms, to
+attendance (Pending and Not Scheduled) and to other menus. This article
+is for school staff who use the Illumine website in a US school.</p>
+<h2
+id="customer-questions-about-how-programs-connect-to-rooms-and-attendance">Customer
+questions about how Programs connect to rooms and attendance</h2>
+<p>School staff ask these questions about how Programs connect to rooms
+and attendance:</p>
+<ul>
+<li>"The child shows Not Scheduled on attendance."</li>
+<li>"The child shows Pending on attendance."</li>
+<li>"Why is my room not offered when I create a program?"</li>
+<li>"Why does the program show 46 free seats when the room holds
+8?"</li>
+<li>"Does the calendar affect programs?"</li>
+<li><strong>Read more:</strong> "Attendance: settings that change how attendance works" explains the settings that change how attendance works.</li>
+</ul>
+<h2
+id="short-answer-about-how-programs-connect-to-rooms-and-attendance">Short
+answer about how Programs connect to rooms and attendance</h2>
+<p>A program cannot exist without at least one room, and rooms are added
+on the <strong>Rooms</strong> page in <strong>Center
+Management</strong>. Room capacity and program capacity are two separate
+numbers. A child is expected in attendance only on the weekdays the
+child is enrolled in a program. With <strong>Enable Program Based
+Attendance</strong> on, a child with no program that weekday shows Not
+Scheduled, not Pending.</p>
+<h2 id="who-can-use-the-pages-that-connect-to-programs-and-where">Who
+can use the pages that connect to Programs and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website in
+a US school who can open <strong>Center Management</strong>,
+<strong>Attendance</strong> and <strong>Settings</strong>.</li>
+<li><strong>Does not apply to:</strong> Calendar, Tour Management, Parent
+Communication and Messages, which have no documented link to
+programs.</li>
+</ul>
+<h2 id="how-programs-depend-on-rooms">How Programs depend on rooms</h2>
+<p>A program cannot exist without at least one room.</p>
+<ul>
+<li>The <strong>Rooms</strong> field of the Add Program wizard only
+offers rooms that already exist.</li>
+<li>A missing room must first be added on the <strong>Rooms</strong>
+page in <strong>Center Management</strong>, with <strong>+ Add
+Room</strong>.</li>
+</ul>
+<p>To add a missing room:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong>.</li>
+<li>Click <strong>Rooms</strong>.</li>
+<li>Click <strong>+ Add Room</strong>. The Add Room form opens.</li>
+<li>Type the <strong>Name</strong> and the <strong>Capacity</strong>.
+Both are required. A room name with special characters, such as
+brackets, is refused with the message "Room name can't contain special
+characters".</li>
+<li>Click <strong>Submit</strong>. The message "Room added" shows, and
+the room appears in the list.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/151-rooms-page.jpg"
+alt="The Rooms page in Center Management" /></p>
+<p>Screenshot: This shows the <strong>Rooms</strong> page in
+<strong>Center Management</strong>, with one row per room.</p>
+<ul>
+<li>The Rooms page lists each room with the columns
+<strong>Rooms</strong>, <strong>Students</strong> (active and total),
+<strong>Staff</strong> (active and total), <strong>Capacity</strong> and
+<strong>Age Range</strong>.</li>
+<li>The Add Room form has <strong>Name</strong>,
+<strong>Capacity</strong>, <strong>Over Capacity</strong>, <strong>Min.
+Age</strong>, <strong>Max. Age</strong> and "Who can access this room"
+(<strong>By role</strong> or <strong>Specific staff</strong>). It reads
+"Super admins and you always have access." The buttons are
+<strong>Cancel</strong> and <strong>Submit</strong>.</li>
+<li>Each room has a three-dot menu (⋮) in the <strong>Actions</strong>
+column, with <strong>Edit Room</strong> and <strong>Delete
+Room</strong>.</li>
+<li><strong>Delete Room</strong> opens a dialog titled "Delete
+Classroom". It asks "Select room to transfer Student" and "Select room
+to transfer Staff". The staff room is required when the room has staff.
+<strong>Delete Room</strong> stays greyed out until it is chosen. After
+<strong>Delete Room</strong>, the message "Room deleted successfully"
+shows.</li>
+<li>Example: in the demo account the rooms are Demo Room (capacity 100),
+Infant Room (8, age 0y 0m to 1y 6m), Preschool Room (20, 2y 6m to 5y
+0m), Primary Room (10, 3y 0m to 6y 0m) and Toddler Room (12, 1y 6m to 2y
+6m).</li>
+</ul>
+<h2
+id="room-capacity-program-capacity-and-age-range-three-numbers-that-are-easy-to-confuse">Room
+capacity, program capacity and age range: three numbers that are easy to
+confuse</h2>
+<ul>
+<li><strong>Room capacity</strong> is on the Rooms page. It is how many
+children the room holds.</li>
+<li><strong>Program capacity</strong> is on the program's
+<strong>Overview</strong> tab. Its default is 50. It is the program's
+own maximum.</li>
+<li>The Capacity Planner on the Program Dashboard shows free seats
+against the program's number. Example: Infant Care shows 46 free seats
+with 4 enrolled and capacity 50, even though the Infant Room itself
+holds only 8.</li>
+<li><strong>Age Range</strong> of a room (on the Rooms page) and
+<strong>Age Range</strong> of a program (on the program's Overview tab)
+are two separate settings.</li>
+</ul>
+<h2
+id="a-program-with-several-rooms-and-the-room-field-on-a-childs-profile">A
+program with several rooms, and the Room field on a child's profile</h2>
+<ul>
+<li>A program can use several rooms. Example: Winter Camp in the demo
+account uses Primary, Toddler and one more room.</li>
+<li>Each enrolled child is placed in one of those rooms. The room shows
+in the <strong>Room</strong> column of the program's
+<strong>Students</strong> tab and on the child's
+<strong>Programs</strong> tab.</li>
+<li>The <strong>Room</strong> field on the child's profile lists the
+rooms the child is in. Example: Aadhya Menon shows "Preschool Room,
+Toddler Room", the same rooms as her Preschool and Winter Camp
+programs.</li>
+<li>The Room field on the child's profile can also be edited by hand. It
+does not always follow the programs.</li>
+</ul>
+<h2
+id="how-programs-decide-who-is-pending-or-not-scheduled-in-attendance">How
+Programs decide who is Pending or Not Scheduled in attendance</h2>
+<p>The <strong>Attendance</strong> menu has Student Attendance, Staff
+Attendance, Student Staff Ratio, Attendance Forecast and Kinder
+Connect.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/160-student-attendance-page.jpg"
+alt="The Student Attendance page" /></p>
+<p>Screenshot: This shows the <strong>Student Attendance</strong> page
+in the <strong>Attendance</strong> menu.</p>
+<ul>
+<li><strong>Student Attendance</strong> has a date, a
+<strong>Room</strong> filter, a <strong>Groups</strong> filter and an
+<strong>All Programs</strong> filter.</li>
+<li>It has the summary cards <strong>All Students</strong>,
+<strong>Pending</strong>, <strong>Check In</strong>, <strong>Check
+Out</strong>, <strong>Absent</strong> and <strong>Not
+Scheduled</strong>.</li>
+<li>It has a table with <strong>Check In</strong>, <strong>Check
+Out</strong> and <strong>Mark Absent</strong> buttons.</li>
+<li>Example: on 12/17/2026 the Primary Room in the demo account showed 8
+students, all Pending. They are enrolled for that weekday in a program
+and had not been checked in yet.</li>
+</ul>
+<p><img
+src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/161-program-based-attendance-switch-in-settings.jpg"
+alt="The Enable Program Based Attendance switch in Settings" /></p>
+<p>Screenshot: This shows the <strong>Enable Program Based
+Attendance</strong> switch on the <strong>Attendance</strong> page in
+<strong>Settings</strong>.</p>
+<ul>
+<li>The switch <strong>Enable Program Based Attendance</strong> is on
+the <strong>Attendance</strong> page in <strong>Settings</strong>. It is
+under Attendance Access Control, in the Student column.</li>
+<li>Example: the switch was <strong>on</strong> in the demo
+account.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/162-student-attendance-tab.jpg"
+alt="The Attendance tab on a child&#39;s profile" /></p>
+<p>Screenshot: This shows the <strong>Attendance</strong> tab on a
+child's profile.</p>
+<ul>
+<li>The child's own <strong>Attendance</strong> tab shows Attendance %,
+Days Present, Days Absent and Time Off Count for a chosen month.</li>
+<li>It has a record table with Date, Room, Check In, Check Out, Marked
+Absent and Time Off.</li>
+<li>A month with nothing says "No attendance record found".</li>
+</ul>
+<h2 id="how-a-childs-program-days-set-who-is-expected-in-attendance">How
+a child's program days set who is expected in attendance</h2>
+<p>These rules explain who is expected on a day.</p>
+<ul>
+<li>A child is expected only on the weekdays the child is enrolled in a
+program.</li>
+<li>A child enrolled for today's weekday shows as Pending on the
+<strong>Student Attendance</strong> page until the child is checked
+in.</li>
+<li>With <strong>Enable Program Based Attendance</strong> on, a child
+who has no program that weekday shows as Not Scheduled, not
+Pending.</li>
+<li>To change when a child is expected, change the child's days with
+<strong>Edit Enrollment</strong>.</li>
+<li>The program's <strong>Attendance Forecast</strong> tab predicts the
+same numbers ahead of time.</li>
+<li>"Students without program" means active children who are in no
+active program.</li>
+</ul>
+<p>To change a child's days with Edit Enrollment:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program</strong>.</li>
+<li>Click the program's name.</li>
+<li>Click the three-dot menu (⋮) on the child's row on the
+<strong>Students</strong> tab.</li>
+<li>Click <strong>Edit Enrollment</strong>.</li>
+<li>Change the <strong>Days</strong> and click <strong>Save
+Changes</strong>.</li>
+</ol>
+<h2>A child comes only on Monday, Wednesday and Friday</h2>
+<p>A child doesn't need an own program for fewer days. The program can run from Monday to Friday, and the child's enrollment has only the days the child comes:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program</strong>.</li>
+<li>Click the program's name.</li>
+<li>Click the three-dot menu (⋮) on the child's row on the tab <strong>Students</strong>, and click <strong>Edit Enrollment</strong>. For a new child, click <strong>+ Enroll Students</strong> instead.</li>
+<li>Under the days, leave only Monday, Wednesday and Friday chosen.</li>
+<li>Check the tuition plan. The price doesn't change with the days, so choose the plan for 3 days if your school has one.</li>
+<li>Save it.</li>
+</ol>
+<p>The child is then expected in attendance on these three days only. If a day can't be chosen, look at <strong>Min/Max Days per Student</strong> and at the days of the program on the tab <strong>Overview</strong>.</p>
+<h2
+id="how-the-link-between-programs-rooms-and-attendance-works-from-start-to-finish">How
+the link between Programs, rooms and attendance works from start to
+finish</h2>
+<p>Programs, rooms and attendance follow the same chain for every
+child.</p>
+<ol type="1">
+<li><strong>The school creates a room.</strong> The room has its own
+capacity and age range on the <strong>Rooms</strong> page.</li>
+<li><strong>The school creates a program that uses the room.</strong>
+The program has its own capacity and its own age range.</li>
+<li><strong>The school enrolls a child with days and a room.</strong>
+The room shows on the program's <strong>Students</strong> tab and on the
+child's <strong>Programs</strong> tab.</li>
+<li><strong>The child is expected on the enrolled days.</strong> On
+those days the child shows as Pending on the <strong>Student
+Attendance</strong> page until the child is checked in.</li>
+<li><strong>On other days the child is not expected.</strong> With
+<strong>Enable Program Based Attendance</strong> on, the child shows Not
+Scheduled on a weekday with no program.</li>
+<li><strong>The days are changed on the enrollment.</strong> To change
+when a child is expected, change the child's <strong>Days</strong> with
+<strong>Edit Enrollment</strong>.</li>
+</ol>
+<h2
+id="how-schools-describe-problems-between-programs-rooms-and-attendance-and-what-each-one-means">How
+schools describe problems between Programs, rooms and attendance, and
+what each one means</h2>
+<p>Schools use their own words for these links. Each line gives the
+meaning and the fix.</p>
+<ul>
+<li><strong>"The child is not on the attendance list today", "she shows
+not scheduled":</strong> the child has no program on that weekday. Check
+the child's <strong>Days</strong> in <strong>Edit
+Enrollment</strong>.</li>
+<li><strong>"Everyone shows Pending":</strong> the children are enrolled
+for that weekday and are not checked in yet. This is normal.</li>
+<li><strong>"The room on the profile is wrong":</strong> the
+<strong>Room</strong> field on the child's profile can be edited by hand
+and does not always follow the programs.</li>
+<li><strong>"My room is missing in the program":</strong> add the room
+first with <strong>+ Add Room</strong> on the <strong>Rooms</strong>
+page in <strong>Center Management</strong>.</li>
+<li><strong>"Two different capacity numbers":</strong> room capacity is
+on the Rooms page, and program capacity is on the program's
+<strong>Overview</strong> tab.</li>
+</ul>
+<h2 id="how-programs-connect-to-other-parts-of-illumine">How Programs
+connect to other parts of Illumine</h2>
+<p>These rules show how Programs work with rooms, attendance and other
+pages of Illumine.</p>
+<ul>
+<li><strong>Depends on:</strong> a program depends on rooms, and the
+<strong>Rooms</strong> field of the Add Program wizard only offers rooms
+that already exist.</li>
+<li><strong>Controls:</strong> a child's enrolled days in a program
+control who is Pending or Not Scheduled on the <strong>Student
+Attendance</strong> page.</li>
+<li><strong>When it changes:</strong> removing a room that is linked to
+a child's program asks the user to pick a substitute room.</li>
+<li><strong>Where the line is:</strong> the age range of a room and the
+age range of a program are two separate settings, so changing one does
+not change the other.</li>
+<li><strong>Works with the parent app:</strong> when a child changes room, the calendar, the schedule and the menu in the Illumine parent app follow the new room.</li>
+<li><strong>Works with Inquiries:</strong> an inquiry can name the program a family wants, but the child is not enrolled by it. Staff create the student from the inquiry and then add the child to the program. "Inquiries: How do I admit a child and create the student?" explains the steps.</li>
+</ul>
+<h2 id="points-about-rooms-from-the-illumine-help-center">More facts about rooms</h2> 
+<ul>
+<li>Removing a room that is linked to a child's program asks the user to
+pick a substitute room.</li>
+<li>Check Availability counts free seats against the room's capacity, so
+set real limits on the room.</li>
+</ul>
+<h2 id="other-pages-and-programs">Other pages and Programs</h2>
+<ul>
+<li>Holidays on the School Calendar are not counted when a plan prorates
+the first or last invoice.</li>
+<li>Messages and Parent Communication go by the child's room and status and
+not by the program: a teacher writes to the families of the rooms the
+teacher has access to, and new posts can be made for Active children.
+A broadcast can be filtered by room and status.</li>
+<li>Tour Management does not enroll a child in a program. After a tour,
+staff create the student from the inquiry and then enroll the child.</li>
+</ul>
+<h2
+id="questions-about-how-programs-connect-to-other-pages-this-article-does-not-answer">Questions
+about how Programs connect to other pages this article does not
+answer</h2>
+<ul>
+<li>Can a calendar event be made for one program?</li>
+</ul>
+</body>
+</html>

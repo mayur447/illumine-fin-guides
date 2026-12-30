@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Reading the Billing Dashboard</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="tuition-billing-reading-the-billing-dashboard">Tuition &amp;
+Billing: Reading the Billing Dashboard</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: what each number, section, filter and list on the
+<strong>Billing Dashboard</strong> means and how to use it</p>
+<p>See also: Tuition &amp; Billing: What each page in the Tuition &amp;
+Billing menu is for; Tuition &amp; Billing: Asking the Billing Agent
+about billing data; Tuition &amp; Billing: Finding invoices and reading
+invoice statuses</p>
+<p>Use this article to read the <strong>Billing Dashboard</strong>: see
+how much was billed and collected in a month, how much is overdue, which
+invoices are scheduled next, and which students need billing attention
+(no payment method, no program, no invoice). This Billing Dashboard
+article is for school staff who use the Illumine website in a US
+school.</p>
+<h2 id="customer-questions-about-the-billing-dashboard">Customer
+questions about the Billing Dashboard</h2>
+<p>School staff ask these questions about the <strong>Billing
+Dashboard</strong>:</p>
+<ul>
+<li><p>“How much did we bill and collect this month?”</p></li>
+<li><p>“Why don’t collections match the payments recorded this
+month?”</p></li>
+<li><p>“Which families don’t have a card or bank on file?”</p></li>
+<li><p>“Which children have no invoice?”</p></li>
+<li><p>“What is the difference between overdue and
+outstanding?”</p></li>
+<li><p>“Can I see totals per program?”</p></li>
+</ul>
+<h2 id="short-answer-about-the-billing-dashboard">Short answer about the
+Billing Dashboard</h2>
+<p>The <strong>Billing Dashboard</strong> is at <strong>Billing
+Dashboard</strong> in <strong>Tuition &amp; Billing</strong>. It shows
+billing totals for one month at a time (the current month by default),
+filtered by <strong>Invoice date</strong> or <strong>Billing
+Period</strong>, with a <strong>Custom</strong> button for any date
+range. The page is split into sections (<strong>Summary</strong>,
+<strong>AI Reports</strong>, <strong>Invoicing</strong>,
+<strong>Payments Health</strong>, <strong>Programs &amp; Plans</strong>,
+<strong>Subsidies</strong>, <strong>Forecast &amp; Projection</strong>),
+and the <strong>View list</strong> links open the students behind each
+attention card.</p>
+<h2 id="who-can-use-the-billing-dashboard-and-where">Who can use the
+Billing Dashboard and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the Billing Dashboard feature, for
+school staff on the Illumine website (us.illumine.app) in a US school.
+An admin user opens it from <strong>Billing
+Dashboard</strong> in <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>View billing module</strong> and
+<strong>View billing dashboard</strong>; a role without <strong>View
+billing dashboard</strong> does not see <strong>Billing
+Dashboard</strong> or <strong>Billing Agent</strong> in the menu.
+Example: in the demo account the <strong>Teacher</strong> role has every
+Billing permission ticked, including those for the Billing Dashboard;
+this is the demo school’s own choice, not a default, and each school
+sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> the staff app and the parent
+app.</p></li>
+<li><p><strong>Center or Campus wording for the Billing
+Dashboard:</strong> in a US school whose lesson
+<strong>Framework</strong> is set to Montessori (<strong>Lesson
+Settings</strong> in <strong>Settings</strong>), Illumine says “Campus”
+everywhere it otherwise says “Center” (for example <strong>Campus
+Management</strong> for <strong>Center Management</strong> and
+<strong>Multi-Campus Dashboard</strong> for <strong>Multi-Center
+Dashboard</strong>), including campus pickers, messages and report
+titles. For the Billing Dashboard, only those words change: the pages,
+buttons and steps are the same, so a school that sees “Campus” follows
+the same steps.</p></li>
+</ul>
+<h2 id="how-the-billing-dashboard-works">How the Billing Dashboard
+works</h2>
+<p>The <strong>Billing Dashboard</strong> reads the school’s invoices,
+payments and subsidy charges and totals them for the chosen period.
+Changing the filter changes every number on the page.</p>
+<ul>
+<li><p><strong>Filter By</strong> decides which date places an invoice
+in the period: <strong>Invoice date</strong> (default, the date the
+invoice was raised) or <strong>Billing Period</strong> (the dates the
+invoice covers).</p></li>
+<li><p>Example: an invoice dated 30 November that bills for December
+counts in November under <strong>Invoice date</strong> and in December
+under <strong>Billing Period</strong>.</p></li>
+<li><p>The month picker (default: the current month, for example
+<strong>Dec 2026</strong>) picks the month. <strong>Custom</strong>
+turns it into a start and end date, and the <strong>×</strong> next to
+the dates goes back to the month picker.</p></li>
+<li><p><strong>Parent pay</strong> means money families owe.
+<strong>Subsidy</strong> means money a subsidy provider owes for the
+same invoices. The dashboard keeps the two apart, so a school can see
+what to chase from families and what to claim from agencies.</p></li>
+</ul>
+<p>Example: in the demo account, December 2026 with <strong>Invoice
+date</strong> showed a <strong>Total Billed Amount</strong> of
+$57,811.62 (<strong>Parent pay</strong> $57,011.62 and <strong>Subsidy
+Charges</strong> $800); choosing <strong>Billing Period</strong> instead
+can give a different total, and each school sees its own amounts.</p>
+<h2 id="how-the-billing-dashboard-works-from-start-to-finish">How the
+Billing Dashboard works from start to finish</h2>
+<p>The <strong>Billing Dashboard</strong> follows this chain:</p>
+<ol type="1">
+<li><p><strong>Invoices are created</strong> by tuition plans or by
+staff. Nothing appears on the dashboard until an invoice exists in the
+chosen period.</p></li>
+<li><p><strong>The dashboard totals the invoices</strong> for the period
+under <strong>Summary</strong>: billed, collected, overdue and
+outstanding.</p></li>
+<li><p><strong>Payments are recorded</strong> by parents online or by
+staff. <strong>Collections on [month] bills</strong> grows only with
+payments made against invoices of that period, which is why it can
+differ from the payments recorded in the period.</p></li>
+<li><p><strong>Problems are flagged</strong> under <strong>Payments
+Health</strong>, then <strong>Needs Attention</strong>. The cards count
+students, and <strong>View list</strong> opens who they are. Fixing the
+cause (adding a payment method, a program or an invoice) is done on
+other pages; the dashboard only shows the count.</p></li>
+<li><p><strong>Upcoming billing is projected</strong> under
+<strong>Invoicing</strong>, then <strong>Upcoming Invoice Cycle</strong>
+and <strong>Forecast &amp; Projection</strong>, so the school sees what
+the next cycle will bill before it happens.</p></li>
+</ol>
+<h2
+id="how-schools-describe-billing-dashboard-problems-and-what-each-one-means">How
+schools describe Billing Dashboard problems, and what each one
+means</h2>
+<p>Schools use their own words for the <strong>Billing
+Dashboard</strong>. The list below maps them to what they mean:</p>
+<ul>
+<li><p><strong>“The numbers don’t match my bank / payments
+page”:</strong> <strong>Collections on [month] bills</strong> counts
+payments made against that month’s invoices, even if paid earlier or
+later, while the <strong>Payments</strong> page counts payments received
+in the period. The <strong>All transactions recorded</strong> card lower
+on the dashboard lists the same money as <strong>Payments on [month]
+bills</strong>, and its tooltip says “Collections may include payments
+received before or after this period, while payments recorded only
+include payments received during this period.”</p></li>
+<li><p><strong>“The total changed when I switched the filter”:</strong>
+<strong>Invoice date</strong> and <strong>Billing Period</strong> place
+invoices in different months, so totals differ between the two.</p></li>
+<li><p><strong>“Who hasn’t added a card?”:</strong> <strong>Payments
+Health</strong>, then <strong>Missing payment method</strong>, then
+<strong>View list</strong> lists those students and their
+<strong>Primary Payer</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Billing Dashboard</strong>.</p></li>
+<li><p>Under <strong>Payments Health</strong>, find the <strong>Missing
+payment method</strong> card.</p></li>
+<li><p>Click <strong>View list</strong>.</p></li>
+</ol></li>
+<li><p><strong>“Some kids aren’t getting bills”:</strong> check
+<strong>No program assigned</strong> and <strong>No invoice
+created</strong> under <strong>Needs Attention</strong>; each
+<strong>View list</strong> names the students.</p></li>
+<li><p><strong>“How much is the state still owing us?”:</strong> the
+<strong>Subsidy</strong> tiles (<strong>Subsidy pending amount</strong>,
+<strong>Lifetime Pending Subsidy</strong>) and the
+<strong>Subsidies</strong> section show unpaid subsidy amounts.</p></li>
+<li><p><strong>“I want to see last year”:</strong> use
+<strong>Custom</strong> and pick the start and end dates.</p></li>
+<li>“The child says <strong>Disabled</strong> but the child is active”: on <strong>Autopay Coverage</strong> of the <strong>Billing Dashboard</strong>, <strong>Enabled</strong> and <strong>Disabled</strong> say if AutoPay is on for the family. <strong>Disabled</strong> means that the parent has not switched AutoPay on. It says nothing about the child’s status.</li>
+</ul>
+<h2
+id="how-the-billing-dashboard-connects-to-other-parts-of-illumine">How
+the Billing Dashboard connects to other parts of Illumine</h2>
+<p>The rules below show how the <strong>Billing Dashboard</strong> works
+with other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> the <strong>Billing
+Dashboard</strong> only totals invoices that exist on
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>, so
+a child with no invoice adds nothing to the dashboard and is counted
+under <strong>No invoice created</strong> instead.</p></li>
+<li><p><strong>Differs from:</strong> the card <strong>Tuition &amp; Billing</strong> on the first page <strong>Dashboard</strong>. The <strong>Total Billed Amount</strong> on that card has no subsidy, so compare it with <strong>Net Billed Amount</strong> on the <strong>Billing Dashboard</strong>. "Dashboard: What does the card Tuition &amp; Billing show, and why is it different from the Billing Dashboard?" in the Dashboard Guide explains both.</p></li>
+<li><p><strong>Depends on:</strong> <strong>No program assigned</strong>
+counts active students who are not in a program, and programs are
+managed under <strong>Program</strong> in the left menu, not on the
+dashboard.</p></li>
+<li><p><strong>Depends on:</strong> the <strong>AI Reports</strong>
+section of the <strong>Billing Dashboard</strong> shows reports pinned
+from the <strong>Billing Agent</strong>, up to 5.</p></li>
+<li><p><strong>When it changes:</strong> voiding an invoice removes its
+amount from the billed and outstanding totals, and a payment recorded on
+<strong>Invoices</strong> raises <strong>Collections on [month]
+bills</strong> for the month of that invoice.</p></li>
+<li><p><strong>Where the line is:</strong> the dashboard only reads
+data; invoices, payments, subsidies and reminders are changed on their
+own pages.</p></li>
+</ul>
+<h2 id="how-to-change-the-period-on-the-billing-dashboard">How to change
+the period on the Billing Dashboard</h2>
+<p>To change the period on the <strong>Billing Dashboard</strong>, use
+<strong>Filter By</strong> and the month box at the top of
+<strong>Billing Dashboard</strong> in <strong>Tuition &amp;
+Billing</strong>; each control and the steps are listed in this
+section.</p>
+<p><img alt="The top of the Billing Dashboard, reached from Billing Dashboard in Tuition & Billing , with the period filter and the Summary tiles." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/01-billing-dashboard-summary.png" /></p>
+<p>Screenshot: This shows the top of the Billing Dashboard, reached from
+<strong>Billing Dashboard</strong> in <strong>Tuition &amp;
+Billing</strong>, with the period filter and the Summary tiles.</p>
+<ul>
+<li><p><strong>Filter By (Invoice date / Billing Period):</strong>
+decides which date puts an invoice in the period; default
+<strong>Invoice date</strong>.</p></li>
+<li><p><strong>Month box and Custom:</strong> pick one month (default
+the current month) or, with <strong>Custom</strong>, any start and end
+date.</p></li>
+<li><p><strong>Meet illumine AI Billing Agent (FREE FOR 30
+DAYS):</strong> a question box and three <strong>Try:</strong>
+suggestions (a bar chart of collections for the last 6 months, an export
+of overdue invoices, a pie chart of payments by mode); it opens the
+Billing Agent covered in “Tuition &amp; Billing: Asking the Billing
+Agent about billing data”.</p></li>
+<li><p><strong>Total Billed Amount:</strong> everything invoiced in the
+period, split into <strong>Parent pay</strong> and <strong>Subsidy
+Charges</strong> with each share as a percentage.</p></li>
+<li><p><strong>Net Billed Amount (Parent pay):</strong> what families
+were billed after discounts and subsidy.</p></li>
+<li><p><strong>Collections on [month] bills:</strong> money received
+against that period’s invoices.</p></li>
+<li><p><strong>Overdue amount:</strong> unpaid parent money on the
+period’s invoices that are past their due date.
+<strong>Outstanding</strong>, shown under it, is everything still unpaid
+on the period’s invoices, whether or not the due date has passed: it
+equals <strong>Net Billed Amount</strong> minus <strong>Collections on
+[month] bills</strong>. Example: a school billed $1,000 for the month and collected $400, so <strong>Outstanding</strong> is $600. If $250 of that is past its due date, <strong>Overdue amount</strong> is $250. Neither tile has help text on
+screen.</p></li>
+<li><p><strong>Lifetime Outstanding Amount:</strong> unpaid parent money
+across all periods.</p></li>
+<li><p><strong>Subsidy tiles (Subsidy Charges, Subsidy remitted, Subsidy
+pending amount, Lifetime Pending Subsidy):</strong> what providers were
+charged, what they paid, what they still owe for the period, and what
+they owe across all time.</p></li>
+</ul>
+<p>The steps are:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Billing Dashboard</strong>.</p></li>
+<li><p>In <strong>Filter By</strong>, choose <strong>Invoice
+date</strong> or <strong>Billing Period</strong>.</p></li>
+<li><p>Click the month box (for example <strong>Dec 2026</strong>) and
+pick a month, or click <strong>Custom</strong> and pick a start and end
+date.</p></li>
+<li><p>Every section reloads for the new period. To leave a custom
+range, click the <strong>×</strong> next to the dates.</p></li>
+</ol>
+<p>Example: a school that billed $1,000 and collected $400 sees $400 under collections, and an overdue amount of up to $600.</p>
+<h2
+id="how-to-find-students-who-need-billing-attention-on-the-billing-dashboard">How
+to find students who need billing attention on the Billing
+Dashboard</h2>
+<p>To see which students need billing attention, scroll to
+<strong>Payments Health</strong> on the <strong>Billing
+Dashboard</strong> and use the <strong>View list</strong> links on the
+<strong>Needs Attention</strong> cards.</p>
+<p><img alt="The Tuition Plan Generation History table and the Payments Health section of the Billing Dashboard." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/02-billing-dashboard-payments-health.png" /></p>
+<p>Screenshot: This shows the Tuition Plan Generation History table and
+the Payments Health section of the Billing Dashboard.</p>
+<ul>
+<li><p><strong>Tuition Plan Generation History:</strong> one row per day
+that tuition plans created invoices in the period, with the number of
+<strong>Students</strong> and the <strong>Net Billed Amount</strong>,
+plus a <strong>Manual Invoices</strong> row for invoices staff created
+by hand.</p></li>
+<li><p><strong>Missing payment method (High):</strong> students with no
+bank or card on file; <strong>View list</strong> opens a list with
+<strong>Student</strong> and <strong>Primary Payer</strong> and a
+<strong>Search student or parent…</strong> box.</p></li>
+<li><p><strong>No program assigned (High):</strong> active students
+without a program; <strong>View list</strong> lists them.</p></li>
+<li><p><strong>No invoice created:</strong> active students with no
+current or upcoming invoice; <strong>View list</strong> lists
+them.</p></li>
+<li><p><strong>Autopay Coverage:</strong> students with AutoPay turned
+on across their primary payers, shown as enrolled out of total, with
+<strong>View list</strong>.</p></li>
+<li><p><strong>Failed Payments:</strong> recent online payment failures
+and the number of students affected.</p></li>
+<li><p><strong>All transactions recorded:</strong> payments on the
+period’s bills split into <strong>Online payments</strong>,
+<strong>Offline payments</strong> and <strong>Credit balance
+payments</strong>, plus <strong>Online payments on previous / other
+bills</strong>, <strong>Online advance payments</strong> and
+<strong>Total online payments</strong>.</p></li>
+<li><p>Each section has a <strong>Drag section</strong> handle to
+reorder it and a caret to collapse it; collapsing hides the section’s
+content until it is opened again.</p></li>
+</ul>
+<p>Example: in the demo account, <strong>Missing payment method</strong>
+shows 46 students, <strong>No program assigned</strong> 7 and <strong>No
+invoice created</strong> 8; each school sees its own counts.</p>
+<h2
+id="billing-dashboard-programs-plans-subsidies-and-forecast-projection-sections">Billing
+Dashboard Programs &amp; Plans, Subsidies and Forecast &amp; Projection
+sections</h2>
+<p>The <strong>Billing Dashboard</strong> also has the <strong>Programs
+&amp; Plans</strong>, <strong>Subsidies</strong> and <strong>Forecast
+&amp; Projection</strong> sections, below <strong>Payments
+Health</strong>:</p>
+<ul>
+<li><p><strong>Programs &amp; Plans:</strong> billed amount per program
+with <strong>Students</strong>, <strong>Gross Amount</strong>,
+<strong>Discount Amount</strong>, <strong>Subsidy Amount</strong> and
+<strong>Net Billed Amount</strong>, plus a <strong>Discount
+applied</strong> table that totals each discount (for example a sibling
+discount). An <strong>Unassigned</strong> row holds invoices not tied to
+a program.</p></li>
+<li><p><strong>Subsidies:</strong> <strong>Subsidy Overview</strong>
+(<strong>Subsidy Charges</strong>, <strong>Remitted Amount</strong>,
+<strong>Pending</strong>, <strong>Written off</strong>,
+<strong>Transferred</strong>) for invoices in the period, and a
+<strong>Breakdown of subsidy funds by provider</strong> chart.</p></li>
+<li><p><strong>Forecast &amp; Projection:</strong> <strong>Next Month
+Projection</strong> (expected billing for the next cycle) and
+<strong>Revenue Risk Flags</strong> such as <strong>Students with no
+autopay</strong> and <strong>Subsidy Expiring in [month]</strong>, each
+with <strong>View</strong>.</p></li>
+</ul>
+<h2 id="billing-dashboard-limits-and-workarounds">Billing Dashboard
+limits and workarounds</h2>
+<ul>
+<li><p>The <strong>Billing Dashboard</strong> shows one period at a
+time; to compare periods, change the month or use the <strong>Billing
+Agent</strong>.</p></li>
+<li><p><strong>AI Reports</strong> holds up to 5 pinned reports (the
+counter reads, for example, “1 / 5 pinned”); remove one with its
+<strong>Remove</strong> button before pinning another.</p></li>
+<li><p><strong>View list</strong> buttons are greyed out when the list
+is empty (for example <strong>Autopay Coverage</strong> with 0 students
+enrolled).</p></li>
+<li><p>The dashboard cannot fix a problem it shows; open
+<strong>Invoices</strong>, <strong>Program</strong> or the child’s
+profile to fix it.</p></li>
+</ul>
+<h2 id="when-the-billing-dashboard-doesnt-work-as-expected">When the
+Billing Dashboard doesn’t work as expected</h2>
+<h3
+id="collections-dont-match-the-payments-recorded-this-month">“Collections
+don’t match the payments recorded this month”</h3>
+<p>When collections don’t match the payments recorded this month, the
+cause is that the two count different things. <strong>Collections on
+[month] bills</strong> includes payments made before or after the period
+if they paid that period’s invoices, while payments recorded only
+include payments received in the period. Compare with
+<strong>Payments</strong> in <strong>Tuition &amp; Billing</strong> for
+the same dates.</p>
+<h3 id="a-student-is-on-no-invoice-created-but-should-be-billed">“A
+student is on No invoice created but should be billed”</h3>
+<p>When a student is listed under <strong>No invoice created</strong>,
+the student has no current or upcoming invoice. Check that the student
+is in a program with a tuition plan, or create a one-time invoice on
+<strong>Create Invoice</strong> on <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong>.</p>
+<h2
+id="questions-about-the-billing-dashboard-this-article-does-not-answer">Questions
+about the Billing Dashboard this article does not answer</h2>
+<ul>
+<li><p>Does the order set with <strong>Drag section</strong> stay for
+other staff users?</p></li>
+<li><p>What does the Billing Agent cost after the free 30 days?</p></li>
+<li><p>How is <strong>Next Month Projection</strong>
+calculated?</p></li>
+</ul>
+</body>
+</html>

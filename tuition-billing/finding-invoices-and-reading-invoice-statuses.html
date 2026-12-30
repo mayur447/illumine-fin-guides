@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Finding invoices and reading invoice statuses</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-finding-invoices-and-reading-invoice-statuses">Tuition
+&amp; Billing: Finding invoices and reading invoice statuses</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the <strong>Invoices</strong> tab (filters, totals, columns,
+statuses, search, bulk actions) and what each invoice status means</p>
+<p>See also: Tuition &amp; Billing: Creating a one-time invoice; Tuition
+&amp; Billing: Editing, cloning or voiding an invoice; Tuition &amp;
+Billing: Recording a payment and checking payments; Tuition &amp;
+Billing: Checking or changing an invoice before it is generated</p>
+<p>Use this article to find any invoice on the Illumine website,
+understand its status, filter the list, and act on several invoices at
+once (download PDFs, refresh PDFs, or record one payment for several
+invoices). This invoice list article is for school staff who use the
+Illumine website in a US school.</p>
+<h2 id="customer-questions-about-finding-invoices">Customer questions
+about finding invoices</h2>
+<p>School staff ask these questions about the <strong>Invoices</strong>
+list:</p>
+<ul>
+<li><p>“Can you send me a copy of the invoice?”</p></li>
+<li><p>“I created an invoice but I can’t see it in the list.”</p></li>
+<li><p>“What does partially overdue mean?”</p></li>
+<li><p>“Can I see the total number of invoices issued and how many are
+pending?”</p></li>
+<li><p>“How do I download all the invoices for this month?”</p></li>
+<li><p>“Can I record one payment that covers two invoices?”</p></li>
+</ul>
+<h2 id="short-answer-about-finding-invoices">Short answer about finding
+invoices</h2>
+<p>All invoices are on <strong>Invoices</strong> in <strong>Tuition
+&amp; Billing</strong>, on the <strong>Invoices</strong> tab. The list
+can be filtered by date (<strong>Filter By</strong> and <strong>Time
+Range</strong>), <strong>Invoice status</strong>, <strong>Student
+Status</strong>, <strong>Room</strong> and <strong>Group</strong>, and
+searched by child name, preferred name, invoice number or tuition plan
+name. The <strong>Student Status</strong> filter starts on
+<strong>Active</strong>, so invoices of children who are not active (for
+example <strong>Withdrawn</strong> or <strong>Signed up</strong>) only
+show after <strong>Student Status</strong> is set to
+<strong>All</strong>.</p>
+<h2 id="p1228-older-invoices-year-total">Invoices of earlier months, or the total tuition of a year: for school staff and for parents</h2>
+<p>School staff find invoices of earlier months, and the total invoiced in a year, on the website:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set <strong>Time Range</strong> to the months you need, or choose <strong>Custom Date</strong> for January 1 to December 31.</li>
+<li>Set <strong>Student Status</strong> to <strong>All</strong>, so that children who are not active are included.</li>
+<li>Type the child's name in the search box to see one child.</li>
+</ol>
+<p>A parent can't open that page. A parent finds older invoices in the parent app on the phone: tap <strong>Profile</strong>, tap <strong>Invoices</strong>, tap <strong>Bills</strong>, then tap <strong>PAID</strong>. For one paper with the whole year, a parent at a school with online payments taps <strong>Tax Statement</strong> on the same page and chooses the year. Other parents ask the school office for a statement from January 1 to December 31.</p>
+<h2 id="who-can-use-the-invoices-list-and-where">Who can use the
+Invoices list and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the invoice list feature, for school
+staff on the Illumine website (us.illumine.app) in a US school, from
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>. An admin user sees every action described
+here.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>View billing module</strong>,
+<strong>Send reminders</strong> and <strong>Void an invoice or debit
+note</strong>. Example: in the demo account the <strong>Teacher</strong>
+role has every Billing permission ticked, including those for the
+Invoices list; this is the demo school’s own choice, not a default, and
+each school sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> the parent app, where parents
+see only their own family’s invoices.</p></li>
+<li><p><strong>Center or Campus wording for the Invoices list:</strong>
+in a US school whose lesson <strong>Framework</strong> is set to
+Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For the Invoices
+list, only those words change: the pages, buttons and steps are the
+same, so a school that sees “Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-the-invoices-list-works">How the Invoices list works</h2>
+<p>The <strong>Invoices</strong> tab lists one row per invoice. Each row
+shows the child (<strong>Student Name</strong> with the child’s ID
+number), <strong>Invoice ID</strong> with the status under it,
+<strong>Tuition Plan</strong> (a dash for invoices created by hand),
+<strong>Due Date</strong>, <strong>Invoiced Amount</strong>,
+<strong>Paid Amount</strong>, <strong>Balance Amount</strong>, and a
+three-dot menu (⋮). The four totals above the list (<strong>Invoiced
+Amount</strong>, <strong>Paid Amount</strong>, <strong>Balance
+Amount</strong>, <strong>Total Refund</strong>) add up the invoices that
+match the current filters, so changing a filter changes the totals.</p>
+<p>The invoice statuses below appear under the <strong>Invoice
+ID</strong>:</p>
+<ul>
+<li><p><strong>DUE:</strong> nothing paid yet and the due date has not
+passed.</p></li>
+<li><p><strong>PARTIALLY DUE:</strong> part paid and the due date has
+not passed. Example: in the demo account a $200 invoice with $50 paid
+showed <strong>PARTIALLY DUE</strong>, <strong>Paid Amount</strong> 50
+and <strong>Balance Amount</strong> 150.</p></li>
+<li><p><strong>OVERDUE:</strong> nothing paid and the due date has
+passed.</p></li>
+<li><p><strong>PARTIALLY OVERDUE:</strong> part paid and the due date
+has passed.</p></li>
+<li><p><strong>PARTIALLY PAID (invoice detail page only):</strong> the
+badge on an invoice’s own page for an invoice that is part paid; the
+<strong>Invoices</strong> list shows the same invoice as
+<strong>PARTIALLY DUE</strong> or <strong>PARTIALLY OVERDUE</strong>.
+Example: in the demo account INV-84, with $15 paid of $472.50, showed
+<strong>PARTIALLY PAID</strong> on its page and <strong>PARTIALLY
+DUE</strong> in the list.</p></li>
+<li><p><strong>PAID:</strong> the balance is 0. If a refund was made,
+the row shows “Refund: [amount]” under the invoiced amount.</p></li>
+<li><p><strong>Voided:</strong> the invoice was cancelled with
+<strong>Void Invoice</strong>. The invoice number is struck through,
+<strong>Paid Amount</strong> and <strong>Balance Amount</strong> become
+0, and the row has no three-dot menu (⋮).</p></li>
+</ul>
+<p>The <strong>Invoice status</strong> filter offers
+<strong>All</strong>, <strong>Due</strong>, <strong>Overdue</strong>,
+<strong>Voided</strong> and <strong>Paid</strong>. The <strong>Overdue</strong> filter lists both <strong>OVERDUE</strong>
+and <strong>PARTIALLY OVERDUE</strong> invoices.</p>
+<h2 id="how-the-invoices-list-works-from-start-to-finish">How the
+Invoices list works from start to finish</h2>
+<p>An invoice on the <strong>Invoices</strong> tab follows this
+chain:</p>
+<ol type="1">
+<li><p><strong>The invoice is created</strong> by a tuition plan on its
+schedule or by staff with <strong>Create Invoice</strong>. The toast
+“Invoice added” shows for a hand-made invoice, and the invoice appears
+in the list with status <strong>DUE</strong>, or <strong>PARTIALLY
+DUE</strong> or <strong>PAID</strong> if the family’s credit balance was
+used at once.</p></li>
+<li><p><strong>The filters decide whether it is visible.</strong> If the
+child is not <strong>Active</strong>, or the invoice date is outside the
+<strong>Time Range</strong>, the invoice exists but is hidden until the
+filters include it.</p></li>
+<li><p><strong>Payments change the status.</strong> A part payment moves
+it to <strong>PARTIALLY DUE</strong>; a full payment moves it to
+<strong>PAID</strong>.</p></li>
+<li><p><strong>The due date passing changes the status</strong> to
+<strong>OVERDUE</strong> or <strong>PARTIALLY OVERDUE</strong> with no
+action from staff.</p></li>
+<li><p><strong>Voiding ends it.</strong> <strong>Void Invoice</strong>
+sets the status to <strong>Voided</strong>, cancels its payments, and
+removes the row menu, so a voided invoice cannot be edited or paid
+again.</p></li>
+</ol>
+<h2
+id="how-schools-describe-invoice-list-problems-and-what-each-one-means">How
+schools describe invoice list problems, and what each one means</h2>
+<p>Schools use their own words for the <strong>Invoices</strong> list.
+The list below maps them to the cause and fix:</p>
+<ul>
+<li><p><strong>“I made an invoice and it disappeared”:</strong> the
+child is not <strong>Active</strong> (for example <strong>Signed
+up</strong> or <strong>Withdrawn</strong>), so the default
+<strong>Student Status: Active</strong> filter hides it. Set
+<strong>Student Status</strong> to <strong>All</strong>.</p></li>
+<li><p><strong>“The invoice from last year isn’t there”:</strong> check
+<strong>Student Status</strong> first, then check whether <strong>Time
+Range</strong> was changed from its default <strong>Life
+Time</strong>.</p></li>
+<li><p><strong>“All my invoices are gone”, “Invoices shows No Data and $0.00”:</strong> a search text is still in the search box above the list. The search box keeps the text that was typed on another page, such as <strong>Student Attendance</strong> or <strong>Staff</strong>, so <strong>Invoices</strong> looks for that text too. No invoice is deleted. Clear the search box, and set <strong>Student Status</strong> to <strong>All</strong>.</p></li>
+<li><p><strong>“Has the parent opened or seen the invoice?”:</strong> the <strong>Invoices</strong> list has no column or filter for invoices that a parent opened. Click the invoice number to see what the school can check: the status (for example <strong>Overdue</strong> or <strong>Paid</strong>), <strong>Payment records</strong>, a <strong>Comment</strong> from the parent, and <strong>Payment Reminder History</strong> with each reminder that was sent. To bring the invoice to the parent again, open <strong>Actions</strong> on the invoice page and click <strong>Email Invoice/Receipt</strong>.</p></li>
+<li><p><strong>“Send me a copy of the invoice”:</strong> open the row’s
+three-dot menu (⋮), click <strong>View Invoice</strong> and click
+<strong>Download</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the invoice’s
+row.</p></li>
+<li><p>Click <strong>View Invoice</strong>.</p></li>
+<li><p>Click <strong>Download</strong>.</p></li>
+</ol>
+<p>Another way, or for several invoices: select it (tick the invoice’s
+checkbox) and use <strong>Actions</strong>, then click <strong>Download
+Invoice PDF</strong>.</p></li>
+<li><p><strong>“Why does it say partially overdue?”:</strong> some money
+was paid but not all, and the due date has passed.</p></li>
+<li><p><strong>“Can I cancel this invoice?”:</strong> the product calls
+this <strong>Void Invoice</strong>, in the row’s three-dot menu (⋮); it
+is covered in “Tuition &amp; Billing: Editing, cloning or voiding an
+invoice”.</p></li>
+<li><p><strong>“The parent paid two invoices in one go”:</strong> if the
+parent paid both in full, select both rows and use
+<strong>Actions</strong>, then <strong>Record Payment For Multiple
+Invoices</strong>; if the parent paid only part, record a payment on
+each invoice from its own three-dot menu (⋮).</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>For both paid-in-full invoices: tick both rows, click
+<strong>Actions</strong>, then click <strong>Record Payment For Multiple
+Invoices</strong>.</p></li>
+<li><p>For a part payment: click the three-dot menu (⋮) at the end of
+each invoice’s row and click <strong>Record Payment</strong>.</p></li>
+</ol></li>
+<li><p><strong>“I made duplicate invoices for 40 students. How do I
+clean that up fast?”:</strong> filter the <strong>Invoices</strong> tab
+to the duplicates (for example by <strong>Time Range</strong> and
+<strong>Tuition Plan</strong>), tick them, and click the trash icon
+(“Delete selected invoices”) to void them all in one step; voided
+invoices stay in the list as <strong>Voided</strong>. The trash icon
+refuses the whole batch if any ticked invoice has a payment, so void
+those one at a time with the three-dot menu (⋮), then <strong>Void
+Invoice</strong>: click the three-dot menu (⋮) at the end of each paid
+invoice’s row on the <strong>Invoices</strong> tab, then click
+<strong>Void Invoice</strong>.</p></li>
+<li><p><strong>“Why does a $0 invoice show in the ledger?”:</strong> an
+invoice whose discounts, subsidy or credit take the total to $0 is still
+created and shows <strong>PAID</strong>, so it appears on the child’s
+<strong>General Ledger</strong> like any invoice. <strong>Created
+By</strong> on the invoice page shows whether a tuition plan or a staff
+member made it. Example: in the demo account INV-54 had TEST Tuition
+$500 with Scholarship (TEST) (100% Off), so <strong>Total
+Amount</strong> was $0 and the status <strong>PAID</strong>; each school
+sees its own invoices.</p></li>
+</ul>
+<h2 id="how-the-invoices-list-connects-to-other-parts-of-illumine">How
+the Invoices list connects to other parts of Illumine</h2>
+<p>The rules below show how the <strong>Invoices</strong> list works
+with other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> the <strong>Room</strong> and
+<strong>Group</strong> filters use the rooms and groups set up for the
+school, and the <strong>Student Status</strong> filter uses each child’s
+status from the child’s profile.</p></li>
+<li><p><strong>Controls:</strong> each invoice’s <strong>Balance
+Amount</strong> feeds the child’s balance on <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong> and the
+overdue totals on <strong>Billing Dashboard</strong>.</p></li>
+<li><p><strong>When it changes:</strong> recording a payment on an
+invoice changes its status and <strong>Paid Amount</strong> at once, but
+the invoice PDF keeps the old amount due until <strong>Refresh Invoice
+PDF</strong> is clicked.</p></li>
+<li><p><strong>Where the line is:</strong> the <strong>Invoices</strong>
+tab lists invoices that already exist; invoices a tuition plan will
+create later are on the <strong>Upcoming Invoices</strong> tab, and
+extra charges against an invoice are on the <strong>Debit Notes</strong>
+tab.</p></li>
+</ul>
+<h2 id="how-to-filter-and-search-the-invoices-list">How to filter and
+search the Invoices list</h2>
+<p>To filter and search the <strong>Invoices</strong> list, use the
+filters at the top of the <strong>Invoices</strong> tab.</p>
+<p><img alt="The Invoices tab on Invoices in Tuition & Billing , with the filters, the totals and the invoice list." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/03-invoices-list.png" /></p>
+<p>Screenshot: This shows the Invoices tab on <strong>Invoices</strong>
+in <strong>Tuition &amp; Billing</strong>, with the filters, the totals
+and the invoice list.</p>
+<ul>
+<li><p><strong>Set Up Online Payments banner:</strong> opens the online
+payment setup covered in “Tuition &amp; Billing: Online payments setup
+and QuickBooks connection”.</p></li>
+<li><p><strong>Invoices / Debit Notes / Upcoming Invoices tabs:</strong>
+existing invoices, extra charges raised against invoices, and invoices
+that plans will create later.</p></li>
+<li><p><strong>Gear icon (right of the tabs):</strong> opens
+<strong>Customize Invoice PDF</strong>, covered in “Tuition &amp;
+Billing: Changing how the invoice PDF looks”.</p></li>
+<li><p><strong>Filter By:</strong> which date the <strong>Time
+Range</strong> uses: <strong>Invoice Date</strong> (default),
+<strong>Due Date</strong> or <strong>Billing Period</strong>.</p></li>
+<li><p><strong>Time Range:</strong> <strong>This Month</strong>,
+<strong>Last Month</strong>, <strong>Last 6 Months</strong>,
+<strong>This Year</strong>, <strong>Life Time</strong> (default) or
+<strong>Custom Date</strong>.</p></li>
+<li><p><strong>Invoice status:</strong> <strong>All</strong> (default),
+<strong>Due</strong>, <strong>Overdue</strong>, <strong>Voided</strong>
+or <strong>Paid</strong>.</p></li>
+<li><p><strong>Student Status:</strong> <strong>Active</strong>
+(default), <strong>All</strong>, <strong>Inactive</strong>, <strong>On
+Hold</strong>, <strong>Withdrawn</strong>, <strong>Signed up</strong>,
+<strong>Transferred</strong> or <strong>Graduated</strong>. Only
+invoices of children with the chosen status are listed.</p></li>
+<li><p><strong>Room</strong> and <strong>Group:</strong> limit the list
+to one room or group; default <strong>All Rooms</strong> and <strong>All
+Groups</strong>.</p></li>
+<li><p><strong>Actions (top, next to Create Invoice):</strong>
+<strong>Download invoice line items</strong> and <strong>Download
+Invoice Report</strong> download billing data; <strong>Send Reminder For
+Overdue Invoices</strong> and <strong>Send Reminder For All Unpaid
+Invoices</strong> send payment reminders for every matching invoice at
+once, so a school uses them to chase many families in one step. Each
+opens “Students list to send fee reminder”, which lists every invoice
+that will be reminded (child, <strong>Amount</strong> and
+<strong>Invoice Number</strong>, over several pages) with
+<strong>Cancel</strong> and <strong>Send</strong>; <strong>Send</strong>
+shows “Reminder sent”. <strong>Send Reminder For Overdue
+Invoices</strong> lists overdue invoices; <strong>Send Reminder For All
+Unpaid Invoices</strong> also lists invoices that are due or part-paid
+and not yet overdue. Example: in the demo account the unpaid list
+included a <strong>PARTIALLY DUE</strong> invoice that the overdue list
+did not.</p></li>
+<li><p><strong>Create Invoice:</strong> opens the invoice form covered
+in “Tuition &amp; Billing: Creating a one-time invoice”.</p></li>
+<li><p><strong>Totals (Invoiced Amount, Paid Amount, Balance Amount,
+Total Refund):</strong> add up the invoices that match the
+filters.</p></li>
+<li><p><strong>Invoice ID:</strong> clicking an invoice number opens
+that invoice’s detail page (“View Invoice”), with its payments, comments
+and reminder history.</p></li>
+<li><p><strong>Search box:</strong> finds invoices by name, preferred
+name, invoice number or tuition plan name.</p></li>
+<li><p><strong>Page size:</strong> 10, 20, 30 (default), 50 or 100 rows
+per page.</p></li>
+</ul>
+<p>Example: in the demo account with the default filters the totals read
+$53,577.19 invoiced and $51,488.66 balance; each school sees its own
+totals.</p>
+<h2>See who hasn't paid this month, or who still owes money</h2>
+<p>A family that has not paid can have an invoice that is <strong>DUE</strong> (the due date is still ahead) or <strong>OVERDUE</strong> (the due date has passed). When a part is paid, the status is <strong>PARTIALLY DUE</strong> or <strong>PARTIALLY OVERDUE</strong>. Look at the due and the overdue invoices, because <strong>OVERDUE</strong> alone leaves out families whose due date is still ahead. To see them:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set the date range to <strong>This Month</strong>.</li>
+<li>Set <strong>Invoice status</strong> to <strong>Due</strong> and look at the list, and then set it to <strong>Overdue</strong>. <strong>Overdue</strong> also lists the invoices with the status <strong>PARTIALLY OVERDUE</strong>.</li>
+<li>Set <strong>Student Status</strong> to <strong>All</strong> if children who left should be in the list too.</li>
+<li>Look at the column <strong>Balance Amount</strong>. It is what is still open on each invoice.</li>
+</ol>
+<p>For one total for each child instead of one line for each invoice, click <strong>Student Balances</strong> under <strong>Tuition &amp; Billing</strong>, set <strong>Time Range</strong> to <strong>This Month</strong> and click the column <strong>Balance Amount</strong> to sort it.</p>
+<h2 id="previous-next-invoice">How to go to the next or previous invoice without going back to the list</h2>
+<p>When you open an invoice from the <strong>Invoices</strong> list, arrows at the top of the invoice move to the next or the previous invoice of that list. This helps when you check or follow up many invoices one after another.</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set the filters for the invoices you want to go through, for example <strong>Invoice status</strong> for the overdue ones.</li>
+<li>Click the first invoice.</li>
+<li>Click the right arrow (&gt;) for the next invoice or the left arrow (&lt;) for the previous one.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/invoice-prev-next.png" alt="Top of an invoice with View Invoice, the arrows with 4 of 96, Invoices, and the buttons Record Payment, Download Invoice and Actions" /></p>
+<p>Screenshot: This shows the arrows at the top of an invoice, next to <strong>View Invoice</strong>.</p>
+<ul>
+<li><strong>[number] of [total] · Invoices:</strong> the place of this invoice in your list.</li>
+<li><strong>The order follows your list:</strong> the filters, the sorting and the search of the <strong>Invoices</strong> list decide which invoice comes next.</li>
+<li><strong>Keyboard:</strong> the arrow keys → and ← do the same. They don't leave the page while you are editing.</li>
+<li><strong>Back arrow (←) next to View Invoice:</strong> returns to the list.</li>
+</ul>
+<p>The arrows are there for an invoice that was opened from a list. Student profiles have the same arrows.</p>
+
+<h2 id="n55-all-invoices-of-one-child">Download or email all invoices of one child or one parent</h2>
+<p>All invoices of one child can be downloaded together, without a tick on each one. The box at the top of the list ticks every invoice that the list shows:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set <strong>Time Range</strong> to the period you need. It starts on <strong>This Year</strong>. For a child who isn't active, set <strong>Student Status</strong> to <strong>All</strong>.</li>
+<li>Type the child's name in the search box, so that the list shows only this child.</li>
+<li>Tick the box in the header row, in front of <strong>Student Name</strong>. All invoices in the list are ticked at once, and the number of selected invoices shows above the list.</li>
+<li>Click <strong>Actions</strong> next to the search box, and then <strong>Download Invoice PDF</strong>. <strong>Download Receipt PDF</strong> in the same menu is for the receipts.</li>
+</ol>
+<p>For a parent with several children, do the same for each child. The menu for ticked invoices has no option to email them together. To email a parent, choose one of these ways:</p>
+<ul>
+<li><strong>One invoice at a time, from Illumine:</strong> click the invoice number, click <strong>Actions</strong>, and click <strong>Email Invoice/Receipt</strong>.</li>
+<li><strong>Everything at once:</strong> download the PDFs and attach them to an email from your own mailbox.</li>
+</ul>
+<p>If the parent only needs an overview of invoices and payments, one Customer Statement for the child is shorter: go to <strong>Reports</strong>, click the <strong>Billing</strong> tab, and click <strong>Customer Statement</strong>.</p>
+<h2 id="n10-were-invoices-emailed">How to check whether today's invoices were created and emailed</h2>
+<p>The <strong>Invoices</strong> list shows which invoices exist. It has no column or filter that says whether an invoice was emailed.</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Set <strong>Filter By</strong> to <strong>Invoice Date</strong> and <strong>Time Range</strong> to today.</li>
+<li>Set <strong>Student Status</strong> to <strong>All</strong> if you also bill children who are not active.</li>
+<li>Compare the rows with the children you expected. An invoice that is not in this list was not created yet, so look for it on the tab <strong>Upcoming Invoices</strong>.</li>
+</ol>
+<p>If a family says that no email came, check the parent's email address on the child's profile and ask the parent to look in the spam folder. To send the invoice again, click the invoice number, click <strong>Actions</strong>, and click <strong>Email Invoice/Receipt</strong>. The message "Invoice PDF email sent" shows. The invoice is in the parent app too, even when the email did not arrive.</p>
+<h2 id="how-to-act-on-several-invoices-at-once">How to act on several
+invoices at once</h2>
+<p>To act on several invoices at once, tick the checkbox at the start of
+each row (or the header checkbox to select the whole page). The text
+“[n] selected” appears and the lower <strong>Actions</strong> button
+next to the search box becomes active.</p>
+<p><img alt="The bulk Actions menu on the Invoices tab after one invoice is selected." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/04-invoices-bulk-actions.png" /></p>
+<p>Screenshot: This shows the bulk <strong>Actions</strong> menu on the
+Invoices tab after one invoice is selected.</p>
+<ul>
+<li><p><strong>Refresh Invoice PDF:</strong> rebuilds the PDF of each
+selected invoice so it shows the latest amounts.</p></li>
+<li><p><strong>Refresh Receipt PDF:</strong> rebuilds the receipt PDF of
+each selected invoice.</p></li>
+<li><p><strong>Download Receipt PDF:</strong> downloads the receipts of
+the selected invoices.</p></li>
+<li><p><strong>Download Invoice PDF:</strong> downloads the invoice PDFs
+of the selected invoices.</p></li>
+<li><p><strong>Record Payment For Multiple Invoices:</strong> opens a
+<strong>Record Payment</strong> page for all selected invoices together.
+The <strong>Amount</strong> box is filled with the combined balance of
+the selected invoices and is locked, so this option records full payment
+of every selected invoice. Example: two selected invoices with balances
+of $200 and $180 give a locked amount of 380.00. The other fields are
+<strong>Payment Mode</strong>, <strong>Payment Date</strong>,
+<strong>Email receipt to parent</strong> and <strong>Reference
+Number</strong>, as on a single payment.</p></li>
+<li><p><strong>Trash icon (next to the bulk Actions button):</strong>
+voids the ticked invoices in one step, although its label is “Delete
+selected invoices”. It asks “Proceed with this action? Void this
+invoice?” with <strong>No</strong> and <strong>Yes</strong>, and asks
+for no note, unlike <strong>Void Invoice</strong> in a row menu. After
+<strong>Yes</strong> the invoices stay in the list with the status
+<strong>Voided</strong> and a balance of 0; nothing is removed from the
+list. If any ticked invoice is already voided, the message “Some of the
+selected invoices are already voided” shows and nothing changes.
+Example: in the demo account a $200 test invoice ticked and voided this
+way showed <strong>Voided</strong> with a balance of 0.</p></li>
+</ul>
+<h2 id="invoices-list-limits-and-workarounds">Invoices list limits and
+workarounds</h2>
+<ul>
+<li><p>No invoice can be removed from the
+<strong>Invoices</strong> list: the trash icon voids the ticked invoices
+and keeps them as <strong>Voided</strong>, so a record of every invoice
+stays. The trash icon refuses the whole batch if any ticked invoice has
+a payment, asks for no note and offers no credit option; void those
+invoices one at a time with the three-dot menu (⋮), then <strong>Void
+Invoice</strong>.</p></li>
+<li><p>The <strong>Invoices</strong> list hides invoices of children who
+are not <strong>Active</strong> until <strong>Student Status</strong> is
+set to <strong>All</strong>.</p></li>
+<li><p><strong>Send Reminder For Overdue Invoices</strong> and
+<strong>Send Reminder For All Unpaid Invoices</strong> cover every
+matching invoice at once; to remind one family, use <strong>Send Payment
+Reminder</strong> in that invoice’s three-dot menu (⋮) instead.</p></li>
+<li><p><strong>Record Payment For Multiple Invoices</strong> records the
+full combined balance only, because its <strong>Amount</strong> is
+locked; record a part payment on each invoice separately.</p></li>
+<li><p><strong>Record Payment For Multiple Invoices works across
+children:</strong> the ticked invoices can belong to different children,
+and Illumine saves one receipt per invoice. Example: in the demo account
+one payment for INV-79 (Ella Parker (TEST)) and INV-83 (Sibling Check
+(TEST)) created REC-44 and REC-45.</p></li>
+<li><p><strong>An invoice that comes to $0 is marked PAID as soon as it
+is created.</strong> It has no <strong>Record Payment</strong> button
+and gets no payment reminders; its <strong>Actions</strong> menu still
+offers <strong>Email Invoice/Receipt</strong> to send it again by hand.
+When <strong>Send invoice via email to parent</strong> is on, the parent
+is still emailed a $0 invoice. Its PDF lists every line, including the
+subsidy line as a minus amount, shows Subtotal and Total $0.00 and “$ -
+due on [due date]” at the top, carries a faint “Paid” stamp, and still
+shows the “Scan QR to pay” code. Example: in the demo account INV-54
+($500 with a 100% Scholarship (TEST) discount) and INV-43 (a tuition
+plan invoice prorated to 0 days) both show <strong>PAID</strong> with
+<strong>Amount Due</strong> $0, and INV-104 (TEST Tuition $10.00 and
+TEST Agency subsidy -$10.00, created with <strong>Send invoice via email
+to parent</strong> on) was emailed to the parent with that PDF,
+invoice-INV-104.pdf.</p></li>
+<li><p>The totals count only filtered invoices; the number of invoices
+is shown as “Showing 1-30 of [n] results” at the bottom of the
+list.</p></li>
+</ul>
+<h2 id="when-the-invoices-list-doesnt-work-as-expected">When the
+Invoices list doesn’t work as expected</h2>
+<h3 id="the-invoice-i-just-created-is-not-in-the-list">“The invoice I
+just created is not in the list”</h3>
+<p>When a new invoice is missing from the list, check the
+<strong>Student Status</strong> filter first: it starts on
+<strong>Active</strong>, which hides invoices of children with any other
+status. Set <strong>Student Status</strong> to <strong>All</strong>,
+then search for the child’s name.</p>
+<p>“I do not see any pending invoice” can also come from a <strong>parent</strong>. In the parent app, the <strong>PENDING FEE</strong> card shows on <strong>Home</strong> only while something is unpaid. To check, the parent taps <strong>Profile</strong>, <strong>Invoices</strong> and <strong>Bills</strong>, and looks under <strong>PENDING</strong>, with the right child chosen on <strong>Home</strong>. An empty <strong>PENDING</strong> list means that no bill is open for this child. When the parent expects a bill, the school has not created it yet, or created it for another child.</p>
+<h3 id="the-invoice-pdf-still-shows-the-old-amount-due">“The invoice PDF
+still shows the old amount due”</h3>
+<p>When the invoice PDF still shows the old amount after a payment, the
+PDF has not been rebuilt. Open the row’s three-dot menu (⋮) and click
+<strong>Refresh Invoice PDF</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Refresh Invoice PDF</strong>.</p></li>
+</ol>
+<p>After <strong>Refresh Invoice PDF</strong>, the message “PDF refresh
+requested. Please check back in a while.” shows, and the PDF shows the
+new amount once rebuilt.</p>
+<h2
+id="questions-about-the-invoices-list-this-article-does-not-answer">Questions
+about the Invoices list this article does not answer</h2>
+<ul>
+<li>What columns are in <strong>Download invoice line items</strong> and
+<strong>Download Invoice Report</strong>?</li>
+</ul>
+</body>
+</html>

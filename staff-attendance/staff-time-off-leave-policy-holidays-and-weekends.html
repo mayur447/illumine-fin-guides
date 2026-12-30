@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: staff time off, leave policy, holidays and weekends</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-staff-time-off-leave-policy-holidays-and-weekends">Attendance:
+staff time off, leave policy, holidays and weekends</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Staff Time Off tab: requests table, Permissions, + New Leave,
+and the Staff Time Off settings page (Time Off Policy, Holiday Calendar,
+Weekend Configuration)<br />
+See also: Attendance: staff hours, timecards and payroll in Time
+Tracking; Attendance: how to add, review and set up student leaves</p>
+<p>Use this article to see and add staff leave, to set how many days of
+each leave type staff get, to add school holidays and to set which days
+are weekends. It is for school Admin users in the US region.</p>
+<h2 id="customer-questions-about-staff-time-off">Customer questions
+about staff time off</h2>
+<p>School staff ask these questions about staff time off:</p>
+<ul>
+<li>"How many sick days do staff get, and where do I change it?"<br />
+</li>
+<li>"How do I add a leave for a teacher?"<br />
+</li>
+<li>"Can staff go negative on leave balance?"<br />
+</li>
+<li>"Where do I set school holidays?"<br />
+</li>
+<li>"How do I set Saturday and Sunday as weekends?"<br />
+</li>
+<li>"Can a role have its own leave policy?"<br />
+</li>
+<li>"When I mark staff leave for several days, why is it not showing in
+staff off today?"<br />
+</li>
+<li>"How many leave days does a teacher have left?"<br />
+</li>
+<li>"I click Save on a new leave and nothing happens. Why?"<br />
+</li>
+<li>"Do weekends and holidays count as leave days?"</li>
+</ul>
+<h2 id="short-answer-about-staff-time-off">Short answer about staff time
+off</h2>
+<p>Staff time off is the <strong>Staff Time Off</strong> tab on the
+<strong>Staff Attendance</strong> page in the
+<strong>Attendance</strong> menu. It shows leave requests with tiles and
+filters, a <strong>+ New Leave</strong> button and a
+<strong>Permissions</strong> button. The <strong>Settings</strong>
+button opens the <strong>Staff Time Off</strong> page with three tabs:
+<strong>Time Off Policy</strong> (days per leave type), <strong>Holiday
+Calendar</strong> (school holidays) and <strong>Weekend
+Configuration</strong> (weekend days).</p>
+<h2 id="who-can-use-staff-time-off-and-where">Who can use staff time off
+and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Roles with <strong>View staff leave
+page</strong>, <strong>Add staff leave</strong>, <strong>Edit staff
+leave</strong> and <strong>Approve staff leave requests</strong>, on the
+US website.</li>
+<li><strong>Does not apply to:</strong> Student leaves, which are on the
+<strong>Student Leaves</strong> tab.</li>
+</ul>
+<h2 id="how-staff-time-off-works">How staff time off works</h2>
+<p>Each leave type has a yearly total, a monthly increment, a default
+balance that staff get at the start, and a half-day option, applying to
+the whole session year (Example: in the demo account 01/01/2026 to 01/01/2027). A
+role can have its own policy that overrides the general one. Holidays
+and weekends mark days that are not working days.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/24-staff-time-off.png"
+alt="The Staff Time Off tab with tiles, filters and the requests table" /></p>
+<p>Screenshot: This shows the <strong>Staff Time Off</strong> tab on
+<strong>Staff Attendance</strong>.</p>
+<ul>
+<li><strong>Permissions, Settings, + New Leave:</strong> the role matrix
+(<strong>View</strong>, <strong>Create</strong>, <strong>Edit</strong>,
+<strong>Approve</strong>), the policy page, and the new leave
+form.<br />
+</li>
+<li><strong>Tiles:</strong> <strong>All requests</strong>, <strong>Out
+today</strong>, <strong>Out this week</strong>,
+<strong>Approved</strong>, <strong>Pending</strong>.<br />
+</li>
+<li><strong>Filters:</strong> <strong>Time Off Period</strong>,
+<strong>Room</strong>, <strong>Staff</strong>, <strong>Time Off
+Type</strong>. <strong>Time Off Period</strong> starts on January 1 to December 31 of this year, so a leave in next year is hidden until you change it.<br />
+</li>
+<li><strong>Columns:</strong> <strong>Staff</strong>,
+<strong>Applied</strong>, <strong>Type</strong>, <strong>Dates</strong>,
+<strong>Reason</strong>, <strong>Files</strong>,
+<strong>Status</strong>, <strong>Review</strong>,
+<strong>Comments</strong>. Example: the demo row is Casual Leave for
+12/01 to 12/02/2026, Approved.</li>
+</ul>
+<h2 id="how-staff-time-off-works-from-start-to-finish">How staff time
+off works from start to finish</h2>
+<p>Staff time off always follows this chain.</p>
+<ol>
+<li><strong>An Admin sets the policy.</strong> Leave types with totals
+exist in <strong>Time Off Policy</strong>.</li>
+<li><strong>A leave is added or requested.</strong> <strong>+ New
+Leave</strong> records a staff leave with a type and dates, and it
+starts as <strong>Pending</strong>. Staff can also request leave in the staff app: <strong>More</strong>, then the own name, then <strong>My Time Off</strong> and <strong>+ New Time Off</strong>.</li>
+<li><strong>A role with approval reviews it.</strong> The status shows in
+the table and the tiles update.</li>
+<li><strong>Holidays and weekends are set separately.</strong> They are
+kept in the <strong>Holiday Calendar</strong> and <strong>Weekend
+Configuration</strong> tabs, and days in them do not use up leave.
+A staff holiday that is added or deleted later changes the days of leave that is already entered, also approved leave.
+Example: in the demo account a leave from Tuesday 12/22 to Monday
+12/28/2026 used 2 days, because 12/24 to 12/31 was a holiday, and a
+leave from Friday 12/11 to Monday 12/14/2026 used 2 days, because
+Saturday and Sunday are weekend days.</li>
+<li><strong>An approved leave for today takes the person off the Staff
+Attendance list.</strong> The <strong>Staff Attendance</strong> page
+then shows a blue banner "1 staff member is on time off today" with
+<strong>View More</strong>, which opens a <strong>Staff On Time
+Off</strong> panel listing the name and dates. The person has no row, so
+there is no <strong>Check In</strong> button, and the <strong>All
+Staff</strong> and <strong>Pending</strong> tiles go down by one. Before
+approval (status <strong>Pending</strong>) the person still has a row.
+Example: in the demo account an approved one-day <strong>Casual
+Leave</strong> for one staff member took <strong>All Staff</strong> from
+10 to 9 and the <strong>Out today</strong> tile on <strong>Staff Time
+Off</strong> to 1; deleting the leave brought the person back to the
+list.</li>
+<li><strong>The leave appears in totals.</strong> The balance on the
+staff profile goes down, and the <strong>Time Summary</strong> has a
+<strong>Time Off</strong> column. A half day uses 0.5 of a day of the
+balance.</li>
+</ol>
+<h2
+id="how-schools-describe-staff-time-off-problems-and-what-each-one-means">How
+schools describe staff time off problems, and what each one means</h2>
+<p>Schools use their own words for staff leave.</p>
+<ul>
+<li><strong>"Sick days / vacation days":</strong> leave types in
+<strong>Time Off Policy</strong>.<br />
+</li>
+<li><strong>"Negative balance":</strong> <strong>Allow Negative Time Off
+Balance</strong> checkbox.<br />
+</li>
+<li><strong>"How many days are left":</strong> the <strong>Time off
+left</strong> column on the <strong>Time Off</strong> tab of the staff
+profile.<br />
+</li>
+<li><strong>"Save does nothing":</strong> the leave is longer than the
+balance and <strong>Allow Negative Time Off Balance</strong> is off; no
+message explains it.<br />
+</li>
+<li><strong>"A leave type is missing from the list":</strong> the list
+shows only the types in the policy of the chosen role, so a role with
+its own policy can have fewer types.<br />
+</li>
+<li><strong>"School closed days":</strong> the <strong>Holiday
+Calendar</strong>.<br />
+</li>
+<li><strong>"Teacher can't see leave":</strong> the role lacks
+<strong>View staff leave page</strong> or <strong>Record staff
+attendance</strong>. Both are needed, because <strong>Staff Time
+Off</strong> sits inside the <strong>Staff Attendance</strong>
+page.<br />
+</li>
+<li><strong>"Leave not showing":</strong> the <strong>Time Off
+Period</strong> filter or the filters on the tab are hiding it.</li>
+<li>"She came back a day early" or "I approved the wrong days": click the three-dot menu (⋮) on the row of the leave, click <strong>Edit</strong>, correct the dates and approve the leave again.</li>
+<li>"Give one teacher extra vacation days" or "change the balance of one person": this can't be done for one person alone. The days come from the time off policy of the role, so a change counts for everyone with this role. To record more days off than the balance has, tick <strong>Allow Negative Time Off Balance</strong> for the role. Then <strong>Time off left</strong> goes below zero for this person.</li>
+<li>"I need to change my leave request" from a teacher: this is staff time off. If the teacher's role can't edit leaves, an Admin changes or deletes it on the <strong>Staff Time Off</strong> tab. A child's leave is changed on the <strong>Student Leaves</strong> tab.</li>
+</ul>
+<h2 id="how-staff-time-off-connects-to-other-parts-of-illumine">How
+staff time off connects to other parts of Illumine</h2>
+<p>These rules show how staff time off works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Staff accounts and roles.<br />
+</li>
+<li><strong>Controls:</strong> The <strong>Time Off</strong> days in the
+<strong>Time Summary</strong>.<br />
+</li>
+<li><strong>When it changes:</strong> Changing a policy row applies once
+the tick is clicked; the message is "Settings saved".<br />
+</li>
+<li><strong>Works with Staff Schedule:</strong> an approved leave shows as <strong>TIME OFF</strong> on <strong>Staff Schedule</strong> under <strong>Calendar</strong>, and the shift stays until someone deletes it. "Calendar: change, delete or undo shifts, and manage breaks" has the steps.</li>
+<li><strong>Works with School Calendar:</strong> parents don't see a day on the <strong>Holiday Calendar</strong>, so add a closed day on the <strong>School Calendar</strong> too. "Calendar: staff holidays and school holidays are two lists" explains both.</li>
+<li><strong>Where the line is:</strong> Hours worked are in <strong>Time
+Tracking</strong>, and student leave is separate.</li>
+</ul>
+<h2 id="how-to-add-a-leave-for-a-staff-member">How to add a leave for a
+staff member</h2>
+<p>Use this when a school records time off for a teacher from the
+website.</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>+ New Leave</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong> first. The list of
+staff and the list of leave types both follow the role. The form opens
+on one role, which can be a role with no staff ("No Data").</li>
+<li>Click the staff member's name, or use <strong>Select All</strong>. A
+tick shows beside the name.</li>
+<li>Choose the <strong>Dates</strong>.</li>
+<li>Choose the <strong>Time Off Type</strong>. Choose it after the
+dates, because changing the dates clears the type.</li>
+<li>For half a day, choose <strong>Yes</strong> under <strong>Half Day
+Time Off</strong>. The option shows only for leave types that allow half
+days, and <strong>Dates</strong> changes to one <strong>Start
+Date</strong>.</li>
+<li>Type the <strong>Reason for time off</strong>, and add an
+<strong>Attachment</strong> if needed.</li>
+<li>Click <strong>Save</strong>. The message "Time off posted" shows,
+and the leave is in the table as <strong>Pending</strong>.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can enter time off for a staff member on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Connect</strong>, tap <strong>Staff</strong>, tap <strong>Staff Time Off</strong>, and tap <strong>+ New Time Off</strong>. "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p>Saving with empty fields shows "Please select a staff", "Please
+select time off type" and "Please enter reason". The same form opens
+from <strong>New Time Off</strong> on the <strong>Time Off</strong> tab
+of a staff profile, with that person already chosen.</p>
+<h2 id="how-to-approve-or-deny-staff-time-off">How to approve or deny
+staff time off</h2>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Find the row with the status <strong>Pending</strong>.</li>
+<li>Click <strong>Approve</strong> or <strong>Deny</strong> in the
+<strong>Review</strong> column.</li>
+<li>Click <strong>Approve</strong> or <strong>Deny</strong> again in the
+question "Approve this leave request?" or "Deny this leave
+request?".</li>
+<li>Read the message: "Approved time off for [staff name]" or "Denied
+time off for [staff name]".</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can approve or deny staff time off on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>Connect</strong>, tap <strong>Staff</strong>, tap <strong>Staff Time Off</strong>, and tap <strong>Approve</strong>, or <strong>Deny</strong> in the three-dot menu (⋮). "Staff App: calendar, shifts, menu and daily plan" has the steps.</p>
+<p>Approving works even when the balance goes below zero, if
+<strong>Allow Negative Time Off Balance</strong> is on. To remove a
+staff leave:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the leave's row.</li>
+<li>Click <strong>Delete</strong>.</li>
+<li>Click <strong>Yes</strong>. The message is "Time off has been
+deleted".</li>
+</ol>
+<h2>How to change the dates or the type of a staff leave that is already approved</h2>
+<p>An approved staff leave can be edited. After the change it waits for approval again:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>If the leave is not in the list, set the room filter to all rooms and check the period.</li>
+<li>Click the three-dot menu (⋮) on the row of the leave, and click <strong>Edit</strong>.</li>
+<li>Change <strong>Dates</strong>, <strong>Time Off Type</strong>, <strong>Reason for time off</strong> or <strong>Attachment</strong>.</li>
+<li>Click <strong>Save</strong>. The message is "Time off updated", and the status goes back to <strong>Pending</strong>.</li>
+<li>Click <strong>Approve</strong> on the row, and click <strong>Approve</strong> again in the question "Approve this leave request?".</li>
+</ol>
+<p>To shorten a leave, change its dates in the same way. To cancel it, click <strong>Delete</strong> in the same menu.</p>
+<h2>What a staff member can do when their own time off request must change</h2>
+<p>A staff member who asked for time off and wants to change or cancel it looks at two things: the role and the status. The steps to edit a leave need a role that can manage staff leaves, usually an Admin. A teacher without this permission asks an Admin, and tells the name, the old dates and the new dates. The Admin then changes the leave on the website:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the row of the leave.</li>
+<li>Click <strong>Edit</strong>, change the dates, the type or the reason, and click <strong>Save</strong>. To cancel the leave, click <strong>Delete</strong> and <strong>Yes</strong> instead.</li>
+</ol>
+<p>An approved leave goes back to <strong>Pending</strong> after a change and must be approved again. In the staff app, the staff member sees the request and its status under <strong>More</strong>, their name, <strong>My Time Off</strong> and <strong>View Time Off Requests</strong>.</p>
+
+<h2 id="n39-who-can-approve-a-vacation-request-of-staff">Who can approve a vacation request of a staff member, and how</h2>
+<p>A vacation request of a teacher or another staff member is approved by staff whose role has the permission <strong>Approve staff leave requests</strong>, usually an Admin. The school chooses the roles in <strong>Access Control</strong> in <strong>Settings</strong>. To confirm a vacation request:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Find the request with the status <strong>Pending</strong>. If it is not in the list, set the room filter to all rooms and check the period: the list starts on this year, so a vacation next year is hidden.</li>
+<li>Click <strong>Approve</strong> on the row, or <strong>Deny</strong>.</li>
+<li>Click <strong>Approve</strong> again in the question "Approve this leave request?".</li>
+</ol>
+<p>The vacation of a child is a different list: it is on the <strong>Student Leaves</strong> tab of <strong>Student Attendance</strong>.</p>
+
+<h2 id="leave-permissions-own-only">Access Control: student leaves and staff leaves, and staff who should see only their own leave</h2>
+<p>Access Control has two groups of permissions for leaves. They are for different people:</p>
+<ul>
+<li><strong>Student leaves</strong> (the group may only say "Leaves"): the leaves that parents ask for their children. The permissions are for viewing, adding, changing, approving and commenting on them.</li>
+<li><strong>Staff leaves:</strong> the time off of the people who work at the school. The permissions are <strong>View staff leave page</strong>, <strong>Add staff leave</strong>, <strong>Edit staff leave</strong> and <strong>Approve staff leave requests</strong>.</li>
+</ul>
+<p>There is no permission called "own leave only". <strong>View staff leave page</strong> opens the list with the time off of all staff. So for staff who should see only their own leave, take the staff leave permissions away from their role:</p>
+<ol>
+<li>Click <strong>Settings</strong> in the left menu, and then <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>, for example the role of your teachers.</li>
+<li>Click <strong>Staff Attendance</strong> in the list on the left, and open the group <strong>Staff Leaves</strong>.</li>
+<li>Untick <strong>View staff leave page</strong>, <strong>Add staff leave</strong>, <strong>Edit staff leave</strong> and <strong>Approve staff leave requests</strong>.</li>
+<li>Click <strong>Save</strong>. The staff with this role sign out and sign in again.</li>
+</ol>
+<p>Staff ask for their own time off in the staff app, and see their own requests there: tap <strong>More</strong>, tap their name, tap <strong>My Time Off</strong>, and then <strong>View Time Off Requests</strong>. The change is for everyone with the role. To let one person see all leaves, for example an office manager, give that person a role that has <strong>View staff leave page</strong> and <strong>Record staff attendance</strong>.</p>
+<h2 id="how-to-see-how-many-leave-days-a-staff-member-has-left">How to
+see how many leave days a staff member has left</h2>
+<p>The <strong>Time Off</strong> tab on a staff profile is the place on
+the website that shows the balance.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/50-staff-time-off-balance.png"
+alt="The Time Off tab on a staff profile with allocated, approved, pending, denied and time off left" /></p>
+<p>Screenshot: This shows the <strong>Time Off</strong> tab on a staff
+profile, reached from <strong>Staff</strong> in the <strong>Campus
+Management</strong> menu.</p>
+<ul>
+<li><strong>Session year list at the top:</strong> the year shown.
+Earlier and later years can be chosen, each with its own balance.
+Example: 01/01/2026 - 01/01/2027.<br />
+</li>
+<li><strong>New Time Off:</strong> opens the leave form for this
+person.<br />
+</li>
+<li><strong>Time Off Type:</strong> the types in the policy of the
+person's role.<br />
+</li>
+<li><strong>Allocated:</strong> the days the person has been given so
+far.<br />
+</li>
+<li><strong>Approved, Pending and Denied:</strong> the days asked for,
+by status.<br />
+</li>
+<li><strong>Time off left:</strong> <strong>Allocated</strong> minus
+<strong>Approved</strong>. It can be below zero. Example: in this
+picture 12 days allocated and 18 approved show -6.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Campus Management</strong> in the left menu.</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the staff member's name.</li>
+<li>Click the <strong>Time Off</strong> tab.</li>
+<li>Read <strong>Time off left</strong>.</li>
+</ol>
+<p><strong>How Allocated is worked out:</strong> <strong>Default Time
+Off</strong> is given at the start, and the rest builds up month by
+month with <strong>Monthly Increment</strong> until the yearly total.
+Example: in the demo account a leave type with a total of 6 and a
+default of 0 showed 5 allocated on 12/22/2026, and a type with a total
+of 12 and a default of 12 showed all 12.</p>
+<h2 id="n39-the-days-left-do-not-match-an-approved-vacation">The vacation days left don't match an approved vacation</h2>
+<p>When a long vacation is approved and the person still has more days left than you expect, check these four things on the <strong>Time Off</strong> tab of the staff profile:</p>
+<ul>
+<li><strong>The year:</strong> each year has its own balance. A vacation in August of next year lowers the balance of next year, not of this year. Choose the year of the vacation in the list at the top.</li>
+<li><strong>The type:</strong> the days are taken from the type in the request. A vacation that was entered as another type, for example Personal, lowers that type.</li>
+<li><strong>Approved:</strong> read the number of days in <strong>Approved</strong>. Only days that are not a weekend day and not a staff holiday count. A leave over three full weeks from Monday to Friday uses 15 days, or fewer when staff holidays are inside it.</li>
+<li><strong>Staff holidays:</strong> open <strong>Settings</strong> on the <strong>Staff Time Off</strong> tab, and click <strong>Holiday Calendar</strong>. A summer break that is entered there covers the vacation, so those days use up no leave. Example: 12 days allocated and 8 left means that 4 days were counted, and the other days of the vacation were weekend days or staff holidays.</li>
+</ul>
+<p>If all four are right and the number is still wrong, the Illumine support team can check it. Tell them the staff member's name, the dates and the type.</p>
+<h2 id="how-to-set-the-time-off-policy">How to set the time off
+policy</h2>
+<p>Use this when the school decides how many days of each leave staff
+get.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/25-time-off-policy.png"
+alt="The Time Off Policy tab with the leave types table and role override blocks" /></p>
+<p>Screenshot: This shows the <strong>Time Off Policy</strong> tab of the
+<strong>Staff Time Off</strong> page.</p>
+<ul>
+<li><strong>Session note:</strong> the policy applies for the entire
+session year.<br />
+</li>
+<li><strong>Allow Negative Time Off Balance:</strong> a checkbox per
+block. On, a leave can be longer than the balance, and <strong>Time off
+left</strong> goes below zero. Off, <strong>Save</strong> on a new leave
+that is longer than the balance does nothing and shows no message.
+Clicking the checkbox saves at once with "Settings saved".<br />
+</li>
+<li><strong>Table columns:</strong> <strong>Time Off Type</strong>,
+<strong>Total Time Off</strong>, <strong>Monthly Increment</strong>,
+<strong>Default Time Off</strong>, <strong>Half Day Time Off</strong>,
+and a three-dot menu (⋮) (<strong>Edit</strong>,
+<strong>Delete</strong>).<br />
+</li>
+<li><strong>Example values in the demo account:</strong> Sick
+12/0.92/12/Yes, Casual 12/0.92/12/No, Medical 12/0.92/12/Yes, Personal
+6/0.46/0/Yes, Bereavement 3/0.23/3/No.<br />
+</li>
+<li><strong>Monthly Increment:</strong> worked out by Illumine from
+<strong>Total Time Off</strong>; it changes live when the total changes
+(24 gave 1.85, 0 gave 0.00). The numbers match the total divided by 13,
+the number of calendar months that the session year 01/01/2026 to
+01/01/2027 touches. Example: 12 divided by 13 is 0.92.<br />
+</li>
+<li><strong>+ Add:</strong> adds an empty row for a new leave type. The
+steps are under "How to add a leave type or a policy for one
+role".<br />
+</li>
+<li><strong>Role override blocks:</strong> "This policy overrides the
+general time off policy for these roles". Example: in the demo account, Super
+Admin and Teacher have their own blocks with a pencil icon (✎) and a
+trash icon.<br />
+</li>
+<li><strong>Create a separate time off policy for selected roles,
+Configure:</strong> creates a separate block for the roles chosen. Those
+roles then follow their own block and not <strong>All
+Roles</strong>.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>, and stay on <strong>Time Off
+Policy</strong>.</li>
+<li>Click the three-dot menu (⋮) on a row of the <strong>All
+Roles</strong> block.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Change the name, <strong>Total Time Off</strong>, <strong>Default
+Time Off</strong> or <strong>Half Day Time Off</strong>
+(<strong>Yes</strong> or <strong>No</strong>).</li>
+<li>Click the green tick to save. The message "Settings saved" appears,
+and there is no separate Save button for the row. The red cross
+cancels.</li>
+</ol>
+<h2 id="how-to-add-a-leave-type-or-a-policy-for-one-role">How to add a
+leave type or a policy for one role</h2>
+<p>New staff leave types and separate policies for a role are added on
+the <strong>Time Off Policy</strong> tab of the <strong>Staff Time
+Off</strong> settings.</p>
+<p>To add a leave type:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>, and stay on <strong>Time Off
+Policy</strong>.</li>
+<li>Click <strong>+ Add</strong> under the block, for example
+<strong>All Roles</strong>.</li>
+<li>Type the name in the new row.</li>
+<li>Type <strong>Total Time Off</strong> and <strong>Default Time
+Off</strong>, and choose <strong>Yes</strong> or <strong>No</strong> for
+<strong>Half Day Time Off</strong>.</li>
+<li>Click the tick at the end of the row. The message "Settings saved"
+shows. With a total of 0, the message is "Total Time Off must be a
+positive number." and the row is not saved.</li>
+</ol>
+<p>A leave type is added to one block only. For a role with its own
+block, add it there too. To remove a leave type, click the three-dot
+menu (⋮) on its row, click <strong>Delete</strong> and confirm with
+<strong>Yes</strong>.</p>
+<p>To give one role its own policy:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>, and stay on <strong>Time Off
+Policy</strong>.</li>
+<li>Click <strong>Configure</strong> under "Create a separate time off
+policy for selected roles", at the bottom of the page.</li>
+<li>Choose the role in <strong>Select Roles</strong>. More than one can
+be chosen.</li>
+<li>Click <strong>Add</strong>. The message "Settings saved" shows, and
+a block with the role's name appears.</li>
+<li>Check the days in the new block. It does not start as a copy of
+<strong>All Roles</strong>, so add the missing leave types to it.
+Example: in the demo account the new block had <strong>Sick
+Leave</strong>, <strong>Casual Leave</strong> and <strong>Medical
+Leave</strong> with 12 days each, while <strong>All Roles</strong> also
+had <strong>Personal Leave</strong> and <strong>Bereavement
+Leave</strong>. Staff of a role with its own block are offered only the
+types in that block.</li>
+</ol>
+<p>The pencil icon (✎) on the block changes its roles, and the trash
+icon deletes the block; the role then follows <strong>All Roles</strong>
+again.</p>
+<h2>What a school can customize for staff attendance, time off and pay</h2>
+<p>Several names and numbers in staff attendance are chosen by the school, so they can be different on your screen:</p>
+<ul>
+<li><strong>Kinds of time off,</strong> such as Sick or Casual, and their days for a year: <strong>Settings</strong> on the tab <strong>Staff Time Off</strong> of <strong>Staff Attendance</strong>. There you add a kind with <strong>+ Add</strong>, and rename or remove one with <strong>Edit</strong> or <strong>Delete</strong> in the three-dot menu (⋮) on its row.</li>
+<li><strong>A separate policy for one role:</strong> <strong>Configure</strong> at the bottom of the tab <strong>Time Off Policy</strong>.</li>
+<li><strong>Whether a balance can go below zero:</strong> <strong>Allow Negative Time Off Balance</strong>, for each policy.</li>
+<li><strong>Staff roles and who counts in the ratio:</strong> <strong>User Roles</strong> in <strong>Settings</strong>.</li>
+<li><strong>Pay rates and overtime rules:</strong> the tab <strong>Time Tracking (BETA)</strong> of <strong>Staff Attendance</strong>.</li>
+<li><strong>Who may see hours, pay rates and time off of others:</strong> <strong>Access Control</strong> in <strong>Settings</strong>.</li>
+</ul>
+<p>Fixed for every school: the names of the tabs, the columns and the statuses, and the way <strong>Monthly Increment</strong> is worked out.</p>
+<h2>Part-time staff get fewer days off than full-time staff</h2>
+<p>Leave is set for each role, not for the hours of one person. To give part-time staff fewer or half as many days, they need a role of their own with its own policy:</p>
+<ol>
+<li>If part-time staff have the same role as full-time staff, go to <strong>Settings</strong>, click <strong>User Roles</strong>, and add a role such as "Part-time Teacher". Give it to these people.</li>
+<li>Go to <strong>Attendance</strong> and click <strong>Staff Attendance</strong>.</li>
+<li>Click the tab <strong>Staff Time Off</strong>, and click <strong>Settings</strong>.</li>
+<li>Click <strong>Configure</strong> under "Create a separate time off policy for selected roles", at the bottom of <strong>Time Off Policy</strong>.</li>
+<li>Choose the part-time role in <strong>Select Roles</strong>, and click <strong>Add</strong>.</li>
+<li>In the new block, set <strong>Total Time Off</strong> of each leave type to the smaller number, for example 6 days instead of 12.</li>
+</ol>
+<p><strong>Monthly Increment</strong> is worked out from the total by Illumine, so with half the total the monthly amount is half too. Illumine doesn't count the hours a person worked to work out the leave.</p>
+<h2 id="how-to-add-a-school-holiday">How to add a school holiday</h2>
+<p>School holidays for staff time off are kept in the <strong>Holiday
+Calendar</strong> tab of the <strong>Staff Time Off</strong>
+settings.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/26-holiday-calendar.png"
+alt="The Holiday Calendar tab with holidays and day counts" /></p>
+<p>Screenshot: This shows the <strong>Holiday Calendar</strong> tab of the
+<strong>Staff Time Off</strong> settings.</p>
+<ul>
+<li><strong>Year selector:</strong> the calendar year (for example 2026).<br />
+</li>
+<li><strong>Columns:</strong> <strong>Holidays</strong>, <strong>Date
+Range</strong>, <strong>Number of days</strong>. Example: Thanksgiving
+Break 26 to 27 Nov 2026 (2) and Winter Break 24 to 31 Dec 2026
+(8).<br />
+</li>
+<li><strong>Pencil and trash icon:</strong> edit or delete a
+holiday.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>.</li>
+<li>Click <strong>Holiday Calendar</strong>.</li>
+<li>Click <strong>+ Add Holiday</strong>.</li>
+<li>Type the <strong>Name</strong>.</li>
+<li>Choose the <strong>Start Date</strong> (it starts on today) and, for
+a longer holiday, the <strong>End Date</strong>.</li>
+<li>Click <strong>Submit</strong>. The message "Saved" shows. An empty
+name shows "Please fill all details" and "Please enter name".</li>
+<li>To change a holiday, click the pencil icon (✎) on its row.</li>
+<li>Change the name or the dates and click <strong>Submit</strong>.</li>
+<li>To remove a holiday, click the trash icon on its row and click
+<strong>Yes</strong> in "Proceed with this action? Delete this item?".
+The message "Deleted" shows.</li>
+</ol>
+<p>A holiday in this calendar is for staff time off. It does not close
+the school day elsewhere. Example: in the demo account, on a day added as a
+holiday, <strong>Student Attendance</strong> and <strong>Staff
+Attendance</strong> still listed everyone as <strong>Pending</strong>,
+and check-in still worked.</p>
+<h2 id="n33-unpaid-and-one-hour-off">Unpaid time off, and time off for only an hour</h2>
+<ul>
+<li><strong>Unpaid time off:</strong> the time off policy has no field that marks a leave as paid or unpaid. To let staff ask for it, add a type with its own name, for example Unpaid leave: go to <strong>Attendance</strong>, click <strong>Staff Attendance</strong>, click the <strong>Staff Time Off</strong> tab, click <strong>Settings</strong>, stay on <strong>Time Off Policy</strong>, click <strong>+ Add</strong>, type the name and the number of days in <strong>Total Time Off</strong>, and click the green tick. Staff can then choose this type in their request, and the person who does the payroll sees the type and leaves the days out of the pay.</li>
+<li><strong>One hour or a few hours off:</strong> a time off request has no hours. It is for full days, or for half a day when the type has <strong>Half Day Time Off</strong> set to Yes, and half a day takes 0.5 of a day from the balance. For an hour, don't use a request. The staff member checks out when leaving and checks in again when coming back. The time between is a gap, and it is unpaid while <strong>Pay for gap hours</strong> in the Time Tracking settings is off. Agree on the hour with a message or a note first, because nobody approves a gap.</li>
+</ul>
+<h2 id="g2-sandwich-leave">Sandwich leave: do weekends and holidays between two leave days count?</h2>
+<p>In Illumine, a weekend day or a staff holiday inside a leave does not use up a leave day. So a leave from Friday to Monday counts as two days when Saturday and Sunday are set as weekend days. There is no switch for a sandwich leave rule, where the days in between count as leave too.</p>
+<p>For the count to be right, set two things on the <strong>Staff Time Off</strong> settings:</p>
+<ol>
+<li>Go to <strong>Attendance</strong>.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>.</li>
+<li>Click <strong>Weekend Configuration</strong> and choose the weekend days of the school.</li>
+<li>Click <strong>Holiday Calendar</strong> and add the holidays for staff.</li>
+</ol>
+<p>A school whose own rule counts the days in between as leave keeps that count outside Illumine.</p>
+<h2 id="how-to-set-weekend-days">How to set weekend days</h2>
+<p>The <strong>Weekend Configuration</strong> tab says which days are
+not counted as working days in staff time off.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/27-weekend-configuration.png"
+alt="The Weekend Configuration tab with weekend days and weekly ticks" /></p>
+<p>Screenshot: This shows the <strong>Weekend Configuration</strong> tab of
+the <strong>Staff Time Off</strong> settings.</p>
+<ul>
+<li><strong>Configure Weekend Days:</strong> multi-select of days.<br />
+</li>
+<li><strong>Grid of weeks:</strong> one column for each week of the
+month, from the first to the fifth; each tick says whether that
+occurrence of the day in a month counts as a weekend day.<br />
+</li>
+<li><strong>Save:</strong> applies the choice.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>.</li>
+<li>Click <strong>Weekend Configuration</strong>.</li>
+<li>Choose days in <strong>Configure Weekend Days</strong> (for example Saturday and
+Sunday).</li>
+<li>Tick, in the grid below, which weeks of the month (first to fifth)
+each selected day counts as a weekend.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<h2 id="staff-time-off-limits-and-workarounds">Staff time off limits and
+workarounds</h2>
+<ul>
+<li>A click on <strong>Allow Negative Time Off Balance</strong> saves at
+once, so check the block before clicking. Other changes in a row are
+saved with the green tick.</li>
+<li>Roles with their own override block ignore the general policy.</li>
+<li>Permissions are per role and apply to all users in the role.</li>
+</ul>
+<h2 id="when-staff-time-off-doesnt-work-as-expected">When staff time off
+doesn't work as expected</h2>
+<h3 id="i-click-save-on-a-new-staff-leave-and-nothing-happens">"I click
+Save on a new staff leave and nothing happens"</h3>
+<p>The leave is longer than the balance, and <strong>Allow Negative Time
+Off Balance</strong> is off for that role. The form stays open with no
+message. Either choose a shorter leave or a type with enough days, or
+allow a negative balance:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the <strong>Staff Time Off</strong> tab.</li>
+<li>Click <strong>Settings</strong>, and stay on <strong>Time Off
+Policy</strong>.</li>
+<li>Tick <strong>Allow Negative Time Off Balance</strong> in the block
+of the person's role, or in <strong>All Roles</strong> if the role has
+no block of its own. The message "Settings saved" shows.</li>
+<li>Add the leave again.</li>
+</ol>
+<h3 id="the-policy-did-not-save">"The policy did not save"</h3>
+<p>The row edit saves with the green tick, not by leaving the page. Look
+for "Settings saved".</p>
+<h3 id="a-teacher-has-different-days-than-the-table">"A teacher has
+different days than the table"</h3>
+<p>A role with its own override block uses that block and not
+<strong>All Roles</strong>. Example: in the demo account Teacher and
+Super Admin have their own blocks. Check the block of the person's role
+on the <strong>Time Off Policy</strong> tab.</p>
+<h2 id="second-path-to-the-time-off-policy">Second path to the time off
+policy</h2>
+<p>The same <strong>Staff Time Off</strong> page opens from the
+<strong>Staff Time Off Management</strong> page in the
+<strong>Settings</strong> menu.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/47-time-off-policy-settings-menu.png"
+alt="The Time Off Policy tab opened from Settings and Staff Time Off Management" /></p>
+<p>Screenshot: This shows the <strong>Time Off Policy</strong> tab opened
+from the <strong>Staff Time Off Management</strong> page in the
+<strong>Settings</strong> menu.</p>
+<ul>
+<li><strong>Tabs:</strong> <strong>Time Off Policy</strong>,
+<strong>Holiday Calendar</strong> and <strong>Weekend
+Configuration</strong>, the same tabs as behind the
+<strong>Settings</strong> button on the <strong>Staff Time Off</strong>
+tab.<br />
+</li>
+<li><strong>Session note:</strong> the policy applies for the session
+year shown (Example: 01/01/2026 to 01/01/2027); the session year itself
+is listed on the <strong>School Details</strong> page in the
+<strong>Settings</strong> menu.<br />
+</li>
+<li><strong>Total Time Off and Default Time Off:</strong> <strong>Total
+Time Off</strong> is the yearly amount; <strong>Default Time
+Off</strong> is a separate number (Example: <strong>Personal
+Leave</strong> has Total 6 and Default 0; <strong>Sick Leave</strong>
+has Total 12 and Default 12). The default is available from the start,
+and the rest is added month by month.<br />
+</li>
+<li><strong>Allow Negative Time Off Balance:</strong> a checkbox on the
+<strong>All Roles</strong> block and on each role block.</li>
+</ul>
+<h2 id="n268702-who-is-notified-when-a-staff-member-asks-for-time-off">Who is notified when a staff member asks for time off</h2>
+<p>Staff who have the line "When a time off is created, updated or approved by staff" switched on get a notification. The line has <strong>Push</strong> for the phone and <strong>In-App</strong> for the bell icon (🔔) on the website. It has no email. Each staff member finds it under <strong>Notification Preferences</strong> on the website. The request itself is under <strong>Pending</strong> on the <strong>Staff Time Off</strong> tab, and in the staff app under <strong>Connect</strong>, <strong>Staff</strong> and <strong>Staff Time Off</strong>.</p>
+<h2
+id="questions-about-staff-time-off-this-article-does-not-answer">Questions
+about staff time off this article does not answer</h2>
+<ul>
+<li>How a staff member requests leave from a phone and what the balance
+looks like there. See "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)".</li>
+<li>Do unused days move to the next session year by themselves? The balance is shown for each session year separately. The Time Off tab of a staff profile only shows the days, and no option there changes the balance of one person. The number of days comes from the time off policy of the person’s role. If your school lets staff keep unused days, raise the days in the policy of that role, or tick <strong>Allow Negative Time Off Balance</strong>. Both count for everyone with the role.</li>
+<li>Can a manager get an email for each time-off request? The notification settings have no email for it, so look at the <strong>Pending</strong> requests on <strong>Staff Time Off</strong> each day.</li>
+</ul>
+</body>
+</html>

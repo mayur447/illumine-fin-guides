@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Splitting a child’s invoices between parents (family billing) and changing the primary payer</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-splitting-a-childs-invoices-between-parents-family-billing-and-changing-the-primary-payer">Tuition
+&amp; Billing: Splitting a child’s invoices between parents (family
+billing) and changing the primary payer</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-23</p>
+<p>Owns: the <strong>Split Billing</strong> tab on a child’s billing
+page (<strong>Set up family billing</strong>, <strong>Edit</strong>,
+<strong>Turn off family billing</strong>, <strong>Primary
+payer</strong>) and how a split invoice shows and is paid</p>
+<p>See also: Tuition &amp; Billing: Recording a payment and checking
+payments; Tuition &amp; Billing: Student balances, credit balance and
+deposits; Parent App: see and understand invoices; Parent App: what the emails from the school mean</p>
+<p>Use this article to split a child’s invoices between two parents by
+percentage, record each parent’s payment, and change which parent is the
+primary payer. This split billing article is for school staff who use
+the Illumine website in a US school.</p>
+<h2 id="customer-questions-about-split-billing">Customer questions about
+split billing</h2>
+<p>School staff ask these questions about split billing:</p>
+<ul>
+<li><p>“Mom and dad want to pay 60/40. How do I set that up?”</p></li>
+<li><p>“I changed the split from 50/50 to 60/40 today. What happens to
+invoices already created?”</p></li>
+<li><p>“How do I record dad’s share only?”</p></li>
+<li><p>“If I change the primary payer, does the money on the account
+move?”</p></li>
+<li><p>“If I switch the primary payer, does the credit go with
+it?”</p></li>
+<li><p>“How do I turn off the split?”</p></li>
+<li><p>“Is the split one invoice or two?”</p></li>
+</ul>
+<h2 id="short-answer-about-split-billing">Short answer about split
+billing</h2>
+<p>Split billing is set on the child’s billing page, <strong>Split
+Billing</strong> tab, then <strong>Set up family billing</strong>, by
+giving each parent a percentage:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Split Billing</strong> tab.</p></li>
+<li><p>Click <strong>Set up family billing</strong>.</p></li>
+<li><p>Type one parent’s percentage (the other parent’s box fills in by
+itself) and save.</p></li>
+</ol>
+<p>An invoice created after that is one invoice with a
+<strong>Payers</strong> section showing each parent’s share, and
+<strong>Record Payment</strong> asks which payer is paying. Setting up or changing the split also changes invoices that already exist, when no payment is recorded on them and no balance was transferred between the parents. An existing invoice with a payment or a transfer keeps its shares. Turning split billing off changes no existing invoice.</p>
+<h2 id="who-can-use-split-billing-and-where">Who can use split billing
+and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> school staff on the Illumine website
+(us.illumine.app) in a US school, on the child’s billing page ([child
+name] on <strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>), on the <strong>Split Billing</strong> tab.</p></li>
+<li><p><strong>Permissions:</strong> the <strong>Billing</strong> group
+in <strong>Access Control</strong> in <strong>Settings</strong> lists no
+separate split billing permission. Example: in the demo account the
+<strong>Teacher</strong> role has every Billing permission ticked and
+can reach the <strong>Split Billing</strong> tab; this is the demo
+school’s own choice, not a default, and each school sets its own
+roles.</p></li>
+<li><p><strong>Does not apply to:</strong> a split by charge type; the
+<strong>Split Payments</strong> dialog lists the child’s parents with
+one percentage each.</p></li>
+<li><p><strong>Center or Campus wording for split billing:</strong> in a
+US school whose lesson <strong>Framework</strong> is set to Montessori
+(<strong>Lesson Settings</strong> in <strong>Settings</strong>),
+Illumine says “Campus” everywhere it otherwise says “Center” (for
+example <strong>Campus Management</strong> for <strong>Center
+Management</strong> and <strong>Multi-Campus Dashboard</strong> for
+<strong>Multi-Center Dashboard</strong>), including campus pickers,
+messages and report titles. For split billing, only those words change:
+the pages, buttons and steps are the same, so a school that sees
+“Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-split-billing-works">How split billing works</h2>
+<p>Split billing gives each of a child’s parents a percentage of every new invoice, and of existing invoices that have no payment and no transfer yet. The shares always add up to 100%, and each parent needs a share: 100 and 0 is refused. Typing a percentage for one parent fills the other parent’s box with the rest. Example: in the
+demo account typing 60 for one parent filled 40 for the other; typing 30
+in the second box afterwards changed the first box to 70, so the split
+saved as 70 and 30. The invoice stays one invoice, and its detail page
+lists each payer’s <strong>Charges</strong>,
+<strong>Transferred</strong>, <strong>Status</strong> and
+<strong>Balance</strong>. The <strong>Primary payer</strong> is the
+parent who holds the child’s credit and deposit balances: <strong>Add
+Credit Balance</strong> on the child’s billing page says “Amount will be
+credited to the primary payer”.</p>
+<h2 id="how-split-billing-works-from-start-to-finish">How split billing
+works from start to finish</h2>
+<p>Split billing follows this chain.</p>
+<ol type="1">
+<li><p><strong>Staff set the split.</strong> <strong>Set up family
+billing</strong> opens <strong>Split Payments</strong> with a % box per
+parent (50 and 50 by default); saving shows “Split ratio updated
+successfully”.</p></li>
+<li><p><strong>New invoices are split.</strong> Example: in the demo
+account a $500 invoice created with a 60/40 split showed
+<strong>Payers</strong>: one parent $300 <strong>DUE</strong>, the other
+$200 <strong>DUE</strong>.</p></li>
+<li><p><strong>Each parent pays their share.</strong> <strong>Record
+Payment</strong> on the invoice has <strong>Select Payer</strong>; the
+amount fills with that payer’s share. Example: one parent’s $300
+recorded in cash made that payer <strong>PAID</strong> and the invoice
+<strong>PARTIALLY DUE</strong> on the <strong>Invoices</strong> list
+(<strong>PARTIALLY PAID</strong> on the invoice’s own page), with $200
+still due from the other parent.</p></li>
+<li><p><strong>A change of the split reaches new invoices and existing invoices without a payment. An invoice that has a payment or a transferred balance keeps its shares. Example: in the demo account a $1,300 invoice without a payment went from $780 and $520 at 60/40 to $910 and $390 at 70/30, while an invoice on which one parent had paid kept its shares. Both parents get an email about the new ratio, and an “Updated Invoice” email for each invoice that changed.</p></li>
+<li><p><strong>Turning it off stops future splits.</strong> <strong>Turn
+off family billing</strong> asks: “This action will disable family
+billing, and future invoices will no longer be split between parents.
+[parent] is currently set as the primary payer for this student.”
+Invoices already split keep their payers.</p></li>
+</ol>
+<h2
+id="how-schools-describe-split-billing-problems-and-what-each-one-means">How
+schools describe split billing problems, and what each one means</h2>
+<p>Schools use their own words for split billing.</p>
+<ul>
+<li><p><strong>“Divorced parents pay half each”:</strong> set
+<strong>Set up family billing</strong> to 50/50.</p></li>
+<li><strong>“The new split didn’t change last month’s invoice”:</strong> a payment is recorded on that invoice, or a balance was transferred between the parents, so it keeps its shares. Use <strong>Transfer Balance</strong> on the invoice to change who owes what. Open invoices without a payment do change.</li>
+<li><p><strong>“Dad paid but the invoice still shows due”:</strong> the
+invoice shows <strong>PARTIALLY DUE</strong> (or <strong>PARTIALLY
+OVERDUE</strong> after the due date) until the other payer’s share is
+paid; check <strong>Payers</strong> on the invoice.</p></li>
+<li><p><strong>“Record mom’s payment”:</strong> <strong>Record
+Payment</strong>, then <strong>Select Payer</strong>, then [parent]:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+<li><p>In <strong>Select Payer</strong>, choose [parent]; the amount
+fills with that parent’s share.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+</ol></li>
+<li><strong>“Move the account to the other parent”:</strong> use <strong>Primary payer</strong>; the credit balance and the deposit balance both move to the new primary payer. With split billing off, open invoices without a payment move too. Invoices that were split keep their payers.</li>
+<li><strong>“I turned on family billing and the other parent got old bills”:</strong> saving the split also splits open invoices without a payment. Move the share back with <strong>Transfer Balance</strong> in the invoice’s <strong>Payers</strong> section.</li>
+<li><strong>“One parent’s credit didn’t pay the whole invoice”:</strong> credit pays only the share of the parent who has it.</li>
+<li><p><strong>“Stop splitting”:</strong> <strong>Turn off family
+billing</strong>.</p></li>
+<li><p><strong>“Split one child’s tuition 60/40 between divorced
+parents”:</strong> <strong>Split Billing</strong> tab, then <strong>Set
+up family billing</strong>, type 60 for one parent (the other fills with
+40), and save (“Split ratio updated successfully”):</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Split Billing</strong> tab.</p></li>
+<li><p>Click <strong>Set up family billing</strong>.</p></li>
+<li><p>Type 60 for one parent (the other fills with 40) and
+save.</p></li>
+</ol>
+<p>Each new invoice then shows both parents under
+<strong>Payers</strong>, each with their own share and balance, and each
+parent pays their own share.</p></li>
+<li><p><strong>“Two siblings: one parent pays for one child, the other
+parent for the second”:</strong> split billing is set per child, but one parent can’t get 100%: “100:0 split ratio is not allowed. Please distribute payment responsibility between both parents.” shows. Leave split billing off for both children, and set a different <strong>Primary payer</strong> on each child’s own billing page. The steps are under “How to bill only one parent, when the other parent is the primary payer now”.</p></li>
+</ul>
+<h2 id="how-split-billing-connects-to-other-parts-of-illumine">How split
+billing connects to other parts of Illumine</h2>
+<p>These rules show how split billing works with other features.</p>
+<ul>
+<li><p><strong>Depends on:</strong> split billing lists the parents
+linked to the child’s profile.</p></li>
+<li><p><strong>Controls:</strong> the split on the <strong>Split
+Billing</strong> tab decides each payer’s share on every invoice created
+while it is on.</p></li>
+<li><p><strong>When it changes:</strong> changing the <strong>Primary
+payer</strong> moves the credit balance and the deposit balance to the
+new primary payer (“Balance transferred to [parent]” and “Deposit
+balance transferred to [parent]” in the <strong>General Ledger</strong>)
+but does not change the payers on invoices that were split. When split billing is off, an open invoice without a payment moves to the new primary payer.</p></li>
+<li><p><strong>When it changes:</strong> once an invoice is split, each
+parent’s share shows on that parent’s own view of the child’s
+<strong>General Ledger</strong> (<strong>Viewing for</strong> [parent],
+with its own <strong>Balance Due</strong>), so the child’s ledger must
+be checked per parent to see who still owes.</p></li>
+<li><p><strong>Where the line is:</strong> the split is a percentage of
+whole invoices; the <strong>Split Payments</strong> dialog has no option
+to split by charge type.</p></li>
+<li><strong>Read more:</strong> "Parent App: see and understand invoices" explains how a parent reads an invoice in the app.</li>
+<li><strong>Read more:</strong> "Parent App: what the emails from the school mean" explains what the emails about a split mean for a parent.</li>
+<li><strong>Read more:</strong> "Center Management: add, change or delete a parent on a child's profile, and choose the primary payer" explains how to add, change or delete a parent. A primary payer can't be deleted until another parent is the primary payer.</li>
+</ul>
+<h2 id="how-to-set-up-or-change-a-split">How to set up or change a
+split</h2>
+<p>To set up a split, open the child’s billing page, click <strong>Split
+Billing</strong> and click <strong>Set up family billing</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name to open the child’s billing page.</p></li>
+<li><p>Click the <strong>Split Billing</strong> tab.</p></li>
+<li><p>Click <strong>Set up family billing</strong>.</p></li>
+</ol>
+<p>Another way to open the same billing page: go to <strong>Center
+Management</strong> (called <strong>Campus Management</strong> when the
+school has the Montessori framework turned on), click
+<strong>Students</strong>, click the child, then click the
+<strong>Billing</strong> tab.</p>
+<p><img alt="The Split Payments dialog opened with Set up family billing on the child’s Split Billing tab." src="https://mayur447.github.io/illumine-fin-guides/payments-subsidy/screenshots/49-split-payments-dialog.png" /></p>
+<p>Screenshot: This shows the <strong>Split Payments</strong> dialog
+opened with <strong>Set up family billing</strong> on the child’s
+<strong>Split Billing</strong> tab.</p>
+<ul>
+<li><p><strong>One row per parent</strong> with a % box; the boxes start at 50 and 50, always total 100, and typing in one
+fills the other.</p></li>
+<li><p><strong>Behind the dialog:</strong> the child’s billing page with
+<strong>Student Balance Due</strong>, <strong>Subsidy Balance
+Due</strong> and the <strong>Primary payer</strong> card, covered in
+Tuition &amp; Billing: Student balances, credit balance and deposits;
+the <strong>Primary payer</strong> button opens <strong>Select Primary
+Payer</strong>, one switch per parent.</p></li>
+<li><p><strong>Cancel</strong> closes without changes; <strong>Set up
+family billing</strong> saves and shows “Split ratio updated
+successfully”.</p></li>
+<li><p>After saving, the tab shows a <strong>Payer</strong> /
+<strong>Split Ratio</strong> table with <strong>Edit</strong> (the same
+dialog) and <strong>Turn off family billing</strong>.</p></li>
+</ul>
+<h2 id="how-to-change-the-primary-payer">How to change the primary
+payer</h2>
+<p>To change the primary payer, click <strong>Primary payer</strong> on
+the <strong>Split Billing</strong> tab. The <strong>Select Primary
+Payer</strong> dialog has a switch per parent; switching asks “Mark
+parent as primary payer / Are you sure you want to mark this parent as
+primary payer?” and <strong>Yes</strong> shows “Marked parent as primary
+payer”. Example: in the demo account, switching from Priya Patel (TEST)
+to Raj Patel (TEST) moved the child’s $10 credit (“Credit balance
+withdrawn” for Priya, “Credit balance added” for Raj) and $50 deposit to
+Raj; the invoice INV-83 stayed split as before, with Priya’s $200 share
+still due. The <strong>Credit Balance</strong> and <strong>Deposit
+Balance</strong> at the top of the page stay the same, because they are
+the child’s totals.</p>
+<h2 id="bill-only-one-parent-pay">How to bill only one parent, when the other parent is the primary payer now</h2>
+<p>To send a child’s invoices to only one parent (for example only to the father, or to the parent who is not the primary payer), make that parent the <strong>Primary payer</strong> and leave split billing off. The whole invoice then goes to that parent, and the other parent owes nothing on it:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Student Balances</strong>.</li>
+<li>Click the child’s name to open the child’s billing page.</li>
+<li>Click the <strong>Split Billing</strong> tab.</li>
+<li>If the tab shows a split, click <strong>Turn off family billing</strong> and confirm.</li>
+<li>Click <strong>Primary payer</strong>. The window <strong>Select Primary Payer</strong> opens with a switch for each parent.</li>
+<li>Switch on the parent who should get the invoices, and click <strong>Yes</strong>. The message “Marked parent as primary payer” shows.</li>
+</ol>
+<ul>
+<li><strong>Invoices that are open already:</strong> when split billing is off, an open invoice without a payment moves to the new primary payer at once. Paid invoices stay with the parent who paid. An invoice that was split keeps its shares; move a share with <strong>Transfer Balance</strong> in the <strong>Payers</strong> section of the invoice.</li>
+<li><strong>If the change is refused:</strong> the message “Parent [name] has pending balance which must be cleared before changing the primary payer” means that an invoice of this child is paid only in part. Record the rest of the payment first, then change the primary payer again.</li>
+<li><strong>A split of 100 and 0 is not the way:</strong> <strong>Set up family billing</strong> refuses it with “100:0 split ratio is not allowed. Please distribute payment responsibility between both parents.”</li>
+<li><strong>Credit and deposit:</strong> the child’s credit balance and deposit balance move to the new primary payer too.</li>
+<li><strong>Each child is set separately:</strong> changing the primary payer of one child does not change a brother or sister. Repeat the steps on each child’s billing page if needed.</li>
+<li><strong>Only one invoice for the other parent:</strong> there is no box for the payer on <strong>Create Invoice</strong>. The invoice goes to the primary payer, or to both parents when split billing is on.</li>
+</ul>
+<h2 id="split-billing-limits-and-workarounds">Split billing limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Shares are percentages of what the parents pay on the
+invoice</strong>; there is no split by charge type in the <strong>Split
+Payments</strong> dialog.</p></li>
+<li><p><strong>Discounts and a subsidy are taken off before the
+split.</strong> The subsidy provider is listed under
+<strong>Payers</strong> as its own payer (<strong>Subsidy</strong>), and
+the parents’ percentages apply to what is left; when the amount doesn’t
+divide evenly, the extra cent goes to one parent. Example of the extra cent: the part left for the parents was $176.47. With a 50/50 split, <strong>Payers</strong> showed $88.23 for one parent and $88.24 for the other.</p></li>
+<li><p><strong>Setting up or changing the split on the Split Billing tab also re-splits open invoices that have no payment and no transfer, including overdue ones. Check the open invoices before you save a new ratio, because the other parent then owes a part of them too.</p></li>
+</ul>
+<p><strong>Tax and the Payers table:</strong> on the invoice page the <strong>Charges</strong> column of <strong>Payers</strong> shows each payer’s amount before tax, so it can add up to less than the invoice total when the invoice has tax.</p>
+<p><strong>Example with only a subsidy:</strong> in the demo account invoice INV-118 had a $1,000 <strong>TEST Tuition</strong> line and a <strong>TEST Agency</strong> subsidy line of -$400; with a 60/40 split, <strong>Payers</strong> showed TEST Agency (Subsidy) $400, Priya Patel (TEST) $360 and Raj Patel (TEST) $240.</p>
+<h2 id="what-happens-to-open-invoices-and-emails-when-you-set-up-or-change-split-billing">What happens to open invoices and emails when you set up or change split billing</h2>
+<p>Saving <strong>Set up family billing</strong> or a new ratio acts at once, and Illumine does not warn about the open invoices:</p>
+<table><thead><tr><th>Invoice of the child</th><th>Set up or change the ratio</th><th><strong>Turn off family billing</strong></th></tr></thead><tbody>
+<tr><td>Open, no payment and no transfer</td><td>Split again with the new ratio</td><td>Keeps the shares it has</td></tr>
+<tr><td>One parent has paid a share</td><td>Keeps its shares</td><td>Keeps its shares</td></tr>
+<tr><td>A balance was transferred between the parents</td><td>Keeps its shares</td><td>Keeps its shares</td></tr>
+<tr><td>Created afterwards</td><td>Split with the new ratio</td><td>Billed to the primary payer</td></tr>
+</tbody></table>
+<ul>
+<li><strong>Emails:</strong> both parents get "Invoice split ratio updated for [child name]" with the percentages, and an email "Updated Invoice from [school name]" with the PDF for each invoice that was split again. The amount in that email is the parent's own share. Copies go to the addresses under <strong>Emails to cc on billing emails</strong>.</li>
+<li><strong>Before you save:</strong> open the <strong>Generated Invoice</strong> tab and look at the open invoices. If an old invoice should stay with one parent, move the other parent's new share back with <strong>Transfer Balance</strong> afterwards.</li>
+</ul>
+<h2 id="how-to-change-the-shares-of-an-invoice-that-exists-transfer-balance">How to change the shares of an invoice that exists (Transfer Balance)</h2>
+<p><strong>Transfer Balance</strong> moves a part of one parent's share to the other parent on one invoice. It changes who owes the money, and it does not take a payment.</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Student Balances</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Generated Invoice</strong> tab, and click the invoice number.</li>
+<li>Scroll down to <strong>Payers</strong>, and click the three-dot menu (⋮) in the row of the parent who should owe less.</li>
+<li>Click <strong>Transfer Balance</strong>.</li>
+<li>Under <strong>Transfer Balance</strong>, type the amount. It is filled in with the parent's whole open share. Add a note if you like.</li>
+<li>Click <strong>Save</strong>. The message "Transferred Successfully!" shows.</li>
+</ol>
+<p>The column <strong>Transferred</strong> then shows the amount with a minus for the parent who gave it and without one for the other, and <strong>Transfer Records</strong> lists the date and the note. The same menu has <strong>Record Payment</strong> for that parent. Use <strong>Transfer Balance</strong> when one parent takes over the unpaid share of the other.</p>
+<h2 id="whose-credit-pays-what-with-split-billing">Whose credit pays what with split billing</h2>
+<p>Credit belongs to one parent and pays only that parent's share of a split invoice. The rest of the credit stays with the parent, and the other parent's share stays due. Example: in the demo account one parent had $200 of credit. A new $100 invoice was split 60/40 with <strong>Always settle invoice with available credit</strong> ticked. The credit paid that parent's $60, $140 of credit was left, and the other parent still owed $40.</p>
+<h2 id="split-billing-for-a-child-with-one-parent">Split billing for a child with one parent</h2>
+<p>Split billing needs two parents on the child's profile. With one parent, <strong>Set up family billing</strong> shows "Both parent profiles need to exist to enable this setting." Add the second parent first:</p>
+<ol>
+<li>Open the child's <strong>Profile</strong> tab.</li>
+<li>Scroll down to <strong>Parent Two Details</strong>.</li>
+<li>Click <strong>+ Click to add parent two details</strong>.</li>
+<li>Type the name and the email, choose the relation, and click <strong>Submit</strong>.</li>
+</ol>
+<h2 id="when-split-billing-doesnt-work-as-expected">When split billing
+doesn’t work as expected</h2>
+<h3 id="the-invoice-is-still-due-after-one-parent-paid">“The invoice is
+still due after one parent paid”</h3>
+<p>An invoice that is still due after one parent paid is waiting for the
+other payer’s share. Open the invoice and check <strong>Payers</strong>:
+each payer has their own <strong>Status</strong> and
+<strong>Balance</strong>.</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Check the <strong>Payers</strong> section.</p></li>
+</ol>
+<h2 id="n595288-messages-when-the-primary-payer-cant-be-changed">Messages when the primary payer can't be changed</h2>
+<p>Illumine refuses a new primary payer while the parent who pays now has an invoice or a debit note that is paid only in part. An open invoice without any payment does not stop the change; it moves to the new primary payer. There are two messages, one for each place:</p>
+<ul>
+<li><strong>"Parent [name] has pending balance which must be cleared before changing the primary payer":</strong> shows on <strong>Split Billing</strong> on the child's tab <strong>Billing</strong>.</li>
+<li><strong>"Couldn't perform action. Please try again. Parent has some partially paid invoices or debit notes, please clear it before switching the primary payer":</strong> shows after <strong>Set as primary payer</strong> on the parent's card on the child's tab <strong>Profile</strong>.</li>
+</ul>
+<p>Nothing was changed when one of them shows. Open the child's tab <strong>Billing</strong>, and look for invoices with the status <strong>Partially Due</strong> and for open debit notes of this parent. Record the missing payment, or void the invoice if it is wrong. Then change the primary payer again. It is easiest right after the family has paid everything.</p>
+<h2
+id="questions-about-split-billing-this-article-does-not-answer">Questions
+about split billing this article does not answer</h2>
+<ul>
+<li><p>With split billing, AutoPay charges each parent only their own
+share with their own method, as Tuition &amp; Billing: When AutoPay
+charges parents, and what happens when a charge fails explains; is one
+parent’s unpaid share ever moved to the other parent?</p></li>
+<li><p>Does a late fee on a split invoice fall only on the parent who
+paid late? (The late fee line’s info icon lists the fee by
+payer.)</p></li>
+<li>What exactly does each parent's invoice page look like in the parent app when split billing is on? The invoice email to each parent shows only that parent's share, as this article explains.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Staff App: a screen, button or field is missing</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  img{max-width:480px}
+</style>
+</head>
+<body>
+<h1 id="a5-staff-app-a-screen-button-or-field-is-missing">Staff App: a screen, button or field is missing</h1>
+<p>Region: US<br />
+App version: Illumine School staff app (iPhone, iPad, Android, Mac)<br />
+Verified: 2026-12-29<br />
+Owns: Which permission each screen and button of the staff app needs, and which website setting hides a field in the app<br />
+See also: Staff App: what works in the app, on the website, or in both; Settings: Access Control</p>
+<p>Use this article when a teacher can't see something in the staff app that a colleague sees. It is for admins and staff at US schools.</p>
+<h2 id="a5-customer-questions-about-missing-things-in-the-staff-app">Customer questions about missing things in the staff app</h2>
+<p>School staff ask these questions about permissions in the staff app:</p>
+<ul>
+<li>"The Leaves section disappeared from the app."</li>
+<li>"A teacher can't see the billing."</li>
+<li>"The plus button is gone."</li>
+<li>"I ticked the permission and it still isn't there."</li>
+<li>"The app doesn't ask for the room."</li>
+</ul>
+<h2 id="a5-short-answer-about-missing-things-in-the-staff-app">Short answer about missing things in the staff app</h2>
+<p>A missing screen or button in the staff app almost always means that the role lacks the permission. An admin ticks it on the website: <strong>Settings</strong>, <strong>Access Control</strong>. A missing field inside a form is often hidden by a school setting on the website. The staff app itself has no page for permissions.</p>
+<h2 id="a5-who-can-use-permissions-in-the-staff-app">Who can use permissions in the staff app</h2>
+<ul>
+<li>Applies to: admins who can open <strong>Access Control</strong> on the website.</li>
+<li>Does not apply to: changing permissions on a phone. The staff app has no page for it.</li>
+</ul>
+<h2 id="a5-the-four-causes-when-something-is-missing-in-the-staff-app">The four causes when something is missing in the staff app</h2>
+<p>The four causes when something is missing in the staff app:</p>
+<ol type="1">
+<li><strong>The role lacks the permission.</strong> Look it up in the lists below.</li>
+<li><strong>The school hasn't set the feature up</strong>, for example <strong>Bus Tracking</strong>, a camera or a kind of post.</li>
+<li><strong>Another school is open.</strong> Look at the name at the top left of <strong>Home</strong>.</li>
+<li><strong>The app is old.</strong> Tap <strong>More</strong>, <strong>Support</strong> and <strong>Update App</strong>.</li>
+</ol>
+<h2 id="a5-how-an-admin-gives-a-role-a-permission-for-the-staff-app">How an admin gives a role a permission for the staff app</h2>
+<p>How an admin gives a role a permission for the staff app:</p>
+<ol type="1">
+<li>Open us.illumine.app on a computer.</li>
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click the module on the left, for example <strong>Billing</strong>, and open the group on the right.</li>
+<li>Tick the permission.</li>
+<li>Click <strong>Save</strong>.</li>
+<li>Ask the staff member to close the staff app and open it again.</li>
+</ol>
+<p>The change is for everyone with this role. A permission can't be given to one single person: give that person another role instead.</p>
+<h2 id="a5-permissions-for-home-posts-and-attendance-in-the-staff-app">Permissions for Home, posts and attendance in the staff app</h2>
+<p>This table is about permissions for Home, posts and attendance in the staff app:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Missing in the staff app</th>
+<th>Permission to tick</th>
+<th>Where in Access Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Attendance numbers and check-in of children</td>
+<td>Record student attendance, Update student attendance details</td>
+<td>Student Attendance</td>
+</tr>
+<tr class="even">
+<td>Check-in of staff</td>
+<td>Record staff attendance, Update staff attendance</td>
+<td>Staff Attendance</td>
+</tr>
+<tr class="odd">
+<td><strong>Post</strong></td>
+<td>Add new post</td>
+<td>Parent communication, Post Activity</td>
+</tr>
+<tr class="even">
+<td><strong>Announcement</strong></td>
+<td>Post student announcement</td>
+<td>Parent communication, Post Activity</td>
+</tr>
+<tr class="odd">
+<td><strong>Edit</strong>, <strong>Delete</strong> or the pin on a post</td>
+<td>Edit post, Delete post, Pin activity</td>
+<td>Parent communication, Post Activity</td>
+</tr>
+<tr class="even">
+<td>Posts wait as Unapproved</td>
+<td>Post activities without approval</td>
+<td>Parent communication, Post Activity</td>
+</tr>
+<tr class="odd">
+<td><strong>Daily Reports</strong></td>
+<td>View activity page</td>
+<td>Parent communication, Post Activity</td>
+</tr>
+<tr class="even">
+<td>Pink button <strong>AI</strong></td>
+<td>Generate AI activities, Post activity with AI</td>
+<td>AI features</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a5-permissions-for-children-and-billing-in-the-staff-app">Permissions for children and billing in the staff app</h2>
+<p>This table is about permissions for children and billing in the staff app:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Missing in the staff app</th>
+<th>Permission to tick</th>
+<th>Where in Access Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Student List</strong></td>
+<td>View students page with list of students</td>
+<td>Center Management, Students</td>
+</tr>
+<tr class="even">
+<td>Children who are Signed up</td>
+<td>Show signed up students</td>
+<td>Center Management, Students</td>
+</tr>
+<tr class="odd">
+<td><strong>Add Student</strong></td>
+<td>Add new student profile</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="even">
+<td><strong>Edit</strong> on a child, the status</td>
+<td>Edit student profile details</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="odd">
+<td><strong>Delete Student</strong></td>
+<td>Delete student profile</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="even">
+<td>Phone and email of parents</td>
+<td>View parent contact</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="odd">
+<td>Pickup people</td>
+<td>View authorized pickup</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="even">
+<td><strong>Emergency contact</strong></td>
+<td>View emergency contact</td>
+<td>Center Management, Student Management</td>
+</tr>
+<tr class="odd">
+<td><strong>Child's Documents</strong></td>
+<td>Access documents within student profile</td>
+<td>Center Management, Documents within Profile</td>
+</tr>
+<tr class="even">
+<td><strong>Child Notes</strong></td>
+<td>Add / update notes within student profile</td>
+<td>Center Management, Notes within Profile</td>
+</tr>
+<tr class="odd">
+<td><strong>Fees &amp; Payments</strong>, <strong>Payment Profile</strong></td>
+<td>View billing module, View billing dashboard</td>
+<td>Billing</td>
+</tr>
+<tr class="even">
+<td><strong>Record Payment</strong></td>
+<td>Record payment</td>
+<td>Billing, Payment</td>
+</tr>
+<tr class="odd">
+<td><strong>Send Reminder</strong></td>
+<td>Send reminders</td>
+<td>Billing, Payment</td>
+</tr>
+<tr class="even">
+<td><strong>Void Invoice</strong>, <strong>New Invoice</strong></td>
+<td>Void an invoice or debit note, Create invoice</td>
+<td>Billing, Invoice</td>
+</tr>
+<tr class="odd">
+<td><strong>Tuition Plan</strong></td>
+<td>View tuition plans</td>
+<td>Billing, Tuition Plan</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a5-permissions-for-staff-connect-and-learning-in-the-staff-app">Permissions for staff, Connect and Learning in the staff app</h2>
+<p>This table is about permissions for staff, Connect and Learning in the staff app:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Missing in the staff app</th>
+<th>Permission to tick</th>
+<th>Where in Access Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Staff list</strong></td>
+<td>View staff page</td>
+<td>Center Management, Staff Management</td>
+</tr>
+<tr class="even">
+<td><strong>Add Staff</strong>, edit staff</td>
+<td>Add or edit staff information</td>
+<td>Center Management, Staff Management</td>
+</tr>
+<tr class="odd">
+<td><strong>Room Mode</strong></td>
+<td>Enable room mode</td>
+<td>Center Management, Staff Management</td>
+</tr>
+<tr class="even">
+<td><strong>Staff Notes</strong></td>
+<td>View staff notes within staff profile</td>
+<td>Center Management, Notes within Profile</td>
+</tr>
+<tr class="odd">
+<td><strong>Time Tracking</strong></td>
+<td>View time tracking</td>
+<td>Staff Attendance, Time Tracking</td>
+</tr>
+<tr class="even">
+<td><strong>My Time Off</strong>, <strong>New Time Off</strong></td>
+<td>View staff leave page, Add staff leave</td>
+<td>Staff Attendance, Staff Leaves</td>
+</tr>
+<tr class="odd">
+<td><strong>Approve</strong> on staff time off</td>
+<td>Approve staff leave requests</td>
+<td>Staff Attendance, Staff Leaves</td>
+</tr>
+<tr class="even">
+<td><strong>Message</strong>, tab <strong>Shared</strong></td>
+<td>View or reply to shared messages from parents</td>
+<td>Messages, Parent Messages</td>
+</tr>
+<tr class="odd">
+<td>Writing to a parent on <strong>Direct</strong></td>
+<td>Send direct message to parents</td>
+<td>Messages, Parent Messages</td>
+</tr>
+<tr class="even">
+<td><strong>Groups</strong>, <strong>New Group</strong></td>
+<td>View or reply to group messages, Create a new group</td>
+<td>Messages, Group Messages</td>
+</tr>
+<tr class="odd">
+<td><strong>Parent notes</strong>, <strong>Done</strong></td>
+<td>View notes page, Mark as done</td>
+<td>Parent communication, Notes</td>
+</tr>
+<tr class="even">
+<td><strong>Feedbacks</strong></td>
+<td>View concerns page, Resolve concern</td>
+<td>Parent communication, Concern</td>
+</tr>
+<tr class="odd">
+<td><strong>Leaves</strong>, <strong>Approve</strong></td>
+<td>View student leaves, Approve student leave requests</td>
+<td>Student Attendance, Student Leaves</td>
+</tr>
+<tr class="even">
+<td><strong>New Leave</strong></td>
+<td>Add student leaves</td>
+<td>Student Attendance, Student Leaves</td>
+</tr>
+<tr class="odd">
+<td><strong>Forms</strong> of families</td>
+<td>View student form submissions, and Approve, Reject, Request changes</td>
+<td>Forms, Student Forms</td>
+</tr>
+<tr class="even">
+<td>Staff <strong>Announcement</strong>, <strong>Staff Messages</strong></td>
+<td>Post staff announcement, Send a message to staff via staff messages</td>
+<td>Messages, Staff Messages</td>
+</tr>
+<tr>
+<td><strong>Staff Messages</strong>, tab <strong>Groups</strong> (staff groups, from version 761 of the app for iPhone and iPad)</td>
+<td>View or reply to group messages, Create a new group</td>
+<td>Messages, Staff Group Messages</td>
+</tr>
+<tr class="odd">
+<td>Staff <strong>Forms</strong></td>
+<td>View staff forms page</td>
+<td>Forms, Staff Forms</td>
+</tr>
+<tr class="even">
+<td><strong>Lessons</strong>, the plus sign</td>
+<td>View lessons, Add or update lessons</td>
+<td>Lessons, Lesson</td>
+</tr>
+<tr class="odd">
+<td><strong>Weekly lesson plan</strong></td>
+<td>View weekly lesson plan, Add or edit weekly lesson plan</td>
+<td>Lessons, Lesson Plan</td>
+</tr>
+<tr class="even">
+<td><strong>Observations</strong>, <strong>+ Add</strong></td>
+<td>View observations, Add observations</td>
+<td>Assessment, Observation</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a5-permissions-for-the-calendar-and-more-in-the-staff-app">Permissions for the calendar and More in the staff app</h2>
+<p>This table is about permissions for the calendar and More in the staff app:</p>
+<table>
+<thead>
+<tr class="header">
+<th>Missing in the staff app</th>
+<th>Permission to tick</th>
+<th>Where in Access Control</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Events, the plus sign on <strong>School</strong></td>
+<td>View calender page, Create new calender</td>
+<td>Calendar, School Calendar</td>
+</tr>
+<tr class="even">
+<td><strong>Request change</strong> on your own shift</td>
+<td>Request staff schedule changes</td>
+<td>Calendar, Staff Schedule</td>
+</tr>
+<tr class="odd">
+<td><strong>Approve</strong> and <strong>Decline</strong> on a shift request</td>
+<td>Approve or transfer staff schedule</td>
+<td>Calendar, Staff Schedule</td>
+</tr>
+<tr class="even">
+<td><strong>Schedule</strong>, add a shift</td>
+<td>View staff schedule, Add, update or delete other staff members schedule</td>
+<td>Calendar, Staff Schedule</td>
+</tr>
+<tr class="odd">
+<td><strong>Schedule Planner</strong></td>
+<td>View student schedule, Add or edit student schedule details</td>
+<td>Calendar, Student Schedule</td>
+</tr>
+<tr class="even">
+<td><strong>Meal Planner</strong></td>
+<td>Manage meals served</td>
+<td>Calendar, Meal Planner</td>
+</tr>
+<tr class="odd">
+<td><strong>Inquiries</strong></td>
+<td>View enquiry page, Add or update enquiry</td>
+<td>Inquiries</td>
+</tr>
+<tr class="even">
+<td><strong>Groups</strong>, <strong>Rooms</strong></td>
+<td>Create groups, Delete groups, Create rooms, Delete rooms</td>
+<td>Center Management</td>
+</tr>
+<tr class="odd">
+<td><strong>Bus Tracking</strong>, <strong>Live Streaming</strong></td>
+<td>View or track bus routes, View or update CCTV configuration</td>
+<td>Safety and security</td>
+</tr>
+<tr class="even">
+<td><strong>Curriculum Documents</strong></td>
+<td>View curriculum documents</td>
+<td>Lessons, Curriculum Document</td>
+</tr>
+<tr class="odd">
+<td><strong>Resource Center</strong></td>
+<td>View resource campus</td>
+<td>Center Management, Access Control</td>
+</tr>
+<tr class="even">
+<td><strong>School Settings</strong>, <strong>Configure Geo-Fence</strong></td>
+<td>View or update settings</td>
+<td>Center Management, Access Control</td>
+</tr>
+</tbody>
+</table>
+<p>In a school with the Montessori framework, the module Center Management is called Campus Management.</p>
+<h2 id="a5-fields-that-a-website-setting-hides-in-the-staff-app">Fields that a website setting hides in the staff app</h2>
+<p>These settings are on the website under <strong>Settings</strong> and <strong>Attendance</strong>. They change the staff app of the whole school:</p>
+<ul>
+<li><strong>Disable room change</strong> on: the field <strong>Room</strong> is missing when staff check in or move a child or a staff member. The person goes to the first room on the profile.</li>
+<li><strong>Hide temperature field while taking attendance</strong> on: no temperature field at check-in.</li>
+<li><strong>Disable Photo for attendance</strong> on: no photo at check-in.</li>
+<li><strong>Enable attendance signature</strong> on: the staff app asks for a signature. Off: it doesn't.</li>
+<li><strong>Enable Room Focus</strong> on: a shared tablet shows one room only. <strong>Switch Here</strong> on the tablet changes to another room.</li>
+<li>A kind of post that is not ticked under <strong>More</strong> and <strong>Activities</strong> is missing in <strong>Post</strong>.</li>
+<li><strong>Save as draft</strong> shows only for the kinds of posts whose draft mode is on in the activity settings on the website.</li>
+</ul>
+<h2 id="a5-how-permissions-work-in-the-staff-app-from-start-to-finish">How permissions work in the staff app from start to finish</h2>
+<p>This is the order of events for permissions in the staff app:</p>
+<ol type="1">
+<li>Each staff member has one role in each school.</li>
+<li>The role has ticked permissions. The same tick works in the staff app and on the website.</li>
+<li>The staff app shows a screen or button only when its permission is ticked. Some buttons show and then refuse with a message.</li>
+<li>A change under <strong>Access Control</strong> reaches the staff app when the person opens it again.</li>
+</ol>
+<h2 id="a5-how-schools-describe-missing-things-in-the-staff-app-and-what-each-one-means">How schools describe missing things in the staff app, and what each one means</h2>
+<p>Schools use their own words for problems with permissions in the staff app:</p>
+<ul>
+<li>"It was there yesterday": someone changed the role or its permissions, or another school is open.</li>
+<li>"I ticked it and nothing changed": <strong>Save</strong> wasn't clicked, the wrong role was changed, or the app wasn't opened again.</li>
+<li>"An admin made himself Teacher and lost everything": a colleague whose role has <strong>Update other staff member role</strong> has to change the role back.</li>
+<li>"I can only see one room": check the room box at the top of the page, the rooms on the staff profile, and <strong>Enable Room Focus</strong>.</li>
+</ul>
+<h2 id="a5-how-permissions-connect-to-other-parts-of-illumine">How permissions connect to other parts of Illumine</h2>
+<p>These rules show how permissions in the staff app works with other features:</p>
+<ul>
+<li>Works with the staff profile: the role is chosen there, in the staff app or on the website.</li>
+<li>Controls the website too: a permission taken away is gone in both places.</li>
+<li>Where the line is: roles with the names Teacher or Principal differ from school to school, so go by the ticked permissions and not by the name of the role.</li>
+</ul>
+<h2 id="a5-questions-about-permissions-in-the-staff-app-this-article-does-not-answer">Questions about permissions in the staff app this article does not answer</h2>
+<ul>
+<li>Which role should each person have? Each school decides this itself.</li>
+</ul>
+</body>
+</html>

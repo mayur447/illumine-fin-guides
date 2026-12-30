@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Center Management: give staff access to rooms, and change many staff at once</title>
+<style>
+*{box-sizing:border-box} html{background:#fff} body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff} h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25} h2{font-size:24px;font-weight:700;margin:44px 0 12px} h3{font-size:19px;font-weight:700;margin:30px 0 8px} p,li{color:#000}li{margin:4px 0} a{color:#000} hr{border:0;border-top:1px solid #ddd;margin:40px 0} table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px} th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999} td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top} img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd} code{font-family:inherit;font-size:inherit}
+
+</style>
+</head>
+<body>
+<h1 id="a20-staff-rooms">Center Management: give staff access to rooms, and change many staff at once</h1>
+<p>Region: US<br />
+App version: web 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: how staff get rooms, Override Classrooms, Override Groups, Update Status and Create Folder on Staff<br />
+See also: Center Management: add, edit or upload rooms, with capacity, ages and the default room; Center Management: delete a room, and move children or staff to another room; Center Management: a staff member leaves or comes back, with Inactive, Unassign or Delete; Calendar: add shifts, repeating shifts and breaks on Staff Schedule</p>
+<p>Use this article when a teacher can't see a class, covers every room, or moves to another room. It is for school staff on the Illumine website (us.illumine.app) in the US region.</p>
+<h2 id="a20-customer-questions-about-staff-and-rooms">Customer questions about staff and rooms</h2>
+<p>School staff ask these questions about staff and rooms:</p>
+<ul>
+<li>"How can I give a teacher access to a new classroom?"</li>
+<li>"A teacher can't see the children."</li>
+<li>"I set a room for her and the other rooms are gone."</li>
+<li>"How do I put a floating teacher in all rooms?"</li>
+<li>"Only the admin can see the new classroom."</li>
+</ul>
+<h2 id="a20-short-answer-about-staff-and-rooms">Short answer about staff and rooms</h2>
+<p>A staff member sees the children of the rooms on the staff profile. To add a room for one person, go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on), click <strong>Staff</strong>, click the person's name, click the pencil icon (✎) on the profile, add the room in <strong>Room</strong> and click <strong>Save</strong>. To set rooms for many people, tick them on <strong>Staff</strong> and use <strong>Override Classrooms</strong>. It replaces their rooms, so choose each room they should keep.</p>
+<h2 id="a20-who-can-use-staff-rooms-and-where">Who can use staff rooms and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in the US region whose role has <strong>Add or edit staff information</strong>.</li>
+<li><strong>Does not apply to:</strong> Super Admins. They have access to each room, also a new one.</li>
+</ul>
+<h2 id="a20-how-room-access-of-staff-works-from-start-to-finish">How room access of staff works from start to finish</h2>
+<p>Room access follows this chain:</p>
+<ol>
+<li><strong>A room is made.</strong> The person who adds it chooses who can access it, by role or by name. Super Admins and that person always have access.</li>
+<li><strong>Staff who weren't chosen don't see it.</strong> A new room is not added to other teachers by itself.</li>
+<li><strong>You add the room to the teacher.</strong> On the profile, or for many people with <strong>Override Classrooms</strong>.</li>
+<li><strong>The teacher sees the children of the room.</strong> On the lists, on attendance, in posts and in messages.</li>
+<li><strong>A removed room is hidden at once.</strong> The person's old posts and records stay.</li>
+<li><strong>Children don't move.</strong> Staff rooms and children's rooms are set in two places.</li>
+</ol>
+<h2 id="a20-how-schools-describe-problems-with-staff-and-rooms-and-what-">How schools describe problems with staff and rooms, and what each one means</h2>
+<p>Schools describe staff and rooms in their own words. Each line gives the words of a school, what they mean and what solves it:</p>
+<ul>
+<li><strong>"I made a classroom and the teachers can't see it":</strong> the room was made for Super Admins. Add it to each teacher.</li>
+<li><strong>"I deleted staff from a room and now they are gone from the system":</strong> <strong>Delete Staffs</strong> deletes the people. To take them out of a room, change <strong>Room</strong> on the profile.</li>
+<li><strong>"She lost her other rooms":</strong> <strong>Override Classrooms</strong> replaces. Do it again with all rooms.</li>
+<li><strong>"He should see all rooms":</strong> choose each room. <strong>Override Classrooms</strong> has no option for all rooms. <strong>Assign Campuses</strong>, which adds a center, does have one.</li>
+<li><strong>"Edit Room doesn't let me choose teachers":</strong> access is chosen when the room is added. Later it is changed on the staff side.</li>
+</ul>
+<h2 id="a20-teachers-can-t-see-new-or-incoming-children">Teachers can't see new or incoming children, although their role has the permission</h2>
+<p>Teachers who can't see new or incoming children need three things: the right status card, the permission for it, and the child's room. Check them in this order:</p>
+<ol>
+<li><strong>The card:</strong> the <strong>Students</strong> list opens on <strong>Active</strong>. A child who starts later has the status <strong>Signed up</strong>, so the teacher clicks the card <strong>Signed up</strong>.</li>
+<li><strong>The permission:</strong> when the card <strong>Signed up</strong> is missing, go to <strong>Settings</strong>, click <strong>Access Control</strong>, choose the role in <strong>Select Role</strong>, open the group <strong>Students</strong> under <strong>Center Management</strong> or <strong>Campus Management</strong>, tick <strong>Show signed up students</strong> and click <strong>Save</strong>. The tick <strong>View students page with list of students</strong> alone doesn't show these children.</li>
+<li><strong>The room:</strong> a teacher sees only the children of the teacher's own rooms. Compare the room on the child's profile with the rooms on the teacher's staff profile.</li>
+</ol>
+<p>After a change to the role, the teacher signs out and in again. A family that is still an inquiry isn't on the <strong>Students</strong> list at all. It is in the menu <strong>Inquiries</strong>.</p>
+<h2 id="a20-only-one-room-shows-in-the-staff-app">Only one room shows in the staff app: get the other rooms back</h2>
+<p>When a staff member sees only one room in the staff app, the page is set to one room, or the staff profile has only this room. First tap the room box at the top of the page <strong>Attendance</strong> in the app and choose <strong>All rooms</strong>. When the other rooms aren't in the list, a colleague who may edit staff adds them on the website:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the person's name.</li>
+<li>Click the pencil icon (✎) on the profile.</li>
+<li>Add the missing rooms in <strong>Room</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Rooms can go missing after somebody used <strong>Override Classrooms</strong> on the <strong>Staff</strong> page, because it replaces all rooms of the ticked people. The rooms themselves and their children are still there.</p>
+<h2 id="a20-how-staff-rooms-connect-to-other-parts-of-illumine">How staff rooms connect to other parts of Illumine</h2>
+<p>Each rule names one connection between staff rooms and another feature:</p>
+<ul>
+<li><strong>Controls lists:</strong> a teacher sees the children of the teacher's rooms on <strong>Students</strong> and <strong>Student Attendance</strong>.</li>
+<li><strong>Controls messages:</strong> staff of a room can be part of the messages with the families of that room.</li>
+<li><strong>Does not plan work:</strong> shifts are planned on <strong>Staff Schedule</strong> in the Calendar.</li>
+<li><strong>Does not change the ratio by itself:</strong> the ratio counts staff who are checked in to the room.</li>
+<li><strong>Belongs to one center:</strong> a person with two centers has rooms in each.</li>
+</ul>
+<h2 id="a20-how-to-add-or-remove-a-room-for-one-staff-member">How to add or remove a room for one staff member</h2>
+<p>The field <strong>Room</strong> on the staff profile holds the rooms of the person.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the person's name. If the person isn't listed, choose <strong>Inactive</strong> in the filter <strong>Status</strong> above the list. The filter only shows inactive staff, it changes nobody.</li>
+<li>Click the pencil icon (✎) next to <strong>Staff Information</strong>.</li>
+<li>Under <strong>Employment</strong>, click <strong>Room</strong>. Choose a room to add it, or click the cross on a room to remove it.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<h2 id="a20-a-teacher-sees-all-the-children-of-the-school">A teacher sees all the children of the school and not only the class</h2>
+<p>A teacher who sees the children of every room has every room on the staff profile. To show only the class for good, an admin takes the other rooms away:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong> and click the teacher's name.</li>
+<li>Click the pencil icon (✎) next to <strong>Staff Information</strong>.</li>
+<li>Under <strong>Employment</strong>, click the cross on each room that isn't the teacher's room in <strong>Room</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>The teacher then sees only the children of the rooms that are left, on the lists, on attendance, in posts and in messages. A teacher who should keep all rooms, for example a floater, chooses one room in the filter <strong>Rooms</strong> or <strong>All Rooms</strong> at the top of the page. A Super Admin always sees all rooms.</p>
+<h2 id="a20-only-some-children">A staff member or outside teacher should see only some children, for example the children of one program</h2>
+<p>What a staff member can see is limited by room, not by program. There is no setting that shows a person only the children of one program. For an outside teacher of an enrichment class, such as music or sports, make a room for that class:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Rooms</strong> and add a room for the class with <strong>+ Add Room</strong>. Example: Music Class.</li>
+<li>Click <strong>Students</strong> and tick the children who take the class.</li>
+<li>Click <strong>Actions</strong> next to <strong>Columns</strong>, then <strong>Add Room</strong>. Tick the new room and click <strong>Add to [number] Students</strong>. The children keep their own classroom, because a child can have several rooms.</li>
+<li>Click <strong>Staff</strong> and click the outside teacher's name.</li>
+<li>Click the pencil icon (✎) next to <strong>Staff Information</strong>. Under <strong>Employment</strong>, leave only the new room in <strong>Room</strong> and click <strong>Save</strong>.</li>
+</ol>
+<p>The outside teacher then sees only the children of that room, on the lists, on attendance, in posts and in messages. Give outside teachers a role of their own, so that you can choose on <strong>Access Control</strong> in <strong>Settings</strong> whether they can check children in, post, send announcements or read messages. A child with two rooms is counted in both rooms.</p>
+<p>The limit works the same way for incident reports: a person can only post an incident for the children of their own rooms, and there is no permission for incident posts alone. The ways around it are in "Parent Communication: meals, naps, medicine, incidents and other kinds of posts".</p>
+<h2 id="a20-how-to-set-the-rooms-of-many-staff-at-once">How to set the rooms of many staff at once</h2>
+<p><strong>Override Classrooms</strong> gives each ticked person the same rooms.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Tick the people.</li>
+<li>In <strong>Select Operation</strong>, choose <strong>Override Classrooms</strong>.</li>
+<li>In <strong>Select Rooms</strong>, choose each room they should have. The window says "All existing rooms of the selected staff will be replaced with the rooms you select here."</li>
+<li>Click <strong>Update</strong>. The message is "Staff updated successfully."</li>
+</ol>
+<p>"Please select rooms" means that no room was chosen.</p>
+<h2 id="a20-how-to-use-the-other-operations-for-ticked-staff">How to use the other operations for ticked staff</h2>
+<p><strong>Select Operation</strong> shows on <strong>Staff</strong> after you tick a person. It has five options:</p>
+<ul>
+<li><strong>Override Classrooms:</strong> replaces the rooms.</li>
+<li><strong>Update Status:</strong> sets all of them to <strong>Active</strong> or <strong>Inactive</strong>.</li>
+<li><strong>Override Groups:</strong> replaces their groups with the ones you choose.</li>
+<li><strong>Create Folder:</strong> makes a folder with the same name on each person's <strong>Personal Files</strong>.</li>
+<li><strong>Delete Staffs:</strong> deletes the people after the question "Proceed with this action? Submit this?". The message is "Staff deleted successfully." It can't be undone.</li>
+</ul>
+<h2 id="a20-staff-rooms-limits-and-workarounds">Staff rooms limits and workarounds</h2>
+<ul>
+<li><strong>Edit Room</strong> has no part for access. Access after the first day is set on the staff profile.</li>
+<li><strong>Override Classrooms</strong> and <strong>Override Groups</strong> replace. To add one room to several people, open each profile.</li>
+<li>The two operations have no undo. Note the rooms before you change them.</li>
+</ul>
+<h2 id="a20-when-room-access-doesn-t-work-as-expected">When room access doesn't work as expected</h2>
+<h3 id="a20-a-teacher-sees-no-children">A teacher sees no children</h3>
+<p>The teacher has no room with children, or the children are not <strong>Active</strong>. Compare <strong>Room</strong> on the staff profile with <strong>Room</strong> on a child's profile.</p>
+<h3 id="a20-the-new-room-isn-t-in-the-teacher-s-app">The new room isn't in the teacher's app</h3>
+<p>Add the room on the staff profile. If it is there, ask the teacher to sign out and sign in again.</p>
+<h2 id="a20-questions-about-staff-rooms-this-article-does-not-answer">Questions about staff rooms this article does not answer</h2>
+<ul>
+<li>Can a role see all rooms without being Super Admin?</li>
+</ul>
+</body>
+</html>

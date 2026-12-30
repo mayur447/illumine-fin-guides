@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inquiries: What changes where when I do something with an inquiry?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="what-changes-where">Inquiries: What changes where when I do something with an inquiry?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: overview of the side effects of actions on inquiries: what changes in lists, on the student, for the family and in other systems, and what does not</p>
+<p>See also: Inquiries: What should I know before I click a button that can&#x27;t be undone?</p>
+<p>Use this article to see what an action on an inquiry changes in other places, who is told about it, and what stays as it was. It is for school staff in the US who manage inquiries on the Illumine website.</p>
+<h2>Customer questions about what an action changes</h2>
+<p>School staff ask these questions about the effects of their actions:</p>
+<ul>
+<li>Does the family get an email when I change the stage?</li>
+<li>I corrected the parent's phone number on the inquiry. Is the student profile right now?</li>
+<li>Does the tour go away when I mark the family as lost?</li>
+<li>If I delete a source, what happens to the inquiries?</li>
+<li>Does a change in a form reach families who have it already?</li>
+<li>Which actions send something to the family?</li>
+</ul>
+<h2>Short answer about what an action changes</h2>
+<p>Most actions on an inquiry change only the inquiry. <strong>A family gets an email from Illumine only when staff send or share something, when the family fills in a form with a copy switched on, when a tour is booked, or when an automation is active.</strong> After a child is admitted, the inquiry and the student profile are two separate records, so a change on one does not reach the other.</p>
+<h2>Who can use this overview and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff who manage inquiries on the Illumine website.</li>
+<li><strong>Does not apply to:</strong> enrolled children, whose rooms, programs and invoices follow other rules.</li>
+</ul>
+<h2>What changes when you work with one inquiry</h2>
+<p>The table shows what each action on an inquiry changes:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>On the inquiry</th>
+<th>For the family</th>
+<th>On the student</th>
+<th>In other places</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Add Inquiry</strong></td>
+<td>A new inquiry in the stage you choose</td>
+<td>Nothing, unless an automation is active</td>
+<td>Nothing</td>
+<td>A webhook with <strong>New inquiry</strong> sends it</td>
+</tr>
+<tr>
+<td>Change the details or parents</td>
+<td>Changed at once</td>
+<td>Nothing</td>
+<td><strong>Nothing</strong>, also when the child is admitted</td>
+<td>Later emails use the new address</td>
+</tr>
+<tr>
+<td>Change the stage</td>
+<td>New stage and an entry in <strong>Activity</strong></td>
+<td>Nothing, unless an automation is active</td>
+<td>Nothing</td>
+<td>A webhook with <strong>Stage changed</strong> sends it</td>
+</tr>
+<tr>
+<td>Choose <strong>Lost</strong></td>
+<td>Stage, reason and note</td>
+<td>Nothing, unless an automation is active</td>
+<td>Nothing</td>
+<td>The reason is in the reports. A booked tour stays</td>
+</tr>
+<tr>
+<td><strong>Create Student</strong></td>
+<td>Stage <strong>Admitted</strong>, link <strong>Student Profile</strong></td>
+<td>No invitation is sent. An email goes out only when an automation is active for <strong>Admitted</strong></td>
+<td>A new profile with name, gender, <strong>DOB</strong>, parents, allergies, emergency contacts and pickup people</td>
+<td>A webhook with <strong>Admitted</strong> sends it. No tuition plan is made</td>
+</tr>
+<tr>
+<td>Leave <strong>Admitted</strong>, <strong>Delete student</strong> off</td>
+<td>New stage</td>
+<td>Nothing, unless an automation is active for the new stage</td>
+<td>The student stays</td>
+<td>A webhook with <strong>Stage changed</strong> sends it</td>
+</tr>
+<tr>
+<td>Leave <strong>Admitted</strong>, <strong>Delete student</strong> on</td>
+<td>New stage</td>
+<td>Nothing, unless an automation is active for the new stage</td>
+<td><strong>The student is deleted with its invoices and documents</strong></td>
+<td>Tuition &amp; Billing loses these invoices</td>
+</tr>
+<tr>
+<td><strong>Log Activity</strong></td>
+<td>An entry in <strong>Activity</strong></td>
+<td>Nothing</td>
+<td>Nothing</td>
+<td><strong>Communication Overview</strong> on the dashboard</td>
+</tr>
+<tr>
+<td><strong>Create Task</strong></td>
+<td>An open task</td>
+<td>Nothing</td>
+<td>Nothing</td>
+<td>The <strong>Tasks</strong> page</td>
+</tr>
+<tr>
+<td><strong>Archive</strong></td>
+<td>Can only be read</td>
+<td>Nothing</td>
+<td>Nothing</td>
+<td>It leaves the list, the search and the number tiles</td>
+</tr>
+<tr>
+<td><strong>Delete Inquiry</strong></td>
+<td>Gone for good with its history</td>
+<td>Nothing</td>
+<td>Not mentioned in the warning</td>
+<td>It can't be restored</td>
+</tr>
+<tr>
+<td><strong>Transfer Inquiry</strong></td>
+<td>Your copy is archived</td>
+<td>Nothing</td>
+<td>Not possible for an admitted child</td>
+<td>The other center has the inquiry</td>
+</tr>
+</tbody>
+</table>
+<h2>What changes when you share forms and packets</h2>
+<p>The table shows what actions on forms and enrollment packets change:</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>For the family</th>
+<th>On the inquiry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Share Form</strong> for one form, or a packet with the email ticked</td>
+<td>Gets an email with the link</td>
+<td>The form is on the <strong>Forms</strong> tab</td>
+</tr>
+<tr>
+<td>Share a packet with the email not ticked</td>
+<td>Gets nothing, so send the link yourself</td>
+<td>The form is on the <strong>Forms</strong> tab</td>
+</tr>
+<tr>
+<td>A family submits a shared form</td>
+<td>Sees the thank-you page</td>
+<td>The form has the status <strong>Submitted</strong>. The answers do not fill the inquiry yet</td>
+</tr>
+<tr>
+<td><strong>Approve</strong>, and <strong>Yes</strong> for syncing</td>
+<td>Nothing changes</td>
+<td>The answers of system fields fill the inquiry</td>
+</tr>
+<tr>
+<td><strong>Approve</strong>, and <strong>No</strong> for syncing</td>
+<td>Nothing changes</td>
+<td>The answers stay in the form</td>
+</tr>
+<tr>
+<td>Ask for changes, with a reason</td>
+<td>Can open the form again and read the reason</td>
+<td>The status changes</td>
+</tr>
+<tr>
+<td><strong>Unshare</strong></td>
+<td>The old link stops working</td>
+<td>The form leaves the <strong>Forms</strong> tab</td>
+</tr>
+<tr>
+<td>A new family submits the public link</td>
+<td>Gets a copy only if it is switched on</td>
+<td><strong>A new inquiry is created</strong>, also when the family has one already</td>
+</tr>
+</tbody>
+</table>
+<h2>What changes when you edit the setup</h2>
+<p>The table shows what a change in <strong>Setup</strong> or <strong>Marketing</strong> does to inquiries you have already:</p>
+<table>
+<thead>
+<tr>
+<th>Change</th>
+<th>Inquiries you have already</th>
+<th>What else</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rename a stage</td>
+<td>Show the new name at once</td>
+<td>Older entries in the <strong>Activity</strong> list keep the old name</td>
+</tr>
+<tr>
+<td>Delete a stage</td>
+<td>Show "No Stage" until you choose one</td>
+<td>Their other details stay</td>
+</tr>
+<tr>
+<td>Delete a source</td>
+<td>Keep their old source</td>
+<td>It can't be chosen for other inquiries any more</td>
+</tr>
+<tr>
+<td>Add a field</td>
+<td>Show the empty field</td>
+<td>Add it to your forms yourself</td>
+</tr>
+<tr>
+<td>Change an email template</td>
+<td>Emails already sent stay as they were</td>
+<td>Staff who choose the template get the new text next time. An automation keeps its own copy: change the text inside the automation too</td>
+</tr>
+<tr>
+<td>Publish an automation</td>
+<td>Nothing happens to old inquiries</td>
+<td>It runs for events from now on</td>
+</tr>
+<tr>
+<td>Switch an automation off</td>
+<td>Nothing</td>
+<td>No new emails and tasks from it</td>
+</tr>
+<tr>
+<td>Change and publish a form</td>
+<td>Submitted answers stay as they were</td>
+<td>The same link shows the new form</td>
+</tr>
+</tbody>
+</table>
+<h2>How an action on an inquiry connects to other parts of Illumine</h2>
+<p>The rules in this list help you to work out an effect that is not in the tables:</p>
+<ul>
+<li><strong>Automations are the hidden cause:</strong> when something happened that nobody did, look at the <strong>Activity</strong> list for "System generated" and at the <strong>Marketing</strong> page.</li>
+<li><strong>Copied once, then separate:</strong> details go from the inquiry to the student one time, on the day the student is created.</li>
+<li><strong>Tours are separate:</strong> a tour is changed or cancelled only in <strong>Tour Management</strong> or by the family.</li>
+<li><strong>Invoices are separate:</strong> a stage change does not cancel an invoice of a form fee.</li>
+<li><strong>Setup changes count for everybody:</strong> stages, sources and fields are shared by all staff of the center.</li>
+</ul>
+<h2>Questions about effects this article does not answer</h2>
+<ul>
+<li>What does a change on the student profile do? "Center Management: what changes where when you change a child, a parent, a staff member or a room" and "Tuition &amp; Billing: What one billing action changes on other pages" explain it.</li>
+</ul>
+</body>
+</html>

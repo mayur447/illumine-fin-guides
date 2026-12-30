@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Multi-Center Dashboard: What changes on it when a center does something?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="changes">Multi-Center Dashboard: What changes on it when a center does something?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-24</p>
+<p>Owns: what a new child, a status change, an invoice, a payment, an inquiry, a new center or a transfer does to the Multi-Center Dashboard</p>
+<p>See also: Multi-Center Dashboard: What does Admissions &amp; Capacity show, and how is the Retention Rate counted?; Multi-Center Dashboard: What does the page Tuition &amp; Billing show for several centers?; Multi-Center Dashboard: Why are the numbers different from other pages?</p>
+<p>Use this article to know which number moves after an action in a center. It is for school staff in the US on the Illumine website.</p>
+<h2>Customer questions about changes on the Multi-Center Dashboard</h2>
+<p>School staff ask these questions about changes:</p>
+<ul>
+<li>A child graduated. Does this count as lost?</li>
+<li>We put a child on hold. Does it count as lost?</li>
+<li>We opened a new center. When is it on the dashboard?</li>
+<li>A child moved from one center to the other. What happens to the numbers?</li>
+</ul>
+<h2>Short answer about changes on the Multi-Center Dashboard</h2>
+<p>The dashboard reads the records of each center when the page loads. <strong>Withdrawn</strong> and <strong>Inactive</strong> count as <strong>Lost</strong>. <strong>Graduated</strong>, <strong>On Hold</strong> and <strong>Signed Up</strong> don't. An invoice counts in its own center and month. Nothing on the dashboard can be corrected there.</p>
+<h2>Who can use this list of changes</h2>
+<ul>
+<li><strong>Applies to:</strong> staff who use the Multi-Center Dashboard.</li>
+</ul>
+<h2>What each action in a center changes on the Multi-Center Dashboard</h2>
+<p>This table shows the usual actions:</p>
+<table>
+<thead>
+<tr>
+<th>Action in a center</th>
+<th>What changes</th>
+<th>What does not change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Set a child to Withdrawn or Inactive</td>
+<td><strong>Lost</strong> goes up, <strong>Active Students</strong> goes down</td>
+<td>Bills that exist</td>
+</tr>
+<tr>
+<td>Set a child to Graduated</td>
+<td><strong>Active Students</strong> goes down, <strong>Graduated</strong> in <strong>Students by Status</strong> goes up</td>
+<td><strong>Lost</strong></td>
+</tr>
+<tr>
+<td>Put a child on hold</td>
+<td><strong>Active Students</strong> goes down, <strong>On Hold</strong> goes up</td>
+<td><strong>Lost</strong></td>
+</tr>
+<tr>
+<td>A new child becomes active</td>
+<td><strong>Active Students</strong> and <strong>New</strong> go up</td>
+<td><strong>Retained</strong> of this period</td>
+</tr>
+<tr>
+<td>Change <strong>School Capacity</strong></td>
+<td>The capacity charts and <strong>Available</strong></td>
+<td>The children</td>
+</tr>
+<tr>
+<td>Make an invoice</td>
+<td><strong>Total Billed Amount</strong> of its month</td>
+<td>Other months</td>
+</tr>
+<tr>
+<td>Record a payment</td>
+<td><strong>Collections</strong> of the month of the bill goes up, <strong>Outstanding</strong> goes down. <strong>Total Collected Amount</strong> on the overview goes up on the day of the payment</td>
+<td><strong>Total Billed Amount</strong></td>
+</tr>
+<tr>
+<td>Void an invoice</td>
+<td>Billed and outstanding go down</td>
+<td></td>
+</tr>
+<tr>
+<td>Add an inquiry</td>
+<td><strong>New Inquiries</strong> and its source</td>
+<td></td>
+</tr>
+<tr>
+<td>Change the stage of an inquiry</td>
+<td><strong>Inquiry Stages</strong> and <strong>Insights for Each Center</strong></td>
+<td><strong>New Inquiries</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>What happens with a new center, a closed center or a child who moves</h2>
+<ul>
+<li><strong>A new center:</strong> it can be chosen as soon as it is assigned to your staff profile. If you saved a filter before, add it in <strong>Filters</strong> and in <strong>Centers</strong> on the billing page. Fill in <strong>School Capacity</strong> first, or its capacity is 0.</li>
+<li><strong>A center closes:</strong> take it out of the filter. Its old bills still count in <strong>Lifetime Outstanding Amount</strong> while it is chosen.</li>
+<li><strong>A child moves to another center:</strong> the old center has the child under Transferred, and the new center has the child as its own. Bills stay in the center that made them.</li>
+<li><strong>A new school year:</strong> children who graduate leave the number of children, but are not <strong>Lost</strong>. Choose the dates of the new year in <strong>Filters</strong>, because the saved dates don't move by themselves.</li>
+</ul>
+<h2>How a change works from start to finish</h2>
+<ol>
+<li><strong>A center records something.</strong></li>
+<li><strong>You load the page again,</strong> or click <strong>Refresh</strong> on the billing page.</li>
+<li><strong>The number is new.</strong> A screen that stays open doesn't change by itself.</li>
+</ol>
+<h2>How schools describe surprises on the Multi-Center Dashboard, and what each one means</h2>
+<ul>
+<li><strong>"Lost went up by 20 in June":</strong> children were set to Inactive at the end of the year. Children who finish should be <strong>Graduated</strong>.</li>
+<li><strong>"The new center has 0 children":</strong> it is not in the filter, or its children are still Signed Up.</li>
+<li><strong>"I corrected an invoice and the total is the same":</strong> load the page again, and look at the month of the invoice.</li>
+</ul>
+<h2>How changes on the Multi-Center Dashboard connect to other parts of Illumine</h2>
+<ul>
+<li><strong>Statuses:</strong> "Center Management: change a child's status and what each status does" explains what else a status stops.</li>
+<li><strong>Transfers:</strong> "Center Management: what is shared and what is separate in a school with several centers" explains what stays in the old center.</li>
+<li><strong>History:</strong> the dashboard doesn't show who changed something. <strong>Audit Logs</strong> in <strong>Settings</strong> of the center does.</li>
+</ul>
+<h2>Questions about changes this article does not answer</h2>
+<ul>
+<li>Can I add a new center myself? The number of centers belongs to your plan. The Illumine support team or your account manager can answer this.</li>
+</ul>
+</body>
+</html>

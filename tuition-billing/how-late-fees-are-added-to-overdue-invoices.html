@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: How late fees are added to overdue invoices</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-how-late-fees-are-added-to-overdue-invoices">Tuition
+&amp; Billing: How late fees are added to overdue invoices</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-21</p>
+<p>Owns: how the <strong>Late fee</strong> line appears and grows on
+overdue invoices, and what parents read about late fees in reminder
+emails</p>
+<p>See also: Tuition &amp; Billing: Changing billing settings, late
+fees, payment modes and switching billing off; Tuition &amp; Billing:
+Automatic payment reminder emails</p>
+<p>Use this article to explain how Illumine adds a late fee to an
+overdue invoice, how much it can reach, and what parents are told about
+it. This late fee article is for school staff who use the Illumine
+website in a US school.</p>
+<h2 id="customer-questions-about-late-fees">Customer questions about
+late fees</h2>
+<p>School staff ask these questions about late fees:</p>
+<ul>
+<li><p>“When exactly is the late fee added if the due date is the 8th
+and the grace period is 2 days?”</p></li>
+<li><p>“Where does the late fee show on the invoice?”</p></li>
+<li><p>“Why did the invoice total go up?”</p></li>
+<li><p>“Do parents know about the late fee before it’s added?”</p></li>
+<li><p>“Can I waive the late fee for one family?”</p></li>
+</ul>
+<h2 id="short-answer-about-late-fees">Short answer about late fees</h2>
+<p>Illumine adds the late fee by itself to an overdue invoice as a
+charge line called <strong>Late fee</strong>, using the late fee values
+on <strong>Billing</strong> in <strong>Settings</strong>. The fee starts
+after <strong>Late fee grace period (days)</strong>, grows by
+<strong>Late Payment Value</strong> with the <strong>Late payment
+method</strong> chosen, and stops at <strong>Maximum late fee
+cap</strong>. Example: in the demo account (20 per day, 5 grace days,
+cap 100) an invoice due 12/06/2026 showed a <strong>Late fee</strong>
+line of $100 on 12/18/2026, and one due 12/08/2026 showed $80. Staff can
+remove the late fee from one invoice with <strong>Actions</strong>, then
+<strong>Ignore Late Fee</strong> on that invoice’s page.</p>
+<h2 id="who-can-use-late-fees-and-where">Who can use late fees and
+where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> overdue invoices in a school that
+has set late fee values on <strong>Billing</strong> in
+<strong>Settings</strong> (for example on overdue tuition plan invoices); staff see the fee on the invoice’s detail page
+and in the child’s <strong>General Ledger</strong>.</p></li>
+<li><p><strong>Permissions:</strong> the late fee values are changed on
+<strong>Billing</strong> in <strong>Settings</strong> with
+<strong>Edit</strong>; the <strong>Billing</strong> group in
+<strong>Access Control</strong> in <strong>Settings</strong> lists no
+separate late fee permission. Example: in the demo account the
+<strong>Teacher</strong> role has every Billing permission ticked, so it
+can see late fees on invoices; this is the demo school’s own choice, not
+a default, and each school sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> invoices that are not
+overdue.</p></li>
+<li><p><strong>Center or Campus wording for late fees:</strong> in a US
+school whose lesson <strong>Framework</strong> is set to Montessori
+(<strong>Lesson Settings</strong> in <strong>Settings</strong>),
+Illumine says “Campus” everywhere it otherwise says “Center” (for
+example <strong>Campus Management</strong> for <strong>Center
+Management</strong> and <strong>Multi-Campus Dashboard</strong> for
+<strong>Multi-Center Dashboard</strong>), including campus pickers,
+messages and report titles. For late fees, only those words change: the
+pages, buttons and steps are the same, so a school that sees “Campus”
+follows the same steps.</p></li>
+</ul>
+<h2 id="how-late-fees-work">How late fees work</h2>
+<p>A late fee is a charge that Illumine adds to an invoice once the
+invoice is overdue and the grace days have passed. It is added as a line
+named <strong>Late fee</strong> in the invoice’s charges, so it raises
+the invoice’s <strong>Total Amount</strong>, its <strong>Amount
+Due</strong> and the child’s balance. With <strong>Late payment
+method</strong> set to <strong>Per day</strong>, the line grows each day
+by the late fee value until it reaches the cap. The other choice on
+<strong>Billing</strong> in <strong>Settings</strong> is
+<strong>Fixed</strong>. <strong>Late Payment Type</strong> is
+<strong>Number</strong> (an amount) or <strong>Percent</strong>.</p>
+<h2 id="how-a-late-fee-works-from-start-to-finish">How a late fee works
+from start to finish</h2>
+<p>A late fee follows this chain.</p>
+<ol type="1">
+<li><p><strong>The due date passes and the invoice becomes
+OVERDUE.</strong></p></li>
+<li><p><strong>The grace days pass.</strong> No late fee is added during
+<strong>Late fee grace period (days)</strong>.</p></li>
+<li><p><strong>Illumine adds a Late fee line from the first day after
+the grace days.</strong> Example: with 5 grace days, the late fee starts on the
+6th day after the due date, and with <strong>Per day</strong> the line
+grows by <strong>Late Payment Value</strong> each day after that.
+Example: in the demo account an invoice due 12/08/2026, with 5 grace
+days and $20 per day, had no late fee from 12/09 to 12/13, the first $20
+from 12/14, and showed $80 on 12/18/2026. Counting $20 a day from 12/14 gives $100 for 12/18, so on that day the invoice showed the total up to the day before, and a day’s amount may reach the invoice later in that same day.</p></li>
+<li><p><strong>The line stops at the cap.</strong> Example: an invoice
+due 12/06/2026 showed $100, the <strong>Maximum late fee
+cap</strong>.</p></li>
+<li><p><strong>What parents read:</strong> when the school sends payment reminder emails and the template still contains the {{lateFee}} tag, the emails state the
+school’s late fee. Example: in the demo account bulk reminder emails
+said “Late Fee : $ 20 per day after due date” and “Late fees are only
+applicable on overdue invoices and will be displayed on the payment
+screen.”</p></li>
+</ol>
+<h2
+id="how-schools-describe-late-fee-problems-and-what-each-one-means">How
+schools describe late fee problems, and what each one means</h2>
+<p>Schools use their own words for late fees.</p>
+<ul>
+<li><p><strong>“The invoice total went up by itself”:</strong> a
+<strong>Late fee</strong> line was added because the invoice is
+overdue.</p></li>
+<li><p><strong>“The late fee stopped growing”:</strong> it reached
+<strong>Maximum late fee cap</strong>.</p></li>
+<li><p><strong>“Why no late fee yet?”:</strong> the grace days have not
+passed; with 5 grace days the late fee starts on the 6th day after the
+due date.</p></li>
+<li><p><strong>“Waive the late fee for this family” or “Take the late
+fee off”:</strong> open the invoice and choose <strong>Actions</strong>,
+then <strong>Ignore Late Fee</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Click <strong>Actions</strong>.</p></li>
+<li><p>Click <strong>Ignore Late Fee</strong>.</p></li>
+</ol></li>
+<li><p><strong>“Change our late fee”:</strong> <strong>Edit</strong> on
+<strong>Billing</strong> in <strong>Settings</strong>: go to
+<strong>Settings</strong>, click <strong>Billing</strong>, click
+<strong>Edit</strong>, change the late fee values and save.</p></li>
+<li><p><strong>“Parent says they were not warned”:</strong> when the school
+sends payment reminder emails and the template still contains the {{lateFee}} tag, the emails state the late fee and that it shows on the payment
+screen.</p></li>
+<li><p><strong>“Can late fees increase each day, and is there a
+cap?”:</strong> yes: with <strong>Per day</strong>, the <strong>Late
+fee</strong> line grows by the daily amount from the first day after the
+grace days, and it stops at the <strong>Maximum late fee cap</strong> on
+<strong>Billing</strong> in <strong>Settings</strong>.</p></li>
+<li>“This family should never get a late fee”: there is no late fee switch for one child or family. Use <strong>Ignore Late Fee</strong> on each overdue invoice of the family, or give the invoice a later due date before the late fee starts.</li>
+</ul>
+<h2 id="n27-late-fee-start-date">On which date does the late fee start? Count from the due date</h2>
+<p>The late fee is counted from the <strong>due date</strong> of the invoice, not from the day on which the invoice was made. The grace days are the days right after the due date, and the late fee starts on the next day. So the first day with a late fee is the due date plus the grace days plus one:</p>
+<ul>
+<li>Due on the 1st with 3 grace days: the late fee starts on the 5th.</li>
+<li>Due on the 1st with 4 grace days: the late fee starts on the 6th.</li>
+<li>Due on the 1st with 5 grace days: the late fee starts on the 7th.</li>
+<li>Due on the 5th with 5 grace days: the late fee starts on the 11th.</li>
+</ul>
+<p>To make the late fee start earlier in the month, use fewer grace days or an earlier due date. For example, for a start on the 6th with bills due on the 1st, set 4 grace days. The grace days are on <strong>Billing</strong> in <strong>Settings</strong>, in <strong>Late fee grace period (days)</strong>, and they are the same for the whole school. If the late fee starts later than you expect, open an invoice and look at its due date first: it is often some days after the invoice date.</p>
+<h2 id="n24-one-invoice-without-late-fee">Keep the late fee away from one invoice, and leave the grace period for all other invoices</h2>
+<p>Late fees are one setting for the whole school, and there is no switch for a single invoice. A one-time invoice gets the late fee like a monthly invoice when it is overdue. To keep one invoice out of it without changing <strong>Late fee grace period (days)</strong>, do this on that invoice:</p>
+<ul>
+<li><strong>The invoice has no late fee yet:</strong> give this invoice a later due date. The monthly invoices don't change.
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the invoice number.</li>
+<li>Click <strong>Actions</strong>.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Set <strong>Invoice Due on</strong> to a later date with <strong>Custom date/ days</strong>, and save.</li>
+</ol></li>
+<li><strong>The invoice already has a Late fee line:</strong> ignore the late fee on this invoice. A later due date doesn't remove this line.
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the invoice number.</li>
+<li>Click <strong>Actions</strong>.</li>
+<li>Click <strong>Ignore Late Fee</strong>.</li>
+</ol></li>
+<li><strong>Next time:</strong> choose a later due date in <strong>Create Invoice</strong> before you click <strong>Save</strong>.</li>
+</ul>
+<h2 id="n52-late-fee-forgotten-many-invoices">The late fee was forgotten on last month's invoices: charge many families at once</h2>
+<p>A late fee that was not set up can't be added afterwards to all invoices of a past month in one step. The shortest way is one debit note for all these children together. You don't need to open each invoice:</p>
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong> and click <strong>Invoices</strong>.</li>
+<li>Set <strong>Invoice status</strong> to <strong>Overdue</strong>, and note which children still have an unpaid invoice for the month.</li>
+<li>Click the tab <strong>Debit Notes</strong>, and click <strong>Create Debit Note</strong>.</li>
+<li>Under <strong>Select Students</strong>, tick each of these children. <strong>Select All</strong> ticks every child in the list, so use it only when all of them owe the fee, for example after you filter the list by classroom. The list has no filter for children with an unpaid invoice.</li>
+<li>Set the <strong>Billing Period</strong> to the month.</li>
+<li>Click <strong>Add new line</strong>, choose the charge in <strong>Type</strong> or make one with <strong>Create New Item</strong>, for example Late fee, and enter the amount.</li>
+<li>Choose <strong>Yes</strong> or <strong>No</strong> under <strong>Send debit via email to parent</strong>, and click <strong>Save</strong>.</li>
+</ol>
+<p>Each ticked child gets a debit note of its own with this fee. The automatic late fee is added only to overdue invoices. A debit note that isn't paid in time does not get the automatic late fee.</p>
+<h2 id="how-late-fees-connect-to-other-parts-of-illumine">How late fees
+connect to other parts of Illumine</h2>
+<p>These rules show how late fees work with other features.</p>
+<ul>
+<li><p><strong>Depends on:</strong> late fees use <strong>Late Payment
+Value</strong>, <strong>Late Payment Type</strong>, <strong>Late payment
+method</strong>, <strong>Late fee grace period (days)</strong> and
+<strong>Maximum late fee cap</strong> on <strong>Billing</strong> in
+<strong>Settings</strong>.</p></li>
+<li><p><strong>Controls:</strong> the <strong>Late fee</strong> line
+raises the invoice’s <strong>Amount Due</strong> and the child’s
+<strong>Student Balance Due</strong>.</p></li>
+<li><p><strong>When it changes:</strong> the {{lateFee}} tag in reminder
+emails shows the school’s late fee wording, Example: “To avoid a late fee
+of $ 20 per day after due”.</p></li>
+<li><p><strong>Where the line is:</strong> a late fee is added to
+overdue invoices (a debit note gets none); a hand-made extra charge for a family uses a debit
+note instead.</p></li>
+<li><p><strong>When it changes:</strong> changing the due date of an overdue invoice moves its status out of overdue, and a <strong>Late fee</strong> line already on the invoice stays unchanged at that moment. Example: in the demo account INV-20 had its due date moved to 12/31/2026 and still showed the <strong>Late fee</strong> line of $100 (the cap) on 12/21/2026.</p></li>
+<li><p><strong>When an invoice is edited:</strong> editing an invoice follows these steps:</p><ol>
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>Set <strong>Student Status</strong> to <strong>All</strong> if the child isn't active.</p></li>
+<li><p>Click the invoice number.</p></li>
+<li><p>Click <strong>Actions</strong>.</p></li>
+<li><p>Click <strong>Edit</strong>.</p></li>
+</ol><p>The Edit Invoice page opens, where <strong>Invoice Due on</strong> offers <strong>Immediately</strong>, <strong>After 5 days</strong>, <strong>After 10 days</strong> and <strong>Custom date/ days</strong>; the box ticked by default is <strong>Send invoice via email to parent</strong>. Saving an edit does not add a <strong>Late fee</strong> line. Example: in the demo account INV-51 (a $200 invoice from the plan Preschool FT 3 weekly tution, due 12/08/2026) was overdue on 12/21/2026 and showed no <strong>Late fee</strong> line, although <strong>Billing</strong> in Settings had Late Payment Value 20, per day, 5 grace days and a cap of 100; after its due date was changed to 12/07/2026 with <strong>Immediately</strong> (which sets the due date to the invoice date) and saved, the invoice was still overdue, still $200, and still had no <strong>Late fee</strong> line. A school whose overdue invoice shows no <strong>Late fee</strong> line after its grace days can have the invoice checked by the Illumine support team.</p></li>
+</ul>
+<p><strong>Billing switched off:</strong> <strong>Switch off Billing across all Programs</strong> stops new invoices only. Invoices that already exist keep getting their late fees.</p>
+<h2 id="how-a-late-fee-shows-on-an-invoice">How a late fee shows on an
+invoice</h2>
+<p>On the invoice’s detail page, the late fee is one line under
+<strong>Charges</strong>: <strong>Late fee</strong>, quantity 1, with
+the amount reached so far, included in <strong>Sub Total</strong> and
+<strong>Total Amount</strong>. On <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong>, the late fee is included in the
+invoice’s <strong>Invoiced Amount</strong> and <strong>Balance
+Amount</strong> columns. Example: in the demo account INV-87, a $10
+invoice with a $100 late fee, showed 110 in <strong>Invoiced
+Amount</strong>. In the child’s <strong>General Ledger</strong>,
+<strong>Expand All Invoices</strong> shows it among the invoice’s lines.
+Example: in the demo account one overdue invoice listed Primary School
+$2,000, Registration Fee $200, Security Deposit $500 and Late fee
+$100.</p>
+<h2 id="how-to-remove-a-late-fee-from-one-invoice">How to remove a late
+fee from one invoice</h2>
+<p>To remove a late fee from one invoice, open the invoice (the invoice
+number on <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>) and click <strong>Actions</strong>, then
+<strong>Ignore Late Fee</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Click <strong>Actions</strong>.</p></li>
+<li><p>Click <strong>Ignore Late Fee</strong>.</p></li>
+</ol>
+<p>The option shows in the <strong>Actions</strong> menu only while the
+invoice has a <strong>Late fee</strong> line.</p>
+<p>A parent can't remove a fee in the parent app or on the website. A parent who wants a fee taken off writes to the school office, and the school decides.</p>
+<ul>
+<li><p><strong>What happens:</strong> Illumine removes the <strong>Late
+fee</strong> line straight away, with no confirmation step, and the
+invoice’s <strong>Total Amount</strong> and <strong>Amount Due</strong>
+go down by the fee. Example: in the demo account an invoice of $1,380
+with an $80 late fee went down to $1,300.</p></li>
+<li><p><strong>What the parent receives:</strong> Illumine emails the
+parent an “Updated Invoice from [school name]” message with the updated
+invoice PDF attached. It says the existing invoice has been updated and
+gives the new <strong>Invoice Amount</strong> and <strong>Due
+Date</strong>, and it is copied to the school’s cc addresses on
+<strong>Billing</strong> in <strong>Settings</strong>. Example: in the
+demo account removing the late fee from INV-34 sent “Invoice Amount: USD
+1300.00, Due Date: 12/08/2026” with invoice-INV-34.pdf
+attached.</p></li>
+<li><p><strong>Afterwards:</strong> <strong>Ignore Late Fee</strong> no
+longer shows in that invoice’s <strong>Actions</strong> menu.</p></li>
+<li><p><strong>The info icon on the Late fee line:</strong> hovering it
+shows the late fee for each payer on the invoice, for example “Parent 1
+Late Fee: $ 80” on an invoice with one payer; how the fee is shared on a
+split invoice is listed under the questions this article does not
+answer.</p></li>
+<li><p><strong>Other invoices:</strong> the late fee values on
+<strong>Billing</strong> in <strong>Settings</strong> stay the same, so
+the family’s other overdue invoices keep their late fees.</p></li>
+</ul>
+<h2 id="what-happens-to-a-late-fee-when-an-invoices-due-date-is-changed">What happens to a late fee when an invoice’s due date is changed</h2>
+<p>Changing the <strong>Invoice Due on</strong> date of an overdue invoice did not remove a <strong>Late fee</strong> line that was already on the invoice (type <strong>Number</strong>, <strong>Per day</strong>, line at the cap). Staff can remove the line with <strong>Ignore Late Fee</strong> on the invoice’s <strong>Actions</strong> menu. What changes at once is the status: an invoice whose new due date is in the future stops showing <strong>PARTIALLY OVERDUE</strong> or <strong>OVERDUE</strong> and shows <strong>PARTIALLY PAID</strong> or <strong>DUE</strong> instead. Example: in the demo account moving the due date of INV-20 from 12/08/2026 to 12/31/2026 changed its status from <strong>PARTIALLY OVERDUE</strong> to <strong>PARTIALLY PAID</strong>, while its <strong>Late fee</strong> line stayed at $100 and its <strong>Amount Due</strong> stayed at $1,315. Saving an edit on the invoice also rebuilds its PDF, so <strong>View Invoice</strong> showed the new due date right after the edit was saved.</p>
+<p>To change the due date of an invoice that has a <strong>Late fee</strong> line, follow these steps:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to <strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail page.</p></li>
+<li><p>Click <strong>Actions</strong>.</p></li>
+<li><p>Click <strong>Edit</strong>.</p></li>
+<li><p>Click the <strong>Invoice Due on</strong> box and choose <strong>Custom date/ days</strong>.</p></li>
+<li><p>Choose <strong>Select due date</strong> or <strong>Select no of days</strong>, pick the date or type the number of days, and click <strong>Save</strong> in the <strong>Invoice Due on</strong> window. Today and later dates can be picked in the calendar and dates in the past are greyed out there, while the <strong>Immediately</strong> option sets the due date to the invoice date, which can be in the past.</p></li>
+<li><p>Click <strong>Save</strong> at the bottom of the <strong>Edit</strong> page. The message “Invoice updated” shows.</p></li>
+</ol>
+<h2 id="late-fee-limits-and-workarounds">Late fee limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Late fees are added for children whose status is
+Active or Signed up;</strong> a withdrawn or graduated child’s overdue
+invoices got no late fee.</p></li>
+<li><p><strong>A late fee stops at Maximum late fee cap</strong>. Example: in the
+demo account $100.</p></li>
+<li><p><strong>Ignore Late Fee works at once and has no
+confirmation</strong>; the line is removed straight away and the option
+leaves the invoice’s <strong>Actions</strong> menu, so it can’t be
+undone from that menu.</p></li>
+<li><p><strong>No late fee is added during Late fee grace period
+(days)</strong>; it starts on the first day after the grace days
+(Example: with the demo account’s 5 grace days, on the 6th day after the
+due date).</p></li>
+<li><p><strong>A due date that falls on a School Calendar holiday does
+not delay the late fee:</strong> the late fee counts from the due date
+as usual. <strong>Billing</strong> in <strong>Settings</strong> has no
+holiday option for late fees. Example: in the demo account INV-88 was
+due 12/14/2026, a School Calendar holiday for the child’s room; with 5
+grace days and $20 per day it had a <strong>Late fee</strong> of $20 on
+12/21/2026, while INV-89, due 12/15/2026 with no holiday, had none yet,
+so the holiday did not move INV-88’s late fee by a day.</p></li>
+<li><p><strong>An invoice created with a due date that has already
+passed gets its late fee counted from that due date, not from the day it
+was created.</strong> Example: in the demo account INV-87 was created on
+12/18/2026 with a due date of 12/09/2026, and on 12/21/2026 it already
+carried the full $100 cap.</p></li>
+<li><p><strong>A debit note gets no automatic late fee;</strong> overdue
+invoices did. Example: in the demo account DN-2 ($20, due
+12/03/2026) had no <strong>Late fee</strong> line on 12/21/2026, while
+the same family’s overdue invoice INV-5 carried $100.</p></li>
+<li><p><strong>With Late Payment Type set to Number, a part payment does not stop the late fee or keep it
+under the cap.</strong> With <strong>Late Payment Type</strong> set to
+<strong>Number</strong>, the daily late fee is a fixed amount, so a part
+payment does not lower it either. Example: in the demo account INV-20
+(part-paid $85 before its due date of 12/08/2026) and INV-5 (part-paid
+$150 on its invoice date) carried the full $100 <strong>Late
+fee</strong>, the same as unpaid invoices due on the same
+dates.</p></li>
+</ul>
+<h2 id="late-fee-off-for-some-months">Can the late fee be switched off for some months, such as July and August?</h2>
+<p>There is no option on <strong>Billing</strong> in <strong>Settings</strong> to skip the late fee for certain months or certain families. The late fee values count for the whole school. Two things help:</p>
+<ul>
+<li><strong>Change the late fee values for the whole school:</strong> go to <strong>Settings</strong>, click <strong>Billing</strong>, click <strong>Edit</strong>, change <strong>Late Payment Value</strong> or <strong>Late fee grace period (days)</strong>, and click <strong>Save</strong>. The message is "Successfully saved billing settings". Write down the old values first, and put them back when the months are over.</li>
+<li><strong>Take off a late fee that is already on an invoice:</strong> changing the values does not remove it. Go to <strong>Tuition &amp; Billing</strong>, click <strong>Invoices</strong>, click the invoice number, click <strong>Actions</strong>, and click <strong>Ignore Late Fee</strong>. Do this for each invoice.</li>
+</ul>
+<h2 id="when-late-fees-dont-work-as-expected">When late fees don’t work
+as expected</h2>
+<h3 id="the-late-fee-is-more-than-the-school-expected">“The late fee is
+more than the school expected”</h3>
+<p>A late fee that seems too high is following <strong>Late payment
+method</strong>: with <strong>Per day</strong>, it grows each day after
+the grace days until <strong>Maximum late fee cap</strong>. Check the
+values on <strong>Billing</strong> in <strong>Settings</strong>.</p>
+<h2
+id="questions-about-late-fees-this-article-does-not-answer">Questions
+about late fees this article does not answer</h2>
+<ul>
+<li><p>With <strong>Late Payment Type</strong> set to
+<strong>Percent</strong>, is the percentage taken from the original
+invoice amount or the balance left?</p></li>
+<li><p>On a split invoice, does the late fee fall only on the parent who
+paid late?</p></li>
+<li><p>With <strong>Late payment method</strong> set to
+<strong>Fixed</strong>, is the fee added once after the grace
+days?</p></li>
+<li><p>After <strong>Ignore Late Fee</strong>, can a late fee be added
+to that invoice again later, and can the removal be reversed?</p></li>
+<li><p>With <strong>Late Payment Type</strong> set to
+<strong>Percent</strong>, does a part payment lower the daily late
+fee?</p></li>
+<li><p>Is a late fee added when a payment is processing or AutoPay
+retries after the due date?</p></li>
+<li><p>Is a late fee charged on an invoice fully covered by a subsidy
+that the agency has not paid yet?</p></li>
+<li><p>If the late fee is changed from daily to a flat fee mid-month,
+what happens to fees already building up?</p></li>
+<li><p>With <strong>Invoice Level Tax</strong> on, is tax added to the
+late fee line?</p></li>
+<li><p>On a later day, after the due date of an overdue invoice has been moved, does Illumine remove or recalculate a <strong>Late fee</strong> line that was already added? (Saving the edit itself did not change the line.)</p></li>
+<li><p>Why does one overdue invoice carry a <strong>Late fee</strong> line while another invoice that is just as overdue carries none?</p></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Center Management: read the Staff list and add one staff member</title>
+<style>
+*{box-sizing:border-box} html{background:#fff} body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff} h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25} h2{font-size:24px;font-weight:700;margin:44px 0 12px} h3{font-size:19px;font-weight:700;margin:30px 0 8px} p,li{color:#000}li{margin:4px 0} a{color:#000} hr{border:0;border-top:1px solid #ddd;margin:40px 0} table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px} th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999} td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top} img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd} code{font-family:inherit;font-size:inherit}
+
+</style>
+</head>
+<body>
+<h1 id="a17-staff-add">Center Management: read the Staff list and add one staff member</h1>
+<p>Region: US<br />
+App version: web 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: the Staff page, its filters and columns, and the Add Staff form with its messages<br />
+See also: Center Management: add many staff from a file; Center Management: use a staff member's profile, files, kiosk code and invite; Center Management: give staff access to rooms, and change many staff at once; Attendance: staff check-in, check-out and absence on the website</p>
+<p>Use this article to find a staff member and to add a new one with a role, rooms and a sign-in. It is for school staff on the Illumine website (us.illumine.app) in the US region.</p>
+<h2 id="a17-customer-questions-about-adding-staff">Customer questions about adding staff</h2>
+<p>School staff ask these questions about adding staff:</p>
+<ul>
+<li>"How do I add a new teacher?"</li>
+<li>"It says the email has been registered, but none of our staff uses it."</li>
+<li>"How do I add staff to a class?"</li>
+<li>"I can't find a teacher who worked here last year."</li>
+<li>"Can one person have two roles?"</li>
+</ul>
+<h2 id="a17-short-answer-about-adding-staff">Short answer about adding staff</h2>
+<p>This is about people who work at the school, such as a teacher, guide, lead guide, senior guide, junior guide or assistant. All of them are added in the same way. A parent who wants to add a husband or wife, grandparent or nanny to "my account" does this in the parent app under <strong>Profile</strong>, or asks the school: "Parent App: parents, pickup people, family members and Kiosk PINs" has the steps.</p>
+<p>Click <strong>+ Add Staff</strong> on the <strong>Staff</strong> page and fill in the name, gender, role, room, and an email address or phone number. After <strong>Save</strong>, Illumine makes an employee code and a 4-digit <strong>Kiosk Code</strong> and opens the profile. A person with an email address gets the sign-in with an invite. One person has one role in a center, and one email address can be used once in a center.</p>
+<h2 id="a17-who-can-use-the-staff-page-and-where">Who can use the Staff page and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in the US region whose role has <strong>View staff page</strong>, and <strong>Add or edit staff information</strong> to add people.</li>
+<li><strong>Does not apply to:</strong> a role without these. <strong>+ Add Staff</strong> and <strong>Add Multiple Staff</strong> are then missing.</li>
+</ul>
+<h2 id="a17-how-adding-a-staff-member-works-from-start-to-finish">How adding a staff member works from start to finish</h2>
+<p>Adding a staff member follows this chain:</p>
+<ol>
+<li><strong>The role and the rooms exist first.</strong> Roles are made on <strong>User Roles</strong> in <strong>Settings</strong>, and rooms on <strong>Rooms</strong>.</li>
+<li><strong>You fill in the form.</strong> Name, gender, role and room are required, and either an email address or a phone number.</li>
+<li><strong>Illumine saves the person.</strong> "Adding staff... This may take a few seconds." shows, then "Staff added", and the profile opens.</li>
+<li><strong>Two codes are made.</strong> The employee code, for example EMP-16, and a 4-digit <strong>Kiosk Code</strong> for checking in.</li>
+<li><strong>The role decides what the person can do.</strong> The rooms decide which children the person sees.</li>
+<li><strong>You send the invite.</strong> It is an email with the sign-in. A person without an email address signs in with the phone number.</li>
+<li><strong>The person is on the lists.</strong> On <strong>Staff</strong>, on staff attendance and on the staff schedule.</li>
+</ol>
+<h2 id="a17-how-schools-describe-problems-with-adding-staff-and-what-eac">How schools describe problems with adding staff, and what each one means</h2>
+<p>Schools describe adding staff in their own words. Each line gives the words of a school, what they mean and what solves it:</p>
+<ul>
+<li><strong>"The email is registered but nobody uses it":</strong> a staff member of this center has it, perhaps one who is <strong>Inactive</strong>. Set <strong>Status</strong> to <strong>Inactive</strong> and search there. Set that person to <strong>Active</strong> instead of adding the person again.</li>
+<li><strong>"Everything I typed is gone":</strong> after the message about a used email address, the page goes back to the list and the form is empty. Check the email address before you save.</li>
+<li><strong>"The teacher isn't in the list":</strong> the list opens on <strong>Active</strong> staff. Set <strong>Status</strong> to <strong>Inactive</strong>, and clear the search box.</li>
+<li><strong>"She works in the office and in a class":</strong> a person has one role. Make a role with the permissions of both.</li>
+<li><strong>"The new teacher sees nobody":</strong> the rooms on the profile don't have the children.</li>
+<li><strong>"He works at two centers":</strong> add him once, then use <strong>Assign Centers</strong> (called <strong>Assign Campuses</strong> when the school has the Montessori framework turned on) on his profile.</li>
+</ul>
+<h2 id="a17-how-staff-members-connect-to-other-parts-of-illumine">How staff members connect to other parts of Illumine</h2>
+<p>Each rule names one connection between staff members and another feature:</p>
+<ul>
+<li><strong>Depends on roles:</strong> the role holds the permissions, and each person with that role has the same ones.</li>
+<li><strong>Controls attendance:</strong> an active staff member is on <strong>Staff Attendance</strong> and checks in with the <strong>Kiosk Code</strong>.</li>
+<li><strong>Works with the schedule:</strong> shifts are planned on <strong>Staff Schedule</strong> in the Calendar for staff who exist here.</li>
+<li><strong>Works with parents:</strong> a staff member with a room can be in the room's messages with families.</li>
+<li><strong>Where the line is:</strong> a parent who also works at the school has two records, one as a parent on the child and one as staff.</li>
+</ul>
+<h2 id="a17-how-to-read-the-staff-list">How to read the Staff list</h2>
+<p>The <strong>Staff</strong> page lists the people who work at the center.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/staff-list.png" alt="Staff page with filters, one ticked person and the list Select Operation opened" /></p>
+<p>Screenshot: This shows the <strong>Staff</strong> page with one ticked person and the list <strong>Select Operation</strong> open.</p>
+<ul>
+<li><strong>Add Multiple Staff:</strong> adds many people from a file.</li>
+<li><strong>+ Add Staff:</strong> adds one person.</li>
+<li><strong>Rooms, User Roles and Status:</strong> filters. <strong>Status</strong> starts on <strong>Active</strong>.</li>
+<li><strong>Search by staff name:</strong> looks inside the chosen filters.</li>
+<li><strong>Tick box:</strong> chooses people for a change. <strong>Select Operation</strong> shows after a tick.</li>
+<li><strong>Select Operation:</strong> <strong>Override Classrooms</strong>, <strong>Update Status</strong>, <strong>Override Groups</strong>, <strong>Create Folder</strong> and <strong>Delete Staffs</strong> for the ticked people.</li>
+<li><strong>Name:</strong> opens the profile. The role and the person who made the last change are under it.</li>
+<li><strong>Phone Number and Room:</strong> the contact and the rooms. "+ 6 more" means that the person has more rooms.</li>
+<li><strong>Campuses (Centers in other schools):</strong> the number of centers, when it is more than one.</li>
+<li><strong>Status tag:</strong> changes Active and Inactive with one click.</li>
+<li><strong>Three-dot menu (⋮):</strong> <strong>Edit</strong> and <strong>Delete</strong>.</li>
+</ul>
+<h2 id="a17-how-to-add-one-staff-member">How to add one staff member</h2>
+<p><strong>+ Add Staff</strong> opens a page with three parts.</p>
+<ol>
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click <strong>+ Add Staff</strong>.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can add a staff member on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Staff list</strong>, and tap <strong>Add Staff</strong>. "Staff App: staff list, staff profiles, hours and invitations" has the steps.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/center-management/screenshots/add-staff.png" alt="Add Staff page with Personal Information and Employment" /></p>
+<p>Screenshot: This shows the page <strong>Add Staff</strong> with the part <strong>Personal Information</strong>.</p>
+<ul>
+<li><strong>Name and Gender:</strong> required. Gender has Male, Female, Non-binary and Prefer not to say.</li>
+<li><strong>Birth Date:</strong> used for birthdays in the Calendar.</li>
+<li><strong>Email and Contact:</strong> one of them is required. The person signs in with it. Choose the country code in front of the phone number.</li>
+<li><strong>Address:</strong> optional.</li>
+<li><strong>Employment:</strong> the part with <strong>Role</strong> and <strong>Room</strong>, which are required, and <strong>Joining Date</strong>, <strong>Groups</strong>, <strong>Shift Start Time</strong> and <strong>Shift End Time</strong>.</li>
+<li><strong>Additional Information:</strong> the school's own staff fields.</li>
+<li><strong>Cancel:</strong> leaves the page and saves nothing.</li>
+</ul>
+<ol start="4">
+<li>Fill in the fields. <strong>Role</strong> takes one role, and <strong>Room</strong> takes one or more rooms.</li>
+<li>Click <strong>Save</strong>. The message is "Staff added", and the profile opens.</li>
+<li>Click <strong>Send Invite</strong> on the profile, so that the person gets the email with the sign-in.</li>
+</ol>
+<h2 id="a17-adding-staff-limits-and-workarounds">Adding staff limits and workarounds</h2>
+<ul>
+<li>One role for each person in a center. In another center the same person can have another role.</li>
+<li>The same email address can't be used for two staff members in one center.</li>
+<li>A deleted staff member can be added again with the same email address. The old history doesn't come back.</li>
+</ul>
+<h2 id="a17-when-adding-staff-doesn-t-work-as-expected">When adding staff doesn't work as expected</h2>
+<h3>The email is already used, but I can't find the person under Inactive</h3>
+<p>The message means that the staff record exists, even when the list doesn't show it. Find the record before you add anybody:</p>
+<ol>
+<li>Reload the page in the browser, go to <strong>Center Management</strong> (or <strong>Campus Management</strong>) and click <strong>Staff</strong>. A list that was open for a long time can miss a change. If you don't see <strong>Staff</strong> in the menu, your role can't open the page, so ask a director or an admin of your center to do these steps.</li>
+<li>Clear the search box, set the room filter to all rooms, and set <strong>Status</strong> to <strong>Inactive</strong>.</li>
+<li>If the person is still not there, use the field <strong>Search</strong> at the top of the website. Type at least 4 letters of the name and click <strong>Staff</strong>. It shows active and inactive staff together, and an inactive person has a red <strong>Inactive</strong> tag.</li>
+<li>In a school with several centers, switch to the other center and search there too.</li>
+<li>Click the person, click the status on the profile and choose <strong>Active</strong>. The old profile with its records comes back.</li>
+</ol>
+<p>Search by the name that was saved then, because a person can be saved under a former last name. If no list shows the person, the Illumine support team can look for the person and needs the name, the email address and the center.</p>
+
+<p><strong>If you can't open the Staff page or don't see Staff in the menu,</strong> your role has no <strong>View staff page</strong> permission, so you can't look for the person yourself. Setting a person to <strong>Active</strong> also needs <strong>Add or edit staff information</strong>. Ask a director or an admin of your center to look for the person and set them to <strong>Active</strong>, or to give your role the two permissions:</p>
+<ol>
+<li>Go to <strong>Settings</strong>.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Open <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on), and tick <strong>View staff page</strong> and <strong>Add or edit staff information</strong>.</li>
+<li>Click <strong>Save</strong>. The change counts for everyone with this role. They sign out and sign in again to see the page.</li>
+</ol>
+<h3 id="a17-a-staff-member-with-this-email-already-exists-in-this-centre">"A staff member with this email already exists in this centre. Please use a different email."</h3>
+<p>A person in this center already has the email address. Look for the person with <strong>Status</strong> set to <strong>Inactive</strong> and set the person to <strong>Active</strong>, or use another email address. If the person is not in that list, "The email is already used, but I can't find the person under Inactive" in this article has the next steps.</p>
+<h3 id="a17-either-email-or-contact-is-required">"Either email or contact is required"</h3>
+<p>The form has no email address and no phone number. Type one of them.</p>
+<h3 id="a17-please-fill-all-details">"Please fill all details"</h3>
+<p>A required field is empty: name, gender, role or room.</p>
+<h2 id="a17-questions-about-adding-staff-this-article-does-not-answer">Questions about adding staff this article does not answer</h2>
+<ul>
+<li>How are roles made? "Settings: How do I add, change or delete a staff role?" explains it.</li>
+</ul>
+</body>
+</html>

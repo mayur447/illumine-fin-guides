@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: student attendance reports and how to set them up</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-student-attendance-reports-and-how-to-set-them-up">Attendance:
+student attendance reports and how to set them up</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: The Student Attendance report cards on the Reports page and the
+options on each report form<br />
+See also: Attendance: how to edit, delete or reset a student attendance
+record and read the monthly view; Attendance: settings that change how
+attendance works</p>
+<p>Use this article to find the right student attendance report, to fill
+in its form (dates, rooms, students, columns) and to know which report
+answers which question. It is for school staff in the US region.</p>
+<h2 id="customer-questions-about-student-attendance-reports">Customer
+questions about student attendance reports</h2>
+<p>School staff ask these questions about attendance reports:</p>
+<ul>
+<li>"Where is the sign-in sheet to print for each room?"<br />
+</li>
+<li>"How do I get a report of who was late?"<br />
+</li>
+<li>"How do I see total hours a child attended?"<br />
+</li>
+<li>"Where is the fire drill roll call?"<br />
+</li>
+<li>"The report shows the wrong days for the week."<br />
+</li>
+<li>"Where do I see temperature or form answers recorded at
+check-in?"<br />
+</li>
+<li>"Who checked this child in and out?"<br />
+</li>
+<li>"I generated a report and cannot find it."<br />
+</li>
+<li>"The absentees report is empty but children were away. Why?"</li>
+</ul>
+<h2 id="short-answer-about-student-attendance-reports">Short answer
+about student attendance reports</h2>
+<p>Student attendance reports are in the <strong>Student
+Attendance</strong> category of the <strong>Reports</strong> page,
+opened with the <strong>Reports</strong> button on the <strong>Student
+Attendance</strong> page in the <strong>Attendance</strong> menu. There
+are eleven report cards: <strong>Attendance Summary</strong>,
+<strong>Absentees Report</strong>, <strong>Late Attendance</strong>,
+<strong>Daily Time Card</strong>, <strong>Child Attendance Detail
+Report</strong>, <strong>Monthly Attendance</strong>, <strong>Weekly
+Attendance Report</strong>, <strong>Drop Off And Pickup Sheet</strong>,
+<strong>Daily Schedule Report</strong>, <strong>Check-In/Check-Out Form
+Records</strong> and <strong>Fire Drill Roll Call</strong>. Each card
+opens a form for dates, rooms or students and columns.</p>
+<h2 id="n7-flag-late-arrivals-automatically">Can Illumine flag late arrivals and late pickups of children automatically?</h2>
+<p>No, Illumine does not mark a child as late by itself. A child gets a Late tag only when staff tick <strong>Mark late check-in</strong> at check-in or <strong>Late Check-out</strong> at check-out. The setting <strong>Late Threshold (in minutes)</strong> is for staff and not for children.</p>
+<p>To find late children when nobody ticked a box, compare the times in a report:</p>
+<ol>
+<li>Go to <strong>Reports</strong>, click the tab <strong>Student Attendance</strong>, and click <strong>Daily Time Card</strong>.</li>
+<li>Choose the dates and generate the report.</li>
+<li>Compare <strong>Check-In Time</strong> with your start time, and <strong>Check-Out Time</strong> with your closing time.</li>
+</ol>
+<p>The report <strong>Late Attendance</strong> does not help here, because it lists only check-ins where somebody ticked the box.</p>
+<h2 id="which-report-shows-late-pickups-and-which-shows-late-arrivals">Which report shows late pickups and which shows late arrivals</h2>
+<p>Late pickups and late arrivals are in different places:</p>
+<table><thead><tr><th>You want</th><th>Use</th><th>What it needs</th></tr></thead><tbody>
+<tr><td>Late pickups</td><td><strong>Daily Time Card</strong>, column <strong>Late Check-Out</strong>, next to <strong>Check-Out Time</strong></td><td>The <strong>Late Check-out</strong> box was ticked at check-out</td></tr>
+<tr><td>Late arrivals</td><td><strong>Late Attendance</strong></td><td>The check-in has a <strong>Late</strong> tag</td></tr>
+<tr><td>How long each child stayed</td><td><strong>Daily Time Card</strong>, column <strong>Total Hours</strong></td><td>A check-in and a check-out</td></tr>
+</tbody></table>
+<p><strong>Late Attendance</strong> does not list a child who came on time and was picked up late. If nobody ticks <strong>Late Check-out</strong>, compare <strong>Check-Out Time</strong> in <strong>Daily Time Card</strong> with your closing time.</p>
+<h2 id="who-can-use-student-attendance-reports-and-where">Who can use
+student attendance reports and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> Users on the US website whose role has the permission <strong>Access student attendance reports</strong>. It is in the group <strong>Reports</strong> of <strong>Access Control</strong>. Without it, only <strong>Drop Off And Pickup Sheet</strong> and <strong>Daily Schedule Report</strong> are shown.</p></li>
+<li><p><strong>Longest period of a student attendance report:</strong> 184 days in one file ("Date range cannot exceed 184 days."). The <strong>Weekly Attendance Report</strong> takes 7 days. With a longer period it says "Failed to generate report. Please contact school or Illumine".</p></li>
+<li><p><strong>Columns:</strong> the form remembers your last choice. If a column is missing, set <strong>Columns</strong> to <strong>All Columns</strong>.</p></li>
+<li><p><strong>Does not apply to:</strong> Staff attendance reports,
+which are in the <strong>Staff</strong> category (see "Attendance: staff
+attendance reports and payroll time card reports").</p></li>
+</ul>
+<h2 id="how-student-attendance-reports-work">How student attendance
+reports work</h2>
+<p>Each report reads the saved check-in, check-out and absence records.
+A form asks which dates, which rooms or students and which columns to
+include. After generating, the report shows under <strong>Reports
+generated today</strong> (the <strong>Drop Off And Pickup Sheet</strong>
+and the <strong>Daily Schedule Report</strong> download at once instead)
+with <strong>View</strong> and <strong>Download</strong>, and the form
+of the card shows "Last Generated On" and a download icon. Fixing a
+wrong record first (see "Attendance: how to edit, delete or reset a
+student attendance record and read the monthly view") is how a report is
+corrected, because the report reads the saved records.</p>
+<h2 id="what-the-reports-page-shows">What the Reports page shows</h2>
+<p>The <strong>Reports</strong> page lists the student attendance
+reports as cards.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/09-reports-page.png"
+alt="The Reports page with the Student Attendance report cards" /></p>
+<p>Screenshot: This shows the <strong>Reports</strong> page with the
+<strong>Student Attendance</strong> category open, reached from the
+<strong>Reports</strong> button on <strong>Student
+Attendance</strong>.</p>
+<ul>
+<li><strong>Report cards:</strong> the eleven reports named in the short
+answer, one card each, with a one-line description of what it
+shows.<br />
+</li>
+<li><strong>Category list:</strong> <strong>Favorite Reports</strong>,
+<strong>AI Reports</strong>, <strong>Student Attendance</strong>,
+<strong>Student Info</strong> and more; choosing one shows its cards.
+The star on a card adds it to <strong>Favorite Reports</strong>, and
+<strong>Search Reports</strong> finds a card by name. The search box on
+<strong>Recently Generated Reports</strong> finds a finished report by
+name.<br />
+</li>
+<li><strong>Tabs above:</strong> <strong>Excel Reports</strong> (the one
+used here), <strong>Parent App Installation Report</strong> and
+<strong>Staff App Installation Report</strong> (who has installed the
+app; not about attendance). <strong>Recently Generated Reports</strong>
+lists reports already built.<br />
+</li>
+<li><strong>Opening a card:</strong> shows its form; no report is
+generated until the user generates it.</li>
+</ul>
+<h2 id="how-a-student-attendance-report-works-from-start-to-finish">How
+a student attendance report works from start to finish</h2>
+<p>A student attendance report always follows this chain.</p>
+<ol>
+<li><strong>Attendance records exist.</strong> Check-ins, check-outs and
+absences are saved.</li>
+<li><strong>The user opens a report card.</strong> The form shows
+defaults such as the last 7 days.</li>
+<li><strong>The user chooses the filters and columns.</strong> Room,
+student or branch, student status and columns.</li>
+<li><strong>The user clicks Generate Report and stays on the
+page.</strong> The message "Report request submitted" shows, and after a
+few seconds the report is listed under <strong>Reports generated
+today</strong>. Leaving the page straight after the click can stop the
+report. Example: in the demo account, four reports that were left at once never
+appeared, and the same reports appeared when the page stayed open.</li>
+<li><strong>The user opens the report.</strong> <strong>View</strong>
+opens it on the screen, and <strong>Download</strong> saves it. The
+"Last Generated On" time shows when it was built.</li>
+</ol>
+<h2
+id="how-schools-describe-attendance-report-problems-and-what-each-one-means">How
+schools describe attendance report problems, and what each one
+means</h2>
+<p>Schools use their own words for reports.</p>
+<ul>
+<li><strong>"Sign-in sheet":</strong> the <strong>Drop Off And Pickup
+Sheet</strong> (choose a room; fits 20 students per page). The
+<strong>Daily Time Card</strong> is described on its card as the time
+spent by each student in each room, including check-in and check-out
+times.<br />
+</li>
+<li><strong>"Who was late":</strong> <strong>Late Attendance</strong>,
+which lists students whose check-in has a <strong>Late</strong> tag. For
+students the tag comes from the late box in the dialog, so a late child
+without the tag is not listed.<br />
+</li>
+<li><strong>"Who didn't come in":</strong> <strong>Absentees
+Report</strong>, described on its card as listing students who have not
+checked in for the selected day. The report lists the children who were
+marked <strong>Absent</strong>. A child who stayed
+<strong>Pending</strong> is not on it.<br />
+</li>
+<li><strong>"Hours attended":</strong> <strong>Child Attendance Detail
+Report</strong> (Total Hours column), or <strong>Monthly
+Attendance</strong> for the total of a month.<br />
+</li>
+<li><strong>"Who signed the child in":</strong> the <strong>Check-In
+By</strong> and <strong>Check-Out By</strong> columns of the
+<strong>Daily Time Card</strong> or the <strong>Child Attendance Detail
+Report</strong>.<br />
+</li>
+<li><strong>"My report is gone":</strong> open <strong>Recently
+Generated Reports</strong> on the <strong>Reports</strong> page.<br />
+</li>
+<li><strong>"Roll call for a drill":</strong> <strong>Fire Drill Roll
+Call</strong>.<br />
+</li>
+<li><strong>"Wrong days for the week":</strong> check the date range in
+the form and the weekly report's <strong>Auto fill report data</strong>
+option.<br />
+</li>
+<li><strong>"Our own absence report shows the wrong children":</strong>
+a report under <strong>AI Reports</strong> is a custom report that
+someone at the school pinned. Clicking it opens <strong>Customize and
+generate</strong>; check the dates and the <strong>Campuses</strong>
+box, because they start with the values the last admin used.</li>
+</ul>
+<h2
+id="how-a-student-attendance-report-connects-to-other-parts-of-illumine">How
+a student attendance report connects to other parts of Illumine</h2>
+<p>These rules show how reports work with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Saved attendance records and the
+school's rooms.<br />
+</li>
+<li><strong>Controls:</strong> Nothing; reports only read.<br />
+</li>
+<li><strong>When it changes:</strong> Editing or resetting a record
+changes later reports; earlier downloaded files do not change.<br />
+</li>
+<li><strong>Where the line is:</strong> <strong>Check-In/Check-Out Form
+Records</strong> reads form answers collected in the app or at the kiosk
+when the check-in or check-out form is mandatory on the
+<strong>Attendance</strong> page in the <strong>Settings</strong> menu.
+The website dialogs do not ask the form.</li>
+</ul>
+<h2 id="what-each-student-attendance-report-form-asks">What each student
+attendance report form asks</h2>
+<p>The first report shows the common form.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/10-attendance-summary-form.png"
+alt="The Attendance Summary report form with date range, filter and student status options" /></p>
+<p>Screenshot: This shows the <strong>Attendance Summary</strong> report
+form, opened from its card on the <strong>Reports</strong> page.</p>
+<ul>
+<li><strong>Attendance date range:</strong> starts on the last 7
+days.<br />
+</li>
+<li><strong>Filter By:</strong> <strong>Room</strong>,
+<strong>Student</strong> or <strong>Branch</strong>; <strong>Select
+Room</strong> left blank means all rooms.<br />
+</li>
+<li><strong>Student Status:</strong> <strong>All</strong>,
+<strong>Active</strong> (the starting choice),
+<strong>Inactive</strong>, <strong>On Hold</strong>,
+<strong>Withdrawn</strong>, <strong>Transferred</strong>, <strong>Signed
+up</strong> and <strong>Graduated</strong>.<br />
+</li>
+<li><strong>Columns:</strong> <strong>All</strong> or
+<strong>Custom</strong> (<strong>Name</strong>, <strong>Campus
+Name</strong>, <strong>Room</strong>, <strong>Status</strong>).<br />
+</li>
+<li><strong>Generate Report button:</strong> builds the report from the
+choices on the form and shows "Report request submitted".<br />
+</li>
+<li><strong>Last Generated On and download icon:</strong> appear on the
+form and show when the report was last built, with a download of
+it.</li>
+</ul>
+<p>Other forms:</p>
+<ul>
+<li><strong>Absentees Report and Late Attendance:</strong> date, filter
+by, room and columns, the same shape as the summary. The
+<strong>Absentees Report</strong> has one row per child per absence with
+<strong>Name</strong>, <strong>Campus Name</strong>, <strong>Campus
+Code</strong>, <strong>Date</strong>, <strong>Absent</strong>,
+<strong>Updated by</strong>, <strong>Status</strong>,
+<strong>Rooms</strong>, <strong>Absent Note</strong>, <strong>Absent
+Reason</strong>, <strong>Assigned Rooms</strong> and <strong>Admission
+Number</strong>. The <strong>Late Attendance</strong> report lists
+children with a <strong>Late</strong> tag on the check-in, one row per
+child per day, with the check-in and check-out times and rooms, the
+notes, <strong>Updated By</strong>, <strong>Check-In By</strong>,
+<strong>Check-Out By</strong>, <strong>Late Check-Out</strong>,
+<strong>Total Hours</strong>, <strong>Gap Hours</strong>, <strong>Total
+Worked Hours</strong> and <strong>Overtime Hours</strong>.<br />
+</li>
+<li><strong>Attendance Summary result:</strong> one row per child with
+<strong>Name</strong>, <strong>Admission Number</strong>, <strong>Student ID</strong>, <strong>Campus Name</strong>, <strong>Campus Code</strong>, <strong>Room</strong>, <strong>Status</strong>, <strong>Schedule</strong> and <strong>Created at</strong>, then one column per day. A day says <strong>Present</strong>, <strong>Absent</strong> with the reason (for example "Absent - Sick"), <strong>Weekend</strong> or <strong>Not Scheduled</strong>. On a holiday of the School Calendar it says the name of the holiday. The day is empty when nothing was recorded. <strong>Schedule</strong> shows the program days, for example M, T, W, Th, F.</li>
+<li><strong>Days present, absent and closed for a subsidy report:</strong> Attendance Summary shows them day by day for any dates you choose, for example a 20-day billing cycle that runs over two months. Add closed days, such as an in-service day, on the <strong>School Calendar</strong> with the type <strong>Holiday</strong> for the rooms that are closed. The report then says the name of that day for the children of these rooms. Mark children who stayed home as absent on their day, because a day without a record stays empty</li>
+<li><strong>Daily Time Card:</strong> <strong>Filter By</strong> is
+<strong>Assigned Room</strong>, <strong>Student</strong>,
+<strong>Branch</strong> or <strong>Attendance Room</strong>. The result
+opens with <strong>View</strong> in <strong>Recently Generated
+Reports</strong> as a table with <strong>Download Excel</strong>, and it
+has one row per attendance record, not one row per child per day. The
+columns include <strong>Assigned Rooms</strong>, <strong>Date</strong>,
+<strong>Check-In Time</strong>, <strong>Check-In Room</strong>,
+<strong>Late Check-In</strong>, <strong>Check-Out Time</strong>,
+<strong>Check-Out Room</strong>, <strong>Late Check-Out</strong>,
+<strong>Total Hours</strong>, <strong>Gap Hours</strong> and
+<strong>Total Worked Hours</strong>. <strong>Total Hours</strong> is the
+time from that record's check-in to its check-out, and a record with no
+check-out has no total yet. Example: in the demo account <strong>Ella
+Parker (TEST)</strong> checked in at 8:04 AM, checked out at 12:05 PM
+and checked in again at 12:05 PM; the report had two rows, the first
+with <strong>Total Hours</strong> "4 hours 2 minutes" and <strong>Total
+Worked Hours</strong> "4 hours 2 minutes" (seconds are counted, so a
+total can be a minute more than the times shown), the second with a
+check-in and no check-out, so empty totals, and <strong>Gap
+Hours</strong> "0 minutes" on both. <strong>Gap Hours</strong> is the
+time between a check-out and the next check-in on the same day, and it
+stands on the row of the later record. Example: a child in
+<strong>Preschool Room</strong> from 8:00 AM to 8:30 AM and in
+<strong>Primary Room</strong> from 8:45 AM to 9:05 AM had two rows, with
+<strong>Total Hours</strong> 30 minutes and 20 minutes and <strong>Gap
+Hours</strong> 0 minutes and 15 minutes. The report also has
+<strong>Check-In By</strong>, <strong>Check-Out By</strong>, the
+check-in temperature, notes and signatures.<br />
+</li>
+<li><strong>Child Attendance Detail Report:</strong> custom columns, 8
+of 14 chosen at the start (<strong>Name</strong>, <strong>Date</strong>,
+<strong>Check-In Time</strong>, <strong>Check-In By</strong>,
+<strong>Check-Out Time</strong>, <strong>Check-Out By</strong>,
+<strong>Total Hours</strong>, <strong>Check-In Room</strong>, and more
+such as <strong>Campus Name</strong> and <strong>Campus Code</strong>),
+<strong>Show room movements</strong>, and <strong>Select Format</strong>
+<strong>PDF</strong> or <strong>EXCEL</strong>. The other columns that
+can be ticked are <strong>Admission Number</strong>,
+<strong>Status</strong>, <strong>Assigned Rooms</strong> and <strong>Gap
+Hours</strong>. <strong>Show room movements</strong> gives one row for
+each check-in with its own room; without it the report has one row per
+child per day. Example: a child who was in two rooms on one day had two
+rows with it ticked and one row without it. This form also opens from
+<strong>Download Excel</strong> on the monthly view of <strong>Student
+Attendance</strong>.<br />
+</li>
+<li><strong>Monthly Attendance:</strong> a date range and filters. The
+result has one row per child per month with <strong>Rooms</strong>,
+<strong>Present</strong>, <strong>Absent</strong>, <strong>Late
+Check-In</strong>, <strong>Late Check-Out</strong>, <strong>Not
+Scheduled</strong>, <strong>Early Check-In</strong>, <strong>Early
+Check-Out</strong>, <strong>No Check-Out</strong>, <strong>Time
+Off</strong>, <strong>Total Hours</strong>, <strong>Gap Hours</strong>,
+<strong>Total Worked Hours</strong>, <strong>Overtime Hours</strong>,
+<strong>Calendar Holiday</strong> and <strong>Weekend</strong>.
+<strong>Total Hours</strong> runs from the first check-in to the last
+check-out of a day, and <strong>Total Worked Hours</strong> is that time
+without the gaps. Example: 1 hour 5 minutes in total with a 15-minute
+gap gives 50 minutes.<br />
+</li>
+<li><strong>Weekly Attendance Report:</strong> <strong>Date
+Range</strong>, <strong>Filter By</strong> <strong>Room</strong> or
+<strong>Student</strong>, and <strong>Auto fill report data</strong>
+(ticked at the start). The times are printed with and without that box. Example: in the demo account, the only difference was that the footnote was
+missing when the box was unticked. The generated PDF has one page per
+room. Each page is headed with the room name and "N Students", and has
+one row per child and one column per day, each with <strong>In</strong>,
+<strong>In Sig</strong>, <strong>Out</strong> and <strong>Out
+Sig</strong> (check-in, its signature, check-out, its signature). A day
+the child's program is not scheduled shows "Not Scheduled". A footnote
+says absent, leave and holiday are shown when they apply. A child
+assigned to two rooms is listed on the page of each room, not once.
+Example: in the demo account a report for <strong>Ella Parker
+(TEST)</strong> alone had a <strong>Preschool Room</strong> page and a
+<strong>Primary Room</strong> page, each listing the child; the
+all-rooms report showed <strong>Demo Room</strong> with 1 student and
+<strong>Infant Room</strong> with 5. The report lists a child under the
+assigned rooms; to see the room of each check-in, use the <strong>Daily
+Time Card</strong>.<br />
+</li>
+<li><strong>Drop Off And Pickup Sheet:</strong> <strong>Select
+Room</strong> (required) and "Fit 20 students per page". The file is a
+blank sheet to print and fill in by hand: the school name and address,
+the room, and one row per child with empty boxes for drop off time and
+initials, pickup time and initials, and a comment. It does not show
+recorded check-ins. The PDF downloads at once and is not listed under
+<strong>Reports generated today</strong>.<br />
+</li>
+<li><strong>Daily Schedule Report:</strong> <strong>Select Room</strong>
+(required). The file has a cover page with the room, the date and the
+number of students, then pages with one row per child, the total
+scheduled hours of the day and a time bar for the program hours.
+Example: 8:00 AM - 12:00 PM and 4h 00m. It shows the plan, not the
+recorded check-ins. The PDF downloads at once and is not listed under
+<strong>Reports generated today</strong>.<br />
+</li>
+<li><strong>Check-In/Check-Out Form Records:</strong> date, room and
+student status (<strong>Active</strong>). The result has one row per
+child per day with the attendance, times and names, then one column for
+each question of the form. Example of a question: "Check-in: Any fever,
+cough or rash in the last 24 hours?" A day with no answer shows
+N/A.<br />
+</li>
+<li><strong>Fire Drill Roll Call:</strong> <strong>Select Room</strong>;
+blank means all rooms. Its card says it lists every student and staff
+member checked in right now, grouped by room, so a child whose check-out
+was recorded is not on it. The page shows the date and time, the numbers
+<strong>Students on campus</strong>, <strong>Staff on campus</strong>
+and <strong>Total to account for</strong>, a line that counts who is not
+on campus (checked out, marked absent, on leave, not checked in), the
+names by room, and lines for <strong>Roll call taken by</strong>,
+<strong>Time all accounted</strong> and <strong>Signature</strong>.</li>
+</ul>
+<h2 id="how-to-generate-and-open-a-student-attendance-report">How to
+generate and open a student attendance report</h2>
+<p>Student attendance reports are generated from a form and then viewed
+or downloaded. Two cards are different: the <strong>Drop Off And Pickup
+Sheet</strong> and the <strong>Daily Schedule Report</strong> download a
+PDF as soon as <strong>Generate Report</strong> is clicked, and they are
+not listed under <strong>Reports generated today</strong>.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/55-reports-generated-today.png"
+alt="The Reports page with a finished report listed under Reports generated today" /></p>
+<p>Screenshot: This shows the <strong>Reports</strong> page after a report
+was generated, with the report listed at the top.</p>
+<ul>
+<li><strong>Reports generated today:</strong> the newest reports of the
+day, each with its name, time and the name of the user who made
+it.<br />
+</li>
+<li><strong>Name of the report:</strong> it can differ a little from the
+card. Example: the <strong>Child Attendance Detail Report</strong> card
+is listed as "Child's Attendance Detail Report".<br />
+</li>
+<li><strong>View:</strong> opens the report on the screen. A table
+report has a search box, the number of rows, <strong>Download
+Excel</strong> and pages of 50 rows. A PDF report opens as pages with a
+<strong>Download</strong> button.<br />
+</li>
+<li><strong>Download:</strong> saves the file.<br />
+</li>
+<li><strong>Recently Generated Reports:</strong> opens the full list of
+older reports, with the date range, the user, the date,
+<strong>View</strong>, <strong>Download</strong> and a trash icon.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Reports</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong> in the category bar.</li>
+<li>Click the report card.</li>
+<li>Set the date range, <strong>Filter By</strong>, the room or student,
+and the columns.</li>
+<li>Click <strong>Generate Report</strong>. The message "Report request
+submitted" shows.</li>
+<li>Stay on the page until the report shows under <strong>Reports
+generated today</strong>.</li>
+<li>Click <strong>View</strong> or <strong>Download</strong>.</li>
+</ol>
+<h2>Which student attendance reports have the filter Student Status, and which include children who left</h2>
+<p>Only two attendance reports have the field <strong>Student Status</strong> in their form, and the other reports do not:</p>
+<ul>
+<li><strong>Attendance Summary</strong> and <strong>Check-In/Check-Out Form Records:</strong> the form has <strong>Student Status</strong>, and it starts with <strong>Active</strong>. Choose <strong>All</strong>, or the child's status, to include children who are on hold, withdrawn or graduated.</li>
+<li><strong>Monthly Attendance:</strong> the form has no <strong>Student Status</strong>. The report includes children who graduated or were withdrawn, without any setting.</li>
+<li><strong>Absentees Report, Late Attendance, Daily Time Card, Child Attendance Detail Report and Weekly Attendance Report:</strong> the form has no <strong>Student Status</strong>, so there is nothing to change there. To be sure that a child who left is included, use <strong>Monthly Attendance</strong> for totals and hours, or <strong>Attendance Summary</strong> with <strong>Student Status</strong> set to <strong>All</strong> for each day.</li>
+</ul>
+<h2>Attendance of one child for the whole year</h2>
+<p>A report of a full school year for one child needs two reports, because one report covers at most 184 days. Six full months, for example November 1 to April 30 with 181 days, fit in one report. The limit used to be 90 days, so an older message can still name 90 days:</p>
+<ol>
+<li>Click <strong>Reports</strong> in the left menu.</li>
+<li>Click the tab <strong>Student Attendance</strong>.</li>
+<li>Click <strong>Child Attendance Detail Report</strong> for the times of each day, or <strong>Attendance Summary</strong> for the number of days.</li>
+<li>Set the dates to the first half of the year, for example January 1 to June 30.</li>
+<li>Set <strong>Filter By</strong> to <strong>Student</strong>, and choose the child.</li>
+<li>Click <strong>Generate Report</strong>, wait until it shows under <strong>Reports generated today</strong>, and click <strong>Download</strong>.</li>
+<li>Make the report again for July 1 to December 31.</li>
+</ol>
+<p>If the child left the school, change <strong>Student Status</strong> first, because it starts with <strong>Active</strong> where the report has this filter.</p>
+<h2 id="student-attendance-report-limits-and-workarounds">Student
+attendance report limits and workarounds</h2>
+<ul>
+<li>Stay on the <strong>Reports</strong> page after <strong>Generate
+Report</strong>; leaving at once can stop the report.</li>
+<li>The <strong>Drop Off And Pickup Sheet</strong> and the <strong>Daily
+Schedule Report</strong> need a room. Without one, "Please fill out all
+details" shows. The other reports take all rooms when the room is left
+blank.</li>
+<li><strong>Attendance Summary</strong> and <strong>Check-In/Check-Out Form Records</strong> show Active children until <strong>Student Status</strong> is changed. The other attendance reports have no <strong>Student Status</strong>.</li>
+<li>Reports read saved records; missing check-ins appear as gaps.</li>
+</ul>
+<h2 id="when-student-attendance-reports-dont-work-as-expected">When
+student attendance reports don't work as expected</h2>
+<h3 id="a-child-is-missing-from-the-report">"A child is missing from the
+report"</h3>
+<p>The <strong>Student Status</strong> or room filter excludes the child. Set <strong>Student Status</strong> to <strong>All</strong> when the form has this field, and clear the room.</p>
+<h3 id="i-generated-a-report-and-it-is-not-there">"I generated a report
+and it is not there"</h3>
+<p>For the <strong>Drop Off And Pickup Sheet</strong> and the
+<strong>Daily Schedule Report</strong>, look in the computer's downloads
+folder; they are never listed on the page. For any other report, the
+page was left before the report was ready. Generate it again and wait on
+the <strong>Reports</strong> page until it shows under <strong>Reports
+generated today</strong>. For a report from another day:</p>
+<ol type="1">
+<li>Go to <strong>Reports</strong> in the left menu.</li>
+<li>Click <strong>Recently Generated Reports</strong>.</li>
+<li>Find the report by its name and date range. The search box on the
+<strong>Recently Generated Reports</strong> page finds it by name.</li>
+<li>Click <strong>View</strong> or <strong>Download</strong>.</li>
+</ol>
+<h3 id="the-absentees-report-is-empty-but-children-were-away">"The
+absentees report is empty but children were away"</h3>
+<p>The report reads the children who were marked
+<strong>Absent</strong>. Children who were never checked in stay
+<strong>Pending</strong> and are not on it. Mark them absent first:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the date.</li>
+<li>Click the <strong>Pending</strong> tile to list the children with no
+record.</li>
+<li>Tick the children who were away.</li>
+<li>Click <strong>Mark Absent</strong> above the list.</li>
+<li>Choose the <strong>Type</strong> and click <strong>Mark
+Absent</strong>.</li>
+<li>Generate the <strong>Absentees Report</strong> again.</li>
+</ol>
+<p>Illumine can also do this by itself every day; see "What the
+automatic check-out and automatic absent switches do" in "Attendance:
+settings that change how attendance works".</p>
+<h3 id="a-report-has-no-rows">"A report has no rows"</h3>
+<p>No saved record matches the dates and filters of the form. Schools
+that record attendance every day see their own rows. Check the date
+range first, then set <strong>Student Status</strong> to
+<strong>All</strong> and clear the room.</p>
+<h3 id="the-report-shows-the-wrong-days">"The report shows the wrong
+days"</h3>
+<p>The date range in the form was not changed from the starting range of
+the last 7 days.</p>
+<h2
+id="questions-about-student-attendance-reports-this-article-does-not-answer">Questions
+about student attendance reports this article does not answer</h2>
+<ul>
+<li>Which report a state or a licensing office accepts. This depends on
+the school's state; compare the columns in this article with the state's
+form.</li>
+</ul>
+</body>
+</html>

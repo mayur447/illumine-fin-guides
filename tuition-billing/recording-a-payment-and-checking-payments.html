@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: Recording a payment and checking payments</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="tuition-billing-recording-a-payment-and-checking-payments">Tuition
+&amp; Billing: Recording a payment and checking payments</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: recording an offline payment on an invoice, the invoice detail
+page (<strong>View Invoice</strong> page with payers, payment records,
+comments and reminder history), voiding a payment, and the
+<strong>Payments</strong> tab of <strong>Payments</strong> in
+<strong>Tuition &amp; Billing</strong></p>
+<p>See also: Tuition &amp; Billing: Refunding a payment; Tuition &amp;
+Billing: Editing, cloning or voiding an invoice; Tuition &amp; Billing:
+Finding invoices and reading invoice statuses; Tuition &amp; Billing:
+Student balances, credit balance and deposits</p>
+<p>Use this article to record cash, check or other offline payments
+against an invoice, check every payment the school has received, and
+undo a payment that was recorded by mistake. This payment article is for
+school staff who use the Illumine website in a US school.</p>
+<h2 id="customer-questions-about-recording-payments">Customer questions
+about recording payments</h2>
+<p>School staff ask these questions about recording payments:</p>
+<ul>
+<li><p>“A parent paid cash. How do I mark the invoice as paid?”</p></li>
+<li><p>“A parent has transferred an amount greater than the invoice
+total. The system does not allow payment entries that exceed the invoice
+amount.”</p></li>
+<li><p>“I posted a payment by mistake. How do I remove it?”</p></li>
+<li><p>“Shows $250 paid on a partially paid invoice. Where did that come
+from?”</p></li>
+<li><p>“Where can I print or resend a paid invoice receipt?”</p></li>
+<li><p>“Can I see all payments received this month?”</p></li>
+</ul>
+<h2 id="short-answer-about-recording-payments">Short answer about
+recording payments</h2>
+<p>This is for school staff. A parent who asks for "my payment record" finds it in the parent app: tap <strong>Profile</strong>, <strong>Invoices</strong>, <strong>Bills</strong> and <strong>PAID</strong>, and open a bill.</p>
+<p>To record an offline payment, go to <strong>Invoices</strong> in
+<strong>Tuition &amp; Billing</strong>, open the invoice’s three-dot
+menu (⋮) and click <strong>Record Payment</strong>. Enter the
+<strong>Amount</strong> (filled with the amount due), choose the
+<strong>Payment Mode</strong> (Example: in the demo account,
+<strong>Cash</strong> or <strong>Check</strong>), check the
+<strong>Payment Date</strong>, and click <strong>Record
+Payment</strong>. The invoice’s status changes straight away (to
+<strong>PARTIALLY DUE</strong> or <strong>PAID</strong>). The amount
+cannot be more than the amount due; the message “Amount can’t be greater
+than the due amount or negative.” shows if it is.</p>
+<p><strong>Record Payment</strong> only records money the school already
+received outside Illumine. It does not charge the parent or move any
+money.</p>
+<h2 id="who-can-use-payment-recording-and-where">Who can use payment
+recording and where</h2>
+<ul>
+<li><p><strong>Applies to:</strong> the payment feature, for school
+staff on the Illumine website (us.illumine.app) in a US school, from an
+invoice’s three-dot menu (⋮) and from <strong>Payments</strong> in
+<strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p><strong>Permissions:</strong> in the <strong>Billing</strong>
+section of <strong>Access Control</strong> in <strong>Settings</strong>,
+the permissions for this are <strong>Record payment</strong>,
+<strong>Update payment record</strong> and <strong>Void payments and
+refunds</strong>. Example: in the demo account the
+<strong>Teacher</strong> role has every Billing permission ticked,
+including those for recording payments; this is the demo school’s own
+choice, not a default, and each school sets its own roles.</p></li>
+<li><p><strong>Does not apply to:</strong> online payments that parents
+make in the parent app.</p></li>
+<li><p><strong>Center or Campus wording for payment recording:</strong>
+in a US school whose lesson <strong>Framework</strong> is set to
+Montessori (<strong>Lesson Settings</strong> in
+<strong>Settings</strong>), Illumine says “Campus” everywhere it
+otherwise says “Center” (for example <strong>Campus Management</strong>
+for <strong>Center Management</strong> and <strong>Multi-Campus
+Dashboard</strong> for <strong>Multi-Center Dashboard</strong>),
+including campus pickers, messages and report titles. For payment
+recording, only those words change: the pages, buttons and steps are the
+same, so a school that sees “Campus” follows the same steps.</p></li>
+</ul>
+<h2 id="how-recording-a-payment-works">How recording a payment
+works</h2>
+<p>A recorded payment is money the school received outside Illumine,
+such as cash or a check. Recording it lowers the invoice’s
+<strong>Balance Amount</strong> by that amount and adds it to
+<strong>Paid Amount</strong>. Each payment gets a receipt number
+(Example: in the demo account, <strong>REC-30</strong>) and appears on
+<strong>Payments</strong> in <strong>Tuition &amp; Billing</strong>.
+Payments that Illumine applies from a family’s credit balance appear
+there too: the mode shows as <strong>Credit Balance</strong> on
+<strong>Payments</strong> and as <strong>School Credit Amount</strong>
+under <strong>Payment records</strong> on the invoice’s detail page.</p>
+<p>Example: in the demo account, recording $50 cash on a $200 invoice
+changed it to <strong>PARTIALLY DUE</strong>, <strong>Paid
+Amount</strong> 50, <strong>Balance Amount</strong> 150; each school
+sees its own amounts.</p>
+<h2 id="how-recording-a-payment-works-from-start-to-finish">How
+recording a payment works from start to finish</h2>
+<p>Recording a payment follows this chain:</p>
+<ol type="1">
+<li><p><strong>Staff open Record Payment</strong> from the invoice’s
+three-dot menu (⋮). The page shows the child, room, invoice number and,
+on the right, <strong>Amount Due</strong>, <strong>Total</strong> and
+<strong>Paid</strong>.</p></li>
+<li><p><strong>Staff fill the payment.</strong> The payer is locked to
+the invoice’s payer. If the amount is more than the amount due or
+negative, the message “Amount can’t be greater than the due amount or
+negative.” shows and nothing is saved.</p></li>
+<li><p><strong>Staff click Record Payment.</strong> The page returns to
+the <strong>Invoices</strong> tab, the invoice’s status and amounts
+change, and <strong>Email receipt to parent</strong> decides whether the
+receipt is emailed.</p></li>
+<li><p><strong>The invoice PDF stays as it was.</strong> The PDF still
+shows the old amount due until <strong>Refresh Invoice PDF</strong> is
+clicked.</p></li>
+<li><p><strong>The payment is listed</strong> on
+<strong>Payments</strong> in <strong>Tuition &amp; Billing</strong> and
+under <strong>Payment records</strong> on the invoice’s detail
+page.</p></li>
+<li><p><strong>To undo a payment recorded by mistake,</strong> void it
+from <strong>Payment records</strong> on the invoice’s detail page (go
+to <strong>Tuition &amp; Billing</strong>, click
+<strong>Invoices</strong>, click the invoice number, then use the
+three-dot menu (⋮) on the payment under <strong>Payment
+records</strong>); voiding puts the amount back on the invoice’s
+balance. A refund is only for giving money back to the family.</p></li>
+</ol>
+<h2
+id="how-schools-describe-payment-problems-and-what-each-one-means">How
+schools describe payment problems, and what each one means</h2>
+<p>Schools use their own words for payments. The list below maps them to
+the cause and fix:</p>
+<ul>
+<li><p><strong>“Mark it as paid”:</strong> record the payment with
+<strong>Record Payment</strong> in the invoice’s three-dot menu
+(⋮).</p></li>
+<li><p><strong>“The parent paid more than the invoice”:</strong> a
+payment cannot be more than the amount due. Record the invoice amount as
+a payment and add the extra as credit on <strong>Add Credit
+Balance</strong> on the <strong>Credit Balance</strong> tab of
+<strong>Student Balances</strong> in <strong>Tuition &amp;
+Billing</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the invoice’s
+row.</p></li>
+<li><p>Click <strong>Record Payment</strong> and record the payment for
+the invoice amount.</p></li>
+<li><p>Go back to <strong>Tuition &amp; Billing</strong> and click
+<strong>Student Balances</strong>.</p></li>
+<li><p>Click the <strong>Credit Balance</strong> tab.</p></li>
+<li><p>Click <strong>Add Credit Balance</strong>.</p></li>
+<li><p>Fill <strong>Credit</strong> with the extra amount, choose
+<strong>Payment Mode</strong>, add a <strong>Reason</strong>, enter the
+extra amount for the child, tick the child, and click
+<strong>Submit</strong>.</p></li>
+</ol></li>
+<li><p><strong>“I recorded a payment but the parent had already paid
+online, so it’s duplicated” or “I can’t remove the duplicate
+payment”:</strong> void the payment that staff recorded (the cash, check
+or other offline one), not the online one. Open the invoice’s detail
+page (the invoice number on <strong>Invoices</strong> in <strong>Tuition
+&amp; Billing</strong>, with <strong>Student Status</strong> set to
+<strong>All</strong> if the child isn’t active), go to <strong>Payment
+records</strong>, click the three-dot menu (⋮) at the end of the
+recorded payment and click <strong>Void</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Under <strong>Payment records</strong>, click the three-dot menu
+(⋮) at the end of the payment that staff recorded.</p></li>
+<li><p>Click <strong>Void</strong>, then click <strong>Void</strong>
+again in the dialog.</p></li>
+</ol>
+<p>Rows on <strong>Payments</strong> in <strong>Tuition &amp;
+Billing</strong> have no menu, so a payment can’t be removed from that
+page. Voiding asks “Void this payment?” and puts the amount back on the
+invoice, which the online payment then covers. The online payment is not
+voided: online payments are refunded, not voided, unless Illumine has
+turned on online payment voiding for the school.</p></li>
+<li><p><strong>“I recorded the payment on the wrong invoice”:</strong>
+an online payment by card or bank can't be voided, so first check how the
+family paid.</p>
+<p><strong>The family paid online by card or bank:</strong> turn the payment
+into credit and pay the right invoice with the credit. The button is named
+<strong>Refund</strong>, but no money goes back to the family. If Illumine has
+turned on online payment voiding for the school, the payment can be voided
+instead.</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Student Balances</strong>.</p></li>
+<li><p>Click the child’s name. The tab <strong>General Ledger</strong> is open.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the payment’s row, and click <strong>Refund</strong>.</p></li>
+<li><p>Choose <strong>Refund to payer's credit balance</strong>, check the amount and click <strong>Record Refund</strong>. The first invoice is due again.</p></li>
+<li><p>Go to <strong>Tuition &amp; Billing</strong>, and click <strong>Invoices</strong>.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the right invoice’s row, and click <strong>Record Payment</strong>.</p></li>
+<li><p>Tick <strong>Use credit</strong>, and click <strong>Record Payment</strong>.</p></li>
+</ol>
+<p><strong>Staff recorded a cash or check payment:</strong>
+on the invoice’s detail page, open the payment’s three-dot menu (⋮)
+under <strong>Payment records</strong> and click <strong>Void</strong>,
+then record it on the right invoice:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Under <strong>Payment records</strong>, click the three-dot menu
+(⋮) at the end of the payment and click <strong>Void</strong>.</p></li>
+<li><p>Go back to <strong>Invoices</strong>, click the three-dot menu
+(⋮) at the end of the right invoice’s row, and click <strong>Record
+Payment</strong>.</p></li>
+</ol></li>
+<li><p><strong>“The receipt still shows the old balance”:</strong> click
+<strong>Refresh Invoice PDF</strong> in the invoice’s three-dot menu
+(⋮).</p></li>
+<li><p><strong>“Where’s the receipt?”:</strong> <strong>View
+Receipt</strong> in a paid invoice’s three-dot menu (⋮), or
+<strong>Download Receipt</strong> on the invoice’s detail page:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>Find the paid invoice and click the three-dot menu (⋮) at the end
+of its row.</p></li>
+<li><p>Click <strong>View Receipt</strong>. (Or click the invoice number
+and click <strong>Download Receipt</strong> on its detail
+page.)</p></li>
+</ol></li>
+<li><p><strong>“Where do I see this month’s payments?”:</strong>
+<strong>Payments</strong> in <strong>Tuition &amp; Billing</strong>,
+with <strong>Time Range</strong> <strong>This Month</strong>: go to
+<strong>Tuition &amp; Billing</strong>, click <strong>Payments</strong>,
+and set <strong>Time Range</strong> to <strong>This
+Month</strong>.</p></li>
+<li><p><strong>“A payment shows as Credit Balance” (or School Credit
+Amount):</strong> the family’s credit was used to pay the
+invoice.</p></li>
+</ul>
+<h2 id="how-recording-payments-connects-to-other-parts-of-illumine">How
+recording payments connects to other parts of Illumine</h2>
+<p>The rules below show how payments work with other features:</p>
+<ul>
+<li><p><strong>Depends on:</strong> <strong>Record Payment</strong>
+records a payment against one invoice, so money a family hands over
+before any invoice exists is added as credit on the <strong>Credit
+Balance</strong> tab of <strong>Student Balances</strong> in
+<strong>Tuition &amp; Billing</strong> instead.</p></li>
+<li><p><strong>Controls:</strong> a recorded payment changes the
+invoice’s status on the <strong>Invoices</strong> tab and adds to
+<strong>Collections</strong> and <strong>Offline payments</strong> on
+the <strong>Billing Dashboard</strong>.</p></li>
+<li><p><strong>When it changes:</strong> voiding a payment increases the
+child’s outstanding balance again, while voiding the whole invoice also
+cancels every payment on it.</p></li>
+<li><p><strong>When it changes:</strong> once a payment brings an
+invoice to <strong>PAID</strong>, the invoice’s three-dot menu (⋮) no
+longer offers <strong>Record Payment</strong> or <strong>Send Payment
+Reminder</strong>, and offers <strong>View Receipt</strong>
+instead.</p></li>
+<li><p><strong>Where the line is:</strong> giving money back to a family
+is a refund, covered in “Tuition &amp; Billing: Refunding a payment”,
+not a void.</p></li>
+<li><strong>What parents see:</strong> a payment that staff record on an invoice shows in the Illumine parent app at once: a full payment moves the bill to <strong>PAID</strong> with a receipt, and a part payment shows the rest that is due.</li>
+</ul>
+<h2 id="how-to-record-an-offline-payment-on-an-invoice">How to record an
+offline payment on an invoice</h2>
+<p>To record an offline payment, which is money the school received itself, such as cash or a check:</p><ol type="1"><li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li><li><p>Click <strong>Invoices</strong>.</p></li><li><p>Set <strong>Student Status</strong> to <strong>All</strong> if the child isn’t active.</p></li><li><p>Click the three-dot menu (⋮) at the end of the invoice’s row.</p></li><li><p>Click <strong>Record Payment</strong>.</p></li></ol>
+<p><strong>Also in the staff app:</strong> you can record a payment, for example cash, a check or an e-transfer on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Fees &amp; Payments</strong>, tap the arrow on the child, tap the invoice, and tap <strong>Record Payment</strong>. For several invoices of one child, tap <strong>Select multiple</strong> first. "Staff App: invoices, payments and tuition plans on the phone" has the steps.</p>
+<p><img alt="The Record Payment page, opened from an invoice’s three-dot menu (⋮), then Record Payment ." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/07-record-payment.png" /></p>
+<p>Screenshot: This shows the <strong>Record Payment</strong> page,
+opened from an invoice’s three-dot menu (⋮), then <strong>Record
+Payment</strong>.</p>
+<ul>
+<li><p><strong>Child, room and invoice number:</strong> confirm which
+invoice the payment is for.</p></li>
+<li><p><strong>Select Payer (locked):</strong> the parent who pays the
+invoice; it cannot be changed here.</p></li>
+<li><p><strong>Amount (required):</strong> filled with the amount due;
+can be lowered for a part payment but not raised above the amount
+due.</p></li>
+<li><p><strong>Payment Mode (required):</strong> the modes in the
+school’s <strong>Billing Modes</strong> list (<strong>Billing</strong>
+in <strong>Settings</strong>); the box starts on the first mode in that
+list. For example, each school makes its own list, for example Cash, Check and Bank Transfer. Choose the real
+mode before saving, or the payment is saved with the first
+mode.</p></li>
+<li><p><strong>Use credit ( Balance : USD [amount])</strong>: shows only
+when the family has credit. Ticking it replaces <strong>Payment
+Mode</strong> with <strong>Credit Amount</strong> (filled with the
+credit available, up to the amount due), so the invoice is paid from the
+family’s credit instead of new money. Example: in the demo account
+ticking it on a $472.50 invoice with $15 credit recorded a $15 payment
+with mode “School Credit Amount” on the invoice page (shown as
+<strong>Credit Balance</strong> in the <strong>Payment Mode</strong>
+column on <strong>Payments</strong> in <strong>Tuition &amp;
+Billing</strong>), the credit went to $0 (“Credit balance withdrawn” in
+the <strong>General Ledger</strong>), and the invoice became part paid.
+This is how staff apply existing credit by hand to an invoice that is
+already created.</p></li>
+<li><p><strong>Payment Date (required):</strong> default today; set the
+day the money was received.</p></li>
+<li><p><strong>Email receipt to parent:</strong> <strong>Yes</strong>
+(default) emails a receipt; <strong>No</strong> does not.</p></li>
+<li><p><strong>Reference Number:</strong> optional note such as a check
+or transfer number; it appears under the receipt number on
+<strong>Payments</strong> as “Reference No. : [text]”.</p></li>
+<li><p><strong>Amount Due card:</strong> the amount still owed, the
+invoice <strong>Total</strong>, and what is already
+<strong>Paid</strong>.</p></li>
+<li><p><strong>Cancel</strong> leaves without saving; <strong>Record
+Payment</strong> saves.</p></li>
+</ul>
+<p>The steps are:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+<li><p>Check <strong>Amount</strong>, choose <strong>Payment
+Mode</strong>, and check <strong>Payment Date</strong>.</p></li>
+<li><p>Choose <strong>Yes</strong> or <strong>No</strong> for
+<strong>Email receipt to parent</strong>, and add a <strong>Reference
+Number</strong> if you have one (such as a check number).</p></li>
+<li><p>Click <strong>Record Payment</strong>. The
+<strong>Invoices</strong> tab opens and the invoice shows its new
+status.</p></li>
+</ol>
+<h2 id="how-to-read-the-invoice-detail-page">How to read the invoice
+detail page</h2>
+<p>The invoice detail page (“View Invoice”) opens when an invoice number
+is clicked on <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong>, for paid and unpaid invoices, or when a payment row on
+<strong>Payments</strong> in <strong>Tuition &amp; Billing</strong> is
+clicked. It shows everything about one invoice in one place. On an
+unpaid invoice the page also has a <strong>Record Payment</strong>
+button next to <strong>Download Invoice</strong>.</p>
+<p><img alt="The top of the invoice detail page (“View Invoice”) for a paid invoice." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/10-invoice-detail-top.png" /></p>
+<p>Screenshot: This shows the top of the invoice detail page (“View
+Invoice”) for a paid invoice.</p>
+<ul>
+<li><p><strong>Download Receipt</strong> and <strong>Download
+Invoice:</strong> save the receipt or the invoice as a PDF.</p></li>
+<li><p><strong>Actions:</strong> <strong>Edit</strong>,
+<strong>Clone</strong>, <strong>View Invoice</strong>, <strong>View
+Receipt</strong>, <strong>Refresh Pdf</strong>, <strong>Email
+Invoice/Receipt</strong>, <strong>Issue Debit Note</strong>,
+<strong>Void Invoice</strong> and <strong>View Ledger</strong> for a
+paid invoice. <strong>View Ledger</strong> opens the child’s
+<strong>Billing</strong> tab in the child’s profile; <strong>Issue Debit
+Note</strong> is covered in “Tuition &amp; Billing: Adding an extra
+charge to an invoice with a debit note”. On an overdue invoice that has
+a <strong>Late fee</strong> line, the menu also has <strong>Send Payment
+Reminder</strong> and <strong>Ignore Late Fee</strong>, which removes
+the late fee at once, as “Tuition &amp; Billing: How late fees are added
+to overdue invoices” explains.</p></li>
+<li><p><strong>Child, invoice number and status:</strong> with a copy
+icon next to the invoice number.</p></li>
+<li><p><strong>Invoice Date, Billing Period, Due Date, Created By,
+Created On, Amount Due:</strong> the invoice’s dates, who made it, and
+what is owed.</p></li>
+<li><p><strong>Charges:</strong> each line with
+<strong>Quantity</strong>, <strong>Unit Price</strong>,
+<strong>Tax</strong> and <strong>Amount</strong>, then <strong>Sub
+Total</strong>, <strong>Total Amount</strong>, <strong>Total paid
+amount</strong> and <strong>Amount Due</strong>.</p></li>
+</ul>
+<p><strong>Where one invoice’s full breakdown is shown.</strong> The breakdown of a single invoice is on its own invoice detail page (“View Invoice”): go to <strong>Tuition & Billing</strong>, click <strong>Invoices</strong>, then click the invoice number. Example: for an invoice with a $1,000 tuition line, a “Sibling Discount (10% Off)” of $100 under the line, and a $400 monthly subsidy from “TEST Agency”, for a child enrolled on 7 of the 19 days of the period, the <strong>Charges</strong> table showed the subsidy line “Prorated Subsidy $400.00 × 7/19 days” of -$147.37, <strong>Sub Total</strong> $852.63, <strong>Items Discount</strong> -$100, <strong>Prorated Discount</strong> “7/19 Days (on charges)” of -$568.42 and a total of $184.21. The <strong>Payers</strong> table below splits the invoice: the agency as payer type Subsidy, and the parent as payer type Parent, so it shows what the agency covers and what the parent owes. <strong>Payment records</strong> and <strong>Refunds</strong> follow, then <strong>Payment Reminder History</strong>.</p>
+<p><strong>An invoice paid partly from credit.</strong> When <strong>Always settle invoice with available credit</strong> is ticked on <strong>Create Invoice</strong> (it was ticked by default, together with <strong>Send invoice via email to parent</strong>), the credit is used as soon as the invoice is saved. Example: a $500 invoice for a child with $200 of credit showed the messages “Invoice added” and “The payment of $ 200.00 has been recorded from the credit balance and applied to Invoice INV-108.” The invoice detail page then showed the tag <strong>PARTIALLY PAID</strong>, <strong>Total paid amount</strong> $200, <strong>Amount Due</strong> $300, and a <strong>Payment records</strong> row with <strong>Mode</strong> “Credit Balance”. <strong>Email Invoice/Receipt</strong> in <strong>Actions</strong> showed “Invoice PDF email sent”. The invoice email for a new invoice (without credit) reads “New Invoice Created by [school name] for USD [amount]”, says a new invoice was generated for that amount with the due date, and attaches the invoice as a PDF named like invoice-INV-92.pdf. <strong>What the parent receives when credit is applied.</strong> Example: for a $500 invoice (INV-109) on which $150 of credit was applied at once, two emails were sent to every parent email on the child’s profile (here both parents, in the “To” line). The first, “New Invoice Created by [school name] for USD 500.00”, shows the full invoice amount of $500, not the amount left after the credit, with the due date and the invoice PDF attached. The second, “Successful payment received by [school name] for [child name]!”, confirms that the school received the tuition payment and attaches a receipt PDF named like receipt-INV-109.pdf; it does not say that the payment came from credit, and its text mentions ACH (bank transfer) payments taking 5–6 business days even though no bank payment was made. So a parent can see “USD 500.00” in the first email and a payment confirmation in the second; on the school’s side the invoice itself shows <strong>Total paid amount</strong> $150 and the remaining <strong>Amount Due</strong>. What the invoice PDF or the Illumine Parent App shows for the credit was not checked.</p>
+<p>Further down the invoice detail page:</p>
+<ul>
+<li><p><strong>Payers:</strong> each payer with
+<strong>Charges</strong>, <strong>Transferred</strong>,
+<strong>Status</strong> and <strong>Balance</strong>.</p></li>
+<li><p><strong>Payment records:</strong> each payment with <strong>Paid
+By</strong>, <strong>Mode</strong>, <strong>Date</strong> and
+<strong>Amount</strong>, and a three-dot menu (⋮) with
+<strong>Void</strong> and <strong>Refund</strong>.</p></li>
+<li><p><strong>[n] Comment:</strong> opens <strong>Comments</strong>,
+where parents’ comments on the invoice appear and staff reply; replies
+can be marked <strong>Staff Only</strong>, and staff are tagged with
+@.</p></li>
+<li><p><strong>Payment Reminder History:</strong> each reminder with
+date, time and who sent it, for example “Reminder sent on 12/14/2026 at
+6:09 AM by Fee Automation”.</p></li>
+<li><p><strong>Edit notes:</strong> changes <strong>School
+Notes</strong> and <strong>Parent Notes</strong>.</p></li>
+</ul>
+<h2 id="how-to-void-a-payment-that-was-recorded-by-mistake">How to void
+a payment that was recorded by mistake</h2>
+<p>A recorded payment’s amount, date or mode cannot be edited: the
+three-dot menu (⋮) on a payment in the invoice’s <strong>Payment
+records</strong> offers only <strong>Void</strong> and
+<strong>Refund</strong>, and rows on <strong>Payments</strong> in
+<strong>Tuition &amp; Billing</strong> have no menu. To correct a
+payment, void it and record it again with the right details.</p>
+<p>To void a payment, open the invoice’s detail page, go to
+<strong>Payment records</strong>, click the three-dot menu (⋮) at the
+end of the payment, and click <strong>Void</strong>:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Click the invoice number to open the invoice’s detail
+page.</p></li>
+<li><p>Under <strong>Payment records</strong>, click the three-dot menu
+(⋮) at the end of the payment.</p></li>
+<li><p>Click <strong>Void</strong>.</p></li>
+</ol>
+<p>After <strong>Void</strong> is clicked, the dialog “Void this
+payment?” says “Voiding this payment will increase the student’s
+outstanding balance.”, shows the <strong>Paid Amount</strong>, and has
+an optional <strong>Note</strong>. Click <strong>Void</strong> to
+confirm or <strong>Cancel</strong> to keep the payment. A voided payment
+shows on <strong>Payments</strong> in <strong>Tuition &amp;
+Billing</strong> with the <strong>Payment status</strong> filter set to
+<strong>Voided</strong>, its receipt number struck through and a
+<strong>Void</strong> tag.</p>
+<h2 id="how-to-check-payments-on-the-payments-page">How to check
+payments on the Payments page</h2>
+<p>To check payments, go to <strong>Payments</strong> in <strong>Tuition
+&amp; Billing</strong> and stay on the <strong>Payments</strong> tab.
+The list below explains the filters and columns:</p>
+<ul>
+<li><p><strong>Total:</strong> the sum of the payments that match the
+filters.</p></li>
+<li><p><strong>Time Range:</strong> <strong>This Month</strong>
+(default), <strong>Last Month</strong>, <strong>Last 6 Months</strong>,
+<strong>This Year</strong> or <strong>Custom Date</strong>.</p></li>
+<li><p><strong>Student Name:</strong> <strong>All Students</strong>
+(default) or one child.</p></li>
+<li><p><strong>Payment Mode:</strong> <strong>All Modes</strong>
+(default) or a mode the school has used (Example: in the demo account,
+cash or credit balance).</p></li>
+<li><p><strong>Payment status:</strong> <strong>Completed</strong>
+(default), <strong>Processing</strong>, <strong>Voided</strong> or
+<strong>Failed</strong>.</p></li>
+<li><p><strong>Student Status:</strong> <strong>All Status</strong>
+(default) or a status such as <strong>Active</strong> or
+<strong>Withdrawn</strong>.</p></li>
+<li><p><strong>Columns:</strong> <strong>Student Name</strong>,
+<strong>Invoice ID</strong> (one or more invoices), <strong>Receipt
+Id</strong> with any reference number, <strong>Payment Date</strong>,
+<strong>Payment Mode</strong>, <strong>Amount</strong>. A refunded
+payment shows “− $[amount] refunded” under its amount.</p></li>
+<li><p><strong>Clicking a row</strong> opens that invoice’s detail
+page.</p></li>
+</ul>
+<p>Example: in the demo account, December 2026 shows completed payments
+with a total of $4,909.53; each school sees its own payments.</p>
+<h2 id="how-to-record-a-payment-from-the-childs-billing-page">How to
+record a payment from the child’s billing page</h2>
+<p>A payment can also be recorded from the child’s billing page, which
+opens when the child’s name is clicked on <strong>Student
+Balances</strong> in <strong>Tuition &amp; Billing</strong>. Its
+<strong>Record Payment</strong> button opens the dialog <strong>Record
+Parent Payment</strong>:</p>
+<ul>
+<li><p><strong>Select Parent:</strong> the paying parent, locked to the
+child’s payer. Example: in the demo account “Sarah Parker
+(TEST)”.</p></li>
+<li><p><strong>Available Balance</strong> (on <strong>Record Parent
+Payment</strong>): despite its name, the total the family still owes on
+open invoices, not credit. Example: in the demo account 385.59, which
+went down to 370.59 after a $15 payment.</p></li>
+<li><p><strong>Amount</strong>, <strong>Payment Date</strong> and
+<strong>Select Payment Method</strong> (required): how much, when, and
+the mode from the school’s <strong>Billing Modes</strong>.
+<strong>Payment Date</strong> starts empty; saving without it shows
+“Please select the payment date”. The ledger line is tagged “Payment:
+Other Amount”.</p></li>
+<li><p><strong>Description:</strong> an optional note that shows on the
+payment line in the <strong>General Ledger</strong>.</p></li>
+<li><p><strong>Send Email:</strong> a checkbox, unticked by default, for
+emailing the receipt to the parent.</p></li>
+<li><p><strong>Cancel</strong> or <strong>Save</strong>.</p></li>
+</ul>
+<p>A payment recorded this way is applied to the family’s open invoices,
+not chosen by staff. Example: in the demo account a $15 cash payment
+recorded here became <strong>REC-32</strong> and its ledger line said
+“Invoices/Debit Notes affected: INV-79”, the open invoice, even though a
+$15 debit note raised later was also unpaid. To pay one particular
+invoice or debit note, record the payment from that invoice’s three-dot
+menu (⋮), or from the debit note’s three-dot menu (⋮) on the child’s
+<strong>Debit</strong> tab:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to
+<strong>All</strong>.</p></li>
+<li><p>Find the invoice and click the three-dot menu (⋮) at the end of
+its row.</p></li>
+<li><p>Click <strong>Record Payment</strong>.</p></li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can record a payment for a child on a phone or tablet too, in the staff app Illumine School. In the app, tap <strong>More</strong>, tap <strong>Fees &amp; Payments</strong>, tap the arrow on the child, tap the invoice, and tap <strong>Record Payment</strong>. "Staff App: invoices, payments and tuition plans on the phone" has the steps.</p>
+<p>For a debit note: go to <strong>Tuition &amp; Billing</strong>, click
+<strong>Student Balances</strong>, click the child’s name, open the
+<strong>Debit</strong> tab, click the debit note’s three-dot menu (⋮),
+then click <strong>Record Payment</strong>.</p>
+<h2 id="payment-limits-and-workarounds">Payment limits and
+workarounds</h2>
+<ul>
+<li><p><strong>Record Payment on the child’s billing page opens Record
+Parent Payment, not a payment for one invoice:</strong> it takes any
+amount, pays the family’s oldest open bills first, and turns any amount
+left over into credit balance. To pay one particular invoice, use that
+invoice’s <strong>Record Payment</strong> on <strong>Invoices</strong>
+in <strong>Tuition &amp; Billing</strong> (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Invoices</strong>, click the three-dot
+menu (⋮) at the end of the invoice’s row, then <strong>Record
+Payment</strong>).</p></li>
+<li><p>A payment cannot be more than the invoice’s amount due or
+negative; record the extra as credit balance.</p></li>
+<li><p><strong>Select Payer</strong> is locked to the invoice’s payer on
+<strong>Record Payment</strong>.</p></li>
+<li><p>The <strong>Payment status</strong> filter starts on
+<strong>Completed</strong>, so voided and failed payments are hidden
+until the filter is changed.</p></li>
+<li><p>The invoice PDF does not update after a payment until
+<strong>Refresh Invoice PDF</strong> is clicked.</p></li>
+<li><p><strong>One payment can cover several children’s invoices only
+through Record Payment For Multiple Invoices, and only in full.</strong>
+Tick the invoices on <strong>Invoices</strong> in <strong>Tuition &amp;
+Billing</strong> (they can belong to different children, such as two
+siblings) and choose <strong>Actions</strong>, then <strong>Record
+Payment For Multiple Invoices</strong>; the <strong>Amount</strong> is
+locked to the combined balance, and Illumine records one receipt per
+invoice with the same date and reference number. A part payment is
+recorded on each child’s invoice separately. The list shows one center’s
+invoices, so a sibling enrolled at another center is paid in that
+center’s own account. Example: in the demo account ticking INV-79 (Ella
+Parker (TEST), $354.59 due) and INV-83 (Sibling Check (TEST), $200 due)
+gave a locked <strong>Amount</strong> of 554.59, and saving created
+REC-44 for $354.59 and REC-45 for $200 with the same reference.</p></li>
+<li><p><strong>Money paid by a subsidy provider is not recorded with Record Payment or Record Payment For Multiple Invoices.</strong> A payment from a provider such as a state childcare program is recorded on <strong>Subsidy</strong> in <strong>Tuition &amp; Billing</strong>, as Tuition &amp; Billing: Subsidy providers, funds and remittance explains.</p></li>
+</ul>
+<h2 id="when-recording-a-payment-doesnt-work-as-expected">When recording
+a payment doesn’t work as expected</h2>
+<h3 id="amount-cant-be-greater-than-the-due-amount-or-negative.">“Amount
+can’t be greater than the due amount or negative.”</h3>
+<p>When “Amount can’t be greater than the due amount or negative.”
+shows, the <strong>Amount</strong> is more than the amount due or below
+zero. Enter an amount up to the <strong>Amount Due</strong> shown on the
+right, and add any extra on <strong>Add Credit Balance</strong> on the
+<strong>Credit Balance</strong> tab of <strong>Student Balances</strong>
+in <strong>Tuition &amp; Billing</strong>.</p>
+<h3 id="i-cant-find-a-payment-on-the-payments-page">“I can’t find a
+payment on the Payments page”</h3>
+<p>When a payment is missing on <strong>Payments</strong>, check
+<strong>Payment status</strong> (voided payments only show under
+<strong>Voided</strong>) and <strong>Time Range</strong> (the default is
+<strong>This Month</strong>).</p>
+<h3
+id="i-cant-record-a-cash-payment-while-a-card-payment-is-processing">“I
+can’t record a cash payment while a card payment is processing”</h3>
+<p>An offline payment can’t be recorded on an invoice that shows
+“Payment processing” because that parent’s payment actions on the
+invoice wait until the bank confirms the online payment, normally within
+a few minutes. If the card or bank payment then fails, the invoice goes
+back to unpaid (<strong>DUE</strong> or <strong>OVERDUE</strong>) and
+the parent is emailed, and staff can then record the offline payment
+with <strong>Record Payment</strong> as usual. A payment still
+processing after an hour is checked by Illumine support.</p>
+<h3
+id="i-paid-the-debit-note-but-the-invoice-balance-went-down-instead">“I
+paid the debit note but the invoice balance went down instead”</h3>
+<p>A payment recorded with <strong>Record Payment</strong> at the top of
+the child’s billing page goes to the family’s open invoice that was
+created first, not the one due first, and not to a debit note; it does
+not use the family’s credit. Example: in the demo account a $1 payment
+went to INV-79 (created first, due 12/23) and not to INV-84 (created
+later, due 12/18). To pay a particular invoice, use that invoice’s own
+<strong>Record Payment</strong> (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Invoices</strong>, click the three-dot
+menu (⋮) at the end of the invoice’s row, then <strong>Record
+Payment</strong>). The ledger line shows which ones under
+“Invoices/Debit Notes affected”. To pay a debit note, use <strong>Record
+Payment</strong> in that debit note’s three-dot menu (⋮) on the child’s
+<strong>Debit</strong> tab (go to <strong>Tuition &amp;
+Billing</strong>, click <strong>Student Balances</strong>, click the
+child’s name, open the <strong>Debit</strong> tab); a payment recorded
+by mistake is voided on the invoice’s detail page, under <strong>Payment
+records</strong>, with the three-dot menu (⋮), then
+<strong>Void</strong> (go to <strong>Tuition &amp; Billing</strong>,
+click <strong>Invoices</strong>, click the invoice number).</p>
+<h2
+id="questions-about-recording-payments-this-article-does-not-answer">Questions
+about recording payments this article does not answer</h2>
+<ul>
+<li><p>When do online payments show <strong>Processing</strong> before
+<strong>Completed</strong>?</p></li>
+<li><p>How do parents pay online or set up AutoPay? (Online payment
+methods and fees are in Tuition &amp; Billing: Parent payment methods,
+processing fees and online payment statuses, and AutoPay in Tuition
+&amp; Billing: When AutoPay charges parents, and what happens when a
+charge fails.)</p></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: how to check students in, check them out and mark them absent on the website</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-how-to-check-students-in-check-them-out-and-mark-them-absent-on-the-website">Attendance:
+how to check students in, check them out and mark them absent on the
+website</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-23<br />
+Owns: The daily Student Attendance page on the website: tiles, filters,
+check-in, check-out, mark absent, bulk actions, row display<br />
+See also: Attendance: how to edit, delete or reset a student attendance
+record and read the monthly view; Attendance: settings that change how
+attendance works; Attendance: how to add, review and set up student
+leaves; Parent App: check a child in or out, and the check-in form</p>
+<p>Use this article to record a child's check-in, check-out or absence
+on the Illumine website, for one child or for many at once, and to
+understand every tile, button and message on the daily <strong>Student
+Attendance</strong> page. It is for school staff in the US region with
+the <strong>Record student attendance</strong> permission.</p>
+<h2 id="customer-questions-about-checking-students-in-and-out">Customer
+questions about checking students in and out</h2>
+<p>School staff ask these questions about daily student attendance:</p>
+<ul>
+<li>"How do I check a child in on the computer?"<br />
+</li>
+<li>"How do I mark everyone in a room present at once?"<br />
+</li>
+<li>"How do I mark a child absent, and can I say why?"<br />
+</li>
+<li>"A child came late. How do I show it?"<br />
+</li>
+<li>"Why does the page say Pending or Not Scheduled?"<br />
+</li>
+<li>"Can I mark someone absent after the day has passed?"<br />
+</li>
+<li>"Why is the attendance date showing yesterday?"<br />
+</li>
+<li>"I checked a child out but the Check In button is still there. Is
+that normal?"</li>
+</ul>
+<h2 id="short-answer-about-checking-students-in-and-out">Short answer
+about checking students in and out</h2>
+<p>To check a child in on the website, a staff member opens the
+<strong>Student Attendance</strong> page in the
+<strong>Attendance</strong> menu, clicks <strong>Check In</strong> on
+the child's row, confirms the time in the <strong>Record
+Attendance</strong> dialog and clicks <strong>Check-in</strong>.
+<strong>Check Out</strong> works the same way, and <strong>Mark
+Absent</strong> records an absence with a type and a note. Several
+children can be handled together by ticking their boxes and using the
+<strong>Check In</strong>, <strong>Check Out</strong> or <strong>Mark
+Absent</strong> buttons above the list.</p>
+<h2 id="who-can-use-daily-student-attendance-and-where">Who can use
+daily student attendance and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Roles with <strong>Record student
+attendance</strong> (and <strong>Update student attendance
+details</strong> to edit), on the US website. Attendance can also be
+taken in the Illumine app, at a kiosk or by scanning a QR code; the steps for staff are in "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)", and the steps for parents are in "Parent App: check a child in or out, and the check-in form".</li>
+<li><strong>Does not apply to:</strong> Staff attendance, which has its
+own page. The <strong>Notify Staff</strong> field in the dialogs belongs
+to students only.</li>
+</ul>
+<h2 id="how-daily-student-attendance-works">How daily student attendance
+works</h2>
+<p>Daily student attendance on the website shows one day at a time. Each
+child on the list has a row with a <strong>Room</strong>, a
+<strong>Check In</strong> time, a <strong>Check Out</strong> time and a
+<strong>Marked Absent</strong> column. A child with no record yet counts
+as <strong>Pending</strong>. When a record is saved, the row fills in,
+the <strong>By</strong> line shows who recorded it, and the tiles update
+at once. The page does not ask for confirmation before saving, and the
+same child can be edited or reset afterwards (see "Attendance: how to
+edit, delete or reset a student attendance record and read the monthly
+view").</p>
+<p>The <strong>Not Scheduled</strong> tile exists only while
+<strong>Enable Program Based Attendance</strong> is switched on (on the
+<strong>Attendance</strong> page in the <strong>Settings</strong> menu).
+It counts children whose program is not scheduled that weekday. With
+that switch off, the tile disappears and every child counts as
+<strong>Pending</strong>.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/01-student-attendance-daily.png"
+alt="The daily Student Attendance page with filters, tiles, search, bulk buttons and student rows" /></p>
+<p>Screenshot: This shows the daily <strong>Student Attendance</strong>
+page, reached from <strong>Student Attendance</strong> in the
+<strong>Attendance</strong> menu with <strong>DAILY</strong>
+selected.</p>
+<ul>
+<li><strong>Date filter:</strong> picks the day; it starts on today. If
+the page shows the wrong weekday, change the date here.<br />
+</li>
+<li><strong>All Rooms, All Groups, All Programs:</strong> limit the list
+to one room, one group or one program. Each starts on "All".<br />
+</li>
+<li><strong>Tiles:</strong> <strong>All Students</strong>,
+<strong>Pending</strong>, <strong>Check In</strong>, <strong>Check
+Out</strong>, <strong>Absent</strong> and <strong>Not
+Scheduled</strong>. Clicking one filters the list to those children.
+Example: in the demo account on 12/21/2026 there were 43 students, 35
+pending and 8 not scheduled.<br />
+</li>
+<li><strong>Search box:</strong> finds a child by name. The text stays
+when the user moves to another page with a search box, such as <strong>Staff Attendance</strong>, <strong>Staff</strong> or <strong>Invoices</strong>. If <strong>Student Attendance</strong> or another list is empty, clear the search box first.<br />
+</li>
+<li><strong>Check In, Check Out, Mark Absent (top buttons):</strong>
+bulk actions for the ticked children. With nobody ticked, clicking one
+shows the red message "Select at least one student to continue".<br />
+</li>
+<li><strong>More:</strong> holds <strong>Reset Record</strong>, which
+sets the ticked children back to <strong>Pending</strong> with no
+confirmation question.<br />
+</li>
+<li><strong>Tick boxes and Name column:</strong> the box in the header
+ticks every child; a box in a row ticks one child.<br />
+</li>
+<li><strong>Row Check In and Check Out buttons:</strong> record that one
+child. They stay visible after the action, so a second record can be
+added.<br />
+</li>
+<li><strong>Row three-dot menu (⋮):</strong> appears only after a record
+exists and holds <strong>Edit</strong>.</li>
+</ul>
+<h2 id="how-daily-student-attendance-works-from-start-to-finish">How
+daily student attendance works from start to finish</h2>
+<p>Student attendance on the website always follows this chain.</p>
+<ol>
+<li><strong>The day starts with every scheduled child as
+Pending.</strong> No time is saved, and reports show nothing for the
+child.</li>
+<li><strong>A staff member clicks Check In.</strong> The <strong>Record
+Attendance</strong> dialog opens with the time, the late box, a note and
+the staff to notify. Nothing is saved until <strong>Check-in</strong> is
+clicked.</li>
+<li><strong>Illumine saves the check-in.</strong> The row shows the room
+(the child's own room, or the room chosen in the dialog when
+<strong>Disable room change</strong> is switched off), the time, a
+<strong>Late</strong> tag if the late box was ticked,
+<strong>By</strong> and the user, and a note icon if there is a note.
+The <strong>Pending</strong> tile goes down and <strong>Check
+In</strong> goes up.</li>
+<li><strong>A staff member clicks Check Out later.</strong> The
+<strong>Check Out</strong> dialog adds a check-out time to the same
+record. The row then shows both times.</li>
+<li><strong>Or the child is marked absent.</strong> <strong>Mark
+Absent</strong> saves an absence type and note, and clears any check-in
+and check-out the child had that day. The <strong>Absent</strong> tile
+goes up.</li>
+<li><strong>A child marked absent who then arrives is checked in on the
+same row.</strong> Clicking <strong>Check In</strong> on the absent
+child's row opens <strong>Record Attendance</strong> with an empty
+<strong>Notes</strong> box; the absence note is not copied into it.
+After <strong>Check-in</strong> the row shows the room, the time and
+<strong>By</strong>, the <strong>Marked Absent</strong> column shows
+"—", the <strong>Absent</strong> tile goes down by one and the
+<strong>Check In</strong> tile goes up by one. The absence type and its
+note no longer appear on the page. Example: in the demo account
+<strong>Ella Parker (TEST)</strong> was marked <strong>Sick</strong>
+with the note "TEST absence note ABC"; after <strong>Check In</strong>
+at 11:41 AM the row showed no absence and the <strong>Notes</strong> box
+had started empty.</li>
+<li><strong>A mistake is fixed from the row menu or More.</strong>
+<strong>Edit</strong> changes the record and <strong>Reset
+Record</strong> returns the child to <strong>Pending</strong>.</li>
+</ol>
+<h2
+id="how-schools-describe-student-check-in-problems-and-what-each-one-means">How
+schools describe student check-in problems, and what each one means</h2>
+<p>Schools use their own words for daily attendance.</p>
+<ul>
+<li><strong>"The kid doesn't show as present":</strong> the child is still <strong>Pending</strong>; nobody has clicked <strong>Check In</strong> for that date. Check the date filter first.</li>
+<li><strong>"Did the parents get a message that he arrived?":</strong> they get one when parent attendance notifications are allowed and <strong>Send Notification to parent</strong> stayed ticked in the <strong>Record Attendance</strong> dialog. The steps are under "What parents see when a child is checked in, checked out or marked absent".</li>
+<li><strong>"Does the parent see my note?":</strong> a note on an absence is sent to the parent word for word when parent attendance notifications are allowed. A check-in note is not in the notification or on the parent's <strong>Attendance</strong> page.</li>
+<li><strong>"The attendance shows yesterday":</strong> the date filter
+is on the previous day. Pick today's date.<br />
+</li>
+<li><strong>"Mark them absent after the day passed":</strong> change the
+date filter to that day and use <strong>Mark Absent</strong>. Example: in the demo account, marking a child absent on 12/18/2026, a past day, saved the
+absence and showed "Sick Absent By" and the user's name in the
+row.<br />
+</li>
+<li><strong>"I checked them out but can still check in":</strong> both
+row buttons always stay; use <strong>Edit</strong> on the row to change
+the saved times instead of adding another.<br />
+</li>
+<li><strong>"The child came late":</strong> tick <strong>Mark late
+check-in</strong> when checking in, or switch <strong>LATE</strong> on
+in <strong>Edit</strong>.<br />
+</li>
+<li><strong>"A child is missing from the list":</strong> the child may
+have a leave that day (see "Attendance: how to add, review and set up
+student leaves"). A leave that is still <strong>Pending</strong> hides
+the child too. If there is no leave, check the child's status: the list shows children who are Active, so a child who is On Hold, Inactive, Withdrawn or Graduated is not on it. If the child is Active, the room, group or program filter is hiding the child.<br />
+</li>
+<li><strong>"Everyone is scheduled but I see Not Scheduled":</strong>
+<strong>Enable Program Based Attendance</strong> is on, and the child's
+program is not scheduled on that weekday.<br />
+</li>
+<li><strong>"The child was marked absent but then came in":</strong>
+click <strong>Check In</strong> on the same row; the check-in replaces
+the absence, as step 6 of the chain says, and the absence note is not
+kept. For a day that is over, also click <strong>Check Out</strong> on the same row and set the time the child left, because a check-in alone leaves the <strong>Check Out</strong> time of that day empty.<br />
+</li>
+<li><strong>"Where is Needs Review for students?":</strong> student
+attendance has no <strong>Needs Review</strong> status; the student
+tiles are <strong>All Students</strong>, <strong>Pending</strong>,
+<strong>Check In</strong>, <strong>Check Out</strong>,
+<strong>Absent</strong> and <strong>Not Scheduled</strong>.
+<strong>Needs review</strong> belongs to staff hours in <strong>Time
+Tracking</strong>.<br />
+</li>
+<li><strong>"Mark a whole room present":</strong> filter by room, tick
+the header box, click <strong>Check In</strong>.</li>
+</ul>
+<p>Example: in the demo account <strong>Ella Parker (TEST)</strong> is
+used to show a record; each school sees its own children.</p>
+<h2
+id="how-daily-student-attendance-connects-to-other-parts-of-illumine">How
+daily student attendance connects to other parts of Illumine</h2>
+<p>These rules show how daily attendance works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Children need a room and a program; the
+room shown on a check-in is the child's own room while <strong>Disable
+room change</strong> is on, and the room that staff choose while it is
+off.<br />
+</li>
+<li><strong>Controls:</strong> The <strong>Attendance</strong> switches
+in <strong>Settings</strong> decide whether the website dialog asks for
+a temperature or a room, or shows a fixed time; forms and signatures are
+asked in the app or at the kiosk (see "Attendance: settings that change
+how attendance works").<br />
+</li>
+<li><strong>When it changes:</strong> A check-in or absence changes the
+<strong>Dashboard</strong> attendance card, the ratio page and the
+reports; deleting or resetting a record removes it from them.<br />
+</li>
+<li><strong>Works with Meal Planner:</strong> a check-out also records the meals planned for the child's rooms that day when <strong>Mark meals served when a child checks out</strong> is on. "Calendar: record which children ate a meal" explains it.<br />
+</li>
+<li><strong>Where the line is:</strong> A child with a student leave on
+the chosen date is not in the daily list at all, whether the leave is
+<strong>Approved</strong> or still <strong>Pending</strong>, so such a
+child is not checked in or marked absent here. Example: in the demo account, an
+approved leave dropped <strong>All Students</strong> from 43 to 42 and
+<strong>Pending</strong> from 35 to 34, and a leave that was still
+<strong>Pending</strong> also dropped <strong>All Students</strong> from
+43 to 42. After the leave was denied, the child was back in the
+list.</li>
+<li><strong>Read more:</strong> "Parent App: check a child in or out, and the check-in form" explains what the parent does and sees at check-in and check-out.</li>
+</ul>
+<h2 id="how-to-check-one-student-in">How to check one student in</h2>
+<p>Use this when one child arrives.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/02-check-in-dialog.png"
+alt="The Record Attendance check-in dialog with time selectors, late checkbox, notes and notify staff" /></p>
+<p>Screenshot: This shows the <strong>Record Attendance</strong> dialog
+that opens from a row's <strong>Check In</strong> button on
+<strong>Student Attendance</strong>.</p>
+<ul>
+<li><strong>Check-in time (hour, minute, AM/PM):</strong> the time
+saved; it starts on the current clock time, even when the page is
+showing a past date (Example: in the demo account a check-in on 12/18/2026
+started at 10:53 AM, the time of the test), so change it to the real
+time.<br />
+</li>
+<li><strong>Mark late check-in:</strong> adds a <strong>Late</strong>
+tag to the row. It does not change the time, and the clock never ticks
+it for a student. It can already be ticked when the dialog opens,
+because the box keeps the choice of the last child saved on the
+page.<br />
+</li>
+<li><strong>Notes:</strong> free text, with <strong>Tap to
+dictate</strong> for voice. A saved note shows as an icon in the
+row.<br />
+</li>
+<li><strong>Notify Staff:</strong> a list of staff to be notified of
+this check-in.<br />
+</li>
+<li><strong>Send Notification to parent:</strong> a tick box that shows under <strong>Notify Staff</strong> when the school allows attendance notifications for parents. It is ticked when the dialog opens. Untick it to record this check-in without a notification. It isn't there when <strong>Disable Student attendance notification for parents</strong> is on.</li>
+<li><strong>Cancel and Check-in:</strong> <strong>Cancel</strong> closes
+without saving; <strong>Check-in</strong> saves.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Make sure the date is today.</li>
+<li>Click <strong>Check In</strong> on the child's row.</li>
+<li>Set the time in <strong>Record Attendance</strong>.</li>
+<li>Look at <strong>Mark late check-in</strong>. Tick it if the child is
+late, and untick it if it is already ticked and the child is on
+time.</li>
+<li>Type <strong>Notes</strong> if needed.</li>
+<li>Pick staff in <strong>Notify Staff</strong> if someone should be
+told.</li>
+<li>If a <strong>Room</strong> field shows, choose the room. The field
+shows only when <strong>Disable room change</strong> is switched off in
+the attendance settings.</li>
+<li>Click <strong>Check-in</strong>. No message appears. The row shows
+the time and the tiles change. If the row does not change, the dialog
+was closed with <strong>Cancel</strong>, or a field with a star is
+empty.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can check a student in on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Pending</strong> on the <strong>Student</strong> card, tap the child, and tap <strong>Check-In</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<h2 id="how-to-check-one-student-out">How to check one student out</h2>
+<p>Use this when one child leaves.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/04-check-out-dialog.png"
+alt="The Check Out dialog with time selectors, Late Check-out checkbox, notes and notify staff" /></p>
+<p>Screenshot: This shows the check-out dialog that opens from a row's
+<strong>Check Out</strong> button on <strong>Student
+Attendance</strong>.</p>
+<ul>
+<li><strong>Check-out time:</strong> the time saved; it starts on the
+current time.<br />
+</li>
+<li><strong>Late Check-out:</strong> a manual box. It can already be
+ticked when the dialog opens, because the late box keeps the choice from
+the last dialog that was saved on the page (Example: in the demo account it was
+ticked when the dialog opened at 10:26 AM and unticked at 10:44 AM).
+Look at the box each time and do not rely on its starting state.<br />
+</li>
+<li><strong>Notes and Notify Staff:</strong> <strong>Notes</strong>
+saves free text with the check-out; <strong>Notify Staff</strong> picks
+staff to be told of it.<br />
+</li>
+<li><strong>Cancel and Check-out:</strong> <strong>Cancel</strong>
+closes without saving.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Click <strong>Check Out</strong> on the child's row.</li>
+<li>Set the time in the <strong>Check Out</strong> dialog.</li>
+<li>Look at the <strong>Late Check-out</strong> box and tick or untick
+it. It may already be ticked when the dialog opens.</li>
+<li>Type <strong>Notes</strong> and pick staff in <strong>Notify
+Staff</strong> if needed.</li>
+<li>Click <strong>Check-out</strong>. No message appears. The row now
+shows both times.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can check a student out on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Attended</strong> on the <strong>Student</strong> card, tap <strong>Checked-In</strong>, tap the child, and tap <strong>Check-Out</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<h2 id="how-to-mark-students-absent">How to mark students absent</h2>
+<p>Use this when a child will not come.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/05-mark-absent-dialog.png"
+alt="The Mark Absent dialog with the absence type list and a note field" /></p>
+<p>Screenshot: This shows the <strong>Mark Absent</strong> dialog that
+opens from the <strong>Mark Absent</strong> button on <strong>Student
+Attendance</strong>.</p>
+<ul>
+<li><strong>Type:</strong> the reason list. The same list is kept on the
+<strong>Attendance</strong> page in the <strong>Settings</strong> menu
+under <strong>Student Leave Type</strong>.<br />
+</li>
+<li><strong>Note:</strong> free text saved with the absence and shown as an icon in the row. When attendance notifications for parents are allowed, the parent reads this note word for word in the notification.</li>
+<li><strong>Saving:</strong> marking absent removes a check-in and
+check-out already saved for that day.<br />
+</li>
+<li><strong>Who can use it:</strong> the <strong>Student
+Attendance</strong> group on the <strong>Access Control</strong> page of
+the <strong>Settings</strong> menu lists only <strong>Record student
+attendance</strong>, <strong>Update student attendance details</strong>,
+<strong>View KinderConnect</strong> and <strong>Sync
+KinderConnect</strong> (plus <strong>Student Leaves</strong>). There is
+no permission named Mark Absent. <strong>Mark Absent</strong> comes with
+<strong>Record student attendance</strong>: in the preview of a role
+with <strong>Record student attendance</strong> ticked and
+<strong>Update student attendance details</strong> unticked, the button
+was there and its dialog opened.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Tick one or more children.</li>
+<li>Click <strong>Mark Absent</strong> above the list. With nobody
+ticked, the red message "Select at least one student to continue" shows
+and no dialog opens.</li>
+<li>Choose a <strong>Type</strong> from the school’s own list of leave types; one type is already chosen when the dialog opens. Example: in the demo account the list is <strong>Sick</strong> (the starting choice), <strong>Appointment</strong>, <strong>Holiday</strong>, <strong>New Joiner</strong>, <strong>Unknown</strong>, <strong>Other</strong>, <strong>Vacation</strong> and <strong>Family Emergency</strong>.</li>
+<li>Type a <strong>Note</strong> if needed.</li>
+<li>Click <strong>Mark Absent</strong>. The row shows the type, "Absent"
+and who marked it, and the <strong>Absent</strong> tile goes up.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can mark a student absent on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Pending</strong> on the <strong>Student</strong> card, tap the child, and tap <strong>Absent</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<h3 id="a-student-row-marked-absent">A student row marked absent</h3>
+<p>After <strong>Mark Absent</strong>, the row of the child shows the
+absence.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/06-absent-row.png"
+alt="A student row marked absent with the type and a note icon" /></p>
+<p>Screenshot: This shows a student row after <strong>Mark Absent</strong>,
+on <strong>Student Attendance</strong>.</p>
+<ul>
+<li><strong>Marked Absent column:</strong> shows the type (for example
+<strong>Appointment</strong>), the word absent and <strong>By</strong>
+with the user's name.<br />
+</li>
+<li><strong>Note icon:</strong> shows that a note was saved with the
+absence.<br />
+</li>
+<li><strong>Row buttons:</strong> <strong>Check In</strong> and
+<strong>Check Out</strong> are still there, so a child who arrives after
+all can be checked in. Example: in the demo account, checking in a child who was
+marked absent changed the <strong>Absent</strong> tile from 1 to 0 and
+the <strong>Check In</strong> tile from 0 to 1, so the check-in replaces
+the absence.</li>
+</ul>
+<h2 id="how-to-check-in-or-check-out-many-students-at-once">How to check
+in or check out many students at once</h2>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Use <strong>All Rooms</strong>, <strong>All Groups</strong> or
+<strong>All Programs</strong> to narrow the list if needed.</li>
+<li>Tick the children, or tick the header box for all rows.</li>
+<li>Click <strong>Check In</strong>, <strong>Check Out</strong> or
+<strong>Mark Absent</strong> above the list. With nobody ticked, the
+message "Select at least one student to continue" appears.</li>
+<li>Complete the dialog once. It applies to all ticked children.</li>
+<li>Click the button at the bottom of the dialog
+(<strong>Check-in</strong>, <strong>Check-out</strong> or <strong>Mark
+Absent</strong>).</li>
+</ol>
+<h2 id="daily-student-attendance-limits-and-workarounds">Daily student
+attendance limits and workarounds</h2>
+<ul>
+<li><strong>Reset Record</strong> has no confirmation, so ticked
+children go straight back to <strong>Pending</strong>.</li>
+<li>Marking absent clears existing times; to keep the times, edit the
+record instead of marking absent.</li>
+<li>The <strong>Not Scheduled</strong> tile only exists with
+<strong>Enable Program Based Attendance</strong> on.</li>
+<li>Downloading is not done here; downloads come from the student
+reports on the <strong>Reports</strong> page. <strong>Download
+Excel</strong> on the monthly view opens one of those reports.</li>
+</ul>
+<h2 id="when-daily-student-attendance-doesnt-work-as-expected">When
+daily student attendance doesn't work as expected</h2>
+<h3 id="i-click-check-in-or-mark-absent-and-nothing-is-saved">"I click
+Check In or Mark Absent and nothing is saved"</h3>
+<ul>
+<li><strong>The button above the list was used with nobody
+ticked:</strong> the red message "Select at least one student to
+continue" shows. Tick the children first.</li>
+<li><strong>A required field is empty:</strong> "Please enter all the
+details to continue" shows, for a temperature or a room. Fill the field
+with the star.</li>
+<li><strong>The dialog was closed with Cancel:</strong> nothing is saved
+until <strong>Check-in</strong>, <strong>Check-out</strong> or
+<strong>Mark Absent</strong> is clicked at the bottom of the
+dialog.</li>
+</ul>
+<h3 id="i-cant-find-the-student-attendance-page">"I can't find the
+Student Attendance page"</h3>
+<p>The user's role does not have <strong>Record student
+attendance</strong>. Without it the whole <strong>Student
+Attendance</strong> page is missing from the menu. An Admin gives the
+permission in these steps:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>Student Attendance</strong> in the list on the left of
+<strong>Control Permissions</strong>.</li>
+<li>Tick <strong>Record student attendance</strong>.</li>
+<li>Click <strong>Save</strong>. The message "Successfully updated
+permission lists &amp; user roles" shows, and the change applies to
+every user in that role.</li>
+</ol>
+<h3 id="the-dialog-asks-for-a-temperature-and-i-cant-continue">"The
+dialog asks for a temperature and I can't continue"</h3>
+<p><strong>Make Student Check-in temperature mandatory</strong> or
+<strong>Make Student Check-out temperature mandatory</strong> is
+switched on (on the <strong>Attendance</strong> page in the
+<strong>Settings</strong> menu). Enter a temperature; an empty field
+shows "Please enter all the details to continue" and "Please enter
+temperature".</p>
+<h3 id="i-cant-change-the-time-in-the-dialog">"I can't change the time
+in the dialog"</h3>
+<p><strong>Override selected attendance time with current time for
+student</strong> is on, so the dialog shows the current time only.</p>
+<h3 id="a-child-has-a-late-tag-that-nobody-chose">"A child has a Late
+tag that nobody chose"</h3>
+<p>The late box keeps the last choice that was saved while the page
+stays open. After one child is saved with <strong>Mark late
+check-in</strong> ticked, the box is already ticked in the next child's
+dialog, and <strong>Late Check-out</strong> is ticked in the next
+check-out dialog too.</p>
+<ul>
+<li><strong>To avoid it:</strong> look at the late box in every dialog,
+and untick it when the child is on time. Refreshing the page also clears
+it.</li>
+<li><strong>To fix a saved tag:</strong>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the date.</li>
+<li>Click the three-dot menu (⋮) on the child's row.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Switch off <strong>LATE</strong> beside the check-in or the
+check-out.</li>
+<li>Click <strong>Save</strong>. The message "Attendance updated
+successfully" shows.</li>
+</ol></li>
+</ul>
+<h3 id="the-dialog-asks-for-a-room">"The dialog asks for a room"</h3>
+<p><strong>Disable room change</strong> is switched off in the
+attendance settings, so the check-in dialog has a <strong>Room</strong>
+field with a star. Choose the room and click <strong>Check-in</strong>.
+Leaving it empty shows "Please enter all the details to continue" and
+"Please select room".</p>
+<h3>"Children were marked absent in the morning, before anyone came in"</h3>
+<p>Children who show as <strong>Absent</strong> early in the morning were marked by a person, by a leave, or by the automatic update. The automatic update runs once a day, after the school day ends in the time zone of the school, so with the right time zone it doesn’t mark children before they arrive. Check these in order:</p>
+<ol>
+<li>The date. Look at the date filter at the top of <strong>Student Attendance</strong>. When it shows yesterday, you see yesterday's absences.</li>
+<li>The person. The column <strong>Marked Absent</strong> on the child's row shows who marked the child. A colleague can mark many children at once by ticking them and clicking <strong>Mark Absent</strong>, for example with the wrong room chosen.</li>
+<li>The time zone. Go to <strong>Settings</strong>, click <strong>School Details</strong>, and look at <strong>Timezone</strong> behind the pencil icon (✎) next to <strong>School Info</strong>. When the time zone belongs to another part of the world, the end of the school day falls into your night or morning, and the automatic update marks children then. Choose the right time zone and save it.</li>
+<li>The switch. Go to <strong>Settings</strong>, click <strong>Attendance</strong>, and look at <strong>Enable automatic update to absent for staff and students who are marked pending or absent</strong>. Switch it off and click <strong>Save</strong> when your school doesn't want automatic absences.</li>
+</ol>
+<p>To correct a child who is here, click <strong>Check In</strong> on the child's row, set the real time and click <strong>Check-in</strong>. The check-in replaces the absence.</p>
+
+<h2 id="what-the-check-out-dialog-does-and-does-not-ask">What the
+check-out dialog does and does not ask</h2>
+<ul>
+<li><strong>Check out before check in:</strong> clicking <strong>Check
+Out</strong> on a child who has no check-in shows the red message "Check
+in the student before checking them out." and no dialog opens.</li>
+<li><strong>Check-out dialog fields:</strong> <strong>Check-out
+time</strong> (hour, minute, AM/PM), the <strong>Late Check-out</strong>
+box, <strong>Notes</strong> with <strong>Tap to dictate</strong>, and
+<strong>Notify Staff</strong>. The dialog has no field for who picked
+the child up.</li>
+<li><strong>Who collected the child:</strong> the <strong>Student
+Attendance</strong> table has the columns <strong>Name</strong>,
+<strong>Room</strong>, <strong>Check In</strong>, <strong>Check
+Out</strong> and <strong>Marked Absent</strong>, with no "Picked up by"
+column.</li>
+</ul>
+<h2 id="how-to-see-who-picked-up-a-child">How to see who picked up a child</h2>
+<p>Illumine saves who recorded the check-out, so the answer depends on how the child was checked out:</p>
+<ul>
+<li><strong>The parent or pickup person checked the child out</strong> at the kiosk or in the parent app: their own name is on the check-out.</li>
+<li><strong>Staff checked the child out:</strong> the name is the staff member's, with "(Staff)" behind it in the reports. Who stood at the door is then not saved, unless staff wrote it in <strong>Notes</strong> at the check-out.</li>
+</ul>
+<p>For today or another single day, go to <strong>Attendance</strong>, click <strong>Student Attendance</strong>, choose the date and read "By" under the check-out time. For several days, use the column <strong>Check-Out By</strong> in <strong>Daily Time Card</strong> or <strong>Child Attendance Detail Report</strong> on <strong>Reports</strong>. To have the name each time, let families check out at the kiosk with their own Kiosk PIN, or let staff write the name in <strong>Notes</strong>.</p>
+<h2 id="attendance-when-the-internet-or-wi-fi-is-down">Attendance when the internet or Wi-Fi is down</h2>
+<p>Attendance needs an internet connection: the website doesn't open without one, and a scan of the Attendance QR isn't saved without one. Don't count on check-ins at the kiosk or in the staff app during an outage either. A phone with mobile data can still open Illumine. If nothing is online:</p>
+<ol type="1">
+<li>Write each child's name, the time and the person at the door on paper.</li>
+<li>When the internet is back, go to <strong>Attendance</strong>, click <strong>Student Attendance</strong> and choose the day.</li>
+<li>Click <strong>Check In</strong> on the child's row and set the time from the paper. Do the same with <strong>Check Out</strong>, and write who picked the child up in <strong>Notes</strong>.</li>
+</ol>
+<p>The times count as you set them. A signature can't be added afterwards on the website, so keep the paper when your state asks for signatures.</p>
+<h2 id="which-room-is-saved-on-a-student-check-in">Which room is saved
+on a student check-in</h2>
+<p>The room on a student check-in depends on one switch, <strong>Disable
+room change</strong>, on the <strong>Attendance</strong> page in the
+<strong>Settings</strong> menu.</p>
+<ul>
+<li><strong>Switch on:</strong> the dialog has no room field, and
+Illumine saves the child's own room. When the child belongs to more than
+one room, the first room on the child's profile is saved. Example: in
+the demo account a child in <strong>Preschool Room</strong> and
+<strong>Primary Room</strong> was saved in <strong>Preschool
+Room</strong>.</li>
+<li><strong>Switch off:</strong> the check-in dialog has a required
+<strong>Room</strong> field that lists the school's rooms, so staff
+choose the room for that check-in. The check-out dialog has no room
+field.</li>
+<li><strong>More than one room in a day:</strong> each check-in is its
+own record with its own room. Example: a child checked in to
+<strong>Preschool Room</strong> from 8:00 AM to 8:30 AM and to
+<strong>Primary Room</strong> from 8:45 AM to 9:05 AM had two records on
+the same row.</li>
+</ul>
+<h2
+id="late-check-in-what-is-automatic-and-what-is-manual-for-students">Late
+check-in: what is automatic and what is manual for students</h2>
+<p>On the website the <strong>Late</strong> tag on a student check-in
+comes only from the <strong>Mark late check-in</strong> box. The box can
+stay ticked from the child saved before, so look at it each time. The
+<strong>Late Threshold (in minutes)</strong> setting does not add it.
+Example: in the demo account the school opens at 8:00 AM and the
+threshold is 5 minutes, and a child checked in at 8:36 AM with the late
+box unticked got no <strong>Late</strong> tag. Staff are different: the
+first staff check-in of the day does get an automatic
+<strong>Late</strong> tag (see "Attendance: staff check-in, check-out
+and absence on the website").</p>
+<h2
+id="what-happens-when-a-student-check-out-is-earlier-than-the-check-in-or-is-done-for-several-students-at-once">What
+happens when a student check-out is earlier than the check-in, or is
+done for several students at once</h2>
+<p>Student Attendance on the website does not compare a check-out time
+with the check-in time, and the bulk Check Out button treats each ticked
+child by that child's own record. These are the results.</p>
+<ul>
+<li><strong>Check-out earlier than the check-in:</strong> Example: in the demo account a child with a check-in of <strong>08:30 AM</strong> was given a
+check-out of <strong>07:58 AM</strong> in the <strong>Check Out</strong>
+dialog. Student Attendance saved it with no warning and no error
+message, and the row showed both times, each with "By" and the name of
+the user. Illumine does not stop an earlier check-out or ask the school
+to confirm it, so a school that wants a correct record must check the
+AM/PM and the time before clicking <strong>Check-out</strong>. Example:
+a check-out of 07:58 AM saved on a child checked in at 08:30 AM; each
+school's times are its own.</li>
+<li><strong>Fixing an earlier check-out:</strong> open the three-dot
+menu (⋮) on the child's row, click <strong>Edit</strong>, change the
+check-out time and click <strong>Save</strong>. Edit Attendance also
+accepts a check-out earlier than the check-in with no message (see
+"Attendance: how to edit, delete or reset a student attendance record
+and read the monthly view").</li>
+<li><strong>Check Out for several children at once:</strong> tick the
+children, click <strong>Check Out</strong> and set one time. Example: in the demo account, with a check-out time of 08:00 PM on four ticked children: a
+child with an earlier check-out of 07:58 AM had it replaced by 08:00 PM;
+a child with only a check-in got 08:00 PM; a child with two records on
+the day kept the check-out of the first record and the open (second)
+record got 08:00 PM; a child marked <strong>Absent</strong> stayed
+absent and got no check-out. The <strong>Check Out</strong> tile went up
+for the three children who got a time and the <strong>Absent</strong>
+tile stayed at 1. Example: one check-out time of 08:00 PM for a whole
+room at closing; the times and children are the school's own.</li>
+<li><strong>Checking in a child who is marked absent:</strong> click
+<strong>Check In</strong> on the row of a child marked
+<strong>Absent</strong> and save. Example: in the demo account, the check-in
+replaced the absence: the row then showed only the check-in time and the
+<strong>Absent</strong> tile went down by one. This is how to fix a
+child marked absent by mistake.</li>
+<li><strong>A past day with nobody recorded:</strong> a child with no
+record on a past date stays in <strong>Pending</strong>. Example: in the demo account, on Monday 12/14/2026 the tiles showed Pending 33 and Not
+Scheduled 10 with Check In 0, Check Out 0 and Absent 0. Illumine does
+not change Pending to Absent by itself unless <strong>Enable automatic
+update to absent for staff and students who are marked pending or
+absent</strong> is on in the attendance settings; that switch is for example off, and when it is on it runs in the background after the
+school day.</li>
+</ul>
+<h2 id="n56-check-out-for-friday-on-monday">Check children out for Friday when it is already Monday (a check-out that was forgotten on an earlier day)</h2>
+<p>Children who were checked in on Friday and never checked out can still be checked out on Monday or later. Change the date of the page first:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>In the date filter at the top, choose the day of the missing check-out, for example last Friday.</li>
+<li>Click <strong>Check Out</strong> on the child's row. For several children, tick their boxes and click <strong>Check Out</strong> above the list.</li>
+<li>Set the real time at which the children left. The time starts at the time of now, also for a past day.</li>
+<li>Click <strong>Check-out</strong>.</li>
+</ol>
+<p>Then set the date filter back to today. When all children of the day are done, <strong>In</strong> shows 0 for that day.</p>
+<h2 id="record-attendance-for-a-past-day">How to record attendance for a past day (retroactive or backdated attendance)</h2>
+<p>You can record a check-in, a check-out or an absence for a day that is over, also when the child has no record for that day:</p>
+<ol>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the past day in the date filter at the top.</li>
+<li>Click <strong>Check In</strong> on the child's row.</li>
+<li>Change the time to the real time. It starts at the time of now, even on a past day.</li>
+<li>Untick <strong>Send Notification to parent</strong> if the family should not get a message about an old day.</li>
+<li>Click <strong>Check-in</strong>.</li>
+<li>Click <strong>Check Out</strong> on the same row, set the real time, and click <strong>Check-out</strong>.</li>
+</ol>
+<p>If the child was away that day, use <strong>Mark Absent</strong> instead. If the child already has a record for that day and only the time is wrong, click the three-dot menu (⋮) on the row and click <strong>Edit</strong>. <strong>Edit</strong> is missing when there is no record yet, so use <strong>Check In</strong> then.</p>
+<h2
+id="what-happens-to-student-attendance-when-a-student-is-made-inactive">What
+happens to student attendance when a student is made Inactive</h2>
+<p>Student Attendance on the website lists active students only. Example: in the demo account, a student who was checked in at 08:30 AM was set to
+<strong>Inactive</strong> on the student's profile; the student then
+disappeared from the daily list and the tiles dropped by one (All
+Students 43 to 42 and Check In 40 to 39).</p>
+<ul>
+<li><strong>How a student is made Inactive:</strong> open the student's
+profile (type the child's name in the search box at the top and click
+the result), click the status badge under the photo, which lists
+<strong>On Hold</strong>, <strong>Withdrawn</strong>,
+<strong>Inactive</strong>, <strong>Active</strong>, <strong>Signed
+up</strong> and <strong>Graduated</strong>, and click
+<strong>Inactive</strong>. A window "Deactivate this student?" says that
+<strong>Active programs</strong> will be closed with the inactive date
+as the program end date and <strong>Upcoming programs</strong> will be
+removed. Click <strong>Proceed</strong> to confirm; the message "Status
+updated" appears and the profile shows "Deactivated on" with the
+date.</li>
+<li><strong>How to check out a student who is already Inactive:</strong>
+the student has no row and no <strong>Check Out</strong> button on
+Student Attendance, so follow these steps:
+<ol type="1">
+<li>Type the child's name in the search box at the top. An Inactive
+student's result carries a red <strong>Inactive</strong> tag.</li>
+<li>Click the result to open the student profile.</li>
+<li>Click the red <strong>Inactive</strong> badge under the photo.</li>
+<li>Click <strong>Active</strong>.</li>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Student Attendance</strong>.</li>
+<li>Pick the date of the missed check-out.</li>
+<li>Click <strong>Check Out</strong> on the child's row.</li>
+<li>Set the time and click <strong>Check-out</strong>.</li>
+</ol>
+Example: in the demo account, the student reappeared on Student Attendance with
+the saved check-in (tiles back to 43 and 40) and the check-out saved
+normally. Check the child's <strong>Programs</strong> tab afterwards,
+because Illumine says that deactivating a child closes the active programs.</li>
+<li><strong>The monthly view is different from staff.</strong> Example: in the demo account the <strong>MONTHLY</strong> tab of Student Attendance no
+longer listed the Inactive student (42 results instead of 43), while the
+staff monthly view kept an Inactive staff member who was present that
+day. See "Attendance: staff check-in, check-out and absence on the
+website" for the staff behaviour.</li>
+</ul>
+<p>Example: a child who leaves the school at noon and is made Inactive
+before the check-out was recorded; the demo's names and counts are
+examples.</p>
+<h2 id="n67-parents-see-the-absence-type">Can parents see the absence type that staff choose, such as Sick or Unknown?</h2>
+<p>Yes. The type that staff choose when they mark a child absent is shown to the parents in the parent app. Parents find it under <strong>Profile</strong>, on <strong>Attendance</strong>, in <strong>Timing Details</strong>: the line of the day says <strong>Absent</strong>, and the small arrow opens the type, for example Sick.</p>
+<p>Choose the type with this in mind. The types come from the school's own list under <strong>Student Leave Type</strong> on <strong>Attendance</strong> in <strong>Settings</strong>, so you can add a neutral one, for example Absent today. Something that parents should not read does not belong in the absence type.</p>
+<h2 id="what-parents-see-when-a-child-is-checked-in-checked-out-or-marked-absent">What parents see when a child is checked in, checked out or marked absent</h2>
+<p>Parents see a check-in, a check-out or an absence in the Illumine parent app as soon as staff save it on the website. The day appears on the child's <strong>Attendance</strong> page, and a notification is sent when the school allows it.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/60-check-in-notify-parent.png" alt="Record Attendance dialog with a note and the Send Notification to parent box ticked" /></p>
+<p>Screenshot: This shows the <strong>Record Attendance</strong> check-in dialog at a school that allows attendance notifications for parents, with <strong>Send Notification to parent</strong> at the bottom.</p>
+<ul>
+<li><strong>Send Notification to parent:</strong> ticked by default in the check-in dialog and in the check-out dialog. Untick it when the parent should not get a notification for this record.</li>
+<li><strong>When the box is missing:</strong> <strong>Disable Student attendance notification for parents</strong> is on, on <strong>Attendance</strong> in <strong>Settings</strong>. Parents then get no check-in or check-out notification from this dialog.</li>
+<li><strong>Notes:</strong> a check-in note stays with the school's record. It isn't in the parent's notification or on the parent's <strong>Attendance</strong> page.</li>
+</ul>
+<table><thead><tr><th>What staff do</th><th>The notification the parent gets</th><th>What the parent's Attendance page shows</th></tr></thead><tbody>
+<tr><td>Check the child in</td><td>"Your child was checked in on [date]"</td><td>A tick on the day, <strong>Present</strong> goes up by one, and a <strong>Check-In</strong> line with the time. Opening the line shows the room.</td></tr>
+<tr><td>Check the child out</td><td>"Your child has been checked out on [date]"</td><td>A <strong>Check-Out</strong> line with the time</td></tr>
+<tr><td>Mark the child absent with a note</td><td>"Your child was marked absent on [date]. The staff has provided a note: '[note]'"</td><td>The day counts under <strong>Absent</strong></td></tr>
+</tbody></table>
+<p>Check-in and check-out times are not on the child's <strong>Timeline</strong>, because the <strong>Timeline</strong> shows posts such as photos and activities. A parent who asks why the times are missing there finds them under <strong>Profile</strong> and <strong>Attendance</strong>, in the parent app and on the website for parents. When the school uses a check-in form, the answers of the form show on the <strong>Timeline</strong>, and the times stay on <strong>Attendance</strong>.</p>
+<p><strong>Mark Absent</strong> has no <strong>Send Notification to parent</strong> box, and its note is part of the parent's notification. Write only what the parent may read in the note of an absence.</p>
+<p>The notification does not name the child. In the parent app, each child has a separate list of notifications, so a parent with two children looks at the child who is open in the app.</p>
+<p>To allow attendance notifications for parents:</p>
+<ol>
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Under <strong>Attendance Access Control</strong>, switch off <strong>Disable Student attendance notification for parents</strong>.</li>
+<li>Click <strong>Save</strong>. The message "Successfully Saved Attendance &amp; Leave settings" shows.</li>
+</ol>
+<p>A parent can also switch off attendance notifications in the parent app, for the list and for the phone separately. When one family gets nothing and others do, ask that parent to open the bell on <strong>Home</strong>, tap the gear icon and check <strong>Attendance</strong>. Parents can't change an attendance record. They ask the school to correct it.</p>
+<h2
+id="questions-about-checking-students-in-and-out-this-article-does-not-answer">Questions
+about checking students in and out this article does not answer</h2>
+<ul>
+<li>What the parent's <strong>Attendance</strong> page shows for a day when a child was first marked absent and then checked in. The absence notification stays in the parent's list, so tell the parent that the child has arrived.</li>
+<li>What the person picked in <strong>Notify Staff</strong> receives on the phone.</li>
+</ul>
+</body>
+</html>

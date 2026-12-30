@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Learning &amp; Progress: Upload your own curriculum with a CSV file (Bulk Upload)</title>
+<style>
+*{box-sizing:border-box}
+html{background:#fff;color-scheme:light}
+body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff;overflow-wrap:break-word}
+h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+h2{font-size:24px;font-weight:700;margin:44px 0 12px;line-height:1.3}
+h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+li{margin:4px 0}
+a{color:#000}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+.scroll{overflow-x:auto}
+img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd}
+</style>
+</head>
+<body>
+<h1 id="article-7">Learning &amp; Progress: Upload your own curriculum with a CSV file (Bulk Upload)</h1>
+<p><strong>Region:</strong> US</p>
+<p><strong>App version:</strong> web 7.3.20</p>
+<p><strong>Verified:</strong> 2026-12-23</p>
+<p><strong>Owns:</strong> Bulk Upload of lessons, the columns of the file, and what each error in the file causes</p>
+<p><strong>See also:</strong> Learning &amp; Progress: Create a lesson, by hand or with AI; Learning &amp; Progress: Teachers can't see lessons, or see the wrong age group (Lesson Set Mapping); Learning &amp; Progress: Use only our own lessons, or our lessons together with the AMS, AMI or Montessori Foundation library</p>
+<p>Use Bulk Upload to bring many lessons into Illumine at once from a spreadsheet, and to understand why some rows did not arrive.</p>
+<h2 id="customer-questions-about-bulk-upload-of-lessons">Customer questions about Bulk Upload of lessons</h2>
+<p>School staff ask these questions about Bulk Upload of lessons:</p>
+<ul>
+<li>We want this curriculum file uploaded for our elementary program. How do we do it?</li>
+<li>Which columns does the file need?</li>
+<li>Can I upload an Excel file?</li>
+<li>Why does it say "No valid rows found in the file"?</li>
+<li>I uploaded lessons and teachers can't see them. Where are they?</li>
+<li>If I upload the same file twice, do I get duplicates?</li>
+<li>Can I upload our original curriculum workbook with one sheet per subject?</li>
+<li>Our lessons are not sorted by subject and section. Which columns do that?</li>
+<li>We uploaded fewer lessons than we have in the file. Where did the others go?</li>
+</ul>
+<h2 id="short-answer-about-bulk-upload-of-lessons">Short answer about Bulk Upload of lessons</h2>
+<p><strong>Bulk Upload</strong> creates lessons from a .csv or .xlsx file. Go to <strong>Learning &amp; Progress</strong>, click <strong>Lessons</strong>, open the three-dot menu (⋮) next to <strong>New Lesson</strong>, click <strong>Bulk Upload</strong>, and click <strong>Download Format</strong> to get the format file. Add two column names at the end of its first row, <strong>developmentArea</strong> for the subject and <strong>subDevelopmentArea</strong> for the section, because the format file does not hold them. Fill in one lesson per row, give each lesson a different title, upload the file and click <strong>Save</strong>. The <strong>category</strong> column must match a lesson set name, otherwise the lesson is created but no room sees it.</p>
+<p>A "curriculum file" can hold two different things. Lessons or activities are uploaded here, with <strong>Bulk Upload</strong>. A list of skills with areas and milestones is uploaded in <strong>Curriculum Setup</strong>: click <strong>Manage</strong>, click <strong>View Framework</strong> and click <strong>Add Development Area using CSV</strong>. "Curriculum Setup: How do I upload our framework with a CSV file?" in the Curriculum Setup Guide has these steps. A school that brings its whole curriculum often needs both, the skills first and then the lessons.</p>
+<h2 id="who-can-use-bulk-upload-of-lessons-and-where">Who can use Bulk Upload of lessons and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff of US schools with the Montessori Framework, on the website, with the permission <strong>Add or update lessons</strong>.</li>
+<li><strong>Does not apply to:</strong> PDF or Word files. A PDF curriculum can be stored on the <strong>Curriculum Document</strong> page, or its lessons can be typed into the format file.</li>
+</ul>
+<h2 id="how-bulk-upload-of-lessons-works">How Bulk Upload of lessons works</h2>
+<p>Bulk Upload reads one lesson from each row. It matches words in the file to names in Illumine: <strong>category</strong> to a lesson set, <strong>classroom</strong> to a room, <strong>developmentArea</strong> to an area and <strong>subDevelopmentArea</strong> to a sub-area. The lesson set and the room must match the names in Illumine, including capital letters for the room. An area or sub-area that Illumine does not have yet is created by the upload.</p>
+<p>The format file from <strong>Download Format</strong> has the first seven columns in this list: title, category, label, ageBands, description, duration and classroom. Type the last two, <strong>developmentArea</strong> and <strong>subDevelopmentArea</strong>, at the end of the first row yourself. These are the columns Bulk Upload reads and what each one is for:</p>
+<ul>
+<li><strong>title:</strong> the name of the lesson. A row with no title is not used. Rows with the same title in one file become one lesson, also when their subjects differ, so give each lesson its own title.</li>
+<li><strong>category:</strong> the lesson set, for example the set your school made for its own lessons. If you enter a library set such as Primary (3-6), library lessons with the same title in that set are overwritten.</li>
+<li><strong>label:</strong> a tag for the lesson.</li>
+<li><strong>ageBands:</strong> the age, for example 3-6. A row with no age band stops the upload with "Failed to upload lessons".</li>
+<li><strong>description:</strong> the text of the lesson.</li>
+<li><strong>duration:</strong> the length in minutes.</li>
+<li><strong>classroom:</strong> the room, written exactly as in Illumine. It can be empty; the lesson set in <strong>category</strong> decides which rooms see the lesson.</li>
+<li><strong>developmentArea:</strong> the area, which is the subject. A row without it is filed under <strong>Uncategorized</strong>. A name that Illumine does not have yet becomes a new area. Enter one subject per row, because two subjects in one box, such as "Geography,History", become one new area with that name.</li>
+<li><strong>subDevelopmentArea:</strong> the sub-area, which is the section inside the subject. It can be empty; the lesson is then listed under <strong>Other</strong> in its subject. Example: "Operations with Numbers: Multiplication".</li>
+</ul>
+<p>Scroll to the right in the preview to see the last columns.</p>
+<h2 id="how-bulk-upload-of-lessons-works-from-start-to-finish">How Bulk Upload of lessons works from start to finish</h2>
+<p>Bulk Upload follows this chain:</p>
+<ol type="1">
+<li><strong>The school downloads the format file.</strong> The heading row tells Illumine what each column is, so the headings must stay as they are. The school adds <strong>developmentArea</strong> and <strong>subDevelopmentArea</strong> at the end of that row, so that lessons are sorted by subject and section.</li>
+<li><strong>The school fills in one lesson per row and uploads the file.</strong> Illumine shows a <strong>Data Preview</strong>. Nothing is created yet.</li>
+<li><strong>The school checks the preview.</strong> A red mark shows an empty box. An empty label, description or duration does not stop the upload.</li>
+<li><strong>The school clicks Save.</strong> Illumine creates new lessons, updates lessons it recognizes by title in the same lesson set, joins rows with the same title, and shows how many of each. It also creates subjects and sections that are new.</li>
+<li><strong>Lessons go to their sets.</strong> If the category matches a lesson set, the rooms of that set see the lesson.</li>
+<li><strong>New sections show after a wait.</strong> Lessons in a section that is new to the campus are listed under <strong>Other</strong> in their subject first, and move to the section by themselves after a few minutes.</li>
+<li><strong>Lessons with no matching set wait.</strong> They are created, but they stay in the list of lessons that are not in any lesson set until someone adds them to one.</li>
+</ol>
+<h2 id="how-schools-describe-bulk-upload-problems-and-what-each-one-means">How schools describe Bulk Upload problems, and what each one means</h2>
+<p>Schools use their own words for Bulk Upload problems:</p>
+<ul>
+<li><strong>"It says no valid rows":</strong> the title column is empty, the headings were changed, or a room name does not match, for example "demo room" in place of "Demo Room".</li>
+<li><strong>"Failed to upload lessons":</strong> the <strong>ageBands</strong> column is empty in at least one row.</li>
+<li><strong>"It said created, but I can't find them":</strong> the category did not match a lesson set. Look in the list of lessons that are not in any lesson set.</li>
+<li><strong>"They're all under Uncategorized":</strong> the <strong>developmentArea</strong> column was empty, or the file does not have this column. The format file from <strong>Download Format</strong> does not include it. Add it at the end of the first row, fill in the subjects and upload the file again; lessons with the same title in the same set are updated.</li>
+<li><strong>"They're all under Other":</strong> the <strong>subDevelopmentArea</strong> column was empty, or the section is new and does not show yet. Reload the page after 5 to 10 minutes. If they are still under <strong>Other</strong>, check the spelling of the column name <strong>subDevelopmentArea</strong> in the first row and upload the file again.</li>
+<li><strong>"Our file has 60 lessons and only 57 arrived":</strong> some rows had the same title and became one lesson. The message counts them as "duplicate rows merged". Illumine does not list which rows were joined, so look for repeated titles in your file. Add the subject or the section to the title, for example "Introduction (Geometry)", and upload again. The joined lesson with the old title stays; delete it if you don't need it.</li>
+<li><strong>"There's a second Mathematics" or "a subject with a typo":</strong> a subject was spelled in two ways in the file, so the upload created a second area. Correct the file, upload it again, and delete the area with the typo when it has no lessons left.</li>
+<li><strong>"There are red marks everywhere":</strong> those boxes are empty. The upload still works if the title, the age band and the room are right.</li>
+<li><strong>"I uploaded a corrected file, will it double up?":</strong> it does not double up. A lesson with the same title in the same lesson set is updated, and the stages children have on it are kept. The message gives the number created and the number updated. A changed title creates a new lesson next to the old one.</li>
+<li><strong>"Will it overwrite the AMS or AMI lesson with the same name?":</strong> not when <strong>category</strong> holds the name of your own lesson set. The lesson is then added as a separate lesson in your set. If <strong>category</strong> holds the name of a library set, such as Primary (3-6), a library lesson with the same title in that set is overwritten with your text and section. Create your own lesson set first and use its name.</li>
+<li>"I used the same title and it made a duplicate": the name of the lesson set in category was not the set that the first lesson is in, or a character in the title was different. A dash such as – can turn into a question mark sign when the file is saved as .csv, and that is a new title. Save the file as .xlsx or as CSV UTF-8, check the titles in the Data Preview, and delete the extra lesson.</li>
+<li>"Will an upload take the lessons off our weekly plan?": no. A lesson that is updated by title and lesson set stays planned on its days.</li>
+</ul>
+<h2 id="how-bulk-upload-connects-to-other-parts-of-illumine">How Bulk Upload connects to other parts of Illumine</h2>
+<p>These rules show how Bulk Upload works with other features:</p>
+<ul>
+<li><strong>Depends on lesson sets:</strong> the <strong>category</strong> in a Bulk Upload file has to be the name of a lesson set on <strong>Lesson Set Mapping</strong>.</li>
+<li><strong>Depends on rooms:</strong> the <strong>classroom</strong> in a Bulk Upload file has to match a room name, including capital letters.</li>
+<li><strong>Works with areas:</strong> the <strong>developmentArea</strong> in a Bulk Upload file files the lesson in the area with that name on <strong>Areas &amp; groups</strong>, and creates the area when the campus does not have it.</li>
+<li><strong>Works with the lesson library:</strong> Bulk Upload does not remove library lessons, and rooms show both when they are in both lesson sets. The article "Use only our own lessons, or our lessons together with the AMS, AMI or Montessori Foundation library" explains how to show only your own.</li>
+<li><strong>Controls the Progress Grid:</strong> lessons created by Bulk Upload appear as rows on the <strong>Progress Grid</strong> of the rooms in their set.</li>
+<li><strong>When the library is re-imported:</strong> with a different library, lessons that came from Bulk Upload are deleted with the rest of the lesson library, so keep the file.</li>
+</ul>
+<h2 id="how-to-upload-lessons-from-a-file">How to upload lessons from a file</h2>
+<p>To upload lessons from a file:</p>
+<ol type="1">
+<li>Go to <strong>Learning &amp; Progress</strong>.</li>
+<li>Click <strong>Lessons</strong>.</li>
+<li>Click the three-dot menu (⋮) next to <strong>New Lesson</strong>.</li>
+<li>Click <strong>Bulk Upload</strong>.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/learning-progress/screenshots/07-01.png" alt="This shows the Bulk upload page with the upload box and Download Format." loading="lazy" /></p>
+<p><em>Screenshot: This shows the Bulk upload page with the upload box and Download Format.</em></p>
+<ul>
+<li><strong>Download Format:</strong> downloads a file with the right headings.</li>
+<li>Upload box: drop the file here, or click to choose it. It takes .csv and .xlsx files.</li>
+<li><strong>Instructions to upload:</strong> reminds you not to remove the header row of the file.</li>
+</ul>
+<ol start="5" type="1">
+<li>Click <strong>Download Format</strong> and open the file. Delete the sample lesson and keep the first row.</li>
+<li>Type two more column names at the end of the first row: <strong>developmentArea</strong> and <strong>subDevelopmentArea</strong>.</li>
+<li>Fill in one lesson per row. Set the <strong>ageBands</strong> column to Text, because Excel can change 6-12 to a date such as 12-Jun. Save the file as .xlsx or .csv.</li>
+<li>Drop the file in the upload box.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/learning-progress/screenshots/07-02.png" alt="This shows the Data Preview of three lessons before saving." loading="lazy" /></p>
+<p><em>Screenshot: This shows the Data Preview of three lessons before saving.</em></p>
+<ul>
+<li><strong>Data Preview:</strong> shows the rows Illumine read, in the columns of the file.</li>
+<li>Red mark: the box is empty in the file. Example: a lesson with no label. An empty <strong>classroom</strong> has no red mark.</li>
+<li><strong>Cancel:</strong> leaves without creating lessons.</li>
+<li><strong>Save:</strong> creates the lessons.</li>
+</ul>
+<ol start="9" type="1">
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Illumine shows a message with the numbers. Example: "2 lessons created, 1 updated, 0 duplicate rows merged". To check, go to <strong>Learning &amp; Progress</strong>, click <strong>Lessons</strong> and choose the room.</p>
+<h2 id="how-to-find-uploaded-lessons-that-no-room-can-see">How to find uploaded lessons that no room can see</h2>
+<p>Uploaded lessons that no room can see are in no lesson set, or in a lesson set with no rooms. If the set shows "No classrooms" on <strong>Lesson Set Mapping</strong>, click <strong>Edit</strong> on it and add the room. If the lessons are in no set:</p>
+<ol type="1">
+<li>Go to <strong>Learning &amp; Progress</strong>.</li>
+<li>Click <strong>Lesson Set Mapping</strong>.</li>
+<li>Click the link that says how many lessons are not in any lesson set.</li>
+<li>Tick the lessons.</li>
+<li>Choose the set under <strong>Choose a lesson set</strong> and click <strong>Add to set</strong>.</li>
+</ol>
+<p>Illumine shows how many lessons were added to the lesson set.</p>
+<h2 id="bulk-upload-settings-what-the-school-chooses-and-what-is-fixed">Bulk Upload settings: what the school chooses and what is fixed</h2>
+<p>The table shows what matters in the file for Bulk Upload:</p>
+<div class="scroll"><table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Column</th>
+<th>If it is empty or wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>title</strong></td>
+<td>The row is not used. With no valid row, the message is "No valid rows found in the file"</td>
+</tr>
+<tr class="even">
+<td><strong>category</strong></td>
+<td>The lesson is created but is in no lesson set</td>
+</tr>
+<tr class="odd">
+<td><strong>ageBands</strong></td>
+<td>The upload stops with "Failed to upload lessons"</td>
+</tr>
+<tr class="even">
+<td><strong>classroom</strong></td>
+<td>A name with other capitals gives "No valid rows found in the file"</td>
+</tr>
+<tr class="odd">
+<td><strong>developmentArea</strong></td>
+<td>Empty: the lesson is under <strong>Uncategorized</strong>. A name Illumine does not have: a new area is created</td>
+</tr>
+<tr class="even">
+<td><strong>subDevelopmentArea</strong></td>
+<td>Empty: the lesson is under <strong>Other</strong> in its area. A name Illumine does not have: a new sub-area is created</td>
+</tr>
+<tr class="even">
+<td><strong>label</strong>, <strong>description</strong>, <strong>duration</strong></td>
+<td>The lesson is created without them</td>
+</tr>
+</tbody>
+</table></div>
+<p>The headings are fixed by Illumine and can't be renamed.</p>
+<h2 id="how-to-turn-your-own-curriculum-list-into-the-upload-file">How to turn your own curriculum list into the upload file</h2>
+<p>A curriculum list with other column names, or with one sheet per subject, has to be copied into the format file, because Bulk Upload reads its own column names. Copy the lessons of each sheet below each other on one sheet, and match your columns to these:</p>
+<ul>
+<li><strong>title:</strong> your lesson name. If two subjects both have a lesson called "Introduction", add the subject, for example "Introduction (Geometry)".</li>
+<li><strong>category:</strong> the exact name of your lesson set, on each row.</li>
+<li><strong>ageBands:</strong> the age, on each row, for example 6-12. Excel can change 6-12 to a date such as 12-Jun, and Bulk Upload accepts the wrong value without a message. Set the column to Text and check it in the <strong>Data Preview</strong>.</li>
+<li><strong>developmentArea:</strong> your subject, spelled the same way on each row.</li>
+<li><strong>subDevelopmentArea:</strong> your section. If you also have a subsection, add it after a colon, for example "Operations with Numbers: Multiplication", because the file has no column for a third level.</li>
+<li><strong>label, description, duration, classroom:</strong> these can stay empty.</li>
+</ul>
+<h2 id="what-a-second-upload-changes-on-lessons-you-already-uploaded">What a second upload changes on lessons you already uploaded</h2>
+<p>A second Bulk Upload updates the lessons that have the same title in the same lesson set, and children's stages on them are kept. These are the rules for what is in the second file:</p>
+<ul>
+<li><strong>A different subject or section:</strong> the lesson moves there.</li>
+<li><strong>A new description:</strong> replaces the old text. An empty description box keeps the old text.</li>
+<li><strong>An empty section box:</strong> takes the lesson out of its section, and it is listed under <strong>Other</strong>. Fill in the section again in each upload.</li>
+<li><strong>A corrected age in ageBands:</strong> replaces the wrong one, for example when Excel had changed 6-12 to a date.</li>
+<li><strong>A changed title:</strong> creates a new lesson. The lesson with the old title stays.</li>
+<li><strong>A lesson left out of the second file:</strong> stays in Illumine. Bulk Upload does not delete lessons.</li>
+</ul>
+<p>A second upload also keeps the plans. A lesson that is planned for a child on the <strong>Lesson Plan</strong> stays planned on the same day, and it shows the new description.</p>
+<p><strong>Rooms after a second upload:</strong> which rooms see an uploaded lesson is decided by its lesson set, the name in <strong>category</strong>. To add a room to lessons that are already in Illumine, or to take a room away, change the rooms of the lesson set. No new file is needed, and the other rooms of the set stay as they are:</p>
+<ol>
+<li>Go to <strong>Learning &amp; Progress</strong>.</li>
+<li>Click <strong>Lesson Set Mapping</strong>.</li>
+<li>Click <strong>Edit</strong> on the lesson set.</li>
+<li>Choose the rooms that should see the lessons, and leave the rooms that already have them.</li>
+<li>Click <strong>Save</strong>. Illumine shows "Mapping saved".</li>
+</ol>
+<p>A change of rooms applies to all lessons of the set. When only some lessons should go to a room, put these lessons in a lesson set of their own.</p>
+<p><strong>Materials and teacher instructions</strong> have no column of their own in the file. Write them in <strong>description</strong>, or open the lesson and edit it.</p>
+<p>To change the descriptions of many lessons without making doubles, fill in these columns on each row:</p>
+<ul>
+<li><strong>title</strong>: the title of the lesson as it is in Illumine. Capital letters may differ, and the title then takes the spelling of the file. Any other difference creates a new lesson.</li>
+<li><strong>category</strong>: the exact name of the lesson set that the lesson is in now. The same title with another lesson set creates a second lesson with the same title. A row without a lesson set is not used.</li>
+<li><strong>ageBands</strong>: the age, for example 6-12.</li>
+<li><strong>description</strong>: the new text.</li>
+<li><strong>developmentArea</strong> and <strong>subDevelopmentArea</strong>: the same subject and section as now.</li>
+</ul>
+<p>Read the message after <strong>Save</strong>. It should say "0 lessons created" and give the number of updated lessons. If it says that lessons were created, the title or the lesson set in the file was different.</p>
+<h2 id="credit-for-lessons-from-an-old-school">Give a child credit for lessons done at an old school, without giving the lessons again</h2>
+<p>A child who already did a lesson at an old school gets credit for it when staff record the stage on the Progress Grid. The lesson does not have to be given again, and no plan or observation is needed. This credit is a lesson stage and has nothing to do with a billing credit:</p>
+<ol type="1">
+<li>Go to <strong>Learning &amp; Progress</strong>.</li>
+<li>Click <strong>Progress Grid</strong>, choose the room and then the area.</li>
+<li>Click the child's box in the row of the lesson.</li>
+<li>Under <strong>SET STAGE</strong>, click the stage the child reached at the old school, for example <strong>Mastered</strong>. It saves at once.</li>
+<li>Do the same for each lesson the child already knows.</li>
+</ol>
+<p>The history shows the day you record the stage, not the day of the lesson at the old school. To keep a note about it, write an observation with the text "Done at the previous school" and the stage. Reports of the old school can be kept on the <strong>Documents</strong> tab of the child's profile. Illumine can't import the lesson records of another school.</p>
+<h2 id="import-albums-as-pdf">Can we import our Montessori albums as PDF?</h2>
+<p>A PDF of a Montessori album can be stored in Illumine, but it does not become lessons. Illumine does not read the pages of the file. There are two ways to use your albums:</p>
+<ul>
+<li><strong>Keep the album as a file for staff:</strong> go to <strong>Learning &amp; Progress</strong>, click <strong>Curriculum Document</strong>, click <strong>Upload Document</strong> and choose the PDF. Families do not see it.</li>
+<li><strong>Turn the album into lessons:</strong> go to <strong>Learning &amp; Progress</strong>, click <strong>Lessons</strong>, click the three-dot menu (⋮) next to <strong>New Lesson</strong>, click <strong>Bulk Upload</strong> and click <strong>Download Format</strong>. Copy each lesson of the album into one row of that file, upload the file and click <strong>Save</strong>. For a few lessons, use <strong>New Lesson</strong> instead.</li>
+</ul>
+<p>A PDF page can also be added as a file to one lesson, so that guides read it when they open the lesson.</p>
+<h2 id="move-lesson-records-from-another-system">Can we import lesson records from Transparent Classroom or another system?</h2>
+<p>Illumine can import the lessons from another system, but not each child's progress. <strong>Bulk Upload</strong> on the <strong>Lessons</strong> page reads the lesson title, lesson set, age band, description and area. It has no column for a child, a stage or a date, and the <strong>Progress Grid</strong> has no import button. To move from another system such as Transparent Classroom:</p>
+<ol type="1">
+<li>Export your lesson list from the other system as a spreadsheet, and copy it into the Bulk Upload file from <strong>Download Format</strong>. "How to turn your own curriculum list into the upload file" explains the columns. This step is only needed for lessons that are not in the Montessori library you chose.</li>
+<li>Add the children first, one by one or with <strong>Bulk Onboarding</strong> on the <strong>Students</strong> page.</li>
+<li>Record where the children are now on the <strong>Progress Grid</strong>: choose the room and the area, tick a lesson, click <strong>Set stage</strong> in the bar at the bottom and choose the stage. This sets one stage for all children on screen, so choose the children with the <strong>All Students</strong> filter first.</li>
+<li>Keep the old reports of the other system as files, because the history with its dates can't be imported.</li>
+</ol>
+<h2 id="file-many-uncategorized-lessons">How to move many Uncategorized lessons to the right area at once</h2>
+<p>The Lessons page changes the area of one lesson at a time. For many Uncategorized lessons, use <strong>Bulk Upload</strong>: a lesson with the same title in the same lesson set is updated and moves to the area in the file, so no lesson is created twice.</p>
+<ol type="1">
+<li>Go to <strong>Learning &amp; Progress</strong>.</li>
+<li>Click <strong>Lessons</strong>, click the three-dot menu (⋮) next to <strong>New Lesson</strong>, click <strong>Bulk Upload</strong> and click <strong>Download Format</strong>.</li>
+<li>Add two column names at the end of the first row: developmentArea and subDevelopmentArea. Keep all other columns in their order, also the ones you leave empty.</li>
+<li>Fill in one row per lesson: title exactly as in Illumine, category with the exact name of its lesson set, ageBands with the age, and developmentArea with the area.</li>
+<li>Leave label, description, duration and classroom empty. Empty boxes do not delete what the lesson already has.</li>
+<li>Upload the file, check the preview and click <strong>Save</strong>. Illumine shows for example "0 lessons created, 250 updated".</li>
+</ol>
+<ul>
+<li>A number under "created" means that a title or the lesson set did not match, so a second lesson was made. Correct the title or the set, and delete the extra lesson.</li>
+<li>The lesson keeps its stages, observations and plans. A lesson with no sub-area is listed under Other in its area.</li>
+<li>Two lessons with the same title in the file become one row. Change the area of such lessons by hand.</li>
+<li>Illumine has no list of lessons to download, so the titles have to be typed or copied from the page or from your own curriculum file. Try a file with 2 or 3 lessons first.</li>
+</ul>
+<p>For a few lessons, by hand: open <strong>Uncategorized</strong> on the Lessons page, click the three-dot menu (⋮) on the lesson, click <strong>Edit</strong>, choose the area under <strong>Development areas</strong> and click <strong>Save</strong>.</p>
+<h2 id="bulk-upload-limits-and-workarounds">Bulk Upload limits and workarounds</h2>
+<ul>
+<li>Bulk Upload has no undo button. Delete unwanted lessons from the <strong>Lessons</strong> page, or take them out of a set on <strong>Lesson Set Mapping</strong>.</li>
+<li>Pictures and files are not columns in the format file. Add them later by editing the lesson.</li>
+<li>Try a file with 2 or 3 rows first. If they arrive in the right room, upload the rest.</li>
+</ul>
+<h2 id="when-bulk-upload-doesnt-work-as-expected">When Bulk Upload doesn't work as expected</h2>
+<h3 id="no-valid-rows-found-in-the-file">"No valid rows found in the file"</h3>
+<p>"No valid rows found in the file" means Illumine could not use a single row. Check that each row has a title, that the headings are unchanged, and that the room is written exactly as in Illumine.</p>
+<p>The same message shows when category is empty, also when the title, the age and the room are filled in. A file with only a title and a description is not enough.</p>
+<h3>"CSV column order doesn't match the template"</h3>
+<p>The columns are in another order than in the file from <strong>Download Format</strong>, and nothing was saved. Put them in this order: title, category, label, ageBands, description, duration, classroom, developmentArea, subDevelopmentArea.</p>
+<h3 id="an-uploaded-lesson-says-not-masterable">An uploaded lesson says "Not masterable"</h3>
+<p>Uploaded lessons can show the tag "Not masterable". Example: in the demo account, teachers could still choose <strong>Mastered</strong> for these lessons on the Progress Grid. Opening the lesson, clicking <strong>Edit</strong> and saving it with <strong>Lesson Type</strong> set to <strong>Masterable</strong> removed the tag.</p>
+<h2 id="questions-about-bulk-upload-this-article-does-not-answer">Questions about Bulk Upload this article does not answer</h2>
+<ul>
+<li>What is the highest number of rows one file can have? Example: a file with 463 lessons was uploaded in one go.</li>
+<li>Can Illumine convert a school's PDF or Word curriculum into the file?</li>
+</ul>
+</body>
+</html>

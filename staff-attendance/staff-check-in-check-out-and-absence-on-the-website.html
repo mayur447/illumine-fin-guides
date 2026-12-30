@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: staff check-in, check-out and absence on the website</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-staff-check-in-check-out-and-absence-on-the-website">Attendance:
+staff check-in, check-out and absence on the website</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The daily and monthly Staff Attendance page: tiles, filters,
+check-in, check-out, mark absent, Edit, Late tag<br />
+See also: Attendance: settings that change how attendance works;
+Attendance: staff hours, timecards and payroll in Time Tracking;
+Attendance: staff time off, leave policy, holidays and weekends</p>
+<p>Use this article to record when staff arrive, leave or are absent on
+the Illumine website, to fix a staff record, and to understand why a
+<strong>Late</strong> tag appears. It is for school staff in the US
+region with the <strong>Record staff attendance</strong> and
+<strong>Update staff attendance</strong> permissions.</p>
+<h2 id="customer-questions-about-staff-attendance">Customer questions
+about staff attendance</h2>
+<p>School staff ask these questions about staff attendance:</p>
+<ul>
+<li>"How do I clock a teacher in from the office computer?"<br />
+</li>
+<li>"Why is a staff member missing from the staff attendance
+list?"<br />
+</li>
+<li>"Why did my staff get a Late tag when I didn't tick Late?"<br />
+</li>
+<li>"How do I remove a staff check-in I made by mistake?"<br />
+</li>
+<li>"How do I mark a staff member absent?"<br />
+</li>
+<li>"Where is the staff QR code?"<br />
+</li>
+<li>"Where do I see how many hours staff worked?"</li>
+</ul>
+<h2 id="short-answer-about-staff-attendance">Short answer about staff
+attendance</h2>
+<p>Staff attendance is on the <strong>Staff Attendance</strong> page in
+the <strong>Attendance</strong> menu. A user clicks <strong>Check
+In</strong> on the staff member's row, sets the time in the
+<strong>Record Attendance</strong> dialog and clicks
+<strong>Check-in</strong>; <strong>Check Out</strong> and <strong>Mark
+Absent</strong> work the same way, and <strong>Edit</strong> in the
+three-dot menu (⋮) fixes a record. The first check-in of the day gets a
+<strong>Late</strong> tag by itself when it is later than the person's
+shift start, or the school's opening time without a shift, plus the
+<strong>Late Threshold (in minutes)</strong>. A check-out later than the
+shift end, or closing time, plus the threshold is tagged too.
+<strong>Disable automatic late-marking for staff</strong> in the
+attendance settings stops the automatic check-in tag. Hours worked are
+in the <strong>Time Tracking</strong> tab.</p>
+<h2 id="who-can-use-staff-attendance-and-where">Who can use staff
+attendance and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Roles with <strong>Record staff
+attendance</strong> and <strong>Update staff attendance</strong>, on the
+US website.</li>
+<li><strong>Does not apply to:</strong> Student check-in, which has its
+own page. The staff dialog has no <strong>Notify Staff</strong> field
+and no <strong>LATE</strong> switch in <strong>Edit
+Attendance</strong>.</li>
+</ul>
+<h2 id="how-staff-attendance-works">How staff attendance works</h2>
+<p>The <strong>Staff Attendance</strong> page lists staff for one day,
+with tiles for <strong>All Staff</strong>, <strong>Pending</strong>,
+<strong>Check In</strong>, <strong>Check Out</strong> and
+<strong>Absent</strong>. It has three tabs: <strong>Staff
+Attendance</strong>, <strong>Time Tracking (BETA)</strong> and
+<strong>Staff Time Off</strong>. A staff member with no record is
+<strong>Pending</strong>. A check-in fills the row with the room, the
+time, <strong>By</strong> and the user; a <strong>Late</strong> tag can
+be added by a user with <strong>Mark late check-in</strong>, and
+Illumine also adds it by itself to a late first check-in and to a late
+check-out when <strong>Disable automatic late-marking for staff</strong>
+is off.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/15-staff-attendance.png"
+alt="The Staff Attendance page with tabs, tiles, filters and staff rows" /></p>
+<p>Screenshot: This shows the <strong>Staff Attendance</strong> page,
+reached from <strong>Staff Attendance</strong> in the
+<strong>Attendance</strong> menu.</p>
+<ul>
+<li><strong>Tabs:</strong> <strong>Staff Attendance</strong>,
+<strong>Time Tracking</strong> (BETA) and <strong>Staff Time
+Off</strong>.<br />
+</li>
+<li><strong>Reports and Attendance QR buttons, DAILY | MONTHLY:</strong>
+the staff report library, the school QR (see "Attendance: how to find
+and use the Attendance QR code"), and the day or month view.<br />
+</li>
+<li><strong>Filters:</strong> <strong>Date</strong>,
+<strong>Rooms</strong>, <strong>User Roles</strong> (All Roles and each
+role the school has).<br />
+</li>
+<li><strong>Tiles:</strong> <strong>All Staff</strong>,
+<strong>Pending</strong>, <strong>Check In</strong>, <strong>Check
+Out</strong>, <strong>Absent</strong>. Example: in the demo account
+there were 10 staff.<br />
+</li>
+<li><strong>Search, bulk Check In, Check Out, Mark Absent and
+More:</strong> the same buttons as the student page.<br />
+</li>
+<li><strong>Columns:</strong> <strong>Name</strong>,
+<strong>Room</strong>, <strong>Check In</strong>, <strong>Check
+Out</strong>, <strong>Marked Absent</strong>.</li>
+</ul>
+<h2 id="how-staff-attendance-works-from-start-to-finish">How staff
+attendance works from start to finish</h2>
+<p>Staff attendance always follows this chain.</p>
+<ol>
+<li><strong>Every staff member starts Pending.</strong> The day's list
+has no time saved.</li>
+<li><strong>A user clicks Check In.</strong> The dialog opens; nothing is
+saved until <strong>Check-in</strong>.</li>
+<li><strong>Illumine saves the record.</strong> The row shows the room
+(the demo staff member's room was filled in automatically), the time and
+<strong>By</strong>. If it is the first check-in of the day, the time is
+past the person's start plus the threshold and automatic late-marking is
+on, a <strong>Late</strong> tag appears.</li>
+<li><strong>A user clicks Check Out.</strong> The check-out time is
+added.</li>
+<li><strong>Or the staff member is marked absent.</strong> An absence
+replaces a check-in and shows in the <strong>Absent</strong> tile.</li>
+<li><strong>Fixes use Edit.</strong> Deleting a record sends the staff
+member back to <strong>Pending</strong>.</li>
+</ol>
+<h2
+id="how-schools-describe-staff-attendance-problems-and-what-each-one-means">How
+schools describe staff attendance problems, and what each one means</h2>
+<p>Schools use their own words for staff attendance.</p>
+<ul>
+<li><strong>"Staff is missing from the list":</strong> check three
+things. The <strong>Rooms</strong> or <strong>User Roles</strong> filter
+may hide the person, so set both to all. An approved leave for that day
+takes the person off the list, and a blue banner on the page says how
+many staff are on time off, with <strong>View More</strong> for the
+names. A person who was made <strong>Inactive</strong> is not listed
+either.<br />
+</li>
+<li><strong>"Late tag but I didn't tick late":</strong> <strong>Disable
+automatic late-marking for staff</strong> is off. Example: in the demo account, a
+check-in at 10:32 AM for a shift starting at 8:00 AM got
+<strong>Late</strong> without the box ticked; with the switch on, 10:46
+AM got no tag. The start is the <strong>Shift Start Time</strong> on the
+staff profile, or the school's opening time when the profile has no
+shift.<br />
+</li>
+<li><strong>"Clock in my teacher":</strong> this is <strong>Check
+In</strong> on the staff row.<br />
+</li>
+<li><strong>"Staff leave is not visible":</strong> leave is in the
+<strong>Staff Time Off</strong> tab. On the day of an approved leave the
+person has no row in the daily list, and the blue banner with
+<strong>View More</strong> opens the <strong>Staff On Time Off</strong>
+panel with the name and dates.<br />
+</li>
+<li><strong>"Staff QR is not linked":</strong> see "Attendance: how to
+find and use the Attendance QR code"; the button is on this page
+too.</li>
+</ul>
+<p>Example: in the demo account a demo staff member was used as the test
+staff member; each school sees its own staff.</p>
+<h2 id="how-staff-attendance-connects-to-other-parts-of-illumine">How
+staff attendance connects to other parts of Illumine</h2>
+<p>These rules show how staff attendance works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Staff accounts with a role and a room,
+and a <strong>Shift Start Time</strong> in the profile for the automatic
+<strong>Late</strong> tag; without a shift, the school's opening time is
+used.<br />
+</li>
+<li><strong>Controls:</strong> The <strong>Attendance</strong> card on
+the <strong>Dashboard</strong> counts staff In, Out, Absent and Pending
+from these records.<br />
+</li>
+<li><strong>When it changes:</strong> Deleting a staff record in
+<strong>Edit</strong> moves the person back to
+<strong>Pending</strong>.<br />
+</li>
+<li><strong>Is separate from Staff Schedule:</strong> a shift on <strong>Staff Schedule</strong> under <strong>Calendar</strong> checks nobody in and doesn't set the <strong>Late</strong> tag. "Calendar: add shifts, repeating shifts and breaks on Staff Schedule" explains shifts.</li>
+<li><strong>Where the line is:</strong> Staff time off (leave) is its
+own tab with its own policy; hours and pay are in <strong>Time
+Tracking</strong>.</li>
+</ul>
+<h2 id="how-to-check-a-staff-member-in">How to check a staff member
+in</h2>
+<p><strong>Check In</strong> on the <strong>Staff Attendance</strong>
+page opens the <strong>Record Attendance</strong> dialog for a staff
+member.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/17-staff-check-in-dialog.png"
+alt="The staff Record Attendance dialog with time, late checkbox and notes" /></p>
+<p>Screenshot: This shows the staff <strong>Record Attendance</strong>
+dialog from <strong>Check In</strong> on <strong>Staff
+Attendance</strong>.</p>
+<ul>
+<li><strong>Check-in time:</strong> hour, minute and AM/PM.<br />
+</li>
+<li><strong>Mark late check-in:</strong> a manual late tag.<br />
+</li>
+<li><strong>Notes (with Tap to dictate):</strong> optional text.<br />
+</li>
+<li><strong>Cancel and Check-in:</strong> close or save. There is no
+<strong>Notify Staff</strong> field here.<br />
+</li>
+<li><strong>Temperature:</strong> hidden unless <strong>Hide temperature
+field while taking attendance</strong> is off; then an optional field
+appears.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Set the date to today.</li>
+<li>Click <strong>Check In</strong> on the row.</li>
+<li>Set the time.</li>
+<li>Look at <strong>Mark late check-in</strong>. Tick it if the person
+is late, and untick it if it is already ticked and the person is on
+time.</li>
+<li>Type <strong>Notes</strong> if needed.</li>
+<li>Click <strong>Check-in</strong>. The row then shows the room, the
+time and <strong>By</strong>, and the <strong>Pending</strong> tile goes
+down by one. If the row does not change, the dialog was closed with
+<strong>Cancel</strong> or a field with a star is empty.</li>
+</ol>
+<p><strong>Also in the staff app:</strong> you can check a staff member in on a phone or tablet too, in the staff app Illumine School. In the app, on <strong>Home</strong>, tap the number above <strong>Pending</strong> on the <strong>Staff</strong> card, tap the person, and tap <strong>Check-In</strong>. "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" has the steps.</p>
+<h2 id="how-to-edit-or-delete-a-staff-record">How to edit or delete a
+staff record</h2>
+<p><strong>Edit</strong> on the <strong>Staff Attendance</strong> page
+opens the <strong>Edit Attendance</strong> dialog for a staff
+record.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/staff-attendance/screenshots/16-staff-edit-attendance.png"
+alt="The Edit Attendance dialog for a staff member" /></p>
+<p>Screenshot: This shows <strong>Edit Attendance</strong> for a staff
+member, opened from <strong>Edit</strong> in the three-dot menu (⋮).</p>
+<ul>
+<li><strong>Name, date and "1 record":</strong> whose record and which
+day.<br />
+</li>
+<li><strong>ROOM, CHECK IN and CHECK OUT:</strong> the saved room and
+times; <strong>CHECK OUT</strong> shows <strong>Pending</strong> until a
+check-out exists.<br />
+</li>
+<li><strong>Pencil:</strong> edits a time.<br />
+</li>
+<li><strong>Trash icon:</strong> deletes the record when
+<strong>Save</strong> is clicked. Example: in the demo account, the staff member
+went back to <strong>Pending</strong>.<br />
+</li>
+<li><strong>No LATE switch:</strong> the staff dialog does not have
+one.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click the three-dot menu (⋮) on the staff row. It shows only when
+the person has a record that day.</li>
+<li>Click <strong>Edit</strong>.</li>
+<li>Use the pencil icon (✎) to change the check-in or check-out time, or
+click the trash icon to delete the record.</li>
+<li>Click <strong>Save</strong>; the message "Attendance updated
+successfully" appears.</li>
+</ol>
+<h2 id="how-to-mark-staff-absent-or-check-in-many-at-once">How to mark
+staff absent or check in many at once</h2>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Tick staff rows (or the header box).</li>
+<li>Click <strong>Mark Absent</strong>, <strong>Check In</strong> or
+<strong>Check Out</strong> above the list.</li>
+<li>Complete the dialog once. It applies to all ticked staff.</li>
+</ol>
+<p>To put staff back to <strong>Pending</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Pick the date.</li>
+<li>Tick the staff.</li>
+<li>Click <strong>More</strong>.</li>
+<li>Click <strong>Reset Record</strong>. There is no confirmation, and
+the message "Attendance updated successfully" shows. The day's times are
+removed.</li>
+</ol>
+<p>With nobody ticked, <strong>Check In</strong>, <strong>Check
+Out</strong> and <strong>Mark Absent</strong> show "Select at least one
+staff member to continue", and <strong>Reset Record</strong> shows
+"Select staff to update to pending".</p>
+<h2 id="how-to-remove-a-late-tag-from-a-staff-record">How to remove a
+Late tag from a staff record</h2>
+<p>The staff <strong>Edit Attendance</strong> dialog has no late switch,
+and changing the time there does not remove the tag. Example: in the demo account, a <strong>Late</strong> check-in moved from 8:50 AM to 7:50 AM kept its
+<strong>Late</strong> tag. The tag goes away by resetting the record and
+checking the person in again.</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Pick the date, and write down the check-in and check-out times on
+the row.</li>
+<li>Tick the staff member.</li>
+<li>Click <strong>More</strong>.</li>
+<li>Click <strong>Reset Record</strong>. The person goes back to
+<strong>Pending</strong>, and all of that day's times are removed.</li>
+<li>Click <strong>Check In</strong> on the row.</li>
+<li>Set the real time and make sure that <strong>Mark late
+check-in</strong> is unticked.</li>
+<li>Click <strong>Check-in</strong>.</li>
+<li>If there was a check-out, click <strong>Check Out</strong> on the
+row, set the real time and click <strong>Check-out</strong>.</li>
+</ol>
+<p>If the real time is past the person's start plus the threshold, the
+tag comes back by itself on the first check-in, and in the same way on a
+late check-out. Check the shift on the staff profile first: with the
+right <strong>Shift Start Time</strong> and <strong>Shift End
+Time</strong>, a wrong tag does not come back. To save that time without
+a tag, switch on <strong>Disable automatic late-marking for
+staff</strong> in the attendance settings first.</p>
+<h2 id="staff-attendance-limits-and-workarounds">Staff attendance limits
+and workarounds</h2>
+<ul>
+<li>The staff <strong>Edit Attendance</strong> has no late switch, so
+one tag is removed by resetting the record and checking in again, and a
+school that wants no <strong>Late</strong> tags at all switches on
+<strong>Disable automatic late-marking for staff</strong>.</li>
+</ul>
+<h2 id="when-staff-attendance-doesnt-work-as-expected">When staff
+attendance doesn't work as expected</h2>
+<h3 id="i-cant-find-the-staff-attendance-page">"I can't find the Staff
+Attendance page"</h3>
+<p>The role lacks <strong>Record staff attendance</strong>. Without it
+the whole <strong>Staff Attendance</strong> page is missing from the
+menu. An Admin gives the permission in these steps:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Access Control</strong>.</li>
+<li>Choose the role in <strong>Select Role</strong>.</li>
+<li>Click <strong>Staff Attendance</strong> in the list on the left of
+<strong>Control Permissions</strong>.</li>
+<li>Tick <strong>Record staff attendance</strong>.</li>
+<li>Click <strong>Save</strong>. The message "Successfully updated
+permission lists &amp; user roles" shows, and the change applies to
+every user in that role.</li>
+</ol>
+<h3 id="i-cant-edit-a-record">"I can't edit a record"</h3>
+<p>The role needs <strong>Update staff attendance</strong>. It is ticked
+on the same <strong>Access Control</strong> page, in the <strong>Staff
+Attendance</strong> group, beside <strong>Record staff
+attendance</strong>.</p>
+<h2 id="staff-reports">Staff reports</h2>
+<p>The <strong>Reports</strong> button on <strong>Staff
+Attendance</strong> leads to the staff report library; the eight staff
+attendance reports and the <strong>Staff ID</strong> column are
+described in "Attendance: staff attendance reports and payroll time card
+reports".</p>
+<h2
+id="what-happens-to-staff-attendance-when-a-staff-member-is-made-inactive">What
+happens to staff attendance when a staff member is made Inactive</h2>
+<p>Staff attendance on the website lists active staff only. Example: in the demo account, a staff member who was checked in at 08:30 AM was set to
+<strong>Inactive</strong> on the <strong>Staff</strong> page; the person
+then disappeared from the daily <strong>Staff Attendance</strong> list
+and from the <strong>Staff</strong> list when its status filter was
+<strong>Active</strong>.</p>
+<ul>
+<li><strong>Getting the person back:</strong> on the
+<strong>Staff</strong> page the status filter is set to
+<strong>Inactive</strong>, and the red <strong>Inactive</strong> badge
+on the row opens a list where <strong>Active</strong> is chosen. The
+person then reappeared on <strong>Staff Attendance</strong> with the
+check-in time and a <strong>Check Out</strong> button, so a check-out
+could be recorded.</li>
+<li><strong>A staff member who left before checking out:</strong> make
+the staff member <strong>Active</strong> again, record the check-out,
+then set the staff member to <strong>Inactive</strong> again if needed.
+An Inactive staff member cannot be checked out from the daily list.</li>
+<li><strong>How to check out a staff member who is already
+Inactive:</strong> an Inactive staff member has no row and no
+<strong>Check Out</strong> button on the daily <strong>Staff
+Attendance</strong> list, so the check-out cannot be recorded there.
+Follow these steps:
+<ol type="1">
+<li>Go to <strong>Campus Management</strong> in the left menu.</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Set the <strong>Status</strong> filter to <strong>Inactive</strong>.
+The row shows "Staff deactivated on" and the date.</li>
+<li>Click the red <strong>Inactive</strong> badge on the staff member's
+row.</li>
+<li>Click <strong>Active</strong>.</li>
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Pick the date of the missed check-out.</li>
+<li>Click <strong>Check Out</strong> on the staff member's row.</li>
+<li>Set the time and click <strong>Check-out</strong>.</li>
+<li>If the staff member should stay Inactive, go back to
+<strong>Staff</strong>, click the badge on the row and choose
+<strong>Inactive</strong>.</li>
+</ol>
+Making the staff member Active again does not remove the check-in or any
+other saved record.</li>
+<li><strong>How the MONTHLY view treats a day of an Inactive staff
+member:</strong> the <strong>MONTHLY</strong> tab of <strong>Staff
+Attendance</strong> has the columns <strong>Name</strong>,
+<strong>Present</strong>, <strong>Absent</strong>, <strong>Time
+Off</strong> and <strong>Present Percentage</strong>, the filters
+<strong>All Classroom</strong> and <strong>All Role</strong>, a name
+search, and a <strong>Download Excel</strong> button. Example: in the demo account, a staff member who was checked in on 12/21/2026 and then set to
+Inactive was still listed with <strong>Present</strong> 1 and
+<strong>Present Percentage</strong> 100%, so the day stays counted as
+present and the staff member stays in the list even though the daily
+list no longer shows the name. Example: Present 1, Absent 0, Time Off 0,
+100% for one checked-in day; each school's counts will differ.</li>
+<li><strong>Student Staff Ratio:</strong> Example: in the demo account the
+Student Staff Ratio page still counted the Inactive staff member as
+checked in (Checked In Staff 9 and the room showing 4 staff). See
+"Attendance: Student Staff Ratio and low staff alerts".</li>
+</ul>
+<p>Example: a teacher who leaves the school mid-term is set to Inactive;
+the demo's names and counts are examples and each school's own staff
+will differ.</p>
+<h2 id="how-to-set-the-shift-of-a-staff-member">How to set the shift of
+a staff member</h2>
+<p>The shift on the staff profile decides when that person counts as
+late, and it is the person's daily overtime limit in <strong>Time
+Tracking</strong> while <strong>Daily</strong> and "Use each staff's
+scheduled shift duration from their profile" are chosen in the
+<strong>Time Tracking settings</strong>.</p>
+<ol type="1">
+<li>Go to <strong>Campus Management</strong> in the left menu.</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the staff member's name.</li>
+<li>Click the pencil icon (✎) beside <strong>Staff
+Information</strong>.</li>
+<li>Choose the hour, the minutes and AM or PM in <strong>Shift Start
+Time</strong>, under <strong>Employment</strong>.</li>
+<li>Do the same in <strong>Shift End Time</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>No message shows after <strong>Save</strong>; the profile shows the
+new times.</p>
+<ul>
+<li><strong>Late tags that are already saved do not change.</strong>
+Example: a check-in at 8:06 AM kept its <strong>Late</strong> tag after
+the shift start was set to 9:00 AM. Reset the record and enter the times
+again to remove the tag.</li>
+<li><strong>Overtime and pay of past days do change.</strong> Example: a
+day of 11h 33m had 3h 33m of overtime without a shift, and 1h 33m after
+a shift from 9:00 AM to 7:00 PM (10 hours) was saved.</li>
+</ul>
+<p>To remove a shift, click the small x in each time box and click
+<strong>Save</strong>.</p>
+<h2
+id="how-the-late-tag-is-set-when-staff-are-checked-in-on-the-website">How
+the Late tag is set when staff are checked in on the website</h2>
+<p>A <strong>Late</strong> tag on a staff check-in can come from two
+places: the box in the dialog, or Illumine itself.</p>
+<ul>
+<li><strong>The box:</strong> <strong>Mark late check-in</strong> in the
+<strong>Record Attendance</strong> dialog starts unticked after the page
+is loaded, whatever the time is. It keeps the choice of the last person
+saved: after one person is saved with the box ticked, it is already
+ticked in the next person's dialog. Look at the box each time.</li>
+<li><strong>Automatic on the first check-in of the day:</strong> with
+the box unticked, Illumine still adds <strong>Late</strong> when the
+first check-in of the day is later than the person's start plus
+<strong>Late Threshold (in minutes)</strong>. The start is the
+<strong>Shift Start Time</strong> on the staff profile; without a shift
+it is the school's opening time. Example with a shift: with a shift
+start of 9:00 AM and a threshold of 5, check-ins at 8:30 AM and 9:04 AM
+got no tag, and one at 9:06 AM got <strong>Late</strong>. Example
+without a shift: in the demo account, with opening at 8:00 AM and a
+threshold of 5, first check-ins at 8:04 AM and 8:05 AM got no tag, and
+first check-ins at 8:06 AM and 9:27 AM got <strong>Late</strong>.</li>
+<li><strong>Not automatic on later check-ins the same day:</strong> a
+second check-in at 9:00 AM by a staff member who had already checked in
+that day got no tag. Other second check-ins at 08:05 AM, 08:06 AM, 08:08
+AM and 09:09 AM also got none, while one saved at 09:14 PM with the box
+ticked showed <strong>Late</strong>.</li>
+<li><strong>Automatic on a late check-out:</strong> Illumine adds
+<strong>Late</strong> to a check-out that is later than the person's end
+plus the threshold, without the <strong>Late Check-out</strong> box.
+Example: the school closes at 1:00 PM and the staff member has no shift;
+a check-out at 1:04 PM got no tag, and one at 1:06 PM got
+<strong>Late</strong>.</li>
+<li><strong>To stop wrong tags for people with other hours:</strong>
+fill in <strong>Shift Start Time</strong> and <strong>Shift End
+Time</strong> on the staff profile. The steps are under "How to set the
+shift of a staff member".</li>
+<li><strong>To stop automatic tags for all staff:</strong> switch on
+<strong>Disable automatic late-marking for staff</strong> on the
+<strong>Attendance</strong> page in the <strong>Settings</strong>
+menu.</li>
+<li><strong>Check-ins from a phone or kiosk:</strong> See "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)" and "Attendance: set up and use the kiosk and shared tablets, and fix a kiosk that is stuck".</li>
+</ul>
+<h2 id="who-marked-staff-attendance">Who marked staff attendance</h2>
+<p>Every staff check-in, check-out and absence shows <strong>By</strong>
+and the name of the user who recorded it.</p>
+<ul>
+<li><strong>On Staff Attendance:</strong> the name is under each time in
+the row. Example: 08:50 AM, "By [staff member's name]". When staff check
+themselves in, their own name shows.</li>
+<li><strong>In Time Tracking:</strong> open the arrow beside a timecard
+to see each shift with the name of the person who recorded the check-in
+and the check-out, and the date and time when it was recorded. This
+shows a time that was typed in later. Example: a check-in time of 08:30
+AM with "Dec 21, 01:53 PM" under it was entered at 1:53 PM.</li>
+<li><strong>On the staff profile:</strong> the
+<strong>Attendance</strong> tab lists the month with the same
+names.</li>
+<li><strong>In reports:</strong> the staff <strong>Daily Time
+Card</strong> has <strong>Check-In By</strong> and <strong>Check-Out
+By</strong>, and <strong>Late Attendance</strong> has <strong>Updated
+By</strong>, <strong>Check-In By</strong> and <strong>Check-Out
+By</strong>.</li>
+</ul>
+<h2 id="what-the-attendance-tab-on-a-staff-profile-shows">What the
+Attendance tab on a staff profile shows</h2>
+<p>The <strong>Attendance</strong> tab on a staff profile shows one
+person's month in one place.</p>
+<ol type="1">
+<li>Go to <strong>Campus Management</strong> in the left menu.</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the staff member's name.</li>
+<li>Click the <strong>Attendance</strong> tab and choose the month.</li>
+</ol>
+<p>The four cards show <strong>Attendance %</strong>, <strong>Days
+Present</strong>, <strong>Days Absent</strong> and <strong>Time Off
+Count</strong>. Under them, each day lists the room, the check-in and
+check-out times, a <strong>Late</strong> tag and who recorded them. Time
+off lowers the percentage. Example: in the demo account, 1 day present and half a
+day of time off showed 67.</p>
+<h2 id="what-happens-when-a-staff-member-is-checked-in-twice">What
+happens when a staff member is checked in twice</h2>
+<p>Example: in the demo account, a second check-in on a staff member who was
+already checked in closed the first record at the new check-in time and
+opened a new record from that time, so the row showed two records.
+Example: a first check-in at 8:00 AM and a second one at 9:30 AM give a
+first record from 8:00 AM to 9:30 AM and an open record from 9:30
+AM.</p>
+<h2 id="how-to-read-the-monthly-view-of-staff-attendance">How to read
+the monthly view of staff attendance</h2>
+<p>The <strong>MONTHLY</strong> view of <strong>Staff
+Attendance</strong> shows one row per staff member with the days
+<strong>Present</strong>, the days <strong>Absent</strong>, the days of
+<strong>Time Off</strong> and the <strong>Present Percentage</strong> of
+the month. A person who was made <strong>Inactive</strong> stays in this
+list for the days worked. <strong>Download Excel</strong> is a button on
+the same page.</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Click <strong>MONTHLY</strong> at the top right.</li>
+<li>Choose the month.</li>
+<li>Choose a classroom or a role, or search by name, if a shorter list
+is needed.</li>
+</ol>
+<p><strong>Attendance %</strong> on the staff profile can show a
+different number, because time off lowers it there.</p>
+<h2 id="n204402-how-a-teacher-clocks-in-to-a-specific-room-that-changes-each-day">How a teacher clocks in to a specific room that changes each day</h2>
+<p>A teacher who works in another room each day chooses the room at the check-in. An admin allows it once:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Switch <strong>Disable room change</strong> off, under <strong>Enable/Disable Access</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>From then on, <strong>Check-In</strong> for staff in the staff app has the field <strong>Room</strong>. Choose the room of the day in it, and tap <strong>Done</strong>. Read the room before you tap <strong>Done</strong>, because the field can open with another room than the teacher's own. A teacher who changes rooms during the day is not checked out: select her on <strong>Checked-In</strong> in the staff app, tap <strong>Move</strong> and choose the next <strong>Room</strong>. The ratio then counts her in the right room, and her hours go on.</p>
+<h2 id="n204402-how-to-correct-the-room-when-a-teacher-clocked-in-to-the-wrong-room">How to correct the room when a teacher clocked in to the wrong room</h2>
+<p>The room of a saved staff check-in can be corrected on the website:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Staff Attendance</strong>.</li>
+<li>Choose the day under <strong>Date</strong>, and set <strong>Rooms</strong> to <strong>All Rooms</strong>.</li>
+<li>Click the three-dot menu (⋮) in the teacher's row, and click <strong>Edit</strong>.</li>
+<li>Click the pencil icon (✎) next to the room, and choose the right room.</li>
+<li>Click <strong>Save</strong>. "Attendance updated successfully" shows.</li>
+</ol>
+<p>The time stays as it is, and there is one record. The pencil next to the room shows only while <strong>Disable room change</strong> is switched off on <strong>Attendance</strong> in <strong>Settings</strong>. When the switch is on, a deleted and repeated check-in puts the teacher in her own room again. So switch it off first if the right room is another one.</p>
+<h2 id="n204402-how-to-reset-the-kiosk-pin-of-an-employee">How to reset the Kiosk PIN of an employee</h2>
+<p>An employee sets a new Kiosk PIN in the staff app: tap <strong>More</strong>, tap your name, tap <strong>Personal Profile</strong> and tap <strong>Reset PIN</strong> under <strong>Kiosk PIN</strong>. An admin can't press <strong>Reset PIN</strong> for a colleague, and can look up the PIN:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on).</li>
+<li>Click <strong>Staff</strong>.</li>
+<li>Click the name of the employee.</li>
+<li>Read <strong>Kiosk Code</strong>. It is the employee's PIN.</li>
+</ol>
+<p><strong>Regenerate</strong> next to <strong>Kiosk Code</strong> shows only while <strong>Allow Parents, Authorized Pickups, &amp; Staff to manage individual Kiosk PINs</strong> is switched off on <strong>Attendance</strong> in <strong>Settings</strong>. It makes a new code at once after "Regenerate kiosk code?", and the employee's old code, Room Mode PIN and ID card stop working.</p>
+<h2
+id="questions-about-staff-attendance-this-article-does-not-answer">Questions
+about staff attendance this article does not answer</h2>
+<ul>
+<li>How staff check in from their phone, with a QR code or at a kiosk.
+See "Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs)".</li>
+</ul>
+</body>
+</html>

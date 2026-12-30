@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: set up and use the kiosk and shared tablets, and fix a kiosk that is stuck</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="x9-attendance-set-up-and-use-the-kiosk-and-shared-tablets-and-fix-a-kiosk-that-is-stuck">Attendance: set up and use the kiosk and shared tablets, and fix a kiosk that is stuck</h1>
+<p>Region: US<br />
+App version: web 7.3.20, Illumine School staff app<br />
+Verified: 2026-12-23<br />
+Owns: kiosk mode on a tablet, the codes and PINs people type, Room Mode and Room Focus on a shared tablet, and what to do when the kiosk is stuck<br />
+See also: Attendance: take attendance in the staff app (children, staff, rooms, moves and staff PINs); Attendance: a parent or pickup person can't check a child in or out with their code (Kiosk PIN, siblings and Allow child pickup); Attendance: settings that change how attendance works</p>
+<p>Use this article to set up a tablet where parents, pickup people and staff check in with a PIN, to share one classroom tablet between teachers, and to get a kiosk working again that is stuck. It is for school staff in the US region.</p>
+<h2 id="x9-customer-questions-about-the-kiosk-and-shared-tablets">Customer questions about the kiosk and shared tablets</h2>
+<p>School staff ask these questions about the kiosk and shared tablets:</p>
+<ul>
+<li>"How do we turn an iPad into the check-in kiosk?"</li>
+<li>"The 4-digit check-in only loads and doesn't go through."</li>
+<li>"After people press Done, the screen doesn't go back to the start."</li>
+<li>"What is the code to open the kiosk?"</li>
+<li>"Several teachers share one tablet. How do we know who posted?"</li>
+</ul>
+<h2 id="x9-short-answer-about-the-kiosk-and-shared-tablets">Short answer about the kiosk and shared tablets</h2>
+<p>The kiosk runs in the Illumine School staff app on a tablet: tap <strong>More</strong>, tap <strong>Kiosk</strong>, and type the <strong>Kiosk Code</strong> of the school. Parents, pickup people and staff then check in with their own 4-digit PIN. (When individual PINs are switched off, families type the child's code instead.) When the kiosk loads without end or stays on the last page after <strong>Done</strong>, close the app fully, update it, and open <strong>Kiosk</strong> again. <strong>Room Mode</strong> is something else: several teachers share one classroom tablet, and each switches it to their own profile.</p>
+<h2 id="x9-who-can-use-the-kiosk-and-where">Who can use the kiosk and where</h2>
+<ul>
+<li><strong>To open the kiosk:</strong> a staff member who is signed in to the staff app and knows the school's <strong>Kiosk Code</strong>.</li>
+<li><strong>To check in at the kiosk:</strong> parents and pickup people with a Kiosk PIN, and staff with their own PIN. No role permission is needed for it.</li>
+<li><strong>To use Room Mode:</strong> staff whose role has <strong>Enable room mode</strong>.</li>
+<li><strong>Does not apply to:</strong> the website, which has no kiosk page. The settings for the kiosk are there, on <strong>Attendance</strong> in <strong>Settings</strong>.</li>
+</ul>
+<h2 id="x9-how-the-kiosk-works">How the kiosk works</h2>
+<p>A kiosk is a tablet at the entrance that shows only the check-in. It opens with a code, so that staff decide when the tablet is a kiosk. The two codes to keep apart have 4 digits each. The <strong>Kiosk Code</strong> of the school opens the kiosk, and only staff should know it. The <strong>Kiosk PIN</strong> belongs to one person, and it says who is checking in.</p>
+<h2 id="x9-how-a-checkin-at-the-kiosk-works-from-start-to-finish">How a check-in at the kiosk works from start to finish</h2>
+<p>A check-in at the kiosk always follows this chain:</p>
+<ol type="1">
+<li><strong>Staff open the kiosk once.</strong> They type the school's <strong>Kiosk Code</strong> in the staff app on the tablet.</li>
+<li><strong>A parent, pickup person or staff member types their own PIN.</strong> Illumine finds the person and the children the person may collect.</li>
+<li><strong>The person chooses the child and Check In or Check Out,</strong> and fills in the form, the signature or the temperature when the school asks for them.</li>
+<li><strong>The person taps Done.</strong> The time is on <strong>Student Attendance</strong> or <strong>Staff Attendance</strong> on the website at once.</li>
+<li><strong>The kiosk goes back to the start for the next person.</strong> When it does not, the app needs to be closed and opened again. The check-in before it is saved.</li>
+</ol>
+<h2 id="n21-key-in-the-time-when-signing-in">Do staff have to type the time when they sign in?</h2>
+<p>It depends on where the staff member signs in:</p>
+<ul>
+<li><strong>At the kiosk:</strong> the person types the PIN and chooses <strong>Check In</strong> or <strong>Check Out</strong>. The time can be changed there before the check-in, unless <strong>Disable time in kiosk</strong> is on. With the switch on, nobody can change the time at the kiosk. The switch is in <strong>Kiosk Mode</strong> on the page <strong>Attendance</strong> in <strong>Settings</strong>.</li>
+<li><strong>On the website:</strong> someone with the permission <strong>Record staff attendance</strong> clicks <strong>Check In</strong> on the staff member's row and sets the time in <strong>Record Attendance</strong>. So the time there is chosen by hand.</li>
+</ul>
+<p>If staff should not choose their own time, switch <strong>Disable time in kiosk</strong> on, and take the ticks <strong>Record staff attendance</strong> and <strong>Update staff attendance</strong> away from their role on <strong>Access Control</strong> in <strong>Settings</strong>. The column <strong>By</strong> on <strong>Staff Attendance</strong> shows who saved a time.</p>
+<h2 id="x9-how-schools-describe-kiosk-problems-and-what-each-one-means">How schools describe kiosk problems, and what each one means</h2>
+<p>Schools use their own words for the kiosk:</p>
+<ul>
+<li><strong>"It only shows loading":</strong> the tablet has no good internet connection, or the app is stuck or old. Follow "The kiosk loads without end, or stays on the page after Done".</li>
+<li><strong>"If I press Done again, it signs me in and out":</strong> the page did not go back to the start, and each tap is a new check-in or check-out. Tap <strong>Done</strong> once, and correct the extra records on the website.</li>
+<li><strong>"The PIN is wrong":</strong> the person typed the school's <strong>Kiosk Code</strong>, a child's code or an old PIN. Read the person's PIN on the <strong>Parents</strong> or <strong>Additional Authorized Pickup</strong> card on the child's <strong>Profile</strong> tab and tell it to them.</li>
+<li><strong>"What is the kiosk password?":</strong> the <strong>Kiosk Code</strong> on <strong>Attendance</strong> in <strong>Settings</strong>. It is not the password of the app.</li>
+<li><strong>"The posts are all under one teacher's name":</strong> the shared tablet stayed on her profile. Use <strong>Room Mode</strong> before posting.</li>
+</ul>
+<h2 id="x9-how-the-kiosk-connects-to-other-parts-of-illumine">How the kiosk connects to other parts of Illumine</h2>
+<p>These rules show how the kiosk works with other features:</p>
+<ul>
+<li><strong>Depends on the attendance settings:</strong> the <strong>Kiosk Code</strong>, individual PINs, photo, signature, temperature and forms are all set on <strong>Attendance</strong> in <strong>Settings</strong>.</li>
+<li><strong>Depends on the child's profile:</strong> a parent with <strong>Allow child pickup</strong> set to no has no PIN for this child, and a pickup person has to be under <strong>Additional Authorized Pickup</strong>.</li>
+<li><strong>Controls attendance and hours:</strong> a kiosk check-in counts like one made by staff, for the attendance reports and for <strong>Time Tracking</strong>.</li>
+<li><strong>Where the line is:</strong> the kiosk is for checking in and out, and <strong>Room Mode</strong> is for teachers who work on one tablet.</li>
+</ul>
+<h2 id="x9-how-to-set-up-a-tablet-as-a-kiosk">How to set up a tablet as a kiosk</h2>
+<p>To set up a tablet as a kiosk, first choose the settings on the website:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>, and find <strong>Kiosk Mode</strong>.</li>
+<li>Switch <strong>Enable Kiosk Password</strong> on, and type a <strong>Kiosk Code</strong> with 4 digits. This code is the kiosk password. Change the code if it is still 0000, because it is the one a new school starts with.</li>
+<li>Switch <strong>Allow Parents, Authorized Pickups, &amp; Staff to manage individual Kiosk PINs</strong> on, so that each person has their own PIN. Tell families and staff before you change this switch on a kiosk that is in use, because the codes they use now stop working.</li>
+<li>Switch <strong>Disable time in kiosk</strong> on if people should not change the time of their check-in. Leave it off when staff clock in at the kiosk too, so that they can set the right time.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>Then open the kiosk on the tablet:</p>
+<ol type="1">
+<li>Install the Illumine School app on the tablet and sign in with a staff account.</li>
+<li>Tap <strong>More</strong>.</li>
+<li>Tap <strong>Kiosk</strong>. The page <strong>Open Kiosk Mode</strong> opens.</li>
+<li>Type the <strong>Kiosk Code</strong> and tap <strong>Enter</strong>.</li>
+</ol>
+<p>Leave the tablet on this page at the entrance, connected to Wi-Fi and to power.</p>
+<h2 id="x9-the-kiosk-loads-without-end-or-stays-on-the-page-after-done">The kiosk loads without end, or stays on the page after Done</h2>
+<p>When the 4-digit check-in only shows loading, or the kiosk does not go back to the start after <strong>Done</strong>, go through these steps in this order. Try the kiosk again after each step:</p>
+<ol type="1">
+<li>Check the internet on the tablet: open any web page. A weak Wi-Fi at the entrance can make the check-in load without end.</li>
+<li>Close the Illumine School app fully. On an iPad, swipe the app up and away in the list of open apps.</li>
+<li>Look for an update of the app in the App Store or Google Play, or in the app under <strong>More</strong>, <strong>Support</strong> and <strong>Update App</strong>. Install it.</li>
+<li>Open the app, tap <strong>More</strong>, tap <strong>Kiosk</strong>, and type the <strong>Kiosk Code</strong>.</li>
+<li>If it is still stuck, sign out of the app and sign in again. Check in the settings of the tablet that the app may use the camera and the location.</li>
+<li>Restart the tablet.</li>
+<li>Try the PIN of a second person. When only one PIN fails, the problem is that person's PIN, and "Attendance: a parent or pickup person can't check a child in or out with their code (Kiosk PIN, siblings and Allow child pickup)" explains it.</li>
+</ol>
+<p>While the kiosk is not working, families can scan the <strong>Attendance QR</strong> with the parent app, or staff check the children in with the staff app or on <strong>Student Attendance</strong> on the website.</p>
+<p>When all steps are done and the kiosk still loads, the Illumine support team can check it and needs the model of the tablet, the version of the app, the time it happened and a photo of the screen.</p>
+<h2 id="x9-how-to-correct-extra-checkins-after-somebody-pressed-done-several-times">How to correct extra check-ins after somebody pressed Done several times</h2>
+<p>Each extra tap on <strong>Done</strong> can add a check-in or a check-out. To clean the record:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> on the website, and click <strong>Student Attendance</strong> or <strong>Staff Attendance</strong>.</li>
+<li>Choose the day, and find the person.</li>
+<li>Click the three-dot menu (⋮) in the row and click <strong>Edit</strong>. Each check-in of the day is one line.</li>
+<li>Click the trash icon on the lines that are wrong, and keep the right one. Correct its time with the pencil icon (✎) if needed.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<h2 id="n49-switch-school-in-the-staff-app">How to switch the staff app on a tablet or phone to another school or center</h2>
+<p>A staff member who works at more than one school or center can change the center in the staff app without signing out:</p>
+<ol>
+<li>Tap <strong>Home</strong>.</li>
+<li>Tap the school name (▾) at the top left. <strong>Select Account</strong> opens. It lists every school and center where you are a staff member. With many centers, type a part of the name in <strong>Search across campuses</strong>.</li>
+<li>Tap the center. The whole app now shows that center: its children, staff, posts and settings.</li>
+</ol>
+<p>When the other school is not in <strong>Select Account</strong>, the profile that is open on the tablet works at one center only. There are two reasons:</p>
+<ul>
+<li><strong>The tablet is on a colleague's profile (Room Mode).</strong> A shared tablet in <strong>Room Mode</strong> works under the staff member who tapped their name last. Tap <strong>More</strong>, tap <strong>Room Mode</strong> and tap your own name, and then switch the school on <strong>Home</strong>. If <strong>Room Mode</strong> can't bring you to your own profile, tap <strong>Logout</strong> at the bottom of <strong>Select Account</strong> or of <strong>More</strong>, and sign in with your own email and password.</li>
+<li><strong>You were not added to the other center.</strong> An admin does it on the website: go to <strong>Center Management</strong>, click <strong>Staff</strong>, click your name, click <strong>Actions</strong> and then <strong>Assign Centers</strong>.</li>
+</ul>
+<p>Kiosk mode is not the same as <strong>Room Mode</strong>: it turns the tablet into the check-in point for families. On the website, click the center name in the bar at the top of the page to change the center.</p>
+<h2 id="x9-how-several-teachers-share-one-classroom-tablet-room-mode">How several teachers share one classroom tablet (Room Mode)</h2>
+<p><strong>Room Mode</strong> keeps one tablet signed in for a classroom, and each teacher switches it to their own profile before posting or taking attendance:</p>
+<ol type="1">
+<li>Open the Illumine School app on the tablet and tap <strong>More</strong>.</li>
+<li>Tap <strong>Room Mode</strong>. The page lists the staff of the center with their roles.</li>
+<li>Tap your name. The tablet now works under your profile, so your name is on what you record.</li>
+</ol>
+<p>Three switches on <strong>Attendance</strong> in <strong>Settings</strong> on the website change <strong>Room Mode</strong>:</p>
+<ul>
+<li><strong>Enable Room Mode PIN:</strong> each teacher types their own Kiosk PIN after tapping the name. Without a PIN or a password, everybody who has the tablet can switch to every profile.</li>
+<li><strong>Enable Room Mode Password:</strong> one shared password for all.</li>
+<li><strong>Enable Room Focus:</strong> the tablet shows the list of one room, for a tablet that stays in one classroom. <strong>Switch Here</strong> changes to another room.</li>
+</ul>
+<p>The page <strong>Room Mode</strong> shows "Enable Room Mode PIN for added security when switching profiles." while the PIN is off. The same three switches are in the app under <strong>More</strong> and <strong>School Settings</strong>.</p>
+<h2 id="x9-which-code-is-which">Which code is which</h2>
+<p>This table shows the 4-digit codes and where each one is used:</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Who has it</th>
+<th>What it is for</th>
+<th>Where it is changed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Kiosk Code</strong> of the school</td>
+<td>Staff who open the kiosk</td>
+<td>Opens the kiosk on the tablet</td>
+<td><strong>Attendance</strong> in <strong>Settings</strong> on the website</td>
+</tr>
+<tr class="even">
+<td><strong>Kiosk PIN</strong> of a parent or pickup person</td>
+<td>One person</td>
+<td>Checks their own child in and out</td>
+<td>On the child's <strong>Profile</strong> tab, or by the parent in the parent app</td>
+</tr>
+<tr class="odd">
+<td><strong>Kiosk PIN</strong> of a staff member, called <strong>Kiosk Code</strong> on the website</td>
+<td>One staff member</td>
+<td>Clocks in at the kiosk, and Room Mode when its PIN is on</td>
+<td>In the staff app on the person's own <strong>Personal Profile</strong>, with <strong>Reset PIN</strong>. When individual PINs are off: <strong>Regenerate</strong> on the staff profile on the website</td>
+</tr>
+<tr class="even">
+<td><strong>Kiosk Code</strong> of a child</td>
+<td>The family of the child</td>
+<td>Used only when individual PINs are off</td>
+<td><strong>Regenerate</strong> on the child's profile</td>
+</tr>
+</tbody>
+</table>
+<h2 id="x9-kiosk-limits-and-workarounds">Kiosk limits and workarounds</h2>
+<ul>
+<li>Keep the <strong>Attendance QR</strong> on paper at the door as a second way to check in, for a day when the tablet does not work.</li>
+<li>When the switch for individual PINs is changed, the codes of the other way stop working. Tell families and staff before you change it.</li>
+<li>The kiosk does not have a list of all children for staff. Staff use <strong>Attendance</strong> in the staff app for that.</li>
+</ul>
+<h2 id="x9-questions-about-the-kiosk-this-article-does-not-answer">Questions about the kiosk this article does not answer</h2>
+<ul>
+<li>Which tablets are sold for this use? The kiosk runs on a tablet that can install the Illumine School app.</li>
+</ul>
+</body>
+</html>

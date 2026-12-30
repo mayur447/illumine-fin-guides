@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: how tours and inquiries work together</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a18-tour-management-how-tours-and-inquiries-work-together">Tour Management: how tours and inquiries work together</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-29<br />
+Owns: The inquiry a booking creates, booking from an inquiry, and Inquiry Status Automation with each starting stage<br />
+See also: Tour Management: what each tour action changes and where; Tour Management: choose who runs tours and who is told; Tour Management: book a tour for a family</p>
+<p>Use this article to understand which inquiry a tour creates, to book a tour from an inquiry, and to make inquiry stages follow the tour by themselves. It is for US school staff who handle admissions.</p>
+<h2 id="a18-customer-questions-about-tours-and-inquiries">Customer questions about tours and inquiries</h2>
+<p>School staff ask these questions about tours and inquiries:</p>
+<ul>
+<li>"Does a tour create an inquiry?"</li>
+<li>"The tour is completed but the inquiry still says No Show."</li>
+<li>"How do I make the inquiry move to Toured by itself?"</li>
+<li>"Why do I have two inquiries for the same family?"</li>
+<li>"The tour is linked to the wrong inquiry."</li>
+<li>"How do I enroll a child after the tour?"</li>
+<li>"How do I charge the application fee after a tour?"</li>
+<li>"How do I stop conferences from creating inquiries?"</li>
+</ul>
+<h2 id="a18-short-answer-about-tours-and-inquiries">Short answer about tours and inquiries</h2>
+<p>A tour booked by a new family creates an inquiry with the source <strong>Tour</strong>, when <strong>Create an inquiry every time a tour is booked</strong> is ticked on the calendar. <strong>Inquiry Status Automation</strong> then moves the inquiry when the tour is booked, completed, missed or canceled. It moves an inquiry forward only from certain stages: completing a tour moves the inquiry to Toured only if the inquiry is still in Tour Scheduled.</p>
+<h2 id="a18-who-can-use-tours-with-inquiries-and-where">Who can use tours with inquiries and where</h2>
+<ul>
+<li><strong>Applies to:</strong> <strong>Inquiry Status Automation</strong> needs <strong>Edit appointment calendar</strong>. Opening an inquiry needs the inquiry permissions of the role. Both are on the website, in the US region.</li>
+<li><strong>Does not apply to:</strong> enrolled children. A tour booked as <strong>Existing student</strong> creates no inquiry.</li>
+</ul>
+<h2 id="a18-how-a-tour-creates-an-inquiry">How a tour creates an inquiry</h2>
+<p>A tour creates an inquiry in these cases. The table below shows each way of booking.</p>
+<table>
+
+
+
+
+<thead>
+<tr class="header">
+<th>How the tour was booked</th>
+<th>Is an inquiry created?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Family on the booking page, inquiry box ticked on the calendar</td>
+<td>Yes, a new one for each booking</td>
+</tr>
+<tr class="even">
+<td>Family on the booking page, inquiry box unticked</td>
+<td>No. The tour offers <strong>Create inquiry</strong> later</td>
+</tr>
+<tr class="odd">
+<td>Staff with <strong>New inquiry</strong></td>
+<td>Yes, even when the calendar's box is unticked</td>
+</tr>
+<tr class="even">
+<td>Staff with <strong>Existing student</strong></td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>Family of an enrolled child on the booking page</td>
+<td>Yes, when the box is ticked. The booking is not connected to the child's profile, even with the same names and email</td>
+</tr>
+<tr class="even">
+<td>Staff with the <strong>Tour</strong> button on an inquiry</td>
+<td>No new one. The tour belongs to that inquiry</td>
+</tr>
+<tr class="odd">
+<td>Family through an inquiry form with a calendar inside</td>
+<td>Yes, one from the form</td>
+</tr>
+</tbody>
+</table>
+<p>An inquiry from the booking page or from staff has the source <strong>Tour</strong> and the calendar's name as its sub-source, and it starts in the calendar's <strong>Default inquiry status</strong>. An inquiry from an inquiry form follows the form's own settings.</p>
+<p>For conferences with enrolled families, book the visits yourself with <strong>Existing student</strong>, or share the link of a calendar whose inquiry box is unticked.</p>
+<h2 id="a18-how-the-link-between-tours-and-inquiries-works-from-start-to-finish">How the link between tours and inquiries works from start to finish</h2>
+<p>Tours and inquiries always follow this chain:</p>
+<ol type="1">
+<li><strong>A family books,</strong> and the inquiry is created in the default stage, such as Tour Scheduled.</li>
+<li><strong>The inquiry shows the tour.</strong> Its activity list says "The appointment is scheduled for [date] on [time]", and the inquiries list shows <strong>Upcoming Tour Date</strong>.</li>
+<li><strong>The tour changes status.</strong> If the automation is on and the inquiry is in a stage it can move from, the stage changes and the activity list says so.</li>
+<li><strong>If the inquiry is in another stage, nothing moves.</strong> The tour is still completed or canceled correctly; only the inquiry waits for a person.</li>
+<li><strong>The admission goes on from the inquiry.</strong> Creating the student, sending an application and collecting a fee are done there, because a tour does none of these by itself.</li>
+</ol>
+<h2 id="a18-how-to-turn-on-inquiry-status-automation">How to turn on Inquiry Status Automation</h2>
+<p>Turn on Inquiry Status Automation on its own page.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the three-dot menu (⋮) next to <strong>Add Appointment</strong>.</li>
+<li>Click <strong>Inquiry Status Automation</strong>.</li>
+<li>Switch on <strong>Enable automatic status updates</strong>.</li>
+<li>Switch on each event you want and choose its stage.</li>
+<li>Click <strong>Save</strong>. The message "Settings saved" appears.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/33-inquiry-status-automation.png" alt="Sync Tour Status to Inquiry Status page with four events and their stages" /></p>
+<p>Screenshot: This shows the <strong>Sync Tour Status to Inquiry Status</strong> page, reached by clicking <strong>Inquiry Status Automation</strong>.</p>
+<ul>
+<li><strong>Enable automatic status updates</strong> turns the whole automation on or off.</li>
+<li>Example: in this picture each event is on; your own page shows your settings.</li>
+<li><strong>Tour scheduled</strong>, <strong>Tour completed</strong>, <strong>No show</strong> and <strong>Tour canceled</strong> are the four events. Each has its own switch. <strong>Tour canceled</strong> starts switched off, so turn it on if canceled tours should move the inquiry.</li>
+<li><strong>The list under each event</strong> is the stage the inquiry goes to. The stages are your school's own inquiry stages.</li>
+<li><strong>Manage inquiry status</strong> opens the page where stages are added or renamed.</li>
+<li><strong>Save</strong> is needed after each change.</li>
+</ul>
+<h2 id="a18-which-inquiry-stages-the-automation-can-move">Which inquiry stages the automation can move</h2>
+<p>The automation moves an inquiry only from some stages. The table below uses the default stage names; a school that renamed its stages sees its own names.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>What happens to the tour</th>
+<th>Stage the inquiry is in</th>
+<th>What the automation does</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Booked or rescheduled</td>
+<td>An early stage, such as Application Received</td>
+<td>Moves it to Tour Scheduled</td>
+</tr>
+<tr class="even">
+<td>Booked or rescheduled</td>
+<td>Toured, Tour No Show or Tour Cancelled</td>
+<td>Nothing. The stage stays</td>
+</tr>
+<tr class="odd">
+<td>Marked completed</td>
+<td>Tour Scheduled</td>
+<td>Moves it to Toured</td>
+</tr>
+<tr class="even">
+<td>Marked completed</td>
+<td>Tour No Show or Tour Cancelled</td>
+<td>Nothing. The stage stays</td>
+</tr>
+<tr class="odd">
+<td>Marked No Show</td>
+<td>Tour Scheduled or Toured</td>
+<td>Moves it to Tour No Show</td>
+</tr>
+<tr class="even">
+<td>Canceled</td>
+<td>Tour Scheduled, Toured or Tour No Show</td>
+<td>Moves it to Tour Cancelled</td>
+</tr>
+</tbody>
+</table>
+<p>So a family that missed one tour, booked again and came is not moved to Toured. Set their stage to Tour Scheduled by hand before you click <strong>Mark completed</strong>, or set it to Toured by hand afterwards.</p>
+<p>Canceling a tour that was already completed also moves the inquiry, from Toured to Tour Cancelled. Leave completed tours as they are.</p>
+<h2 id="a18-how-to-correct-an-inquiry-stage-after-a-tour">How to correct an inquiry stage after a tour</h2>
+<p>Correct an inquiry stage from the inquiry.</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu and click the tour.</li>
+<li>Click <strong>View Inquiry</strong>.</li>
+<li>Click the stage under the child's name.</li>
+<li>Choose the right stage.</li>
+</ol>
+<h2 id="a18-how-to-stop-conferences-and-other-visits-from-creating-inquiries">How to stop conferences and other visits from creating inquiries</h2>
+<p>To stop conferences, open days or other visits from creating inquiries, switch off the inquiry box on the tour calendar that is used for them:</p>
+<ol type="1">
+<li>Go to <strong>Tour Management</strong> in the left menu.</li>
+<li>Click the <strong>Calendars</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the calendar and click <strong>Edit</strong>.</li>
+<li>Go to <strong>Staff</strong>.</li>
+<li>Untick <strong>Create an inquiry every time a tour is booked</strong>.</li>
+<li>Click <strong>Save Calendar</strong>. The message "Calendar saved successfully" appears.</li>
+</ol>
+<ul>
+<li><strong>The box counts for one calendar only.</strong> New bookings on this calendar make no inquiry, and bookings on your other calendars still do.</li>
+<li><strong>Keep conferences and tours apart.</strong> If conferences and real tours share one calendar, make a second calendar for conferences first. Otherwise new families who book a tour are missing in your inquiries.</li>
+<li><strong>Inquiries that conferences made before stay in the list.</strong> Archive them in <strong>Inquiries</strong>, so that they do not count as new families.</li>
+</ul>
+<h2 id="a18-how-to-book-a-tour-from-an-inquiry">How to book a tour from an inquiry</h2>
+<p>Book a tour from an inquiry with the <strong>Tour</strong> button, so the family keeps one inquiry.</p>
+<ol type="1">
+<li>Go to <strong>Inquiries</strong> in the left menu.</li>
+<li>Click <strong>Inquiries</strong>.</li>
+<li>Click the family's inquiry.</li>
+<li>Click <strong>Tour</strong>.</li>
+<li>Choose the calendar, date and time. For a time that isn't offered, tick <strong>Book a time outside the available slots</strong> and type it.</li>
+<li>Click <strong>Book Appointment</strong>.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/tour-management/screenshots/34-inquiry-with-tour-activity.png" alt="Inquiry page with stage, Tour button and an appointment in the activity list" /></p>
+<p>Screenshot: This shows an inquiry that came from a tour, reached by clicking <strong>View Inquiry</strong> on the tour.</p>
+<ul>
+<li><strong>The stage under the child's name</strong> is where the inquiry stands. Click it to change it by hand.</li>
+<li><strong>Call</strong>, <strong>Email</strong> and <strong>SMS</strong> contact the family.</li>
+<li><strong>Tour</strong> opens the <strong>New Appointment</strong> panel with this family filled in. The parent's and child's names can't be changed there.</li>
+<li><strong>Create Student</strong> starts the enrollment of the child.</li>
+<li><strong>Activity</strong> lists what happened. <strong>Appointment</strong> shows the booked tour with its date and who booked it. It is listed under <strong>Completed Activities</strong> because the booking was logged; it does not mean the visit is over.</li>
+<li><strong>Log Activity</strong> writes down a call, visit or note by hand.</li>
+<li><strong>The label with the weather or snowflake picture</strong>, such as Cold, is Illumine's rating of how interested the family is. It is not the tour status.</li>
+<li><strong>The trash icon</strong> next to <strong>Details</strong> deletes the inquiry after the question "You are about to delete the inquiry".</li>
+<li>Example: this inquiry belongs to a sample family; each school sees its own families.</li>
+</ul>
+<h2 id="a18-how-schools-describe-problems-with-tours-and-inquiries-and-what-each-one-means">How schools describe problems with tours and inquiries, and what each one means</h2>
+<p>Schools use their own words for problems with tours and inquiries:</p>
+<ul>
+<li><strong>"I completed the tour but the inquiry says No Show":</strong> the automation does not move an inquiry from Tour No Show to Toured. Set the stage by hand.</li>
+<li><strong>"She came to her second visit and nothing changed":</strong> the inquiry was already in a later stage. Set it by hand.</li>
+<li><strong>"I have the same family twice":</strong> the family booked twice, or staff booked with <strong>New inquiry</strong> although an inquiry existed. Use the <strong>Tour</strong> button next time. To remove the extra inquiry, open it, click the trash icon next to <strong>Details</strong> and confirm. Its tour stays on <strong>Appointments</strong>.</li>
+<li><strong>"Two sisters came up as two inquiries":</strong> each booked child gets an own inquiry.</li>
+<li><strong>"The tour is connected to another inquiry":</strong> a tour keeps the inquiry it was booked with. Cancel it without an email and book it again with the <strong>Tour</strong> button on the right inquiry.</li>
+<li><strong>"The tour has no inquiry":</strong> the calendar's inquiry box is unticked. Open the tour and click <strong>Create inquiry</strong>.</li>
+<li><strong>"They loved it. How do I enroll the child?":</strong> open the inquiry and click <strong>Create Student</strong>.</li>
+<li><strong>"I deleted the inquiry but the tour is still there":</strong> deleting an inquiry does not cancel its tour. The tour shows <strong>Create inquiry</strong> again, and the family still comes. Cancel the tour too, if it should go.</li>
+<li><strong>"How do I take the application fee?":</strong> the fee is collected from the inquiry, with an invoice or a form that has a payment, not from the tour.</li>
+</ul>
+<h2 id="a18-how-the-link-between-tours-and-inquiries-connects-to-other-parts-of-illumine">How the link between tours and inquiries connects to other parts of Illumine</h2>
+<p>These rules show how tours and inquiries work with other features:</p>
+<ul>
+<li><strong>Depends on the calendar:</strong> the inquiry box and default status in the calendar's <strong>Staff</strong> section decide if and where a tour's inquiry starts.</li>
+<li><strong>Uses the inquiry stages:</strong> the automation offers the stages from the <strong>Setup</strong> page under <strong>Inquiries</strong>, so a new stage has to be added there first.</li>
+<li><strong>Feeds inquiry reports:</strong> the reports about stages and sources count inquiries that came from tours, because the source is <strong>Tour</strong>.</li>
+<li><strong>Starts inquiry emails:</strong> an inquiry created by a tour can start the automatic emails that belong to inquiries.</li>
+<li><strong>Where the line is:</strong> the tour records the visit, and the inquiry records the admission; closing one does not close the other.</li>
+<li><strong>Does not enroll the child:</strong> a completed tour doesn't enroll the child in a program. Staff create the student from the inquiry, enroll the child, and then invite the parents to the parent app.</li>
+<li><strong>Read more:</strong> "Inquiries: How do I change an inquiry's stage or mark it as lost?" explains how staff change the stage by hand.</li>
+<li><strong>Read more:</strong> "Inquiries: How do I make an inquiry form, put it on our website and find what families sent?" explains how a tour booking works inside an inquiry form.</li>
+</ul>
+<h2 id="a18-tour-and-inquiry-settings-what-the-school-chooses-and-what-is-fixed">Tour and inquiry settings: what the school chooses and what is fixed</h2>
+<p>The table below shows the settings that link tours and inquiries.</p>
+<table>
+
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Setting</th>
+<th>Default</th>
+<th>What it changes</th>
+<th>Can the school change it?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Create an inquiry per booking</td>
+<td>On</td>
+<td>Whether a booking makes an inquiry</td>
+<td>Yes, per calendar</td>
+</tr>
+<tr class="even">
+<td>Default inquiry status</td>
+<td>Tour Scheduled</td>
+<td>First stage</td>
+<td>Yes, per calendar</td>
+</tr>
+<tr class="odd">
+<td>Enable automatic status updates</td>
+<td>Set per center</td>
+<td>Whether the automation runs</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Stage for each tour event</td>
+<td>Tour Scheduled, Toured, Tour No Show, Tour Cancelled</td>
+<td>Where the inquiry goes</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>Tour canceled event</td>
+<td>Off</td>
+<td>Whether a cancellation moves the inquiry</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>Stages the automation can move from</td>
+<td>Fixed by Illumine</td>
+<td>When it acts</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a18-tour-and-inquiry-limits-and-workarounds">Tour and inquiry limits and workarounds</h2>
+<p>Tours and inquiries have these limits:</p>
+<ul>
+<li>A tour can't be moved to another inquiry.</li>
+<li>The automation settings apply to the whole center, not to one calendar.</li>
+<li>Changing the inquiry's stage by hand does not change the tour.</li>
+</ul>
+<h2 id="a18-when-tours-and-inquiries-dont-work-as-expected">When tours and inquiries don't work as expected</h2>
+<h3 id="a18-completed-tours-dont-move-the-inquiry-to-toured">Completed tours don't move the inquiry to Toured</h3>
+<p>Completed tours don't move the inquiry to Toured when the automation or its <strong>Tour completed</strong> switch is off, or when the inquiry is not in Tour Scheduled. Go to <strong>Tour Management</strong>, click the three-dot menu (⋮) next to <strong>Add Appointment</strong>, click <strong>Inquiry Status Automation</strong>, check both switches and click <strong>Save</strong>. Then set the stage of the inquiries that were missed by hand, because the automation does not go back over old tours.</p>
+<h2 id="a18-questions-about-tours-and-inquiries-this-article-does-not-answer">Questions about tours and inquiries this article does not answer</h2>
+<ul>
+<li>How are two inquiries of the same family merged? There is no merge. Keep one inquiry and archive the other, as "Inquiries: How do I archive, delete, transfer, import or export inquiries?" explains.</li>
+<li>How is an inquiry turned into an enrolled student, step by step? "Inquiries: How do I admit a child and create the student?" has the steps.</li>
+</ul>
+</body>
+</html>

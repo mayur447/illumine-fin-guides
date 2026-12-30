@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Forms: How do I make a question appear only for some answers, or fill in the child's profile?</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="logic-sync">Forms: How do I make a question appear only for some answers, or fill in the child's profile?</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-29</p>
+<p>Owns: conditional questions, auto-fill, System Fields, Sync Field, emergency contacts and authorized pickups in a form</p>
+<p>See also: Forms: How do I create a form and add questions?; Forms: How do I check, approve or send back a form that a family filled in?</p>
+<p>Use this article to show a question only when it is needed, and to let the answers of a form update the child's profile. It is for school staff in the US who build forms on the Illumine website.</p>
+<h2>Customer questions about conditional questions and syncing</h2>
+<p>School staff ask these questions about conditional questions and syncing:</p>
+<ul>
+<li>Can a question appear based on an answer?</li>
+<li>How do I hide a question?</li>
+<li>Will the answers go to the child's profile?</li>
+<li>Can parents add emergency contacts and pickups in a form?</li>
+<li>Why is the child's name not filled in?</li>
+<li>We changed the question. Does it still sync?</li>
+<li>Can the LIC 700 fill in the emergency contacts?</li>
+</ul>
+<h2>Short answer about conditional questions and syncing</h2>
+<p>To show a question only for a certain answer, click the first question, click <strong>+ Add Conditional Fields</strong>, choose the answer and choose the question to show. To fill in the child's profile, use a question from <strong>System Field</strong>, or click the link icon on your own question and choose the profile field. <strong>The profile changes only after a staff member approves the form and clicks Yes in the sync question.</strong></p>
+<h2>Who can use conditional questions and syncing, and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff whose role has <strong>Add or update student forms</strong> or <strong>Add or update staff forms</strong>, in the form builder on the Illumine website.</li>
+<li><strong>Does not apply to:</strong> <strong>Digital Signature</strong> and <strong>Table</strong>. These questions have no link icon and stay on the form.</li>
+<li><strong>Uploaded files are different:</strong> <strong>File Upload</strong> has no link icon either, but its files are copied to the child's tab <strong>Documents</strong> when you approve the form, leave <strong>Copy files, if any, to the Student profile.</strong> ticked and click <strong>Yes</strong>.</li>
+</ul>
+<h2>How syncing works from start to finish</h2>
+<p>Syncing between a form and a profile always follows this chain:</p>
+<ol>
+<li><strong>The school adds a System Field.</strong> The question is connected to the profile field from the start.</li>
+<li><strong>The family opens the form.</strong> A connected question is already filled in with what the profile has. A normal question with the title "Child's name" stays empty.</li>
+<li><strong>The family changes or completes the answer and submits.</strong> The profile does not change yet.</li>
+<li><strong>A staff member approves the form.</strong> Illumine asks "Do you want to sync form values with entity profile?"</li>
+<li><strong>The staff member clicks Yes.</strong> The answers go to the profile, and the message "Successfully synced!" shows. Allergies, emergency contacts and pickup persons in the profile are replaced by the ones in the form.</li>
+<li><strong>Or the staff member clicks No.</strong> The form stays approved and the profile stays as it was. <strong>Sync Form Fields</strong> in the three-dot menu of the row does it later.</li>
+</ol>
+<h2>How schools describe problems with syncing, and what each one means</h2>
+<p>Schools use their own words for syncing:</p>
+<ul>
+<li><strong>"The answers are not in the profile":</strong> the form is not approved, <strong>No</strong> was clicked, or the question is not connected. Click <strong>Sync Form Fields</strong> in the three-dot menu of the approved row, and check the link icon of the question.</li>
+<li><strong>"The parent has to type the name again":</strong> the question is a normal <strong>Text</strong> question. Use <strong>Name</strong> from <strong>System Field</strong> instead.</li>
+<li><strong>"The shot record is not in the child's file":</strong> the form is not approved, <strong>No</strong> was clicked, or the tick at <strong>Copy files, if any, to the Student profile.</strong> was removed. The file is still in the answers of the form.</li>
+<li><strong>"I want to hide a question for now":</strong> a question can't be hidden from everyone. <strong>Disable</strong> still shows it. Delete the question and add it again later, or show it only for a certain answer.</li>
+<li><strong>"I want to ask about naps only if the answer is yes":</strong> this is a conditional question.</li>
+<li><strong>"The pickup person is not on the pickup list":</strong> the switch <strong>Allow as authorized pickups</strong> is off on the question <strong>Emergency Contact</strong>, or the form is not synced yet.</li>
+<li><strong>"A contact is gone after we approved the form":</strong> the family removed this person in the form, or left the person out. With <strong>Yes</strong>, the list in the form replaces the list in the profile. Add the person again on the profile.</li>
+<li><strong>"I can't link the phone question to our own field":</strong> the field must be a text field that your school added to the profile. Click the link icon of the <strong>Phone Number</strong> question, choose <strong>Student</strong>, <strong>Parent One</strong> or <strong>Parent Two</strong> in <strong>Map</strong>, and choose the field in <strong>Information</strong>. The number is saved in the text field with its country code, for example +12025550144.</li>
+<li><strong>"It may affect user login":</strong> this is the warning in the sync question. A new email address or phone number changes how the parent logs in.</li>
+</ul>
+<h2>How to show a question only for a certain answer</h2>
+<p>You connect two questions with <strong>Add Conditional Fields</strong>:</p>
+<ol>
+<li>Add both questions to the form.</li>
+<li>Click the question that decides, for example "Does your child nap?".</li>
+<li>Click <strong>+ Add Conditional Fields</strong>.</li>
+<li>Click <strong>Add Conditional Fields</strong> in the window.</li>
+<li>Choose <strong>equal to</strong> or <strong>not equal to</strong>, and choose the answer.</li>
+<li>Choose the question to show under <strong>Then show the field</strong>.</li>
+<li>Click <strong>Add</strong>, and then <strong>OK</strong>.</li>
+<li>Click <strong>Save</strong>. If the form is already live, there is no <strong>Save</strong> button for a draft: click <strong>Publish</strong>, <strong>Next</strong> and <strong>Save</strong> instead.</li>
+</ol>
+<p><img alt="Add Conditional Fields window with the condition and the field to show" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/conditional.png" /></p>
+<p>Screenshot: This shows the window <strong>Add Conditional Fields</strong> for a question with the answers yes and no.</p>
+<ul>
+<li><strong>When [question] is:</strong> the condition, <strong>equal to</strong> or <strong>not equal to</strong>.</li>
+<li><strong>Enter Value:</strong> the answer that shows the other question.</li>
+<li><strong>Then show the field:</strong> any other question of the form. It can also be a <strong>Page Break</strong> or a <strong>Digital Signature</strong>.</li>
+<li><strong>+ Add another:</strong> a second condition for the same question.</li>
+<li><strong>After OK:</strong> the first question shows the number of dependent questions, and the other one says when it is visible.</li>
+<li><strong>For the family:</strong> the second question is hidden until the family gives that answer.</li>
+</ul>
+<h2>How to fill in a question with another answer</h2>
+<p><strong>+ Auto-fill Value</strong> copies an answer inside the same form:</p>
+<ol>
+<li>Click the question that should be filled in.</li>
+<li>Click <strong>+ Auto-fill Value</strong>.</li>
+<li>Choose the question to copy from in <strong>Fill with</strong>.</li>
+<li>Click the check mark.</li>
+</ol>
+<p><img alt="Auto-fill settings of a question with a condition" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/autofill.png" /></p>
+<p>Screenshot: This shows the auto-fill settings of a question with an extra condition.</p>
+<ul>
+<li><strong>Fill with:</strong> lists other questions of this form, not fields of the profile.</li>
+<li><strong>+ Only when:</strong> copies the answer only if another question has a certain answer. The minus icon removes this condition.</li>
+<li><strong>Check mark and X:</strong> save or cancel. The check mark is grey until you choose a question.</li>
+<li><strong>Missing option:</strong> <strong>Date</strong> and <strong>Time</strong> questions don't have <strong>+ Auto-fill Value</strong>.</li>
+</ul>
+<h2>How to connect your own question to a profile field</h2>
+<p>You connect a question with the link icon:</p>
+<ol>
+<li>Click the question.</li>
+<li>Click the link icon.</li>
+<li>Choose <strong>Student</strong>, <strong>Parent One</strong> or <strong>Parent Two</strong> in <strong>Map</strong>. In a staff form, choose <strong>Staff</strong>.</li>
+<li>Choose the profile field in <strong>Information</strong>.</li>
+<li>Click <strong>Link</strong>.</li>
+</ol>
+<p><img alt="Sync Field window with the profile fields that match a text question" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/sync-field.png" /></p>
+<p>Screenshot: This shows the window <strong>Sync Field</strong> for a <strong>Text</strong> question.</p>
+<ul>
+<li><strong>Map:</strong> whose profile gets the answer.</li>
+<li><strong>Information:</strong> lists only profile fields of the same kind that are not in the form yet. A text question offers text fields, and a date question offers the birthday. A <strong>Phone Number</strong> question offers the phone number of a parent and also the text fields that your school added itself, for example a field for the dentist's phone number.</li>
+<li><strong>"Responses will be auto-synced with the entity profile fields":</strong> the answers still wait for your approval and for <strong>Yes</strong> in the sync question.</li>
+<li><strong>Your own fields:</strong> profile fields that your school added are in the list too.</li>
+</ul>
+<h2>How to see all connected questions of a form</h2>
+<p>The panel <strong>Sync Form Fields</strong> shows every connection at once:</p>
+<ol>
+<li>Click <strong>Preview</strong> at the top of the form.</li>
+<li>Click <strong>Sync</strong> in the box <strong>Sync Form Fields</strong> on the right.</li>
+</ol>
+<p><img alt="Sync Form Fields panel with connected and unconnected questions" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/sync-panel.png" /></p>
+<p>Screenshot: This shows the panel <strong>Sync Form Fields</strong>.</p>
+<ul>
+<li><strong>Form Field:</strong> the question in your form.</li>
+<li><strong>Link a standard field:</strong> the profile field that gets the answer, for example "Student • Name".</li>
+<li><strong>Orange warning icon:</strong> the question is not connected. That is fine for questions that are only for this form.</li>
+<li><strong>Not in the list:</strong> signatures, files and tables, because they can't be connected.</li>
+</ul>
+<h2>How to collect emergency contacts and authorized pickups in a form</h2>
+<p>Families add contacts in the question <strong>Emergency Contact</strong>:</p>
+<ol>
+<li>Click <strong>System Field</strong> in the form builder.</li>
+<li>Double-click <strong>Emergency Contact</strong>.</li>
+<li>Switch on <strong>Allow as authorized pickups</strong> if families may also name pickup persons.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p><img alt="Emergency Contact question with the switch for authorized pickups" src="https://mayur447.github.io/illumine-fin-guides/forms/screenshots/emergency-contact.png" /></p>
+<p>Screenshot: This shows the question <strong>Emergency Contact</strong> with <strong>Allow as authorized pickups</strong> switched on.</p>
+<ul>
+<li><strong>Allow as authorized pickups:</strong> the family sees the extra choice <strong>Also an authorized pickup</strong> for each contact.</li>
+<li><strong>What the family fills in:</strong> <strong>Full Name</strong>, <strong>Relationship</strong> and <strong>Phone Number</strong> must be filled in. <strong>Email Address</strong>, <strong>Address</strong> and <strong>Mark as Primary Emergency Contact</strong> are optional.</li>
+<li><strong>Several persons:</strong> the family adds one after the other with <strong>Add Emergency Contact</strong>.</li>
+<li><strong>A pickup person who is not an emergency contact:</strong> add the question <strong>Authorized Pickup</strong> from <strong>System Field</strong> as well.</li>
+<li><strong>After approval and Yes:</strong> the contact is in the child's profile under <strong>Emergency Information</strong>, and a pickup person is under <strong>Additional Authorized Pickup</strong> with a new Kiosk PIN.</li>
+<li><strong>Allergies:</strong> the question <strong>Allergies</strong> works the same way and adds allergies to the profile.</li>
+<li><strong>PDF forms:</strong> boxes on a PDF form, for example the LIC 700, can't be connected to emergency contacts or pickups. Use a normal form with this question as well, or type the persons into the profile.</li>
+</ul>
+<h2 id="n67-required-profile-field-not-in-form">A required profile field does not show in the form that parents fill in</h2>
+<p>Fields under <strong>Student, parent and staff profile fields</strong> in <strong>Settings</strong> belong to the profile. A form has its own list of questions. A new profile field is not added to a form by itself, also when it is set to <strong>Required Field</strong>. Add the field to the form:</p>
+<ol>
+<li>Go to <strong>Forms</strong> in the left menu.</li>
+<li>Click <strong>All Forms</strong>.</li>
+<li>Click the three-dot menu (⋮) on the row of the form and then <strong>Edit Form</strong>.</li>
+<li>Open the list <strong>System Field</strong> in the form builder and choose your field. The list has the standard profile fields and the fields that your school made.</li>
+<li>Click the question in the form and switch on <strong>Required</strong>. The tick on the profile field does not make the question required.</li>
+<li>Save the form. For a form that is live, click <strong>Publish</strong>, then <strong>Next</strong> and then <strong>Save</strong>.</li>
+</ol>
+<p>Families who have not answered yet see the new question. Answers that were sent before keep the old questions, so ask these families for the missing answer. The same rule counts for each form, whatever name your school gave it.</p>
+<h2>How to add your own profile field for a form</h2>
+<p>A form can fill in a field that your school made. You add the field once under <strong>Settings</strong>:</p>
+<ol>
+<li>Click <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Forms</strong>.</li>
+<li>Click <strong>Student, parent and staff profile fields</strong>.</li>
+<li>Choose the tab for <strong>Student</strong>, <strong>Parent</strong> or <strong>Staff</strong>.</li>
+<li>Click <strong>+ Add Field</strong>.</li>
+<li>Type the <strong>Field Name</strong>, choose the <strong>Field Type</strong>, and click <strong>Add Field</strong>.</li>
+</ol>
+<p>These options are in the window for a new field:</p>
+<ul>
+<li><strong>Field Type:</strong> <strong>Text</strong>, <strong>Number</strong>, <strong>Dropdown</strong>, <strong>Yes/No Checkbox</strong> or <strong>Date</strong>. It decides which kind of form question can be connected.</li>
+<li><strong>Required Field:</strong> the field must be filled in on the profile.</li>
+<li><strong>Auto Increment:</strong> "Automatically generate incremental values". For a field of the type <strong>Text</strong>, Illumine gives each profile the next number by itself, for example a file number. You don't type these numbers.</li>
+<li><strong>Hide from Parent:</strong> parents don't see the field in their view.</li>
+<li><strong>Disable Staff Edit and Disable Staff View:</strong> staff can't change or can't see the field, except the roles in <strong>Exception Roles</strong>.</li>
+<li><strong>Copy to multiple campuses:</strong> also adds the field in other schools of your organization.</li>
+</ul>
+<p>After that, the field is in the list <strong>System Field</strong> of the form builder. For more about these fields, see "Who can use your own profile fields and where" in the School Guide.</p>
+<h2>How syncing connects to other parts of Illumine</h2>
+<p>These rules show how syncing works with other features:</p>
+<ul>
+<li><strong>Depends on the profile fields:</strong> your school adds its own fields under <strong>Settings</strong>, on the page <strong>Forms</strong>, in <strong>Student, parent and staff profile fields</strong>.</li>
+<li><strong>Controls the kiosk:</strong> a synced authorized pickup gets a Kiosk PIN and can pick up the child.</li>
+<li><strong>Changes the parent's login:</strong> a synced email address or phone number of a parent is used for login in the parent app.</li>
+<li><strong>Leaves the room and program alone:</strong> no form question changes the child's room, program or tuition plan.</li>
+</ul>
+<h2>Questions about syncing this article does not answer</h2>
+<ul>
+<li>Can the school choose which single answers are copied to the profile?</li>
+</ul>
+</body>
+</html>

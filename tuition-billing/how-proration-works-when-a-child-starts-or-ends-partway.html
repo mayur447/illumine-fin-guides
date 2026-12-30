@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="s20-tuition-billing-how-proration-works-when-a-child-starts-or-ends-partway-through-a-billing-period">Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-21</p>
+<p>Owns: how a tuition plan’s first and last invoice are prorated: which days count, how School Calendar holidays are left out, how the <strong>Prorated Discount</strong> line is worked out, and what happens to the amount when days or holidays change</p>
+<p>See also: Tuition &amp; Billing: Setting a tuition plan’s invoice date, billing period and billing in advance; Tuition &amp; Billing: Editing, cloning or voiding an invoice; Tuition &amp; Billing: Creating a one-time invoice</p>
+<p>Use this article to understand why a child who starts or ends partway through a billing period is charged for only part of the period, how Illumine counts the days, and how to check or correct a prorated amount. This tuition plan proration article is for school staff who use the Illumine website in a US school.</p>
+<h2 id="s20-customer-questions-about-tuition-plan-proration">Customer questions about tuition plan proration</h2>
+<p>School staff ask these questions about tuition plan proration:</p>
+<ul>
+<li>“She started on the 15th. Why was she charged for 7 days out of 17?”</li>
+<li>“We added a holiday, but the invoice amount didn’t change.”</li>
+<li>“Why is the first invoice full price for a child who started mid-month?”</li>
+<li>“Does proration count weekends or camp days?”</li>
+<li>“What does ‘Prorated Discount 2/10 Days’ on the invoice mean?”</li>
+<li>“A child is leaving on the 13th. Will the last invoice be for the whole month?”</li>
+<li>“The proration is wrong. How is the amount worked out?”</li>
+</ul>
+<h2 id="s20-short-answer-about-tuition-plan-proration">Short answer about tuition plan proration</h2>
+<p>Tuition plan proration reduces a child’s first or last invoice to the share of the child’s own enrollment days in the billing period, with School Calendar holidays for the child’s room left out. It applies only when the plan’s switch <strong>Prorate first invoice based on student’s start date (holidays don’t count toward proration)</strong> or <strong>Prorate last invoice based on student’s end date (holidays don’t count toward proration)</strong> is on, and only to a child who starts after the start of the period or ends before its end. Proration adds a <strong>Prorated Discount</strong> line that takes off the days not charged: the family pays the plan amount after the plan’s discounts × days charged ÷ days in the period. A child enrolled for the whole period is billed the full plan amount. Proration does not look at attendance or absences, and an invoice already created keeps its numbers when holidays or days change later.</p>
+<h2 id="s20-who-can-use-tuition-plan-proration-and-where">Who can use tuition plan proration and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in a US school. The two proration switches are on the plan page, reached with <strong>Add Plan</strong> or the plan card’s three-dot menu (⋮), then <strong>Edit</strong>, on the <strong>Tuition Plans</strong> tab of [program] in <strong>Program</strong>. The prorated amount shows on the invoice’s <strong>View Invoice</strong> page under <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>.</li>
+<li><strong>Permissions:</strong> in the <strong>Billing</strong> section of <strong>Access Control</strong> in <strong>Settings</strong>, changing a plan’s proration switches needs <strong>Create and update tuition plan</strong>, and seeing the plans needs <strong>View tuition plans</strong>. Correcting a prorated invoice that was already created is done with <strong>Edit</strong> on the invoice, as Tuition &amp; Billing: Editing, cloning or voiding an invoice explains.</li>
+<li><strong>Does not apply to:</strong> an invoice made by hand with <strong>Create Invoice</strong>. Its proration is not worked out from days; staff type a fixed amount with <strong>Add Prorated Discount</strong>, as Tuition &amp; Billing: Creating a one-time invoice explains.</li>
+<li><strong>Center or Campus wording for tuition plan proration:</strong> in a US school whose lesson <strong>Framework</strong> is set to Montessori (<strong>Lesson Settings</strong> in <strong>Settings</strong>), Illumine says “Campus” everywhere it otherwise says “Center”. For tuition plan proration only those words change: the pages, switches and steps are the same.</li>
+</ul>
+<h2 id="s20-how-tuition-plan-proration-works-from-start-to-finish">How tuition plan proration works from start to finish</h2>
+<p>Tuition plan proration follows this chain.</p>
+<ol type="1">
+<li><strong>Staff switch on proration on the plan.</strong> <strong>Prorate first invoice based on student’s start date (holidays don’t count toward proration)</strong> and <strong>Prorate last invoice based on student’s end date (holidays don’t count toward proration)</strong> are both off by default on a new plan. They are plan settings, so they apply to every child on the plan and not to one child.</li>
+<li><strong>Staff enroll the child with a start date, an end date if known, and the child’s Days.</strong> Proration counts only the days ticked under <strong>Days</strong> on the child’s enrollment, so a Monday, Wednesday and Friday child has fewer days in the period than a Monday-to-Friday child.</li>
+<li><strong>Holidays are taken out.</strong> A day with a <strong>Holiday</strong> entry on <strong>School Calendar</strong> in <strong>Calendar</strong> for the child’s room is not counted in either number. <strong>Event</strong> entries, such as a camp, do not change the count, and a holiday for another room does not affect the child.</li>
+<li><strong>The plan works out the share.</strong> Days in the period are the child’s days in the whole billing period, minus holidays. Days charged are the child’s days from the start date to the end of the period (first invoice) or from the start of the period to the end date (last invoice), minus holidays.</li>
+<li><strong>The invoice gets a Prorated Discount line.</strong> The line takes off the plan amount after discounts for the days not charged, so the total is the plan amount × days charged ÷ days in the period. A subsidy on the invoice is prorated by the same days in its own line. The billing period printed on the invoice starts on the child’s start date or ends on the child’s end date.</li>
+<li><strong>What does not follow by itself:</strong> an invoice that has already been created keeps its numbers when a holiday is added or the child’s <strong>Days</strong> change; only upcoming invoices are worked out again. A full-period child is never prorated, whatever the days and holidays.</li>
+</ol>
+<h2 id="s20-how-schools-describe-tuition-plan-proration-problems-and-what-each-one-means">How schools describe tuition plan proration problems, and what each one means</h2>
+<p>Schools use their own words for proration.</p>
+<ul>
+<li><strong>“Charged for 2 out of 10 days” or “why such a small number of days”:</strong> both numbers count only the child’s own enrollment <strong>Days</strong>, minus holidays for the child’s room, not every calendar day of the month.</li>
+<li><strong>“The child was absent, so why the full charge?”:</strong> proration does not look at attendance or absences; it uses the enrollment days only.</li>
+<li><strong>“The leaving child was charged for the whole month”:</strong> <strong>Prorate last invoice based on student’s end date (holidays don’t count toward proration)</strong> is off on the plan.</li>
+<li><strong>“The prorated amount on our hand-made invoice is different”:</strong> an invoice made with <strong>Create Invoice</strong> takes a typed amount from <strong>Add Prorated Discount</strong>; it is not worked out from days.</li>
+<li><p><strong>“She was charged for 7 days out of 17” or “the proration
+is wrong”:</strong> proration counts only the child’s own enrollment
+days, minus School Calendar holidays for the child’s room. Check the
+child’s <strong>Days</strong> on the enrollment and the holidays in that
+month, then count as in the worked examples.</p></li>
+<li><p><strong>“Why is the first invoice full price for a mid-month
+starter?”:</strong> <strong>Prorate first invoice based on student’s
+start date (holidays don’t count toward proration)</strong> is off on
+that plan, or the start date is the first day of the billing
+period.</p></li>
+<li><p><strong>“We added a holiday but the invoice didn’t
+change”:</strong> an invoice already created keeps its numbers; only
+upcoming invoices are worked out again. To correct it, find the invoice
+on <strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>,
+click the three-dot menu (⋮) at the end of its row, then
+<strong>Edit</strong>, and change or remove the <strong>Prorated
+Discount</strong>, as Tuition &amp; Billing: Editing, cloning or voiding
+an invoice explains:</p>
+<ol type="1">
+<li><p>Go to <strong>Tuition &amp; Billing</strong>.</p></li>
+<li><p>Click <strong>Invoices</strong>.</p></li>
+<li><p>If the child isn’t active, set <strong>Student Status</strong> to <strong>All</strong>.</p></li>
+<li><p>Click the three-dot menu (⋮) at the end of the invoice’s row, and click <strong>Edit</strong>.</p></li>
+<li><p>Change or remove the <strong>Prorated Discount</strong>, and save.</p></li>
+</ol></li>
+<li><p><strong>“Does proration count weekends or camp days?”:</strong>
+only the days ticked on the child’s enrollment count, and
+<strong>Holiday</strong> entries are left out, while events such as a camp do not change the count. A full-period child is
+billed the full plan amount, so days and holidays matter only on a
+prorated first or last invoice.</p></li>
+</ul>
+<h2 id="n45-charge-for-holidays-in-first-invoice">Charge a family for holidays too in a prorated first or last invoice</h2>
+<p>Proration always leaves out the holidays of the child’s room, and the tuition plan has no option that counts holidays as charged days. The first invoice does not have to be made by hand for this. Choose the way that fits:</p>
+<ul>
+<li><strong>Charge the full plan amount:</strong> leave <strong>Prorate first invoice based on student’s start date (holidays don’t count toward proration)</strong> off on the tuition plan. The child then pays the whole plan amount, also when the child starts in the middle of the period. This switch counts for every child on the plan.</li>
+<li><strong>Charge the days of the child and the holidays:</strong> leave proration on, let Illumine create the invoice, and then correct the amount of this one invoice:
+<ol>
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the invoice’s row, and click <strong>Edit</strong>.</li>
+<li>Change the <strong>Prorated Discount</strong> to a smaller amount, so that the holidays are charged too, or remove it to charge the full plan amount, and save.</li>
+</ol></li>
+</ul>
+<p>Proration counts only for the first and the last invoice. In every other period the family pays the full plan amount, with holidays or without.</p>
+<h2 id="s20-how-tuition-plan-proration-connects-to-other-parts-of-illumine">How tuition plan proration connects to other parts of Illumine</h2>
+<p>These rules show how tuition plan proration works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> proration uses the plan’s two proration switches on the plan page of the <strong>Tuition Plans</strong> tab of [program] in <strong>Program</strong>; with both off, every invoice of the plan is for the full plan amount.</li>
+<li><strong>Depends on:</strong> proration counts the child’s enrollment <strong>Days</strong> (on the program’s <strong>Students</strong> tab) and the <strong>Holiday</strong> entries for the child’s room on <strong>School Calendar</strong> in <strong>Calendar</strong>, so changing either one changes the child’s upcoming invoice but not an invoice already created. The steps for a holiday are in Calendar: add a holiday, event or important date to the School Calendar.</li>
+<li><strong>Controls:</strong> the <strong>Prorated Discount</strong> line on the child’s first or last plan invoice, which lowers that invoice’s <strong>Total Amount</strong> and <strong>Amount Due</strong>.</li>
+<li><strong>When it changes:</strong> <strong>Update tuition plans</strong> on <strong>Billing</strong> in <strong>Settings</strong> overwrites the five plan switches, including both proration switches, on every plan except installment plans.</li>
+<li><strong>Where the line is:</strong> a child who joins after the plan’s invoice date is invoiced at once or at the next invoice date depending on <strong>Immediately invoice students who join after the invoices have already gone out</strong>, which Tuition &amp; Billing: Setting a tuition plan’s invoice date, billing period and billing in advance explains; proration only decides the amount of that invoice.</li>
+</ul>
+<h2
+id="how-tuition-plan-proration-works-which-days-count-and-how-the-amount-is-worked-out">How
+tuition plan proration works: which days count and how the amount is
+worked out</h2>
+<p>Tuition plan proration charges a child for the share of their
+enrolled days in the billing period, when the child starts or ends
+partway through a period; it does not look at attendance or absences.
+Example: in the demo account the invoice INV-86 for the child
+<strong>Payment Check (TEST)</strong> was prorated when the child was
+enrolled on Monday, Wednesday and Friday from 12/21/2026.</p>
+<p><img alt="The totals of a prorated invoice on its View Invoice page, opened from Invoices in Tuition & Billing by clicking the invoice number." src="https://mayur447.github.io/illumine-fin-guides/tuition-billing/screenshots/52-prorated-invoice.png" /></p>
+<p>Screenshot: This shows the totals of a prorated invoice on its
+<strong>View Invoice</strong> page, opened from
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong> by
+clicking the invoice number.</p>
+<ul>
+<li><p><strong>TEST Tuition, $1,000, with Sibling Discount (10% Off) -
+$100:</strong> the plan’s charge and the plan’s own discount. Example:
+these are the demo plan <strong>Monthly (TEST)</strong>’s charge and
+discount; each school’s plan has its own.</p></li>
+<li><p><strong>Sub Total</strong> and <strong>Items Discount:</strong>
+the full charge ($1,000) and the discounts taken from it (- $100), so
+the plan amount before proration is $900.</p></li>
+<li><p><strong>Prorated Discount, “Prorated Discount 2/10 Days -
+$720”:</strong> the part of the plan amount for the days the child is
+not charged. “2/10” means the child is charged for 2 of their 10 days in
+the billing period, so the family pays 2/10 of $900, which is $180, and
+the other 8/10 ($720) is taken off.</p></li>
+<li><p><strong>Total Amount $180</strong> and <strong>Amount Due
+$180:</strong> what the family owes for this invoice.</p></li>
+<li><p><strong>Payers</strong> (below the totals): who is billed.
+Example: the TEST parent of the TEST child; each family has its own
+payer.</p></li>
+</ul>
+<p>How tuition plan proration counts days and works out the amount:</p>
+<ul>
+<li><p><strong>When proration applies:</strong> the first invoice is prorated when the plan’s switch <strong>Prorate first
+invoice based on student’s start date (holidays don’t count toward
+proration)</strong> is on and the child’s start date is after the start
+of the billing period. The last invoice was prorated when
+<strong>Prorate last invoice based on student’s end date (holidays don’t
+count toward proration)</strong> is on and the child’s end date is
+before the end of the billing period. With the switch off, the child was
+billed the full plan amount. Example: in the demo account, with an end
+date of 01/13/2027, the January upcoming invoice showed $900 with the
+last-invoice switch off and $375 with it on.</p></li>
+<li><p><strong>Days and holidays change only a prorated
+invoice:</strong> a child enrolled for the whole billing period is
+billed the full plan amount, whatever their enrollment
+<strong>Days</strong> are and whatever holidays fall in the period.
+Example: in the demo account the January invoice of a child enrolled
+Monday, Wednesday and Friday, with no end date in January, was the full
+$900.</p></li>
+<li><p><strong>Only the child’s own days count:</strong> proration
+counts the days ticked under <strong>Days</strong> on the child’s
+enrollment (set when the child is enrolled, or changed with the
+three-dot menu (⋮), then <strong>Edit Enrollment</strong> on the
+program’s <strong>Students</strong> tab: go to <strong>Program</strong>,
+click the program’s name, click the <strong>Students</strong> tab, click
+the three-dot menu (⋮) at the end of the child’s row, then <strong>Edit
+Enrollment</strong>), not every day the program runs. Days that are not
+ticked, such as weekends, are not counted. Example: in the demo account
+the program runs Monday to Friday, and a child enrolled for Monday,
+Wednesday and Friday was counted on those three days only.</p></li>
+<li><p><strong>School Calendar holidays are left out:</strong> a day
+with a <strong>Holiday</strong> entry on <strong>School
+Calendar</strong> in <strong>Calendar</strong> for the child’s room is
+not counted in either number. Entries of the type
+<strong>Event</strong> did not affect proration, and a holiday set for a
+different room does not affect the child. A <strong>Holiday</strong> entry with a time still takes out the whole day, so a half-day holiday counts like a full one. Example: in the demo account a holiday from 8:00 am on 01/13/2027 changed a prorated $900 invoice from $360.00 (8 of 20 days) to $331.58 (7 of 19 days). If the school doesn’t want a short day to lower the price, it enters the day as an <strong>Event</strong> and not as a <strong>Holiday</strong>. Example: in the demo account
+the Winter Camp events on 12/15 to 12/18 were still counted, while the
+“Winter Break” holiday from 12/24/2026 to 01/01/2027 was left
+out.</p></li>
+<li><p><strong>The second number (days in the period):</strong> the
+child’s days in the plan’s whole billing period, minus holidays.
+Example: in the demo account December 2026 has 23 weekdays; the Winter
+Break holiday removes 12/24, 12/25, 12/28, 12/29, 12/30 and 12/31,
+leaving 17 for a Monday-to-Friday child.</p></li>
+<li><p><strong>The first number (days charged):</strong> for a first
+invoice, the child’s days from the start date (included) to the end of
+the period, minus holidays. For a last invoice, the child’s days from
+the start of the period to the end date (included), minus
+holidays.</p></li>
+<li><p><strong>The amount:</strong> the plan amount after the plan’s
+discounts, multiplied by days charged ÷ days in the period. The <strong>Prorated Discount</strong> line takes off the rest. The billing
+period printed on a prorated invoice starts on the child’s start date,
+or ends on the child’s end date. Example: INV-86 shows the billing
+period 12/21/2026 - 12/31/2026.</p></li>
+<li><p><strong>Line name:</strong> the line sits under the heading
+<strong>Prorated Discount</strong>. Its text says “Proration Discount
+[days charged]/[days in period] Days” on some invoices and “Prorated
+Discount [days charged]/[days in period] Days” on others; both mean the
+same thing. Example: in the demo account INV-79 showed the first wording
+and INV-86 the second.</p></li>
+<li><p><strong>Holidays or dates changed later:</strong> an upcoming
+invoice (on the <strong>Upcoming Invoices</strong> tab of
+<strong>Invoices</strong> in <strong>Tuition &amp; Billing</strong>) is
+worked out again straight away when a holiday is added. An invoice that
+has already been created keeps its numbers. Example: in the demo account
+a test holiday on Wednesday 01/06/2027 changed the January upcoming
+invoice from 5/12 ($375) to 4/11 ($327.27). A test holiday on 12/21/2026
+left INV-86 at 2/10 ($180). Also, a later change to a child’s enrollment
+end date left INV-79 at 7/17. To correct a created invoice, staff edit
+it as Tuition &amp; Billing: Editing, cloning or voiding an invoice
+explains.</p></li>
+<li><p><strong>Children who join after the invoices went out:</strong> a child enrolled after the plan’s invoice date is invoiced at once or at the next invoice date, depending on <strong>Immediately invoice students who join after the invoices have already gone out</strong>; Tuition &amp; Billing: Setting a tuition plan’s invoice date, billing period and billing in advance explains each case.</p></li>
+<li><p><strong>Hand-made invoices:</strong> proration on an invoice made
+with <strong>Create Invoice</strong> is not worked out from days; staff
+type a fixed amount with <strong>Add Prorated Discount</strong>, as
+Tuition &amp; Billing: Creating a one-time invoice explains.</p></li>
+</ul>
+<p>Example: worked examples of tuition plan proration from the demo
+account, all on a <strong>Monthly</strong> plan with one
+<strong>Fixed</strong> charge (each school’s dates, days, holidays and
+prices differ). INV-79’s printed period ends on 12/30/2026, but its 17
+days are counted over all of December:</p>
+<table>
+<thead>
+<tr><th>Child (TEST) and days</th><th>Billing period on the
+invoice</th><th>Days in the period</th><th>Days charged</th><th>Plan amount × share =
+total</th></tr>
+</thead>
+<tbody>
+<tr><td>Ella Parker, Mon–Fri, start 12/15/2026 (INV-79)</td><td>12/15/2026 - 12/30/2026</td><td>23 weekdays in December − 6 Winter Break
+days = 17</td><td>12/15–12/18 and 12/21–12/23 = 7</td><td>$900 × 7/17 = $370.59</td></tr>
+<tr><td>Payment Check, Mon/Wed/Fri, start 12/21/2026
+(INV-86)</td><td>12/21/2026 - 12/31/2026</td><td>13 Mon/Wed/Fri days in December − 3
+holidays (12/25, 12/28, 12/30) = 10</td><td>12/21 and 12/23 = 2</td><td>$900 × 2/10
+= $180</td></tr>
+<tr><td>Payment Check, Mon/Wed/Fri, end 01/13/2027
+(upcoming, last-invoice switch on)</td><td>01/01/2027 - 01/13/2027</td><td>13
+Mon/Wed/Fri days in January − 1 holiday (01/01) = 12</td><td>01/04, 01/06,
+01/08, 01/11, 01/13 = 5</td><td>$900 × 5/12 = $375</td></tr>
+</tbody>
+</table>
+<h2 id="a-child-who-starts-and-ends-in-the-same-month">A child who starts and ends in the same month, and tax on a prorated invoice</h2>
+<p>These rules hold when both proration switches of the plan are on:</p>
+<ul>
+<li><strong>Start and end in the same billing period:</strong> the family gets one invoice, and only the child's days between the two dates are counted. Example: a plan of $900 a month, and a Monday-to-Friday child who comes from 01/11/2027 to 01/20/2027. January has 20 of the child's days after the holiday on 01/01, and 8 of them are inside the stay. The invoice shows "Prorated Discount 8/20 Days" and a total of $360, and its billing period is 01/11/2027 - 01/20/2027.</li>
+<li><strong>Tax:</strong> it is worked out on the prorated amount after discounts, and not on the full price. Example: 5% tax on the $360 above is $18, so the total is $378.</li>
+<li><strong>Cents:</strong> the amount is rounded to the cent. Example: $900 × 7 ÷ 17 is $370.59.</li>
+</ul>
+<h2 id="tuition-plan-proration">Questions about tuition plan proration this article does not answer</h2>
+<ul>
+<li><p>How does proration work on a plan with a <strong>Per Day</strong>
+charge, or on a billing cycle other than <strong>Monthly</strong>?</p></li>
+</ul>
+</body>
+</html>

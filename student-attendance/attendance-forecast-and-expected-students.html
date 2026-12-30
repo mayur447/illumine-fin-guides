@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Attendance: Attendance Forecast and expected students</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1
+id="attendance-attendance-forecast-and-expected-students">Attendance:
+Attendance Forecast and expected students</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-22<br />
+Owns: The Attendance Forecast page: date, split by Program, Label or
+Hour, and its columns<br />
+See also: Attendance: how to check students in, check them out and mark
+them absent on the website</p>
+<p>Use this article to see how many children are expected on a future or
+past day, by program, label or hour, next to how many actually checked
+in, checked out or were absent. It is for school staff in the US
+region.</p>
+<h2 id="customer-questions-about-attendance-forecast">Customer questions
+about Attendance Forecast</h2>
+<p>School staff ask these questions about the forecast:</p>
+<ul>
+<li>"How many children are coming tomorrow?"<br />
+</li>
+<li>"How many kids do I expect in the afternoon program?"<br />
+</li>
+<li>"Why does the forecast say No Data?"<br />
+</li>
+<li>"What is the difference between Expected and Checked-in?"<br />
+</li>
+<li>"Can I plan staffing from this page?"<br />
+</li>
+<li>"Does the forecast leave out children who are on leave?"</li>
+</ul>
+<h2 id="short-answer-about-attendance-forecast">Short answer about
+Attendance Forecast</h2>
+<p>The <strong>Attendance Forecast</strong> page in the
+<strong>Attendance</strong> menu shows, for the chosen date, the number
+of <strong>Expected Students</strong>, <strong>Checked-in</strong>,
+<strong>Checked-out</strong> and <strong>Absent</strong> for each
+program. Children on leave are still counted in <strong>Expected
+Students</strong>. A <strong>Split by</strong> choice switches the rows
+between <strong>Program</strong> (the starting choice),
+<strong>Label</strong> and <strong>Hour</strong>. A day with no
+scheduled programs shows <strong>No Data</strong>. The page can also
+open on <strong>No Data</strong> before a date is picked; picking the
+date again fills it.</p>
+<h2 id="who-can-use-attendance-forecast-and-where">Who can use
+Attendance Forecast and where</h2>
+<ul>
+<li><strong>Applies to:</strong> Users who can see the
+<strong>Attendance Forecast</strong> item in the
+<strong>Attendance</strong> menu on the US website; the attendance
+groups on the <strong>Access Control</strong> page have no separate
+permission for it.</li>
+<li><strong>Does not apply to:</strong> Schools with no programs
+scheduled for the date; the page shows <strong>No Data</strong>.</li>
+</ul>
+<h2 id="how-attendance-forecast-works">How Attendance Forecast
+works</h2>
+<p>The forecast lists programs with their time range and the number of
+children expected. The number of programs changes from day to day,
+because the forecast follows the program schedules. The
+<strong>Checked-in</strong>, <strong>Checked-out</strong> and
+<strong>Absent</strong> columns fill in as attendance is recorded for
+that day. Example: in the demo account Tuesday 12/22/2026 listed nine
+programs, and Friday 12/18 and Monday 12/21 listed three programs with
+"Showing 1-3 of 3 results".</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/31-forecast.png"
+alt="The Attendance Forecast page split by program on a day with no scheduled programs" /></p>
+<p>Screenshot: This shows the <strong>Attendance Forecast</strong> page for
+a day with no scheduled programs (<strong>No Data</strong>), reached
+from <strong>Attendance Forecast</strong> in the
+<strong>Attendance</strong> menu, split by <strong>Program</strong>. A
+day with programs lists them as rows.</p>
+<ul>
+<li><strong>Select Date:</strong> the day to forecast.<br />
+</li>
+<li><strong>Split by Program, Label, Hour:</strong> the row
+grouping.<br />
+</li>
+<li><strong>Columns:</strong> <strong>Program</strong> (with its time
+range), <strong>Expected Students</strong>, <strong>Checked-in</strong>,
+<strong>Checked-out</strong>, <strong>Absent</strong>. Example of a day
+with programs, not in this picture: Infant Care 8 AM to 12 PM expected
+4, Toddler Care 5, Preschool 15, Winter Camp 11.<br />
+</li>
+<li><strong>Paging:</strong> 30 rows per page.</li>
+</ul>
+<p><strong>What Expected Students counts:</strong> the children planned
+in that program for that day. It is a plan, so other pages can show
+other numbers.</p>
+<ul>
+<li><strong>Leaves do not lower it.</strong> Example: in the demo account, a child
+with an approved leave on a day was still counted in <strong>Expected
+Students</strong> for that day. Compare the forecast with the
+<strong>Student Leaves</strong> tab to know who is really coming.</li>
+<li><strong>Holidays do not lower it.</strong> Days inside a holiday of
+the staff <strong>Holiday Calendar</strong> still showed the usual
+programs and numbers.</li>
+<li><strong>A child in two programs is counted in both rows.</strong>
+With <strong>Split by</strong> <strong>Hour</strong> the numbers differ
+from the sum of the programs. Example: the eight programs from 8:00 AM
+to 9:00 AM had 49 expected places together, and the hour row showed
+36.</li>
+</ul>
+<h2 id="how-attendance-forecast-works-from-start-to-finish">How
+Attendance Forecast works from start to finish</h2>
+<p>The forecast always follows this chain.</p>
+<ol>
+<li><strong>Programs have weekly schedules.</strong> Children are
+enrolled in programs.</li>
+<li><strong>The user picks a date and a split.</strong> The page reads
+the programs that run on that weekday.</li>
+<li><strong>Expected Students are shown per row.</strong> The number is
+the plan for that program on that day. Leaves and staff holidays do not
+change it.</li>
+<li><strong>Real attendance fills the other columns.</strong>
+<strong>Checked-in</strong>, <strong>Checked-out</strong> and
+<strong>Absent</strong> come from the attendance records.</li>
+<li><strong>A day with no scheduled program shows No Data.</strong> The
+page can also show <strong>No Data</strong> when it is first opened,
+until a date is picked.</li>
+</ol>
+<h2
+id="how-schools-describe-forecast-problems-and-what-each-one-means">How
+schools describe forecast problems, and what each one means</h2>
+<p>Schools use their own words for the forecast.</p>
+<ul>
+<li><strong>"How many are coming":</strong> <strong>Expected
+Students</strong>.<br />
+</li>
+<li><strong>"Nothing on the forecast":</strong> <strong>No
+Data</strong>; pick the date again first. If it stays empty, no program
+is scheduled on that date.<br />
+</li>
+<li><strong>"The checked-out numbers are wrong for tomorrow":</strong>
+the numbers of the date before are still on the screen; refresh the page
+and pick the date.<br />
+</li>
+<li><strong>"By time of day":</strong> <strong>Split by</strong>
+<strong>Hour</strong>.<br />
+</li>
+<li><strong>"By group":</strong> <strong>Split by</strong>
+<strong>Label</strong>, which shows <strong>No Data</strong> if labels
+are not used.</li>
+</ul>
+<h2 id="how-attendance-forecast-connects-to-other-parts-of-illumine">How
+Attendance Forecast connects to other parts of Illumine</h2>
+<p>These rules show how the forecast works with other features.</p>
+<ul>
+<li><strong>Depends on:</strong> Programs with schedules and children
+enrolled in them.<br />
+</li>
+<li><strong>Controls:</strong> Nothing; it is read-only.<br />
+</li>
+<li><strong>When it changes:</strong> Check-ins on <strong>Student
+Attendance</strong> fill <strong>Checked-in</strong> and
+<strong>Checked-out</strong>.<br />
+</li>
+<li><strong>Where the line is:</strong> The <strong>Not
+Scheduled</strong> tile on <strong>Student Attendance</strong> counts
+the opposite: children whose program does not run that day. Children on
+leave are missing from <strong>Student Attendance</strong> and still
+counted in <strong>Expected Students</strong>.</li>
+</ul>
+<h2 id="how-to-read-the-forecast-by-hour">How to read the forecast by
+hour</h2>
+<p><strong>Split by</strong> <strong>Hour</strong> shows one row for
+each hour of the day.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/student-attendance/screenshots/32-forecast-hour.png"
+alt="The Attendance Forecast split by hour with program tags and expected students" /></p>
+<p>Screenshot: This shows the forecast with <strong>Split by</strong> set
+to <strong>Hour</strong>.</p>
+<ul>
+<li><strong>Hourly rows:</strong> each hour with program tags and
+expected counts. Example: 12:00 PM to 1:00 PM with an after school
+program expected 13.<br />
+</li>
+<li><strong>Label split:</strong> shows <strong>No Data</strong> when no labels exist.</li>
+</ul>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Attendance Forecast</strong>.</li>
+<li>Click <strong>Select Date</strong> and choose the day.</li>
+<li>Choose <strong>Hour</strong> in <strong>Split by</strong>.</li>
+</ol>
+<h2 id="attendance-forecast-limits-and-workarounds">Attendance Forecast
+limits and workarounds</h2>
+<ul>
+<li>The forecast is a read-only page; to change expected numbers, change
+the program schedules or enrolment.</li>
+<li>It shows one date at a time.</li>
+<li><strong>Expected Students</strong> does not leave out children on
+leave; check the <strong>Student Leaves</strong> tab for the same
+day.</li>
+</ul>
+<h2 id="when-attendance-forecast-doesnt-work-as-expected">When
+Attendance Forecast doesn't work as expected</h2>
+<h3 id="it-says-no-data">"It says No Data"</h3>
+<p>The page sometimes opens on <strong>No Data</strong> although
+programs are scheduled today. Pick the date again:</p>
+<ol type="1">
+<li>Go to <strong>Attendance</strong> in the left menu.</li>
+<li>Click <strong>Attendance Forecast</strong>.</li>
+<li>Click <strong>Select Date</strong> and choose another day.</li>
+<li>Click <strong>Select Date</strong> again and choose the day
+needed.</li>
+</ol>
+<p>If the day is still empty, no program is scheduled on that date, or
+<strong>Split by</strong> is set to <strong>Label</strong> and the
+school uses no labels.</p>
+<h3
+id="checked-in-and-checked-out-show-numbers-for-a-day-that-has-no-attendance">"Checked-in
+and Checked-out show numbers for a day that has no attendance"</h3>
+<p>When the date is changed to a day with no attendance records, the
+page can keep the <strong>Checked-in</strong>,
+<strong>Checked-out</strong> and <strong>Absent</strong> numbers of the
+day shown before. Example: in the demo account, 11 checked-out children of
+12/21/2026 were still on the screen after the date was changed to
+12/18/2026, a day with no records. Refresh the page and pick the date
+again. <strong>Expected Students</strong> changes correctly.</p>
+<h2
+id="questions-about-attendance-forecast-this-article-does-not-answer">Questions
+about Attendance Forecast this article does not answer</h2>
+<ul>
+<li>Which children are behind a number. The page gives no list of names;
+<strong>Student Attendance</strong> for the same date shows names, but
+children on leave are not listed there.</li>
+</ul>
+</body>
+</html>

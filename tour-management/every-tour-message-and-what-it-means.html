@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tour Management: every tour message and what it means</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a20-tour-management-every-tour-message-and-what-it-means">Tour Management: every tour message and what it means</h1>
+<p>Region: US<br />
+App version: 7.3.20<br />
+Verified: 2026-12-29<br />
+Owns: A list of the error, warning, question and success messages in Tour Management, word for word<br />
+See also: Tour Management: create a tour calendar; Tour Management: book a tour for a family; Tour Management: how families book, move or cancel a tour</p>
+<p>Use this article to look up a message that appeared in Tour Management or on the booking page, to know if anything was saved, and to fix the cause. It is for US school staff.</p>
+<h2 id="a20-customer-questions-about-tour-messages">Customer questions about tour messages</h2>
+<p>School staff ask these questions about tour messages:</p>
+<ul>
+<li>"What does Start time should be less than end time mean?"</li>
+<li>"It says This link can't be used."</li>
+<li>"I got Failed to fetch the form."</li>
+<li>"It says Appointment is successfully deleted but I only canceled."</li>
+<li>"Was it saved?"</li>
+</ul>
+<h2 id="a20-short-answer-about-tour-messages">Short answer about tour messages</h2>
+<p>A tour message in red means that nothing was saved and names the field to fix. A question such as "Proceed with this action?" means that nothing has happened yet. A message with "successfully" or "Saved" means the change is done. The tables in this article list the messages by the place where they appear.</p>
+<h2 id="a20-who-can-use-this-list-of-tour-messages-and-where">Who can use this list of tour messages and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the Tour Management pages of the website, and families on the booking pages.</li>
+<li><strong>Does not apply to:</strong> messages from other areas of Illumine.</li>
+</ul>
+<h2 id="a20-messages-when-saving-a-tour-calendar">Messages when saving a tour calendar</h2>
+<p>These messages appear when a tour calendar is saved. Until the red ones are fixed, the calendar is not saved.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"Please fill all details"</td>
+<td>A required field is empty</td>
+<td>Fill in the fields with a red star</td>
+</tr>
+<tr class="even">
+<td>"Name is required"</td>
+<td>No calendar name</td>
+<td>Type a name</td>
+</tr>
+<tr class="odd">
+<td>"Start date is required", "End date is required"</td>
+<td>No date</td>
+<td>Pick the date</td>
+</tr>
+<tr class="even">
+<td>"Capacity is required"</td>
+<td><strong>Max capacity per slot</strong> is empty</td>
+<td>Type a number</td>
+</tr>
+<tr class="odd">
+<td>"Capacity must be a whole number of at least 1"</td>
+<td>0 or a part of a number</td>
+<td>Type 1 or more</td>
+</tr>
+<tr class="even">
+<td>"Staff members are required."</td>
+<td>Nobody under <strong>Assign appointments to</strong></td>
+<td>Pick a person</td>
+</tr>
+<tr class="odd">
+<td>"Please select at least one day"</td>
+<td>All weekdays are off</td>
+<td>Switch on a day</td>
+</tr>
+<tr class="even">
+<td>"Please add at least one date, with a start and end time"</td>
+<td><strong>Specific dates</strong> without a date</td>
+<td>Click <strong>Add date</strong></td>
+</tr>
+<tr class="odd">
+<td>"Start time should be less than end time"</td>
+<td>A day ends before it starts</td>
+<td>Check AM and PM</td>
+</tr>
+<tr class="even">
+<td>"Calendar saved successfully"</td>
+<td>Saved</td>
+<td>None</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-messages-when-adding-a-question-to-the-booking-form">Messages when adding a question to the booking form</h2>
+<p>These messages appear in the window for a custom booking question. The question is not added until they are fixed.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"Please fill out all details"</td>
+<td>Something is empty</td>
+<td>Fill in type and name</td>
+</tr>
+<tr class="even">
+<td>"Please select type"</td>
+<td>No <strong>Type</strong></td>
+<td>Choose one</td>
+</tr>
+<tr class="odd">
+<td>"Please enter name"</td>
+<td>No <strong>Field Name</strong></td>
+<td>Type the question</td>
+</tr>
+<tr class="even">
+<td>"Can't save the form without dropdown values or with any null values."</td>
+<td>A dropdown answer is empty</td>
+<td>Fill in or remove the empty answer</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-messages-when-booking-or-changing-a-tour">Messages when booking or changing a tour</h2>
+<p>These messages appear in the <strong>New Appointment</strong> panel and on a tour.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>What it means</th>
+<th>Saved?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"Select time slot first"</td>
+<td>No time is chosen</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>"Please enter all the required details"</td>
+<td>A required field is empty, such as the parent's name. Fill in each field with a red star</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>"Please enter all the required details: [question]"</td>
+<td>A mandatory question of the calendar has no answer. For an existing student the question is hidden, so untick <strong>Mandatory</strong> on the calendar</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>"Please enter a valid phone number"</td>
+<td>The number and the country flag don't match</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>"Assigned staff have a conflicting event on their Google Calendar"</td>
+<td>The assigned staff member has a Google Calendar event at that time and switched on <strong>Block conflicting tour bookings</strong>. Pick another time, or choose a free person in <strong>Assign To</strong></td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>"'Assign to' is required for recurring appointments"</td>
+<td>A repeating booking needs a person</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>"Please select date range"</td>
+<td>A repeating booking or a block-off has no dates</td>
+<td>No</td>
+</tr>
+<tr class="even">
+<td>"Please select a slot"</td>
+<td>Reschedule without a time</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>"No slots are available on this date"</td>
+<td>The day is full or closed. Staff can tick <strong>Book a time outside the available slots</strong> and type a time</td>
+<td>No</td>
+</tr>
+<tr>
+<td>"You are booking outside the available slot hours"</td>
+<td>The box for a time outside the slots is ticked. The time was not offered to parents and does not count toward the capacity</td>
+<td>Not yet</td>
+</tr>
+<tr class="even">
+<td>"No availability in the next 3 months."</td>
+<td>The calendar has ended or was deleted</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>"Proceed with this action?"</td>
+<td>The last question before canceling or deleting a tour. <strong>Yes</strong> does it, <strong>No</strong> goes back</td>
+<td>Not yet</td>
+</tr>
+<tr class="even">
+<td>"The appointment has been saved successfully."</td>
+<td>The tour is booked or edited</td>
+<td>Yes</td>
+</tr>
+<tr class="odd">
+<td>"Appointment is successfully deleted"</td>
+<td>The tour was canceled. It is gone from the page only if <strong>Delete from calendar</strong> was ticked</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>"Inquiry created successfully"</td>
+<td>The tour now has an inquiry</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-what-to-do-when-it-says-please-enter-all-the-required-details">What to do when it says "Please enter all the required details"</h2>
+<p>"Please enter all the required details" means that a required field is empty and the tour was not booked. Look at the end of the message first:</p>
+<ul>
+<li><strong>No question is named after it:</strong> a field with a red star is empty, most often the parent's name. Scroll up in the <strong>New Appointment</strong> panel, fill in each field with a red star and click <strong>Book Appointment</strong> again.</li>
+<li><strong>A question is named after it, for a new family:</strong> answer that question in the panel and click <strong>Book Appointment</strong> again.</li>
+<li><strong>A question is named after it, for an enrolled child:</strong> the question is hidden in the panel for an existing student, so it can't be answered there. Edit the calendar, untick <strong>Mandatory</strong> on that question in <strong>Booking form fields</strong>, and book again.</li>
+</ul>
+<h2 id="a20-messages-for-calendars-block-offs-labels-and-settings">Messages for calendars, block-offs, labels and settings</h2>
+<p>These messages appear when tour settings are changed.</p>
+<table>
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"Are you sure you want to delete "[calendar name]"? This cannot be undone."</td>
+<td>Nothing is deleted yet. <strong>Delete</strong> removes the calendar and leaves its booked tours</td>
+</tr>
+<tr class="even">
+<td>"Calendar is successfully deleted"</td>
+<td>The calendar is gone</td>
+</tr>
+<tr class="odd">
+<td>"Copied to clipboard"</td>
+<td>The booking link is copied. Paste it where you need it</td>
+</tr>
+<tr class="even">
+<td>"Embed code copied to clipboard"</td>
+<td>The website code is copied. Nothing changes on your website yet</td>
+</tr>
+<tr class="odd">
+<td>"The block-off time has been saved successfully."</td>
+<td>The times are closed</td>
+</tr>
+<tr class="even">
+<td>"Appointments already present during blocked-off periods need to be handled manually."</td>
+<td>A reminder that a block-off does not cancel booked tours</td>
+</tr>
+<tr class="odd">
+<td>"Block-Off is deleted successfully"</td>
+<td>The times are open again</td>
+</tr>
+<tr class="even">
+<td>"Labels Updated"</td>
+<td>The labels are saved</td>
+</tr>
+<tr class="odd">
+<td>"Saved"</td>
+<td>The tour address is saved</td>
+</tr>
+<tr class="even">
+<td>"Settings saved"</td>
+<td>An email design or the automation is saved</td>
+</tr>
+<tr class="odd">
+<td>"Send emails to admin? The admin will receive all tour emails."</td>
+<td><strong>Yes</strong> starts copies of each tour email</td>
+</tr>
+<tr class="even">
+<td>"Stop emails to admin? The admin will no longer receive any tour email."</td>
+<td><strong>Yes</strong> stops the copies</td>
+</tr>
+<tr class="odd">
+<td>"Give the set a name"</td>
+<td>A template set needs a name</td>
+</tr>
+<tr class="even">
+<td>"Delete "[set name]"? [number] calendar(s) using it will go back to the school default wording."</td>
+<td>Nothing is deleted yet</td>
+</tr>
+<tr class="odd">
+<td>"Remove this set's own email and SMS for this event and use the school default?"</td>
+<td>Your own version of that message will be lost</td>
+</tr>
+<tr class="even">
+<td>"Preparing your calendar for printing…"</td>
+<td>The print window is about to open</td>
+</tr>
+<tr class="odd">
+<td>"Successfully updated permission lists &amp; user roles"</td>
+<td>The role's permissions are saved</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-messages-families-see-on-the-tour-pages">Messages families see on the tour pages</h2>
+<p>These messages appear to families on the booking, reschedule and cancel pages.</p>
+<table>
+
+
+
+
+
+<thead>
+<tr class="header">
+<th>Message</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>"This form is no longer taking responses"</td>
+<td>The calendar is switched off</td>
+<td>Switch on <strong>Active</strong> or send another link</td>
+</tr>
+<tr class="even">
+<td>"No Data Found" or "Failed to fetch the form. Contact school or Illumine."</td>
+<td>The calendar was deleted</td>
+<td>Send another calendar's link</td>
+</tr>
+<tr class="odd">
+<td>"No slots available", "This date has passed"</td>
+<td>The gray date can't be booked</td>
+<td>Pick another date</td>
+</tr>
+<tr class="even">
+<td>"Assigned staff have a conflicting event on their Google Calendar"</td>
+<td>The staff member is busy, so nothing was booked</td>
+<td>Pick another time</td>
+</tr>
+<tr class="odd">
+<td>"This field is required"</td>
+<td>An answer is missing</td>
+<td>Fill it in</td>
+</tr>
+<tr class="even">
+<td>"You have entered an invalid email"</td>
+<td>The email has a mistake</td>
+<td>Correct it</td>
+</tr>
+<tr class="odd">
+<td>"Your meeting has been scheduled successfully"</td>
+<td>The tour is booked</td>
+<td>Nothing</td>
+</tr>
+<tr class="even">
+<td>"Your appointment has been rescheduled"</td>
+<td>The tour moved</td>
+<td>Nothing</td>
+</tr>
+<tr class="odd">
+<td>"This link can't be used" with "This appointment can no longer be changed. Please contact the school if you need help."</td>
+<td>The family moved it 3 times, or the calendar is off or deleted</td>
+<td>Staff click <strong>Reschedule</strong> on the tour. If the calendar was deleted, cancel the tour and book a new one on another calendar</td>
+</tr>
+<tr class="even">
+<td>"Cancel this appointment?"</td>
+<td>Nothing is canceled yet</td>
+<td>Click <strong>Cancel appointment</strong> or close the page</td>
+</tr>
+<tr class="odd">
+<td>"Your appointment has been cancelled"</td>
+<td>The tour is canceled</td>
+<td>Book again if wanted</td>
+</tr>
+<tr class="even">
+<td>"This appointment has already been cancelled."</td>
+<td>The link was used before</td>
+<td>Book again</td>
+</tr>
+</tbody>
+</table>
+<h2 id="a20-how-a-tour-message-works-from-start-to-finish">How a tour message works from start to finish</h2>
+<p>Tour messages always follow this chain:</p>
+<ol type="1">
+<li><strong>Someone clicks a button</strong> in Tour Management.</li>
+<li><strong>Illumine checks the fields.</strong> If one is wrong, a red message appears, and the form stays open with what was typed.</li>
+<li><strong>For some actions a question follows.</strong> Nothing changes until it is answered.</li>
+<li><strong>The change is saved</strong> and a short message appears for a few seconds, then it goes away by itself.</li>
+<li><strong>If no message was seen,</strong> look at the result on the page before clicking again, because a second click can make a second booking.</li>
+</ol>
+<h2 id="a20-how-schools-describe-tour-messages-and-what-each-one-means">How schools describe tour messages, and what each one means</h2>
+<p>Schools use their own words for tour messages:</p>
+<ul>
+<li><strong>"A red error and I don't know where":</strong> scroll up in the form; the field with the message is marked in red.</li>
+<li><strong>"It says deleted, did I lose the tour?":</strong> a canceled tour uses the word deleted too. Look on <strong>Appointments</strong> for the crossed-out name.</li>
+<li><strong>"The message was too fast":</strong> check the page for the new tour or the saved setting.</li>
+<li><strong>"The parent sent me a screenshot that says can't be used":</strong> move the tour for the family with <strong>Reschedule</strong>. If its calendar was deleted, cancel it and book a new one.</li>
+<li><strong>"It says my time is taken or no longer available":</strong> another family finished first, so nothing was booked. Pick another time.</li>
+<li><strong>"It asks for something that isn't on the page":</strong> the calendar has a mandatory question that is hidden for enrolled children.</li>
+<li><strong>"It just spins":</strong> reload and check if the tour is there before booking again.</li>
+</ul>
+<h2 id="a20-how-a-tour-message-connects-to-other-parts-of-illumine">How a tour message connects to other parts of Illumine</h2>
+<p>These rules show how tour messages work with other features:</p>
+<ul>
+<li><strong>Come from the calendar's rules:</strong> a message about no slots is caused by the tour calendar, block-offs, staff holidays or time off.</li>
+<li><strong>Do not reach families:</strong> messages on the staff pages are not sent to families; families get the tour emails.</li>
+<li><strong>Match the inquiry only when it moves:</strong> a tour can be saved successfully while the inquiry keeps its stage.</li>
+<li><strong>Where the line is:</strong> a success message for a copied link or code means it was copied, not that it was sent or placed on a website.</li>
+</ul>
+<h2 id="a20-what-to-do-when-a-tour-message-is-not-in-this-list">What to do when a tour message is not in this list</h2>
+<h3 id="a20-a-message-appears-that-this-article-does-not-name">A message appears that this article does not name</h3>
+<p>A message that this article does not name can come from another area or from the browser. Note the exact words, the page and the button you clicked, reload the page once and try again.</p>
+<h2 id="a20-questions-about-tour-messages-this-article-does-not-answer">Questions about tour messages this article does not answer</h2>
+<ul>
+<li>What do messages from Google mean when a Google Calendar is being connected?</li>
+</ul>
+</body>
+</html>

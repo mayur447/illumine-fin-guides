@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Calendar: read, filter and export the Staff Schedule</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+</style>
+</head>
+<body>
+<h1 id="a13-calendar-read-filter-and-export-the-staff-schedule">Calendar: read, filter and export the Staff Schedule</h1>
+<p>Region: US<br /> App version: web 7.3.20<br /> Verified: 2026-12-23<br /> Owns: The Staff Schedule page: week and day view, filters, colors, hours, day marks, tours, time off, and the Excel and PDF export<br /> See also: Calendar: add shifts, repeating shifts and breaks on Staff Schedule; Attendance: staff hours, timecards and payroll in Time Tracking; Tour Management: see, filter and print booked tours</p>
+<p>Use this article to see who works where and when, to understand the hours and marks on the page, and to export or print the week. It is for school staff on the Illumine website at US schools.</p>
+<h2 id="a13-customer-questions-about-reading-the-staff-schedule">Customer questions about reading the Staff Schedule</h2>
+<p>School staff ask these questions about reading the <strong>Staff Schedule</strong>:</p>
+<ul>
+<li>"Where is the staff schedule on the app?"</li>
+<li>"My schedule is not showing."</li>
+<li>"Why do the hours not match what the teacher worked?"</li>
+<li>"Can I print the week?"</li>
+<li>"Why does a teacher on leave still have a shift?"</li>
+</ul>
+<h2 id="a13-short-answer-about-reading-the-staff-schedule">Short answer about reading the Staff Schedule</h2>
+<p>The <strong>Staff Schedule</strong> page under <strong>Calendar</strong> shows the shifts of all staff for a week or a day. The hours under a name are planned hours without breaks, not hours worked; worked hours are in <strong>Time Tracking</strong> under <strong>Attendance</strong>. <strong>Export</strong> saves the week as Excel or PDF.</p>
+<h2 id="a13-who-can-use-the-staff-schedule-page-and-where">Who can use the Staff Schedule page and where</h2>
+<ul>
+<li><strong>Applies to:</strong> staff on the website with the permission <strong>View staff schedule</strong>. With it, a person sees the shifts of all staff, not only their own.</li>
+<li><strong>Does not apply to:</strong> parents.</li>
+</ul>
+<h2 id="a13-how-the-staff-schedule-page-works">How the Staff Schedule page works</h2>
+<p><strong>Staff Schedule</strong> has one row per staff member and one column per day. A shift with breaks is shown in pieces: the part before the break, the break, and the part after it. A column for Saturday or Sunday shows when there is something on that day.</p>
+<h2 id="a13-how-the-staff-schedule-page-works-from-start-to-finish">How the Staff Schedule page works from start to finish</h2>
+<p>Reading the <strong>Staff Schedule</strong> follows this chain:</p>
+<ol type="1">
+<li><strong>The page opens on the current week.</strong> Shifts of other weeks need the arrows or the calendar icon.</li>
+<li><strong>Filters narrow the rows.</strong> A filter that stays on can hide a person, so look for <strong>Reset filters</strong>.</li>
+<li><strong>The hours are counted without breaks.</strong> Example: a shift from 7:30 AM to 4:00 PM is 8.5 hours in <strong>Shift Details</strong>, and less in the weekly total because breaks are left out.</li>
+<li><strong>Other records are added for information.</strong> Tours, approved time off and staff holidays show on the page. They don't remove a shift.</li>
+<li><strong>Nothing here records work.</strong> Check-ins in <strong>Attendance</strong> make the timecards, and a shift without a check-in gives no worked hours.</li>
+</ol>
+<h2 id="a13-how-schools-describe-staff-schedule-reading-problems-and-what-each-one-means">How schools describe Staff Schedule reading problems, and what each one means</h2>
+<p>Schools use their own words when they read the <strong>Staff Schedule</strong>:</p>
+<ul>
+<li><strong>"My schedule is not showing":</strong> the week or a filter is wrong, or nobody has added a shift. Click <strong>Reset filters</strong> and check the week.</li>
+<li><strong>"The hours at the top and under the name differ":</strong> the total at the top is rounded to full hours.</li>
+<li><strong>"She is on vacation but still scheduled":</strong> approved leave shows as <strong>TIME OFF</strong> above the shift, and the shift stays. Delete or transfer the shift.</li>
+<li><strong>"The hours are too low":</strong> breaks are not counted in the weekly hours.</li>
+<li><strong>"These are not the hours she worked":</strong> the page shows the plan. Worked hours are in <strong>Time Tracking</strong>.</li>
+<li><strong>"The school picnic isn't on it":</strong> entries of the <strong>School Calendar</strong> don't show here.</li>
+<li><strong>"There is a blue block on my teacher's row that I didn't add":</strong> a blue block with a Google Calendar icon is a busy time from the teacher's own connected Google Calendar. A blue <strong>TOUR</strong> block is a booked tour that is assigned to the teacher. Neither one is a shift.</li>
+<li><strong>"There is a small number under the date":</strong> it marks a staff holiday or birthdays. Click it to read them.</li>
+<li><strong>"Where is Saturday?":</strong> the column shows when there is a shift or a mark on that day.</li>
+</ul>
+<h2 id="a13-how-the-staff-schedule-page-connects-to-other-parts-of-illumine">How the Staff Schedule page connects to other parts of Illumine</h2>
+<p>These rules show how the <strong>Staff Schedule</strong> page works with other features:</p>
+<ul>
+<li><strong>Is separate from worked hours:</strong> shifts here don't create timecards; check-ins on <strong>Staff Attendance</strong> do.</li>
+<li><strong>Does not decide who is late:</strong> the <strong>Late</strong> tag in <strong>Attendance</strong> uses <strong>Shift Start Time</strong> on the staff profile, not the shift on <strong>Staff Schedule</strong>.</li>
+<li><strong>Works with time off:</strong> approved leave shows as <strong>TIME OFF</strong>, and pending leave doesn't show.</li>
+<li><strong>Works with staff holidays:</strong> a day on the <strong>Holiday Calendar</strong> is a mark under the date, and a <strong>Holiday</strong> entry of the <strong>School Calendar</strong> is not.</li>
+<li><strong>Works with tours:</strong> <strong>Show Tours</strong> adds the booked tours of each person, and shifts don't open or close tour times.</li>
+</ul>
+<h2 id="a13-how-to-see-a-week-on-the-staff-schedule">How to see a week on the Staff Schedule</h2>
+<p>To see the shifts of a week:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Use the arrows next to the dates, or click the calendar icon and pick a date.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/t4xwm2.png" alt="Staff Schedule week view with filters, legend, hours, and one teacher&#39;s shifts and breaks" /></p>
+<p>Screenshot: This shows the <strong>Staff Schedule</strong> page in the <strong>Week</strong> view, reached by clicking <strong>Calendar</strong> and then <strong>Staff Schedule</strong>.</p>
+<ul>
+<li><strong>Requests:</strong> opens the requests of staff to transfer or cancel a shift.</li>
+<li><strong>Actions:</strong> the Excel import, <strong>Refresh calendar data</strong> and <strong>Manage breaks</strong>.</li>
+<li><strong>+ Add Schedule:</strong> opens the form for a new shift.</li>
+<li><strong>Rooms, Programs and Staff:</strong> filters for the rows.</li>
+<li><strong>Arrows, dates and calendar icon:</strong> change the week.</li>
+<li><strong>Week and Day:</strong> switch the view.</li>
+<li><strong>Show Tours:</strong> ticked at the start. Untick it to hide booked tours.</li>
+<li><strong>Export:</strong> saves the schedule as Excel or PDF.</li>
+<li><strong>Colors:</strong> <strong>Assigned</strong> (a shift), the breaks, and <strong>Tour (TMS)</strong> (a booked tour).</li>
+<li><strong>"9 staff · 228 scheduled hours":</strong> an example of the total of the rows on the screen.</li>
+<li><strong>Under a name:</strong> the role, the planned hours without breaks and the number of shifts.</li>
+<li><strong>Arrows next to Staff Member:</strong> sort the names.</li>
+<li><strong>Mark with a number under a date:</strong> a staff holiday or birthdays on that day.</li>
+</ul>
+<h2 id="a13-how-to-find-one-person-on-the-staff-schedule">How to find one person on the Staff Schedule</h2>
+<p>To see one person or one room:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Type the name under <strong>Staff</strong>, or choose a room under <strong>Rooms</strong> or a program under <strong>Programs</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/kgaqe7.png" alt="Staff Schedule filtered to one teacher with shifts, breaks, two tours and Reset filters" /></p>
+<p>Screenshot: This shows the <strong>Staff Schedule</strong> filtered to one person, reached by typing a name under <strong>Staff</strong>.</p>
+<ul>
+<li><strong>Reset filters:</strong> shows when a filter is on. Click it to see all staff again.</li>
+<li><strong>Two shifts at the same time on one day:</strong> both are saved and both count, because Illumine warns about an overlap and doesn't stop it.</li>
+<li><strong>Tour:</strong> a blue block with the visitor's name and the time.</li>
+<li><strong>Total:</strong> it follows the filter. Example: "1 staff · 47 scheduled hours".</li>
+</ul>
+<h2 id="a13-how-to-see-the-marks-and-time-off-on-the-staff-schedule">How to see the marks and time off on the Staff Schedule</h2>
+<p>A mark under a date of the <strong>Staff Schedule</strong> opens the details of the day:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click the mark with a number under the date.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/xcmefc.png" alt="Day details with the staff holiday Winter Break and its dates" /></p>
+<p>Screenshot: This shows the details of one day, reached by clicking the mark under a date on <strong>Staff Schedule</strong>.</p>
+<ul>
+<li><strong>Holiday:</strong> the name and dates from the <strong>Holiday Calendar</strong> for staff, with the tag <strong>Staff holiday</strong>.</li>
+<li><strong>Birthdays:</strong> on other days, the names of people with a birthday.</li>
+</ul>
+<p>Approved leave is shown on the row of the person.</p>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/gn4vb5.png" alt="Week of one teacher with a Time Off block above her shifts on Friday" /></p>
+<p>Screenshot: This shows a week with approved leave on the <strong>Staff Schedule</strong>, reached by typing the person's name under <strong>Staff</strong>.</p>
+<ul>
+<li><strong>TIME OFF:</strong> the approved leave with its reason. Each role that can view the schedule reads the reason.</li>
+<li><strong>Shifts under it:</strong> they stay and count in the hours. Delete or transfer them if the person is away.</li>
+</ul>
+<h2 id="a13-how-to-see-one-day-by-the-hour-on-the-staff-schedule">How to see one day by the hour on the Staff Schedule</h2>
+<p>To check who covers each hour:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Click <strong>Day</strong>.</li>
+</ol>
+<p><img loading="lazy" src="https://mayur447.github.io/illumine-fin-guides/calendar/screenshots/4xzxt9.png" alt="Staff Schedule day view with a time line, shifts, breaks and the zoom of 60 minutes" /></p>
+<p>Screenshot: This shows the <strong>Day</strong> view of the <strong>Staff Schedule</strong>, reached by clicking <strong>Day</strong>.</p>
+<ul>
+<li><strong>Time line:</strong> the hours of the day from left to right.</li>
+<li><strong>Bar:</strong> a shift with its room and hours.</li>
+<li><strong>Small dashed blocks on the bar:</strong> the breaks.</li>
+<li><strong>Blue block with a Google Calendar icon:</strong> the person is busy in their own connected Google Calendar at that time.</li>
+<li><strong>Minus and plus with "60 min":</strong> the zoom: 60, 30 or 15 minutes.</li>
+</ul>
+<h2 id="a13-how-to-export-or-print-the-staff-schedule">How to export or print the Staff Schedule</h2>
+<p>To export the <strong>Staff Schedule</strong>:</p>
+<ol type="1">
+<li>Go to <strong>Calendar</strong>.</li>
+<li>Click <strong>Staff Schedule</strong>.</li>
+<li>Choose the week and the filters.</li>
+<li>Click <strong>Export</strong>.</li>
+<li>Click <strong>Excel</strong> or <strong>PDF</strong>.</li>
+<li>For Excel, tick what the file should have: <strong>Shifts &amp; breaks</strong>, <strong>Tours (TMS)</strong>, <strong>Time off</strong>, <strong>Google Calendar busy</strong>, <strong>Holidays &amp; school events</strong> or <strong>Birthdays</strong>.</li>
+<li>Confirm the export. The message "Schedule exported to Excel" shows, and the file downloads.</li>
+</ol>
+<p>To print, export the PDF and print it.</p>
+<h2 id="a13-staff-schedule-page-limits-and-workarounds">Staff Schedule page limits and workarounds</h2>
+<ul>
+<li>The export file can't be imported again as it is. It writes dates as MM/DD/YYYY and the import needs DD/MM/YYYY, so use the Excel template for an import.</li>
+<li>The page has no month view. Export each week.</li>
+<li>The <strong>Holidays &amp; school events</strong> part of the export holds the staff holidays.</li>
+</ul>
+<h2 id="a13-when-the-staff-schedule-doesnt-show-what-you-expect">When the Staff Schedule doesn't show what you expect</h2>
+<h3 id="a13-my-shift-is-not-on-the-staff-schedule">"My shift is not on the Staff Schedule"</h3>
+<p>A shift that is missing from the <strong>Staff Schedule</strong> is in another week, hidden by a filter, or was never added. Click <strong>Reset filters</strong>, go to the right week, and then ask the person who plans the shifts.</p>
+<h3 id="a13-i-dont-see-staff-schedule-in-the-menu">"I don't see Staff Schedule in the menu"</h3>
+<p>A role without <strong>View staff schedule</strong> has no <strong>Staff Schedule</strong> in the <strong>Calendar</strong> menu. A person who manages roles goes to <strong>Settings</strong>, clicks <strong>Access Control</strong>, chooses the role, ticks the permission under <strong>Calendar</strong> and clicks <strong>Save</strong>.</p>
+<h2 id="a13-questions-about-reading-the-staff-schedule-this-article-does-not-answer">Questions about reading the Staff Schedule this article does not answer</h2>
+<ul>
+<li>Where do staff see their shifts in the staff app? "Calendar: where each Calendar page is in the staff app" explains it.</li>
+<li>How do I connect my own Google Calendar? "Tour Management: see, filter and print booked tours" explains it.</li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,957 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Programs: Program Transition and Move up</title>
+<style>
+  *{box-sizing:border-box}
+  html{background:#fff}
+  body{font:16px/1.6 Arial,Helvetica,sans-serif;max-width:900px;margin:0 auto;padding:32px 24px 80px;color:#000;background:#fff}
+  h1{font-size:30px;font-weight:700;margin:8px 0 24px;line-height:1.25}
+  h2{font-size:24px;font-weight:700;margin:44px 0 12px}
+  h3{font-size:19px;font-weight:700;margin:30px 0 8px}
+  p,li{color:#000}li{margin:4px 0}
+  a{color:#000}
+  hr{border:0;border-top:1px solid #ddd;margin:40px 0}
+  table{border-collapse:collapse;width:100%;margin:14px 0;font-size:15px}
+  th{text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #999}
+  td{border-bottom:1px solid #ddd;padding:8px 10px;vertical-align:top}
+  img{max-width:100%;display:block;margin:12px 0;border:1px solid #ddd}
+  code{font-family:inherit;font-size:inherit}
+  </style>
+</head>
+<body>
+<h1 id="programs-program-transition-and-move-up">Programs: Program
+Transition and Move up</h1>
+<p>Region: US</p>
+<p>App version: web 7.3.20</p>
+<p>Verified: 2026-12-18</p>
+<p>Owns: the Program Transition page, student rules and program rules,
+the Add new rule dialog, Confirm, Reject and the three-dot menu on a
+rule, what a confirmed move changes, the Transition Date filter, and
+Move up</p>
+<p>See also: Programs: Problems with transitions and moves; Programs: Check Availability, and why program capacity and room capacity differ</p>
+<p>Use this article to move children to the next program on a date or at
+an age, to confirm, reject, edit or delete a Program Transition rule,
+and to explain what Move up does. This article is for school staff who
+use the Illumine website in a US school.</p>
+<h2
+id="customer-questions-about-program-transition-and-move-up">Customer
+questions about Program Transition and Move up</h2>
+<p>School staff ask these questions about Program Transition and Move
+up:</p>
+<ul>
+<li>"I'm not sure what I'm doing wrong, why aren't I able to program
+this transition?"</li>
+<li>"Is the option When Leaving Current Program showing all active and
+inactive programs intentional?"</li>
+<li>"I scheduled a transition but nothing happened."</li>
+<li>"How do I move all the infants to the toddler program when they turn
+2?"</li>
+<li>"After the transition the child has no fees in the new
+program."</li>
+<li>"Is this program move-up shown in a dashboard?"</li>
+</ul>
+<h2 id="short-answer-about-program-transition-and-move-up">Short answer
+about Program Transition and Move up</h2>
+<p>Program Transition is the page in the <strong>Program</strong> menu
+where a school plans when a child moves to the next program or leaves a
+program. A rule is added with <strong>+ Configure Student
+Transition</strong> for one child or <strong>+ Configure Program Level
+Transition</strong> for a whole program. A Program Transition rule does
+not move a child by itself. The child moves only when someone clicks
+<strong>Confirm</strong> on the child's row on the <strong>All scheduled
+movements</strong> tab. A confirmed move does not assign a tuition plan
+in the next program, so the plan is assigned afterwards.</p>
+<h2 id="who-can-use-program-transition-and-where">Who can use Program
+Transition and where</h2>
+<ul>
+<li><strong>Applies to:</strong> school staff on the Illumine website in
+a US school who can open <strong>Program Transition</strong> in the
+<strong>Program</strong> menu.</li>
+<li><strong>Does not apply to:</strong> a child who is not enrolled in
+any program. Such a child cannot get a student rule, because the list
+under <strong>When Leaving Current Program</strong> shows "No
+data".</li>
+</ul>
+<h2 id="what-program-transition-is-for-in-plain-words">What Program
+Transition is for, in plain words</h2>
+<p>Program Transition is the page where a school plans, ahead of time,
+when a child will move from one program to the next program or leave a
+program. Schools use Program Transition so that nobody has to remember
+each child's move date: the plan sits on one list and staff approve each
+move when it is due. Many schools still call this page "Program
+Movement" or "the movement list"; it is the same page, and its two tabs
+are still named <strong>All scheduled movements</strong> and
+<strong>Program level movements</strong>.</p>
+<p>A Program Transition rule is only a plan. A rule never moves a child
+by itself: the child moves only when someone clicks
+<strong>Confirm</strong> on that child's row on the <strong>All
+scheduled movements</strong> tab of the <strong>Program
+Transition</strong> page.</p>
+<p>Example: a school wants every child in Infant Care to move to Toddler
+Care on the day the child turns 2. The school adds one program-level
+rule on Infant Care with <strong>When reaching certain age</strong> set
+to 2 Years 0 Months. Each child then gets a row with the date that child
+turns 2, and staff click <strong>Confirm</strong> on a row when that
+child is ready to move. The program names and the age are examples; each
+school uses its own.</p>
+<h2
+id="program-transition-student-rule-or-program-rule-and-which-one-to-use">Program
+Transition: student rule or program rule, and which one to use</h2>
+<ul>
+<li><strong>+ Configure Student Transition</strong> adds a Program
+Transition rule for one child. Use a student rule when one child moves
+at a different time from the others. The child's row on <strong>All
+scheduled movements</strong> carries the tag <strong>Student Level
+Transition</strong>.</li>
+<li><strong>+ Configure Program Level Transition</strong> adds one
+Program Transition rule for a whole program. Use a program rule when
+children in that program should move in the same way, for example at the
+same age. The rule is listed on the <strong>Program level
+movements</strong> tab, and each child it applies to gets a row on
+<strong>All scheduled movements</strong> with the tag <strong>Program
+Level Transition</strong>. Every one of those rows still needs
+<strong>Confirm</strong>.</li>
+</ul>
+<p>Example: in the demo account, a program rule on
+Proration Check (TEST) said "Move to next program: TEST - After School,
+room Primary Room, when reaching 5 Years 0 Months". A child in that
+program aged 4 Years 9 Months got a row tagged <strong>Program Level
+Transition</strong> with Transition Date 03/15/2027, the day that child
+reaches 5 years. The other child in that program, who shows no age on
+the list, got no row from the age rule. The names, age and date are
+examples from the demo account.</p>
+<h2 id="how-program-transition-works-from-start-to-finish">How Program
+Transition works from start to finish</h2>
+<p>Program Transition always follows the same chain, and almost every
+Program Transition question can be answered by finding where in this
+chain the school is.</p>
+<ol type="1">
+<li><strong>The school adds a rule.</strong> A Program Transition rule
+is added with <strong>+ Configure Student Transition</strong> (one
+child) or <strong>+ Configure Program Level Transition</strong> (a whole
+program). The message "Rule added successfully" shows. Nothing has
+changed for the child yet.</li>
+<li><strong>The rule waits on the list.</strong> Each child's planned
+move is a row on <strong>All scheduled movements</strong> with a
+<strong>Confirm</strong> button, a <strong>Reject</strong> button and a
+three-dot menu (⋮). While a Program Transition row is waiting, it can
+still be edited, deleted or switched between the child's own rule and
+the program's rule from the three-dot menu (⋮).</li>
+<li><strong>Someone clicks Confirm.</strong> Confirm opens the Confirm
+Room Transition dialog and then the Configure Tuition Plans dialog.
+After <strong>Save Changes</strong> the message "Student is successfully
+moved to another program" shows and the row reads
+<strong>Confirmed</strong>. For a <strong>Leave the program</strong>
+rule, Confirm opens no dialog and asks no question: the row reads
+<strong>Confirmed</strong> straight away, so check the child and the
+date before clicking.</li>
+<li><strong>The child's programs change.</strong> On the child's
+Programs tab the current program now ends the day before the Transition
+Date, and the next program is added as Upcoming from the Transition Date
+with the chosen room and days. For a <strong>Leave the program</strong>
+rule the current program ends and no next program is added.</li>
+<li><strong>Billing does not follow by itself.</strong> A confirmed
+Program Transition does not put the child on a tuition plan in the next
+program; the Tuition Plan and Next Invoice columns show "Plan not
+assigned". Until someone assigns a
+tuition plan there, the next program creates no invoices for that
+child.</li>
+<li><strong>If someone clicks Reject instead,</strong> the Program
+Transition row stays on the list as <strong>Rejected</strong> and
+nothing changes for the child.</li>
+<li><strong>After Confirm, the list can no longer change the
+move.</strong> A Confirmed Program Transition row has no buttons and no
+menu. To change or undo a confirmed move, open the child's Programs tab
+and use <strong>Edit Detail</strong> to change dates or <strong>Remove
+Student</strong> to delete the new enrollment.</li>
+</ol>
+<h2
+id="how-schools-describe-program-transition-problems-and-what-each-one-means">How
+schools describe Program Transition problems, and what each one
+means</h2>
+<p>Schools rarely use the product's words for Program Transition. Each
+line below gives what a school may say, what it means in the chain, and
+what solves it.</p>
+<ul>
+<li><strong>"Program movement", "room movement", "the movement list",
+"moving a child up to the next class":</strong> all of these mean the
+Program Transition page (the <strong>Program Transition</strong> page in
+the <strong>Program</strong> menu).</li>
+<li><strong>"The child did not move", "nothing happened", "the child is
+still in the old program":</strong> the Program Transition rule is still
+waiting. Someone has to click <strong>Confirm</strong> on the child's
+row; a rule never runs by itself, even after its Transition Date.</li>
+<li><strong>"My rule disappeared", "I saved it but it is not
+there":</strong> the Program Transition list opens with
+<strong>Transition Date</strong> set to <strong>This Year</strong>,
+which hides a rule dated in a later year. Change Transition Date to
+<strong>Life Time</strong>.</li>
+<li><strong>"The child shows twice", "there are two entries for the same
+child":</strong> every Program Transition rule is its own row, so a
+child with two rules shows twice, for example one Rejected and one
+Confirmed.</li>
+<li><strong>"The child moved but there is no bill", "no fees in the new
+class":</strong> the move was confirmed, but no tuition plan was
+assigned in the next program. Assign a tuition plan on the child's
+Programs tab with <strong>Edit Detail</strong>.</li>
+<li><strong>"It will not let me add the move", "no program to
+pick":</strong> the child is not enrolled in any program, so
+<strong>When Leaving Current Program</strong> shows "No data". Enroll
+the child in a program first.</li>
+<li><strong>"The date or the next program on the move is
+wrong":</strong> before Confirm, use <strong>Edit Rule</strong> in the
+row's three-dot menu (⋮). After Confirm, change the dates on the child's
+Programs tab with <strong>Edit Detail</strong>.</li>
+<li><strong>"How do I take a child off the list":</strong> a waiting or
+Rejected Program Transition row is removed with <strong>Delete manual
+rule</strong> in its three-dot menu (⋮). A Confirmed row stays on the
+list and cannot be removed.</li>
+<li><strong>"Not every child got a move date", "one child is missing
+from the age rule":</strong> a Program Transition age rule needs the
+child's age. A child whose Age shows "-" on the
+<strong>Students</strong> page in <strong>Center Management</strong>
+gets no row; fill in the date of birth, or add a student rule with a
+date for that child.</li>
+<li><strong>"The move date is today but the child is not that age
+today":</strong> the child was already older than the age in the Program
+Transition rule, so the Transition Date is the day the rule was
+added.</li>
+<li><strong>"Did the parents get told about the move":</strong> no. Confirming a <strong>Program Transition</strong> move sends no notification and puts no post on the parent's <strong>Home</strong> in the Illumine parent app, and it adds nothing to the staff notification bell. The school informs families itself, for example with a message or an announcement.</li>
+<li><strong>"One child should move on a different day from the
+rest":</strong> use <strong>Change to Student Transition</strong> on
+that child's row to give that child their own rule; the program's rule
+stays for the other children.</li>
+</ul>
+<h2 id="how-to-open-the-program-transition-page">How to open the Program
+Transition page</h2>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program Transition</strong>. The Program Transition
+page opens.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/130-transition-list.jpg"
+alt="The Program Transition page with its list of planned moves" /></p>
+<p>Screenshot: This shows the Program Transition page, with its two
+buttons at the top right and its two tabs.</p>
+<ul>
+<li>The tooltip on the Program Transition page reads "Add rules to
+schedule student transitions from one program to another upon completion
+of their existing programs."</li>
+<li><strong>+ Configure Student Transition</strong> is at the top right.
+It adds a rule for one student.</li>
+<li><strong>+ Configure Program Level Transition</strong> is at the top
+right. It adds a rule for a program.</li>
+<li>The Program Transition page has two tabs: <strong>All scheduled
+movements</strong> and <strong>Program level movements</strong>.</li>
+</ul>
+<h2 id="the-all-scheduled-movements-tab-of-program-transition">The All
+scheduled movements tab of Program Transition</h2>
+<p>The <strong>All scheduled movements</strong> tab of the Program
+Transition page lists every planned move, one row per rule.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/141-filters.jpg"
+alt="The filters on the All scheduled movements tab" /></p>
+<p>Screenshot: This shows the filters on the <strong>All scheduled
+movements</strong> tab of the Program Transition page.</p>
+<p>The All scheduled movements tab has five filters.</p>
+<ul>
+<li>Search by name.</li>
+<li><strong>Current Program Status</strong>: All Status, Active,
+Expired, Upcoming.</li>
+<li><strong>Current program</strong>.</li>
+<li><strong>Rule type</strong>: All, Student Level Transition, Program
+Level Transition.</li>
+<li><strong>Transition Date</strong>: Today, Yesterday, This Month, Last
+Month, This Year, Life Time, Custom Range. This Year is the
+default.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/135-scrolled-right.jpg"
+alt="The All scheduled movements table scrolled to the right" /></p>
+<p>Screenshot: This shows the table on the <strong>All scheduled
+movements</strong> tab scrolled to the right, where the action column
+sits.</p>
+<p>The columns of the All scheduled movements tab are:</p>
+<ul>
+<li><strong>Name</strong>: with the child's age and a tag such as
+"Student Level Transition".</li>
+<li><strong>Current Program</strong>.</li>
+<li><strong>Next Program</strong>: it shows "-" when the rule is "Leave
+the program".</li>
+<li><strong>Next Room Name</strong>.</li>
+<li><strong>Transition Date</strong>.</li>
+<li>An action column.</li>
+</ul>
+<h2 id="n6-which-children-are-listed-in-program-transition">Which children are listed in Program Transition (Program Movement), and why a child is not in the list</h2>
+<p>The <strong>All scheduled movements</strong> tab is not a list of all children. A child is in it only when there is a rule for that child, or a rule for the child's current program. So a child whose current program has no rule, and who has no rule of their own, is not in the list.</p>
+<ul>
+<li><strong>The rules start from the current program:</strong> <strong>Current Program</strong> is the program that the child leaves, and <strong>Next Program</strong> is the one the child goes to.</li>
+<li><strong>After Confirm the child stays in the list:</strong> the row shows Confirmed in the place of the buttons.</li>
+<li><strong>The filter Transition Date hides rows:</strong> it is on This Year at the start. For a move in another year, choose Life Time.</li>
+<li><strong>To bring a child into the list:</strong> click <strong>+ Configure Student Transition</strong> for one child, or <strong>+ Configure Program Level Transition</strong> for a program.</li>
+</ul>
+<p>The Program Transition page has no button to download or export the list.</p>
+<h2
+id="a-planned-move-in-program-transition-does-not-happen-by-itself">A
+planned move in Program Transition does not happen by itself</h2>
+<p>A planned move in Program Transition does not happen by itself.
+Someone has to confirm it.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/136-pending-row-confirm-reject-and-menu.jpg"
+alt="A waiting row with Confirm, Reject and the three-dot menu" /></p>
+<p>Screenshot: This shows a waiting row on the <strong>All scheduled
+movements</strong> tab, with the <strong>Confirm</strong> button, the
+<strong>Reject</strong> button and the three-dot menu (⋮).</p>
+<ul>
+<li>The action column of a new, waiting row shows a blue
+<strong>Confirm</strong> button, a <strong>Reject</strong> button and a
+three-dot menu (⋮).</li>
+<li>After the decision, the cell becomes plain text.</li>
+<li><strong>Confirmed</strong>: the row has no buttons and no menu any
+more.</li>
+<li><strong>Rejected</strong>: only the three-dot menu (⋮) remains.</li>
+<li>Transitions never run until they are confirmed. Rejected rules stay
+on the list. <strong>Delete manual rule</strong>, on a row tagged
+<strong>Student Level Transition</strong>, removes that rule
+completely.</li>
+</ul>
+<h2 id="how-to-schedule-a-program-change-ahead-of-time">How to schedule a program change ahead of time, for one child or a whole class</h2>
+<p>A move to another program on a later date, for example in January or in the fall, is planned on the page <strong>Program Transition</strong>. It works for one child and for all children of a program. To schedule the change:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program Transition</strong>.</li>
+<li>Click <strong>+ Configure Program Level Transition</strong> for a whole class, or <strong>+ Configure Student Transition</strong> for one child.</li>
+<li>For one child, choose the child in <strong>Select Student</strong>.</li>
+<li>Choose the program they are in now under <strong>When Leaving Current Program</strong>.</li>
+<li>Click <strong>Move to next program</strong>, and choose the <strong>Next Program</strong>, the <strong>Room</strong> and the days.</li>
+<li>Choose <strong>On a specific date</strong> and pick the date, or choose <strong>When reaching certain age</strong> and enter the age.</li>
+<li>Click <strong>Submit</strong>. The message "Rule added successfully" shows.</li>
+</ol>
+<p>This is only the plan. Nobody moves until staff click <strong>Confirm</strong> on the child's row on the tab <strong>All scheduled movements</strong>, also when the date has come. After <strong>Confirm</strong>, assign a tuition plan in the next program, because the move doesn't bring one, and the family isn't told by Illumine.</p>
+<p>If only the days or the price of a child change and the program stays the same, Program Transition is not needed: use <strong>Edit Enrollment</strong> on the child's row on the <strong>Students</strong> tab of the program.</p>
+<h2 id="r250-promote">How to promote children to the next class at the end of the school year</h2>
+<p>Promoting a class means that the children go to the next program and the next room. In Illumine this is a <strong>Program Transition</strong>, and it has four parts: the rule, the confirmation, the new tuition plan and the check of the room.</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu and click <strong>Program Transition</strong>.</li>
+<li>Click <strong>+ Configure Program Level Transition</strong> for the whole class, or <strong>+ Configure Student Transition</strong> for one child.</li>
+<li>Choose the class of today under <strong>When Leaving Current Program</strong>.</li>
+<li>Click <strong>Move to next program</strong>, and choose the <strong>Next Program</strong>, the <strong>Room</strong> and the days.</li>
+<li>Choose <strong>On a specific date</strong> and pick the first day in the next class.</li>
+<li>Click <strong>Submit</strong>. "Rule added successfully" shows.</li>
+<li>Open the tab <strong>All scheduled movements</strong> and click <strong>Confirm</strong> on the row of each child who moves up. Use <strong>Reject</strong> for a child who stays another year.</li>
+<li>Assign a tuition plan in the next program to each child, because the move doesn't bring one.</li>
+</ol>
+<p>Without <strong>Confirm</strong> nobody is promoted, also when the date has come. When the children only change the room and stay in the same program, no transition is needed: tick them on <strong>Students</strong> in <strong>Center Management</strong> (called <strong>Campus Management</strong> when the school has the Montessori framework turned on), click <strong>Actions</strong>, and use <strong>Add Room</strong> and <strong>Remove Room</strong>.</p>
+<h2>Move 12 kids to the pre-K room for September: the full steps</h2>
+<p>Moving a whole class on a later date is a rule in <strong>Program Transition</strong>. It has two parts: you plan the move now, and you confirm it when the day comes. Plan the move:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu, and click <strong>Program Transition</strong>.</li>
+<li>Click <strong>+ Configure Program Level Transition</strong>.</li>
+<li>Choose the program they are in now under <strong>When Leaving Current Program</strong>.</li>
+<li>Click <strong>Move to next program</strong>, and choose the pre-K program, the room and the days.</li>
+<li>Choose <strong>On a specific date</strong>, pick for example September 1, and click <strong>Submit</strong>.</li>
+</ol>
+<p>Finish the move when the date has come:</p>
+<ol>
+<li>Open <strong>Program Transition</strong>, and click the tab <strong>All scheduled movements</strong>.</li>
+<li>Click <strong>Confirm</strong> on the row of each child who moves. <strong>Nobody moves without this click.</strong></li>
+<li>Give each child the tuition plan of the new program, because the move doesn't bring one.</li>
+</ol>
+<p>A child who stays back gets <strong>Reject</strong> instead of <strong>Confirm</strong>. If your school doesn't use programs, tick the 12 children on <strong>Students</strong>, click <strong>Actions</strong>, use <strong>Add Room</strong> for the new room and then <strong>Remove Room</strong> for the old one. This changes the rooms at once, so do it on the day itself.</p>
+<h2 id="reject-a-program-transition-rule">Reject a Program Transition
+rule</h2>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/138-reject-dialog.jpg"
+alt="The Reject this rule change confirmation on a waiting Program Transition row" /></p>
+<p>Screenshot: This shows the confirmation that opens from
+<strong>Reject</strong> on a waiting row of the <strong>All scheduled
+movements</strong> tab.</p>
+<ul>
+<li><strong>Reject</strong> asks "Reject this rule change?" The buttons
+are <strong>No</strong> and <strong>Yes</strong>.</li>
+<li><strong>Yes</strong> shows the message "The rule change has been
+rejected successfully".</li>
+<li>The row stays on the list as Rejected.</li>
+</ul>
+<h2 id="the-three-dot-menu-on-a-waiting-program-transition-row">The
+three-dot menu on a waiting Program Transition row</h2>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/137-pending-row-menu.jpg"
+alt="The three-dot menu on a waiting row" /></p>
+<p>Screenshot: This shows the three-dot menu (⋮) open on a waiting row
+of the <strong>All scheduled movements</strong> tab.</p>
+<ul>
+<li>A waiting row tagged <strong>Student Level Transition</strong> has
+three options: <strong>Transfer to Program Transition</strong>,
+<strong>Edit Rule</strong> and <strong>Delete manual rule</strong>.</li>
+<li>A waiting row tagged <strong>Program Level Transition</strong> has
+one option: <strong>Change to Student Transition</strong>.</li>
+<li>A Rejected row also has this menu.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/140-delete-manual-rule.jpg"
+alt="The Delete manual rule option in the three-dot menu" /></p>
+<p>Screenshot: This shows the <strong>Delete manual rule</strong> option
+in the three-dot menu (⋮) on a row of the <strong>All scheduled
+movements</strong> tab.</p>
+<ul>
+<li><strong>Delete manual rule</strong> removes the child's rule from
+the list.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/139-delete-manual-rule-dialog.jpg"
+alt="The Delete manual rule confirmation" /></p>
+<p>Screenshot: This shows the confirmation that opens from
+<strong>Delete manual rule</strong>.</p>
+<ul>
+<li><strong>Delete manual rule</strong> asks "Proceed with this action?
+Confirm to delete". The buttons are <strong>No</strong> and
+<strong>Yes</strong>.</li>
+<li>After <strong>Yes</strong>, the message "Rule deleted successfully"
+shows and the row disappears.</li>
+</ul>
+<h2 id="how-to-confirm-a-move-to-next-program-rule">How to confirm a
+Move to next program rule</h2>
+<p></p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program Transition</strong>.</li>
+<li>Find the child's row on the <strong>All scheduled movements</strong>
+tab. If the row is missing, set <strong>Transition Date</strong> to
+<strong>Life Time</strong>.</li>
+<li>Click <strong>Confirm</strong> on the child's row. The
+<strong>Confirm Room Transition</strong> dialog opens.</li>
+<li>Choose the room in <strong>Select Room</strong> and check the dates
+and days.</li>
+<li>Click <strong>Proceed</strong>. The <strong>Configure Tuition
+Plans</strong> dialog opens.</li>
+<li>Click <strong>Save Changes</strong>. The message <strong>"Student is
+successfully moved to another program"</strong> shows, and the row reads
+<strong>Confirmed</strong>.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/131-confirm-room-transition-dialog.jpg"
+alt="The Confirm Room Transition dialog" /></p>
+<p>Screenshot: This shows the <strong>Confirm Room Transition</strong>
+dialog that opens from <strong>Confirm</strong> on a Move to next
+program rule.</p>
+<p>The Confirm Room Transition dialog has:</p>
+<ul>
+<li>The student, and a line that reads "Current program", an arrow, and
+"Next program".</li>
+<li>"Add Program details | [next program]".</li>
+<li><strong>Select Room</strong>.</li>
+<li><strong>Assign From</strong>: filled in with the rule date.</li>
+<li><strong>To</strong>: optional.</li>
+<li>A checkbox <strong>"End [current program] as of [date]"</strong>.
+The date is the day before the rule date. The checkbox is ticked by
+default, so the old enrollment ends the day before the new one
+starts.</li>
+<li>The Weekly days chips.</li>
+<li>The buttons <strong>Cancel</strong> and
+<strong>Proceed</strong>.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/132-configure-tuition-plans-dialog.jpg"
+alt="The Configure Tuition Plans dialog" /></p>
+<p>Screenshot: This shows the <strong>Configure Tuition Plans</strong>
+dialog that opens after <strong>Proceed</strong> in the Confirm Room
+Transition dialog.</p>
+<p>The Configure Tuition Plans dialog has:</p>
+<ul>
+<li>The heading "Editing enrollment for [child name]".</li>
+<li><strong>Start Date</strong>, <strong>End Date</strong> and
+<strong>Room</strong>, all shown disabled.</li>
+<li><strong>Days</strong>, with a "Min N" note.</li>
+<li>The buttons <strong>Cancel</strong> and <strong>Save
+Changes</strong>.</li>
+</ul>
+<h2 id="what-a-confirmed-move-does-to-the-child">What a confirmed move
+does to the child</h2>
+<p>This shows on the child's <strong>Programs</strong> tab after a
+move was confirmed.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/133-child-s-programs-tab-after-confirm.jpg"
+alt="The child&#39;s Programs tab after Confirm" /></p>
+<p>Screenshot: This shows the <strong>Programs</strong> tab on the
+child's profile after a Move to next program rule was confirmed.</p>
+<ul>
+<li>The current program stayed Active, but it now ends the day before
+the rule date. Example: 12/16/2026 - 12/30/2026.</li>
+<li>The next program was added as a new row with Program Stage
+<strong>Upcoming</strong>, the chosen room, the rule date as its start
+date and the days from the dialog.</li>
+<li>No tuition plan is assigned automatically. Example: for TEST - After
+School, no plan choices appeared in the Configure Tuition Plans
+dialog.</li>
+<li>Someone must assign a plan afterwards if the next program
+bills.</li>
+<li>Confirming does not delete or change the history of the old
+enrollment.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/134-confirmed-row-on-the-list.jpg"
+alt="A Confirmed row on the All scheduled movements tab" /></p>
+<p>Screenshot: This shows a row that reads <strong>Confirmed</strong> on
+the <strong>All scheduled movements</strong> tab.</p>
+<ul>
+<li>A Confirmed row cannot be deleted or edited from the list. It has no
+buttons and no menu.</li>
+<li>To undo a confirmed move, fix the child's enrollment on the child's
+<strong>Programs</strong> tab. Use <strong>Edit Detail</strong> to
+change the dates, or <strong>Remove Student</strong> to delete the new
+enrollment.</li>
+</ul>
+<p>To change or undo a confirmed move on the child's Programs tab:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong>.</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Programs</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the program's row.</li>
+<li>Click <strong>Edit Detail</strong> to change the dates or to assign
+a tuition plan, or click <strong>Remove Student</strong> to delete the
+new enrollment.</li>
+</ol>
+<h2 id="confirming-a-leave-the-program-rule">Confirming a Leave the
+program rule</h2>
+<ul>
+<li>Confirming a <strong>Leave the program</strong> rule opens no
+dialog. The row reads <strong>Confirmed</strong> straight away.</li>
+<li>The child's <strong>Programs</strong> tab then shows the program
+ending the day before the rule date. Example: 12/15/2026 - 12/30/2026
+for a rule dated 12/31/2026.</li>
+<li>This applies to rows that are already Confirmed.</li>
+</ul>
+<h2 id="the-program-level-movements-tab-of-program-transition">The
+Program level movements tab of Program Transition</h2>
+<p>The <strong>Program level movements</strong> tab of the Program
+Transition page lists the rules that apply to a whole program.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/142-program-level-tab.jpg"
+alt="The Program level movements tab" /></p>
+<p>Screenshot: This shows the <strong>Program level movements</strong>
+tab of the Program Transition page.</p>
+<ul>
+<li>The filters are Search by current program and Next program (a
+multi-select).</li>
+<li>The columns are Program Name, Transition Rule, Next Program, Next
+Room Name and Transition Date.</li>
+<li>The tab shows "No Data" until a rule exists.</li>
+</ul>
+<h2 id="the-add-new-rule-dialog-of-program-transition">The Add new rule
+dialog of Program Transition</h2>
+<p><strong>+ Configure Student Transition</strong> and <strong>+
+Configure Program Level Transition</strong> both open the Add new rule
+dialog.</p>
+<p>To add a Program Transition rule:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program Transition</strong>.</li>
+<li>Click <strong>+ Configure Student Transition</strong> for one child,
+or <strong>+ Configure Program Level Transition</strong> for a whole
+program. The Add new rule dialog opens.</li>
+<li>For a student rule, choose the child in <strong>Select
+Student</strong>.</li>
+<li>Choose the program in <strong>When Leaving Current
+Program</strong>.</li>
+<li>Under <strong>A student will:</strong>, choose <strong>Move to next
+program</strong> or <strong>Leave the program</strong>.</li>
+<li>For <strong>Move to next program</strong>, choose <strong>Next
+Program</strong>, <strong>Room</strong> and the days.</li>
+<li>Under <strong>Transition Rule</strong>, choose <strong>On a specific
+date</strong> and pick the date, or choose <strong>When reaching certain
+age</strong> and enter the age.</li>
+<li>Click <strong>Submit</strong>. The message <strong>"Rule added
+successfully"</strong> shows, and the new row appears at the bottom of
+<strong>All scheduled movements</strong> with <strong>Confirm</strong>
+and <strong>Reject</strong> buttons.</li>
+</ol>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/143-add-new-rule-program.jpg"
+alt="The Add new rule dialog for a program rule" /></p>
+<p>Screenshot: This shows the Add new rule dialog that opens from
+<strong>+ Configure Program Level Transition</strong>.</p>
+<ul>
+<li><strong>When Leaving Current Program</strong>: required. In the
+program version, every program is listed, also programs that have ended. This is how the list works, and it has no filter for active programs. To shorten a long list under <strong>When Leaving Current Program</strong>, click the box and type a part of the program's name: only the programs with these letters stay in the list.</li>
+<li><strong>A student will:</strong> offers <strong>Move to next
+program</strong> or <strong>Leave the program</strong>.</li>
+<li><strong>Leave the program</strong> hides the Next Program, Room and
+days fields.</li>
+<li><strong>Transition Rule</strong>: <strong>On a specific
+date</strong> (a date picker, the default) or <strong>When reaching
+certain age</strong>.</li>
+<li>The buttons are <strong>Cancel</strong> and <strong>Submit</strong>.
+The X on the dialog closes it without saving.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/144-move-branch.jpg"
+alt="The Move to next program fields in the Add new rule dialog" /></p>
+<p>Screenshot: This shows the fields that appear in the Add new rule
+dialog when <strong>Move to next program</strong> is chosen.</p>
+<ul>
+<li><strong>Move to next program</strong> shows <strong>Next
+Program</strong>, <strong>Room</strong> and <strong>Weekly: N
+Days</strong>.</li>
+<li><strong>Next Program</strong>: required. It excludes the current
+program.</li>
+<li><strong>Room</strong>: required.</li>
+<li><strong>Weekly: N Days</strong>: chips from Mo to Su, filled in from
+the next program's days.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/145-next-program-list.jpg"
+alt="The Next Program list in the Add new rule dialog" /></p>
+<p>Screenshot: This shows the <strong>Next Program</strong> list open in
+the Add new rule dialog.</p>
+<ul>
+<li>The <strong>Next Program</strong> list shows the programs the child
+can move to. It leaves out the current program.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/146-age-rule.jpg"
+alt="The age option of Transition Rule" /></p>
+<p>Screenshot: This shows the <strong>When reaching certain age</strong>
+option of <strong>Transition Rule</strong> in the Add new rule
+dialog.</p>
+<ul>
+<li><strong>When reaching certain age</strong> shows <strong>Select
+Age</strong>, with Years and Months.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/147-student-rule-dialog.jpg"
+alt="The Add new rule dialog for a student rule" /></p>
+<p>Screenshot: This shows the Add new rule dialog that opens from
+<strong>+ Configure Student Transition</strong>.</p>
+<ul>
+<li><strong>Select Student</strong>: required. It is only in the student
+version of the dialog.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/148-student-s-own-programs-only.jpg"
+alt="The When Leaving Current Program list for a student rule" /></p>
+<p>Screenshot: This shows the <strong>When Leaving Current
+Program</strong> list in the student version of the Add new rule
+dialog.</p>
+<ul>
+<li>In the student version, <strong>When Leaving Current
+Program</strong> lists only the programs that student is enrolled in.
+Example: Preschool and Winter Camp for one student in the demo
+account.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/149-rule-added.jpg"
+alt="The new row after a rule is added" /></p>
+<p>Screenshot: This shows the new row at the bottom of <strong>All
+scheduled movements</strong> after a rule is added.</p>
+<ul>
+<li>A valid submit shows the message <strong>"Rule added
+successfully"</strong>.</li>
+<li>The new row appears at the bottom of <strong>All scheduled
+movements</strong> with <strong>Confirm</strong> and
+<strong>Reject</strong> buttons.</li>
+<li>The date picker also accepts a date in the past. Example: a rule
+dated 12/14/2026 was accepted on 12/17/2026.</li>
+</ul>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/150-validation.jpg"
+alt="The validation messages in the Add new rule dialog" /></p>
+<p>Screenshot: This shows the validation messages in the Add new rule
+dialog when it is submitted with blanks.</p>
+<ul>
+<li>Submitting with blanks shows "Please select students" or "Please
+select program" under the fields.</li>
+<li>Submitting with blanks also shows the message "Please fill out all
+details".</li>
+</ul>
+<h2
+id="program-transition-rule-on-a-date-or-at-an-age-how-the-transition-date-is-set">Program
+Transition rule on a date or at an age: how the Transition Date is
+set</h2>
+<ul>
+<li><strong>On a specific date</strong>: the school picks the Transition
+Date for the Program Transition rule. Use a date rule when the whole
+group moves on one day, such as the first day of a new school year.</li>
+<li><strong>When reaching certain age</strong>: the school enters the
+age under <strong>Select Age</strong> in <strong>Years</strong> and
+<strong>Months</strong> (both boxes start at 0). Illumine works out each
+child's own Transition Date as the day the child reaches that age, so it
+depends on the child's date of birth. A child who is already older than
+the age gets the day the rule was added as the Transition Date (example:
+a rule for 4 Years 0 Months added on 12/18/2026 gave a child aged 4
+Years 9 Months the Transition Date 12/18/2026). A child with no age,
+whose <strong>Age</strong> column on the <strong>Students</strong> page
+in <strong>Center Management</strong> shows "-", gets no row from an age
+rule; the same child did get a row when the program rule used <strong>On
+a specific date</strong>. For such a child, fill in the date of birth on
+the child's profile, or add a student rule with a date. On the
+<strong>Program level movements</strong> tab the Transition Date column
+shows the age (example: "5 Years 0 Months"), and the <strong>Transition
+Rule</strong> column shows the tag "When Reaching Certain Age".</li>
+</ul>
+<h2
+id="add-new-rule-dialog-in-program-transition-small-things-that-stop-a-rule-from-saving">Add
+new rule dialog in Program Transition: small things that stop a rule
+from saving</h2>
+<ul>
+<li>Under <strong>A student will:</strong> neither <strong>Move to next
+program</strong> nor <strong>Leave the program</strong> is selected when
+the Add new rule dialog opens, so the school has to pick one.</li>
+<li>Picking <strong>Move to next program</strong> or <strong>Leave the
+program</strong> empties the <strong>Date</strong> box if a date was
+already there. Submitting without entering the date again shows the
+message "Please select transition date".</li>
+<li><strong>Room</strong> offers only the rooms of the program chosen
+under <strong>Next Program</strong>. Example: for TEST - After School
+the only choice was Primary Room.</li>
+<li><strong>Weekly</strong> shows the day range of the next program
+(example: "Weekly: 2–5 Days") with that program's days already
+selected.</li>
+<li>A child who is not enrolled in any program cannot get a student
+rule: after the child is picked under <strong>Select Student</strong>,
+the list under <strong>When Leaving Current Program</strong> shows "No
+data". Enroll the child in a program first.</li>
+</ul>
+<h2
+id="program-transition-three-dot-menu-what-each-option-does-on-a-row-that-is-waiting-for-a-decision">Program
+Transition three-dot menu (⋮): what each option does on a row that is
+waiting for a decision</h2>
+<p>The three-dot menu (⋮) on the <strong>All scheduled
+movements</strong> tab changes with the tag on the row.</p>
+<ul>
+<li><strong>Change to Student Transition</strong> is the only option on
+a row tagged <strong>Program Level Transition</strong>. Use Change to
+Student Transition when one child should not follow the program's rule.
+It opens the Add new rule dialog with the child already chosen and
+locked, the current program filled in and the date filled in. After
+<strong>Submit</strong> the message "Rule added successfully" shows, and
+the child's row now carries the tag <strong>Student Level
+Transition</strong> with the new details. The program rule stays in
+place for the other children.</li>
+<li><strong>Edit Rule</strong> is on a row tagged <strong>Student Level
+Transition</strong>. Use Edit Rule to change the plan for that child
+before it is confirmed, for example a new date. It opens the same dialog
+(its title still reads "Add new rule") with the child locked and the
+rule's current values filled in. After <strong>Submit</strong> the
+message "Rule edited successfully" shows and the row shows the new
+values.</li>
+<li><strong>Transfer to Program Transition</strong> is on a row tagged
+<strong>Student Level Transition</strong>. Use Transfer to Program
+Transition to drop the child's own rule and put the child back on the
+program's rule. There is no confirmation question: the message "Rule
+changed to automatic" shows straight away, and the row goes back to the
+tag <strong>Program Level Transition</strong> with the program rule's
+next program, room and Transition Date. This was checked for a child
+whose program has a program-level rule.</li>
+<li><strong>Delete manual rule</strong> is on a row tagged
+<strong>Student Level Transition</strong>. Use Delete manual rule to
+remove a child's plan completely. It asks "Proceed with this action?
+Confirm to delete" with <strong>No</strong> / <strong>Yes</strong>;
+after <strong>Yes</strong> the message "Rule deleted successfully" shows
+and the row leaves the list.</li>
+</ul>
+<h2
+id="program-level-movements-tab-edit-rule-and-delete-rule-on-a-program-rule">Program
+level movements tab: Edit Rule and Delete Rule on a program rule</h2>
+<p>Each program rule on the <strong>Program level movements</strong> tab
+has a three-dot menu (⋮) at the far right of its row (scroll the table
+sideways to reach it) with two options: <strong>Edit Rule</strong>, to
+change the program rule, and <strong>Delete Rule</strong>, to remove it.
+Delete Rule asks "Proceed with this action? Confirm to delete" with
+<strong>No</strong> / <strong>Yes</strong>. After <strong>Yes</strong>
+the message "Rule deleted successfully" shows, the program rule leaves
+the Program level movements tab, and the row that the rule had created
+for a child, which was still waiting for Confirm, also leaves
+<strong>All scheduled movements</strong>. On this tab the column heading
+<strong>Next Room Name</strong> appears twice, with the same room in
+both.</p>
+<h2
+id="program-transition-rule-is-missing-from-the-list-check-the-transition-date-filter">Program
+Transition rule is missing from the list: check the Transition Date
+filter</h2>
+<p>The <strong>All scheduled movements</strong> tab opens with the
+<strong>Transition Date</strong> filter set to <strong>This
+Year</strong>, so a Program Transition rule dated in a later year is
+hidden even though it was saved. Example: on 12/18/2026 a rule dated
+02/08/2027 did not show until Transition Date was changed to
+<strong>Life Time</strong>. When a school says a rule it just added has
+disappeared, changing <strong>Transition Date</strong> to <strong>Life
+Time</strong> is the first thing to check.</p>
+<h2
+id="program-transition-when-the-transition-date-has-passed-and-nobody-clicked-confirm">Program
+Transition when the Transition Date has passed and nobody clicked
+Confirm</h2>
+<p>A Program Transition rule whose Transition Date has passed keeps
+waiting; the child is not moved. Example: a rule dated 12/14/2026 was
+added on 12/18/2026 and was saved with "Rule added successfully". Its
+row showed the same <strong>Confirm</strong> button,
+<strong>Reject</strong> button and three-dot menu (⋮) as any other
+waiting rule, with 12/14/2026 as its Transition Date. Someone still has
+to click <strong>Confirm</strong> for the child to move, or use
+<strong>Edit Rule</strong> to give the rule a new date.</p>
+<h2 id="no-upcoming-invoice-after-move-up">No upcoming invoice after Move up or Program Transition</h2>
+<p>Children who were moved to the next program with <strong>Move up</strong> or <strong>Program Transition</strong> have no upcoming invoice when no tuition plan is assigned in the new program. The old tuition plan doesn't move with the child. The new program shows "Plan not assigned" and creates no invoices for the child until a plan is assigned. Assign the plan for each child who was moved:</p>
+<ol>
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program</strong>.</li>
+<li>Click the name of the new program. It opens on the <strong>Students</strong> tab.</li>
+<li>Find the child's row and read the <strong>Tuition Plan</strong> column. "Plan not assigned" means that the plan is missing.</li>
+<li>Click the three-dot menu (⋮) on the row and click <strong>Edit Enrollment</strong>.</li>
+<li>Tick the tuition plan and click <strong>Save Changes</strong>.</li>
+</ol>
+<p>The <strong>Next Invoice</strong> column then shows the date of the child's next invoice.</p>
+<h2 id="move-up-and-program-transition">Move up and Program
+Transition</h2>
+<ul>
+<li><strong>Move up</strong> moves one student to the next program
+without a Program Transition rule. It has the option to end the old
+enrollment the day before.</li>
+<li> For a
+child with no rule, the Move up dialog has <strong>Next Program</strong>
+(a list of the school's other programs), <strong>Select Room</strong>,
+<strong>Assign From</strong>, <strong>To</strong>, a ticked checkbox
+"End [current program] as of [the day before Assign From]" and the
+<strong>Weekly</strong> day buttons.</li>
+<li><strong>Proceed</strong> in the Move up dialog opens the
+<strong>Configure Tuition Plans</strong> dialog. The move is saved only
+when <strong>Save Changes</strong> is clicked there. Clicking
+<strong>Proceed</strong> and then <strong>Cancel</strong> left the
+child's <strong>Programs</strong> tab unchanged.</li>
+<li>After <strong>Save Changes</strong>, the child's
+<strong>Programs</strong> tab showed the current program ending the day
+before the Assign From date, and the next program as a new
+<strong>Upcoming</strong> row from that date.</li>
+<li>The Tuition Plan of the new row was "-", although the next program
+had one Active tuition plan. The Configure Tuition Plans dialog showed
+no plan to tick. This was the same for a Program Transition rule that
+was confirmed on the same day. A plan is assigned afterwards with
+<strong>Edit Detail</strong> or <strong>Edit Enrollment</strong>.</li>
+<li><strong>Move up</strong> is on the program's <strong>Occupancy
+Trend</strong> tab and in <strong>Check Availability</strong>.</li>
+<li>Program Transition schedules the same thing ahead of time.</li>
+</ul>
+<h2
+id="program-transition-notifications-and-tuition-plans-what-was-checked-on-12182026">Program
+Transition, notifications and tuition plans</h2>
+<p></p>
+<p><strong>Program Transition and notifications</strong></p>
+<ul>
+<li>Confirming a Program Transition rule added no new notification to
+the staff notification bell on the website. The count stayed at 48
+before and after <strong>Confirm</strong>.</li>
+<li>No new post appeared on the home feed of the Illumine parent app for
+that child's parent.</li>
+<li>This was checked for a <strong>Leave the program</strong> rule. Example: the rule had a Transition Date of 12/31/2026, which had not
+arrived.</li>
+<li>The <strong>Other Settings</strong> page in
+<strong>Settings</strong> has no option for Program Transition
+notifications.</li>
+<li>The notification list behind the bell in the Illumine parent app was
+opened after the Confirm, on 12/18/2026. It showed no entry about the
+move.</li>
+<li>The newest entries in that list were an invoice notice and an event
+reminder. Its filters are All, Activity, Attendance and Events.</li>
+<li>Program Transition sends no notification to parents in the Illumine
+parent app. A parent is not told about a move or a leave by the
+app.</li>
+<li>If a school wants parents to know, the school has to tell them
+itself, for example with a message or an announcement.</li>
+</ul>
+<p><strong>A Program Transition rule can be confirmed before its
+Transition Date</strong></p>
+<ul>
+<li>A rule dated 12/31/2026 was confirmed on 12/18/2026. Its row read
+Confirmed straight away.</li>
+<li>The program still ends on the day before the Transition Date, not on
+the day of the click.</li>
+</ul>
+<p><strong>Confirming a Move to next program rule dated
+today</strong></p>
+<ul>
+<li>Example: the rule was a Move rule dated 12/18/2026 for a child in
+Proration Check (TEST), moving to TEST - After School, Primary
+Room.</li>
+<li>Clicking <strong>Confirm</strong> on a Move rule opens two dialogs
+in a row. A <strong>Leave the program</strong> rule opens none.</li>
+<li>The first dialog is <strong>Confirm Room Transition</strong>. It
+showed the current and next program, a <strong>Select Room</strong>
+field (Example: Primary Room), <strong>Assign From</strong> (12/18/2026, the
+Transition Date) and an optional <strong>To</strong> date.</li>
+<li>It also showed a ticked box that ends the old program on the day before <strong>Assign From</strong> (Example: "End Proration Check (TEST) as of 12/17/2026"; the box shows the name of the child’s own program), the Weekly days chips (Mo
+to Fr, "Weekly: 2-5 Days"), and <strong>Cancel</strong> and
+<strong>Proceed</strong>.</li>
+<li><strong>Proceed</strong> opens the second dialog, <strong>Configure
+Tuition Plans</strong>, headed "Editing enrollment for [child]".</li>
+<li>It showed <strong>Start Date</strong> (12/18/2026), <strong>End
+Date</strong> and <strong>Room</strong>. All three were greyed out and
+not editable.</li>
+<li>It showed the days buttons M, T, W, Th, F with the note "Min 2", and
+<strong>Cancel</strong> and <strong>Save Changes</strong>.</li>
+<li>No tuition plan could be chosen there.</li>
+<li><strong>Save Changes</strong> showed "Student is successfully moved
+to another program", and the rule row read Confirmed.</li>
+<li>On the old program's <strong>Students</strong> tab, the child's
+enrollment now ran 12/15/2026 - 12/17/2026 and read Completed.</li>
+<li>On the new program's <strong>Students</strong> tab, the child appeared with the start date, days and room that were chosen in the move. Example: enrollment 12/18/2026, the days Mo to Fr and Primary Room.</li>
+<li>The Tuition Plan and Next Invoice columns both read "Plan not
+assigned".</li>
+<li>A confirmed move does not carry the tuition plan across. No invoice
+is produced for the new program until a tuition plan is assigned to the
+child there.</li>
+<li>The staff bell on the website stayed at 48. The parent app's bell
+list showed no entry earlier either.</li>
+<li>A parent is not told about a move by the app. The school has to tell
+parents itself.</li>
+</ul>
+<p><strong>Program Transition and room lists</strong></p>
+<ul>
+<li>The rule has no tuition plan field. The fee does not change by
+itself.</li>
+<li>Attendance sheets and room lists show the old room until a move is
+confirmed.</li>
+</ul>
+<h2 id="how-program-transition-connects-to-other-parts-of-illumine">How
+Program Transition connects to other parts of Illumine</h2>
+<p>These rules show how Program Transition works with other pages of
+Illumine.</p>
+<ul>
+<li><strong>Depends on:</strong> a Program Transition rule depends on
+the child being enrolled in a program, and <strong>Room</strong> offers
+only the rooms of the program chosen under <strong>Next
+Program</strong>.</li>
+<li><strong>Controls:</strong> a confirmed Program Transition rule
+controls the child's <strong>Programs</strong> tab, where the current
+program ends the day before the Transition Date and the next program is
+added as Upcoming.</li>
+<li><strong>When it changes:</strong> confirming a move does not assign
+a tuition plan in the next program, so the child has no invoices there
+until a plan is ticked in <strong>Edit Detail</strong> or <strong>Edit
+Enrollment</strong>.</li>
+<li><strong>Where the line is:</strong> Program Transition is for a move
+on a future date. A child who is in the wrong program today is fixed by
+enrolling the child in the correct program and removing the child from
+the wrong one.</li>
+<li><strong>Read more:</strong> "Center Management: change many children at once: move them to another room, change groups or status, send invites" explains how to change the room on the profile for a whole class. The program and the room are changed in two places.</li>
+</ul>
+<h2 id="n333717-in-which-order-are-the-scheduled-movements-listed-and-how-to-sort-them">In which order are the scheduled movements listed, and how to sort them</h2>
+<p>The rows on <strong>All scheduled movements</strong> can look random, because the list is not sorted by the date when the page opens. Sort it yourself:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program Transition</strong>. The tab <strong>All scheduled movements</strong> is open.</li>
+<li>Click the heading <strong>Transition Date</strong> of the table, or the small arrows next to it. The earliest move is now at the top.</li>
+<li>Click the heading again for the latest move first.</li>
+</ol>
+<p><strong>Name</strong>, <strong>Current Program</strong>, <strong>Next Program</strong> and <strong>Next Room Name</strong> sort in the same way. The order goes back when you open the page again. <strong>Transition Date</strong> in the filters starts with <strong>This Year</strong>, so choose another time for a move in the next year.</p>
+<h2 id="n333717-is-there-a-box-to-notify-parents-when-a-child-changes-rooms-or-programs">Is there a box to notify parents when a child changes rooms or programs?</h2>
+<p>Moving a child to another room or program tells the parents nothing, so there is no such box to untick on the <strong>Program Transition</strong> page or on the child's profile. Parents only see the new room in the app. A box that is ticked when it opens belongs to attendance: <strong>Send Notification to parent</strong> in the check-in and check-out windows. It is ticked each time, and no setting opens it empty. To stop all attendance messages to parents:</p>
+<ol type="1">
+<li>Go to <strong>Settings</strong> in the left menu.</li>
+<li>Click <strong>Attendance</strong>.</li>
+<li>Switch <strong>Disable Student attendance notification for parents</strong> on.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>If you want the family to know about a new room, send a message on <strong>Parent Messages</strong>.</p>
+<h2
+id="questions-about-program-transition-this-article-does-not-answer">Questions
+about Program Transition this article does not answer</h2>
+<ul>
+<li>Do attendance sheets and room lists show the old room until a move
+is confirmed?</li>
+</ul>
+<h2 id="w17-when-program-transition-doesnt-work-as-expected">When Program Transition doesn't work as expected</h2>
+<p>These are the Program Transition problems schools report most, each with its cause and fix.</p>
+<ul>
+<li><strong>"I scheduled a transition but nothing happened" or "the transition date passed and the child did not move":</strong> a Program Transition rule never moves a child by itself, even after its Transition Date. Click <strong>Confirm</strong> on the child's row of the <strong>All scheduled movements</strong> tab, choose the room, click <strong>Proceed</strong> and then <strong>Save Changes</strong>; the row then reads <strong>Confirmed</strong>. A <strong>Leave the program</strong> rule opens no dialog and reads <strong>Confirmed</strong> straight away.</li>
+<li><strong>"After the transition the child has no fees in the new program":</strong> confirming a move does not assign a tuition plan, so the plan is ticked afterwards with <strong>Edit Detail</strong> on the child's <strong>Programs</strong> tab.</li>
+<li><strong>"I added a transition rule but I cannot see it":</strong> the <strong>All scheduled movements</strong> tab opens with the <strong>Transition Date</strong> filter set to This Year, so a rule dated in a later year is hidden. Change <strong>Transition Date</strong> to <strong>Life Time</strong>.</li>
+<li><strong>"No program shows under When Leaving Current Program":</strong> the child is not enrolled in any program, so the list shows "No data". Enroll the child in a program first.</li>
+<li><strong>"Submit says Please select transition date although I entered a date":</strong> picking <strong>Move to next program</strong> or <strong>Leave the program</strong> in the Add new rule dialog empties the <strong>Date</strong> box. Enter the date again, then click <strong>Submit</strong>.</li>
+</ul>
+<p>The full steps are in Programs: Problems with transitions and moves.</p>
+</body>
+</html>
