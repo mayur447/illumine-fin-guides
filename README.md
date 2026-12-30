@@ -18,7 +18,7 @@ One folder per guide, one page per article, screenshots in each guide's `screens
 | [Parent Communication Guide](https://mayur447.github.io/illumine-fin-guides/parent-communication/) | `parent-communication` | 21 | 30 |
 | [Parent Website Guide](https://mayur447.github.io/illumine-fin-guides/parent-website/) | `parent-website` | 19 | 44 |
 | [Payments & Subsidy Guide](https://mayur447.github.io/illumine-fin-guides/payments-subsidy/) | `payments-subsidy` | 19 | 27 |
-| [Illumine Programs Guide](https://mayur447.github.io/illumine-fin-guides/programs/) | `programs` | 32 | 182 |
+| [Illumine Programs Guide](https://mayur447.github.io/illumine-fin-guides/programs/) | `programs` | 32 | 183 |
 | [Reports Guide](https://mayur447.github.io/illumine-fin-guides/reports/) | `reports` | 22 | 20 |
 | [Settings Guide](https://mayur447.github.io/illumine-fin-guides/settings/) | `settings` | 18 | 21 |
 | [Staff App Guide](https://mayur447.github.io/illumine-fin-guides/staff-app/) | `staff-app` | 21 | 40 |

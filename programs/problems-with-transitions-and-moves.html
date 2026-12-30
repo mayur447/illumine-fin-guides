@@ -50,6 +50,7 @@ When Leaving Current Program."</li>
 <li>"Submit says Please select transition date although I entered a
 date."</li>
 <li>"The transition date passed and the child did not move."</li>
+<li>"I moved the child to a new room and both programs are showing. How do I end the previous program?"</li>
 </ul>
 <h2 id="short-answer-about-transition-and-move-problems">Short answer
 about transition and move problems</h2>
@@ -58,7 +59,7 @@ about transition and move problems</h2>
 Date has passed. A confirmed move does not assign a tuition plan, so the
 child has no fees in the new program until a plan is ticked. A rule that
 cannot be seen is hidden by the <strong>Transition Date</strong> filter,
-which opens on This Year. Change it to <strong>Life Time</strong>.</p>
+which opens on This Year. Change it to <strong>Life Time</strong>. When both the old and the new program show as Active after a move, the old program has no end date: enter it in <strong>End Date</strong> with <strong>Edit Detail</strong> on the old program's row of the child's <strong>Programs</strong> tab.</p>
 <h2
 id="who-can-use-the-fixes-for-transition-and-move-problems-and-where">Who
 can use the fixes for transition and move problems and where</h2>
@@ -169,6 +170,51 @@ successfully moved to another program" shows, and the row reads
 </ol>
 <p>A <strong>Leave the program</strong> rule opens no dialog. Its row
 reads <strong>Confirmed</strong> straight away.</p>
+<h2 id="old-program-still-showing-after-a-move">The child moved to a new room or program and both programs are showing: how to end the previous program and keep only the current one</h2>
+<p>Both programs show as <strong>Active</strong> on the child's <strong>Programs</strong> tab when the previous program was not ended during the move.</p>
+<p><img src="https://mayur447.github.io/illumine-fin-guides/programs/screenshots/183-two-programs-active-edit-detail-menu.jpg"
+alt="A child's Programs tab with two Active programs, and the three-dot menu of the old program open with Edit Detail, Remove Student and Pause Billing" /></p>
+<p>Screenshot: This shows a child's <strong>Programs</strong> tab with the previous and the current program both <strong>Active</strong>, and <strong>Edit Detail</strong> in the three-dot menu of the previous program.</p>
+<p>To end the previous program, give it an <strong>End Date</strong>. The current program is not changed. From the child's page:</p>
+<ol type="1">
+<li>Go to <strong>Center Management</strong> in the left menu. With the Montessori framework the menu is called <strong>Campus Management</strong>.</li>
+<li>Click <strong>Students</strong>.</li>
+<li>Click the child's name.</li>
+<li>Click the <strong>Programs</strong> tab.</li>
+<li>Find the row of the old program and click the three-dot menu (⋮) at the end of that row.</li>
+<li>Click <strong>Edit Detail</strong>.</li>
+<li>In <strong>End Date</strong>, enter the child's last day in the old program.</li>
+<li>Click <strong>Save Changes</strong>. The message "Student updated" shows.</li>
+</ol>
+<p>The previous program stays on the child's <strong>Programs</strong> tab as history and reads <strong>Completed</strong> once its end date has passed. Only the current program reads <strong>Active</strong>.</p>
+<p>Ending the previous program does not remove the previous room from the child's profile. If the child still shows two rooms, remove the old room:</p>
+<ol type="1">
+<li>On the child's page, click the <strong>Profile</strong> tab.</li>
+<li>Click the pencil icon (✎) on the <strong>Student Information</strong> card.</li>
+<li>In <strong>Room</strong>, click the cross (×) next to the old room.</li>
+<li>Click <strong>Save</strong>. The <strong>Room</strong> line then shows only the current room.</li>
+</ol>
+<p>What to know about the row of the previous program:</p>
+<ul>
+<li><strong>Program Stage</strong> tells which program is running: <strong>Active</strong>, <strong>Upcoming</strong> or <strong>Completed</strong>.</li>
+<li><strong>Date Range</strong> shows only a start date while the program has no end date. After the change it shows the start date and the end date.</li>
+<li><strong>Edit Detail</strong> is the option that ends the program, with <strong>End Date</strong>.</li>
+<li><strong>Remove Student</strong> deletes the enrollment and leaves no history. Use it only when the child was added to that program by mistake.</li>
+<li><strong>Pause Billing</strong> does not end the program.</li>
+<li>Upcoming invoices of the previous program after the end date are removed. Invoices that were already created stay and must be checked on the child's <strong>Billing</strong> tab.</li>
+</ul>
+<p>The same can be done from the program:</p>
+<ol type="1">
+<li>Go to <strong>Program</strong> in the left menu.</li>
+<li>Click <strong>Program</strong>.</li>
+<li>Click the name of the old program.</li>
+<li>Click the <strong>Students</strong> tab.</li>
+<li>Click the three-dot menu (⋮) on the child's row.</li>
+<li>Click <strong>Edit Enrollment</strong>.</li>
+<li>In <strong>End Date</strong>, enter the child's last day in the old program.</li>
+<li>Click <strong>Save Changes</strong>.</li>
+</ol>
+<p>For the next move, leave the checkbox "End [current program] as of [date]" ticked in the move dialog. The old program then ends by itself the day before the new one starts.</p>
 <h2 id="how-a-transition-problem-works-from-start-to-finish">How a
 transition problem works from start to finish</h2>
 <p>A transition problem is found by walking the Program Transition
@@ -216,6 +262,7 @@ Enter the date again.</li>
 <li><strong>"Why aren't I able to program this transition?":</strong>
 check the last two lines first: the child must be enrolled in a program,
 and the date must be entered again.</li>
+<li><strong>"Both programs are showing", "the old class is still there after the move":</strong> the old program has no end date. On the child's <strong>Programs</strong> tab, click the three-dot menu (⋮) on the old program's row, click <strong>Edit Detail</strong>, enter the last day in <strong>End Date</strong> and click <strong>Save Changes</strong>.</li>
 <li><strong>"I rejected it by mistake":</strong> a Rejected rule stays
 on the list as Rejected and does nothing. The three-dot menu (⋮) remains
 on a Rejected row.</li>
