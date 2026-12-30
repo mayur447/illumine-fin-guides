@@ -17,7 +17,7 @@ App version: web 7.3.20<br />
 Verified: 2026-12-23<br />
 Owns: the staff file on Bulk Onboarding, its columns, messages and result file<br />
 See also: Center Management: read the Staff list and add one staff member; Center Management: add many children from a file, and upload rooms or allergies; Calendar: import shifts from Excel</p>
-<p>Use this article to add a whole team from one file, and to find out why a row was not added. It is for school staff on the Illumine website (us.illumine.app) in the US region.</p>
+<p>Use this article to add a whole team from one file, and to find out why a row was not added. It is for school staff on the Illumine website in the US region.</p>
 <h2 id="a18-customer-questions-about-uploading-staff">Customer questions about uploading staff</h2>
 <p>School staff ask these questions about uploading staff:</p>
 <ul>
@@ -27,10 +27,10 @@ See also: Center Management: read the Staff list and add one staff member; Cente
 <li>"Can I update existing staff with a file?"</li>
 </ul>
 <h2 id="a18-short-answer-about-uploading-staff">Short answer about uploading staff</h2>
-<p>Click <strong>Add Multiple Staff</strong> on the <strong>Staff</strong> page, download the format, and fill in one row for each person. Each row needs a name, gender, role, an exact room name, and a phone number with its country code. An email address alone is not enough in the file. "Staff uploaded" shows even when rows failed, so read the downloaded result file and compare it with the <strong>Staff</strong> list.</p>
+<p>Click <strong>Add Multiple Staff</strong> on the <strong>Staff</strong> page, download the format, and fill in one row for each person. Each row needs a name, gender, role, an exact room name and a <strong>countryCode</strong>, for example +1, also for a person who has only an email address. Add the phone number or the email address, because the person signs in with it. "Staff uploaded" shows even when rows failed, so read the downloaded result file and compare it with the <strong>Staff</strong> list.</p>
 <h2 id="a18-who-can-use-the-staff-upload-and-where">Who can use the staff upload and where</h2>
 <ul>
-<li><strong>Applies to:</strong> school staff on the Illumine website (us.illumine.app) in the US region whose role has <strong>Add or edit staff information</strong> and <strong>Manage data onboarding</strong>.</li>
+<li><strong>Applies to:</strong> school staff on the Illumine website in the US region whose role has <strong>Add or edit staff information</strong> and <strong>Manage data onboarding</strong>.</li>
 <li><strong>Does not apply to:</strong> changing people who exist. Each row is a new person.</li>
 </ul>
 <h2 id="a18-how-a-staff-upload-works-from-start-to-finish">How a staff upload works from start to finish</h2>
@@ -40,16 +40,16 @@ See also: Center Management: read the Staff list and add one staff member; Cente
 <li><strong>You download the format and fill it in.</strong> One row is one person.</li>
 <li><strong>You drop the file and see the preview.</strong> Nothing is saved yet.</li>
 <li><strong>You click Save.</strong> Illumine adds the rows that have what it needs.</li>
-<li><strong>Rows without a phone number or room are skipped.</strong> They are not in the result file either, so nothing tells you about them.</li>
+<li><strong>Rows without a country code or a room are skipped.</strong> They are not in the result file either, so nothing tells you about them.</li>
 <li><strong>The result file shows added and failed rows.</strong> A failed row has the reason.</li>
 <li><strong>You check the Staff list.</strong> Count the people, correct the missing rows and upload only those.</li>
 </ol>
 <h2 id="a18-how-schools-describe-problems-with-uploading-staff-and-what-">How schools describe problems with uploading staff, and what each one means</h2>
 <p>Schools describe uploading staff in their own words. Each line gives the words of a school, what they mean and what solves it:</p>
 <ul>
-<li><strong>"No data to upload":</strong> the rows have no <strong>countryCode</strong> and <strong>phoneNumber</strong>. Fill in both, also when you have the email addresses.</li>
+<li><strong>"No data to upload":</strong> the rows have no <strong>countryCode</strong>. Type it in each row, for example +1, also when the person has only an email address and no phone number.</li>
 <li><strong>"No data to parse":</strong> the file has only the header row.</li>
-<li><strong>"It said uploaded, but they aren't there":</strong> the rows had no phone number or room and were skipped, or they failed. Look in the result file and the list.</li>
+<li><strong>"It said uploaded, but they aren't there":</strong> the rows had no country code or room and were skipped, or they failed. Look in the result file and the list.</li>
 <li><strong>"The role looks strange":</strong> a role that doesn't exist is saved as text. Such a person has no permissions of a real role. Open the profile and choose a role from the list.</li>
 <li><strong>"Classroom name mismatch":</strong> the room in the file isn't on the <strong>Rooms</strong> page, or is spelled in another way.</li>
 </ul>
@@ -75,7 +75,7 @@ See also: Center Management: read the Staff list and add one staff member; Cente
 </ol>
 <h2 id="a18-which-columns-of-the-staff-file-are-needed">Which columns of the staff file are needed</h2>
 <p>The table below shows what happens when a value is missing in the staff file.</p>
-<table><thead><tr><th>Column</th><th>Needed</th><th>What happens without it</th></tr></thead><tbody><tr><td><strong>teacherName</strong></td><td>Yes</td><td>The person is not added</td></tr><tr><td><strong>gender</strong></td><td>Yes</td><td>Write it as in the form, for example Female</td></tr><tr><td><strong>countryCode</strong> and <strong>phoneNumber</strong></td><td>Yes, both</td><td>The row is skipped. If no row has them, the message is "No data to upload"</td></tr><tr><td><strong>emailAddress</strong></td><td>No</td><td>The person signs in with the phone number</td></tr><tr><td><strong>classroom</strong></td><td>Yes, the exact room name</td><td>The row is skipped when it is empty, and fails when the name is wrong</td></tr><tr><td><strong>role</strong></td><td>Yes, the exact role name</td><td>A wrong name is saved as text without a warning</td></tr></tbody></table>
+<table><thead><tr><th>Column</th><th>Needed</th><th>What happens without it</th></tr></thead><tbody><tr><td><strong>teacherName</strong></td><td>Yes</td><td>The person is not added</td></tr><tr><td><strong>gender</strong></td><td>Yes</td><td>Write it as in the form, for example Female</td></tr><tr><td><strong>countryCode</strong></td><td>Yes, on each row, also without a phone number</td><td>The row is skipped. If no row has it, the message is "No data to upload"</td></tr><tr><td><strong>phoneNumber</strong></td><td>No, when the row has an email address</td><td>The person is added without a phone number and signs in with the email address</td></tr><tr><td><strong>emailAddress</strong></td><td>No</td><td>The person signs in with the phone number</td></tr><tr><td><strong>classroom</strong></td><td>Yes, the exact room name</td><td>The row is skipped when it is empty, and fails when the name is wrong</td></tr><tr><td><strong>role</strong></td><td>Yes, the exact role name</td><td>A wrong name is saved as text without a warning</td></tr></tbody></table>
 <h2 id="a18-the-staff-file-says-dd-mm-yyyy">The staff file says DD/MM/YYYY in a date column</h2>
 <p>The staff file has a date column only when the school made its own staff field with a date, for example the end date of a certificate. In a US school the header must say MM/DD/YYYY. If it says DD/MM/YYYY, the page was not loaded completely: wait a few seconds, click <strong>Download Format</strong> again and use the new file.</p>
 <h2 id="a18-uploading-staff-limits-and-workarounds">Uploading staff limits and workarounds</h2>
@@ -86,7 +86,7 @@ See also: Center Management: read the Staff list and add one staff member; Cente
 </ul>
 <h2 id="a18-when-a-staff-upload-doesn-t-work-as-expected">When a staff upload doesn't work as expected</h2>
 <h3 id="a18-staff-uploaded-shows-but-a-person-is-missing">"Staff uploaded" shows but a person is missing</h3>
-<p>"Staff uploaded" shows after each upload. Check that the row has a country code, a phone number and a room, correct it, and upload this row again.</p>
+<p>"Staff uploaded" shows after each upload. Check that the row has a country code and a room, correct it, and upload this row again.</p>
 <h3 id="a18-the-upload-says-the-phone-number-exists">"A staff member with this phone number already exists in this centre. Please use a different phone number."</h3>
 <p>This reason in the column <strong>Error</strong> of the staff result file means that a staff member of this center already has the phone number, so the row was not added. The person may be in the list already, or may be <strong>Inactive</strong>:</p>
 <ol>

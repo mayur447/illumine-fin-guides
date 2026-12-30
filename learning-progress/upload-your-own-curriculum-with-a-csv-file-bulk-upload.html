@@ -60,7 +60,7 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <li><strong>ageBands:</strong> the age, for example 3-6. A row with no age band stops the upload with "Failed to upload lessons".</li>
 <li><strong>description:</strong> the text of the lesson.</li>
 <li><strong>duration:</strong> the length in minutes.</li>
-<li><strong>classroom:</strong> the room, written exactly as in Illumine. It can be empty; the lesson set in <strong>category</strong> decides which rooms see the lesson.</li>
+<li><strong>classroom:</strong> the room, written exactly as in Illumine. With the Montessori Framework it can be empty, because the lesson set in <strong>category</strong> decides which rooms see the lesson. Without the Montessori Framework, the lesson goes to this room.</li>
 <li><strong>developmentArea:</strong> the area, which is the subject. A row without it is filed under <strong>Uncategorized</strong>. A name that Illumine does not have yet becomes a new area. Enter one subject per row, because two subjects in one box, such as "Geography,History", become one new area with that name.</li>
 <li><strong>subDevelopmentArea:</strong> the sub-area, which is the section inside the subject. It can be empty; the lesson is then listed under <strong>Other</strong> in its subject. Example: "Operations with Numbers: Multiplication".</li>
 </ul>
@@ -201,17 +201,18 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <li><strong>label, description, duration, classroom:</strong> these can stay empty.</li>
 </ul>
 <h2 id="what-a-second-upload-changes-on-lessons-you-already-uploaded">What a second upload changes on lessons you already uploaded</h2>
-<p>In a school with the Montessori Framework, a second Bulk Upload updates the lessons that have the same title in the same lesson set, and children's stages on them are kept. In a school without the Montessori Framework, Bulk Upload can't update lessons: each row creates a new lesson, so a second upload of the same file makes duplicates. That school changes a lesson with <strong>Edit</strong> on the lesson. These are the rules for what is in the second file:</p>
+<p>In a school with the Montessori Framework, a second Bulk Upload updates the lessons that have the same title in the same lesson set, and children's stages on them are kept. In a school without the Montessori Framework, Bulk Upload can't update lessons: each row creates a new lesson, so a second upload of the same file makes duplicates. There the message after <strong>Save</strong> says "0 lessons created, 0 updated" even when lessons were created, so look at the <strong>Lessons</strong> page before you upload the file again. That school changes a lesson with <strong>Edit</strong> on the lesson. These are the rules for what is in the second file:</p>
 <ul>
 <li><strong>A different subject or section:</strong> the lesson moves there.</li>
 <li><strong>A new description:</strong> replaces the old text. An empty description box keeps the old text.</li>
+<li><strong>A new duration:</strong> replaces the old number of minutes. An empty duration box keeps the old one.</li>
 <li><strong>An empty section box:</strong> takes the lesson out of its section, and it is listed under <strong>Other</strong>. Fill in the section again in each upload.</li>
 <li><strong>A corrected age in ageBands:</strong> replaces the wrong one, for example when Excel had changed 6-12 to a date.</li>
 <li><strong>A changed title:</strong> creates a new lesson. The lesson with the old title stays.</li>
 <li><strong>A lesson left out of the second file:</strong> stays in Illumine. Bulk Upload does not delete lessons.</li>
 </ul>
 <p>A second upload also keeps the plans. A lesson that is planned for a child on the <strong>Lesson Plan</strong> stays planned on the same day, and it shows the new description.</p>
-<p><strong>Rooms after a second upload:</strong> leave the <strong>classroom</strong> column empty when you update lessons, because a room in this column replaces the rooms that the lesson has now. Which rooms see an uploaded lesson is decided by its lesson set, the name in <strong>category</strong>. To add a room to lessons that are already in Illumine, or to take a room away, change the rooms of the lesson set. No new file is needed, and the other rooms of the set stay as they are:</p>
+<p><strong>Rooms after a second upload:</strong> in a school with the Montessori Framework, the lesson set in <strong>category</strong> decides which rooms see a lesson, and the <strong>classroom</strong> column doesn't. Another room in this column doesn't show the lesson in that room, and it doesn't take the lesson away from the rooms of the set, so leave the column empty. In a school without the Montessori Framework there are no lesson sets, and the new lesson goes to the room in <strong>classroom</strong>. To add a room to lessons that are already in Illumine, or to take a room away, change the rooms of the lesson set. No new file is needed, and the other rooms of the set stay as they are:</p>
 <ol>
 <li>Go to <strong>Learning &amp; Progress</strong>.</li>
 <li>Click <strong>Lesson Set Mapping</strong>.</li>
