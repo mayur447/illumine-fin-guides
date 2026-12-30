@@ -28,3 +28,5 @@ One folder per guide, one page per article, screenshots in each guide's `screens
 | [Tour Management Guide](https://mayur447.github.io/illumine-fin-guides/tour-management/) | `tour-management` | 25 | 58 |
 | [Illumine Tuition & Billing Guide](https://mayur447.github.io/illumine-fin-guides/tuition-billing/) | `tuition-billing` | 40 | 57 |
 | [School Guide: Working with Parents](https://mayur447.github.io/illumine-fin-guides/working-with-parents/) | `working-with-parents` | 18 | 27 |
+
+Calendar: `meal-claims-and-rates-for-the-food-program.html` and `menu-files-for-meal-planner.html` are separate sources in Intercom, because the crawler sometimes skipped them. Re-sync them on their own when they change, and don't link to them from other Calendar pages.
