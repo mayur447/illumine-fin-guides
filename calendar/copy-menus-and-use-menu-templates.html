@@ -36,7 +36,7 @@
 <li>"We rotate four weeks of menus, how do I do that?"</li>
 </ul>
 <h2 id="a19-short-answer-about-copying-menus-and-templates">Short answer about copying menus and templates</h2>
-<p><strong>Copy menu</strong> in <strong>Meal Planner</strong> copies the open week to one or more later weeks and to the rooms you choose. <strong>Save As Template</strong> keeps a menu under a name, and <strong>Apply Now</strong> on the <strong>Templates</strong> tab puts it into the weeks and rooms you choose. Both replace planned meals at the start. The box <strong>Only fill empty slots (keep existing meals)</strong> doesn't leave planned meals alone: it adds the new foods to them. So use both on empty weeks, or let them replace and plan special meals again afterwards.</p>
+<p><strong>Copy menu</strong> in <strong>Meal Planner</strong> copies the open week to one or more later weeks and to the rooms you choose. <strong>Save As Template</strong> keeps a menu under a name, and <strong>Apply Now</strong> on the <strong>Templates</strong> tab puts it into the weeks and rooms you choose. Both replace planned meals at the start. A template replaces whole days: on each day for which it has food, the old menu of that day goes away, also the meals that the template leaves empty. Days without food in the template keep their menu. The box <strong>Only fill empty slots (keep existing meals)</strong> doesn't leave planned meals alone: it adds the new foods to them. So use both on empty weeks, or let them replace and plan special meals again afterwards.</p>
 <h2 id="a19-who-can-use-menu-copies-and-templates-and-where">Who can use menu copies and templates and where</h2>
 <ul>
 <li><strong>Applies to:</strong> staff on the website who open <strong>Meal Planner</strong>. No separate permission is needed.</li>
@@ -65,7 +65,7 @@
 <tr class="odd">
 <td><strong>Apply Now</strong> on a template</td>
 <td>A saved menu into any weeks and rooms</td>
-<td>Replaced where the template has food; mixed with the new foods when <strong>Only fill empty slots</strong> is ticked</td>
+<td>Each day for which the template has food is replaced as a whole day; other days stay. Mixed with the new foods when <strong>Only fill empty slots</strong> is ticked</td>
 </tr>
 </tbody>
 </table>
@@ -74,7 +74,7 @@
 <ol type="1">
 <li><strong>Staff plan one good week.</strong> The copy and the template take what is planned at that moment.</li>
 <li><strong>Staff choose the weeks and rooms.</strong> <strong>Copy menu</strong> goes to weeks after the open one. A template can go to the current week or later ones.</li>
-<li><strong>Staff decide about existing meals.</strong> With overwrite on, a copied week replaces the planned meals, and a template replaces the meals for which it has food. With the option to keep meals, the new foods are added to a meal that already has food, so check those days.</li>
+<li><strong>Staff decide about existing meals.</strong> With overwrite on, a copied week replaces the planned meals, and a template replaces the whole menu of each day for which it has food, so a meal that is empty in the template is empty on that day afterwards. With the option to keep meals, the new foods are added to a meal that already has food, so check those days.</li>
 <li><strong>Illumine fills the weeks.</strong> A message says it, for example 'Applied "[name]" to 1 week for [room]'.</li>
 <li><strong>Each week can be changed alone.</strong> Later changes in the first week or the template don't reach it.</li>
 <li><strong>There is no undo.</strong> To go back, clear the week and plan it again.</li>
@@ -217,14 +217,14 @@
 <ul>
 <li><strong>Apply to classrooms:</strong> click each room, or <strong>Select All</strong>.</li>
 <li><strong>Select weeks:</strong> the weeks to fill, from the current week to about 10 weeks ahead. The current week is chosen at the start, so remove it if you don't want it.</li>
-<li><strong>Only fill empty slots (keep existing meals):</strong> not ticked at the start. This box doesn't protect planned meals: when it is ticked, empty meals are filled, and a planned meal gets the foods of the template added to its own. Leave it unticked, and plan special meals again after you apply the template.</li>
+<li><strong>Only fill empty slots (keep existing meals):</strong> not ticked at the start. This box doesn't protect planned meals: when it is ticked, empty meals are filled, and a planned meal gets the foods of the template added to its own. When it is not ticked, the planned menu of each day is replaced. Leave it unticked, and plan special meals again after you apply the template.</li>
 <li><strong>Cancel:</strong> closes the window without a change.</li>
-<li><strong>Apply Now:</strong> fills the weeks. No warning shows before planned meals are replaced.</li>
+<li><strong>Apply Now:</strong> fills the weeks. No warning shows before the planned menu of a day is replaced.</li>
 </ul>
 <ol start="5" type="1">
 <li>Choose the rooms and the weeks.</li>
 <li>Click <strong>Apply Now</strong>. The message names the template, the number of weeks and the room.</li>
-<li>Look at days that had food before, and untick foods you don't want.</li>
+<li>Look at the days that had a menu before. The old menu of a day is gone when the template has food for that day. Only when <strong>Only fill empty slots (keep existing meals)</strong> was ticked, meals have foods of both menus: click <strong>+ Add</strong> on such a meal, untick foods you don't want, and click <strong>Save All Meals</strong>.</li>
 </ol>
 <p>For a <strong>Monthly</strong> template, the window asks for a month instead of weeks. It says how many working days it will fill, and it repeats the weeks of the template through the month. Example: "This will fill all 23 working days in December with the template meal cycle."</p>
 <p>To keep one special day, for example a Friday lunch, apply the template first and plan the special day afterwards.</p>
@@ -267,7 +267,9 @@
 <li>Open each meal you want to keep, tick its own foods, untick the others and click <strong>Save All Meals</strong>.</li>
 </ol>
 <h3 id="a19-some-meals-are-still-the-old-ones-after-i-applied-a-template">"Some meals are still the old ones after I applied a template"</h3>
-<p>Old meals stay after a template when the template has no food for that meal, or when <strong>Only fill empty slots (keep existing meals)</strong> was ticked, which mixes both menus. To replace the whole week, click <strong>Clear Week</strong> first and then apply the template.</p>
+<p>Old meals stay after a template on days for which the template has no food at all, or when <strong>Only fill empty slots (keep existing meals)</strong> was ticked, which mixes both menus. Example: a template with food on Monday and Tuesday leaves the old menu on Wednesday, Thursday and Friday. To replace the whole week, click <strong>Clear Week</strong> first and then apply the template.</p>
+<h3 id="a-meal-is-empty-after-i-applied-a-template">"A meal is empty after I applied a template", for example the snack</h3>
+<p>A meal is empty after a menu template when the template has food for that day but none for that meal. <strong>Apply Now</strong> replaces the whole day, so the snack that was planned before is gone. To fill it, click <strong>+ Add</strong> next to the meal in <strong>Meal Planner</strong>, tick the foods and click <strong>Save All Meals</strong>. For the next weeks, click <strong>Templates</strong>, click <strong>Edit</strong> on the template, add the foods of this meal on each day and click <strong>Save</strong>.</p>
 <h2 id="a19-questions-about-menu-copies-and-templates-this-article-does-not-answer">Questions about menu copies and templates this article does not answer</h2>
 <ul>
 <li>Can a template go to another center? The window lists the rooms of the open center.</li>

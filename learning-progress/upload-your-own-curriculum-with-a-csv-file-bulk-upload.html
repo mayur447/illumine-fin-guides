@@ -285,6 +285,16 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <p>The same message shows when category is empty, also when the title, the age and the room are filled in. A file with only a title and a description is not enough.</p>
 <h3>"CSV column order doesn't match the template"</h3>
 <p>The columns are in another order than in the file from <strong>Download Format</strong>, and nothing was saved. Put them in this order: title, category, label, ageBands, description, duration, classroom, developmentArea, subDevelopmentArea.</p>
+<h3 id="letters-look-strange-in-the-preview">Lessons in Bulgarian, Greek, Arabic or another alphabet show strange signs in the Data Preview</h3>
+<p>Letters such as Cyrillic turn into signs like "���" or question marks in the <strong>Data Preview</strong> of <strong>Bulk Upload</strong> when the lesson file was saved as a plain .csv. The file is the cause, not the language of the app, and lessons typed by hand are not affected. To fix it:</p>
+<ol type="1">
+<li>Click <strong>Cancel</strong> above the preview. Nothing is saved until you click <strong>Save</strong>.</li>
+<li>Open your original file in Excel or Google Sheets, where the letters are still right.</li>
+<li>Save it as <strong>CSV UTF-8 (Comma delimited)</strong> in Excel, or download it as .csv from Google Sheets.</li>
+<li>Upload the new file.</li>
+<li>Check that the letters are right in the <strong>Data Preview</strong>, and click <strong>Save</strong>.</li>
+</ol>
+<p>If the letters are already wrong when you open the .csv itself, they are lost in that file. Go back to the original file.</p>
 <h3 id="an-uploaded-lesson-says-not-masterable">An uploaded lesson says "Not masterable"</h3>
 <p>Uploaded lessons can show the tag "Not masterable". Example: in the demo account, teachers could still choose <strong>Mastered</strong> for these lessons on the Progress Grid. Opening the lesson, clicking <strong>Edit</strong> and saving it with <strong>Lesson Type</strong> set to <strong>Masterable</strong> removed the tag.</p>
 <h2 id="questions-about-bulk-upload-this-article-does-not-answer">Questions about Bulk Upload this article does not answer</h2>
