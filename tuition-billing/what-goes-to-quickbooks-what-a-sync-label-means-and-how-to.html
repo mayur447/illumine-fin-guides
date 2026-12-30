@@ -204,6 +204,16 @@
 <li>Don't click <strong>Sync</strong> on invoices that are already in QuickBooks, even if their label is <strong>Not synced</strong>, because they would be there twice.</li>
 </ol>
 <p>New invoices of the linked children then go to QuickBooks by themselves.</p>
+<h2 id="quickbooks-outside-the-us">QuickBooks for a school outside the US: what is different</h2>
+<p>A school outside the US connects QuickBooks in the same way, and new invoices, edited invoices and payments go to QuickBooks too. These points are different from a US school, so somebody has to do them in QuickBooks by hand:</p>
+<ul>
+<li><strong>Void an invoice:</strong> the invoice is not voided in QuickBooks. Void it there too. If the invoice had never reached QuickBooks, look whether it was created there as an open invoice, and void it.</li>
+<li><strong>Void a payment:</strong> the payment is not removed from QuickBooks. Delete it there before you record it again, otherwise QuickBooks has it twice.</li>
+<li><strong>Refund a payment:</strong> the refund is not sent. Record it in QuickBooks.</li>
+<li><strong>Debit notes:</strong> they are not sent to QuickBooks.</li>
+<li><strong>Default zero tax:</strong> this setting is on the page <strong>Configure QuickBooks</strong>. It is the tax for lines without tax, and a company with VAT or GST needs it. If it is not chosen, the message "Make sure all your transactions have a VAT rate" can show. Import the taxes first, because only imported taxes are in the list.</li>
+<li><strong>Disconnect:</strong> outside the US it signs out all centers that use the same QuickBooks company, and each one has to connect again. In the US only this center stops.</li>
+</ul>
 <h2>How schools describe QuickBooks problems, and what each one means</h2>
 <p>Schools use their own words for QuickBooks problems:</p>
 <ul>
@@ -211,7 +221,7 @@
 <li><strong>"I fixed it in QuickBooks and it changed back":</strong> the next change in Illumine overwrote it. Make the correction in Illumine.</li>
 <li><strong>"The payment is in QuickBooks but not in Illumine":</strong> payments typed into QuickBooks never come to Illumine. Record the payment in Illumine.</li>
 <li><strong>"I can't refund a part":</strong> only full refunds are possible while QuickBooks is connected.</li>
-<li><strong>"I can't add a discount to one line":</strong> with QuickBooks connected, a discount goes on the whole invoice.</li>
+<li><strong>"I can't add a discount to one line":</strong> with QuickBooks connected, a discount goes on the whole invoice. In a US school the tax goes on the whole invoice too, so that Automated Sales Tax in QuickBooks can work.</li>
 <li><strong>"Two centers have the same invoice number":</strong> give each center its own invoice prefix.</li>
 </ul>
 <h2>How QuickBooks sync connects to other parts of Illumine</h2>
@@ -233,7 +243,7 @@
 <h3>"The name supplied already exists"</h3>
 <p>QuickBooks already has a customer or item with this name. Rename one of the two, or link the child to the customer that exists.</p>
 <h3>"token and refresh token is expired please reconnect"</h3>
-<p>The connection to QuickBooks ended. This happens after about 100 days without any sync, or when somebody removed the Illumine app in QuickBooks. Connect again on <strong>Configure QuickBooks</strong>. <strong>Logout</strong> keeps the links between the records, and it signs out all centers that use the same QuickBooks company. <strong>Disconnect</strong> removes the links of this center, so use it only to stop or to change the company.</p>
+<p>The connection to QuickBooks ended. This happens after about 100 days without any sync, or when somebody removed the Illumine app in QuickBooks under <strong>Apps</strong>, <strong>My apps</strong>. Removing the app there signs out every center that uses this QuickBooks company, the same as <strong>Logout</strong>. Connect again on <strong>Configure QuickBooks</strong>. <strong>Logout</strong> keeps the links between the records, and it signs out all centers that use the same QuickBooks company. <strong>Disconnect</strong> removes the links of this center, so use it only to stop or to change the company.</p>
 <h2 id="n27-other-accounting-tools">Which accounting programs work with Illumine: QuickBooks, Xero, Zoho, Tally, Busy and others</h2>
 <p>Illumine can be connected to one accounting program at a time. The choice is <strong>Accounting integration</strong> on <strong>Billing</strong> in <strong>Settings</strong>, with QuickBooks, Xero and Zoho. Other programs, such as Tally, Busy or Sage, are not in this list, so they get no records by themselves. For these programs there are two ways:</p>
 <ul>
