@@ -83,7 +83,7 @@ See also: Center Management: add many staff from a file; Center Management: reco
 <ul>
 <li><strong>Back arrow:</strong> goes back to the page before.</li>
 <li><strong>Download Format:</strong> downloads a CSV file with the column names. Don't change or delete the header row.</li>
-<li><strong>Drop or Browse file here to upload:</strong> takes the finished file.</li>
+<li><strong>Drop or Browse file here to upload:</strong> takes the finished file, as CSV (.csv) or Excel (.xlsx).</li>
 <li><strong>Date rule:</strong> dates of birth are written as MM/DD/YYYY.</li>
 <li><strong>Parent rule:</strong> the two parents of a child can't have the same email or phone number.</li>
 <li><strong>Several pickup people or contacts:</strong> add the same set of columns again with the number 2, 3 and so on.</li>
@@ -198,13 +198,26 @@ See also: Center Management: add many staff from a file; Center Management: reco
 <p>Illumine works the age out from the birth date. If there is no age or it is wrong, correct the birth date on the child's profile. For a list of all ages, use the report <strong>Students Age Report</strong> in the tab <strong>Student Info</strong> of <strong>Reports</strong>.</p>
 <h2 id="a5-uploading-children-limits-and-workarounds">Uploading children limits and workarounds</h2>
 <ul>
-<li>The file must be a CSV file made from the format. Save an Excel file as CSV first.</li>
+<li>The student file can be a CSV file (.csv) or an Excel file (.xlsx). In both, the column names must be the ones from <strong>Download Format</strong>.</li>
 <li>An upload can't be taken back in one step. Extra records are deleted on the <strong>Students</strong> page.</li>
 <li>An upload adds new children. To change many children who exist, tick them on <strong>Students</strong> and use <strong>Actions</strong>.</li>
 </ul>
 <h2 id="a5-when-an-upload-doesn-t-work-as-expected">When an upload doesn't work as expected</h2>
 <h3 id="a5-no-data-to-parse">"No data to parse"</h3>
-<p>"No data to parse" shows when the file has only the header row. Add at least one row.</p>
+<p>"No data to parse" shows when the file has only the header row. Add at least one row. A completely empty file shows "Please upload a non-empty csv file".</p>
+<h3 id="upload-correct-student-file">"Upload correct student file"</h3>
+<p>The message "Upload correct student file" shows after <strong>Save</strong> when the column names in the first row are not the ones Illumine expects, for example in your own list or an export from another program. No child is added. To fix it:</p>
+<ol>
+<li>Go to <strong>Center Management</strong> and click <strong>Students</strong>.</li>
+<li>Click <strong>Actions</strong> and then <strong>Bulk Onboarding</strong>.</li>
+<li>Click <strong>Download Format</strong>.</li>
+<li>Copy your data into the downloaded file, under its own column names. Don't change, move or delete the header row.</li>
+<li>Drop the file on the box, check the preview and click <strong>Save</strong>.</li>
+</ol>
+<h3 id="invalid-date-format-in-the-student-file">"row(s) have invalid date format"</h3>
+<p>The message "[number] row(s) have invalid date format. Expected format: MM/DD/YYYY" shows after <strong>Save</strong> when a date can't be read, for example 25/03/2022 with the day first. It names the first row and the column. No child from the file is added. Write each date with the month first and upload the file again.</p>
+<h3 id="the-preview-shows-day-and-month-the-other-way-round">The preview shows the day and the month the other way round</h3>
+<p>In <strong>Data Preview</strong>, a date such as 05/03/2022 can show as "05, March, 2022". In a US school it is still saved as May 3, 2022, because the file is read with the month first. Check the birthday on the child's profile after the upload.</p>
 <h3 id="a5-the-tile-page-opens-instead-of-the-upload-page">The tile page opens instead of the upload page</h3>
 <p>After an upload, the address of the upload page can lead to the tiles of <strong>Bulk Onboarding</strong>. Click the tile <strong>Student</strong>.</p>
 <h2 id="a5-questions-about-uploading-children-this-article-does-not-ans">Questions about uploading children this article does not answer</h2>
