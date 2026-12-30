@@ -26,7 +26,7 @@
 <h1 id="s20-tuition-billing-how-proration-works-when-a-child-starts-or-ends-partway-through-a-billing-period">Tuition &amp; Billing: How proration works when a child starts or ends partway through a billing period</h1>
 <p>Region: US</p>
 <p>App version: web 7.3.20</p>
-<p>Verified: 2026-12-21</p>
+<p>Verified: 2026-12-30</p>
 <p>Owns: how a tuition plan’s first and last invoice are prorated: which days count, how School Calendar holidays are left out, how the <strong>Prorated Discount</strong> line is worked out, and what happens to the amount when days or holidays change</p>
 <p>See also: Tuition &amp; Billing: Setting a tuition plan’s invoice date, billing period and billing in advance; Tuition &amp; Billing: Editing, cloning or voiding an invoice; Tuition &amp; Billing: Creating a one-time invoice</p>
 <p>Use this article to understand why a child who starts or ends partway through a billing period is charged for only part of the period, how Illumine counts the days, and how to check or correct a prorated amount. This tuition plan proration article is for school staff who use the Illumine website in a US school.</p>
@@ -39,6 +39,7 @@
 <li>“Does proration count weekends or camp days?”</li>
 <li>“What does ‘Prorated Discount 2/10 Days’ on the invoice mean?”</li>
 <li>“A child is leaving on the 13th. Will the last invoice be for the whole month?”</li>
+<li>“A child is removed from one program and joins another in the middle of the month. Will the invoices be prorated?”</li>
 <li>“The proration is wrong. How is the amount worked out?”</li>
 </ul>
 <h2 id="s20-short-answer-about-tuition-plan-proration">Short answer about tuition plan proration</h2>
@@ -111,6 +112,24 @@ prorated first or last invoice.</p></li>
 </ol></li>
 </ul>
 <p>Proration counts only for the first and the last invoice. In every other period the family pays the full plan amount, with holidays or without.</p>
+<h2 id="child-switches-programs-mid-month-are-both-invoices-prorated">A child leaves one program and joins another in the middle of the month: are both invoices prorated?</h2>
+<p>When a child moves from one program to another in the middle of the month, each program bills with its own tuition plan, so each plan's own proration switch decides. Both switches are off by default.</p>
+<ul>
+<li><strong>Old program, last invoice:</strong> it is prorated to the child's last day when <strong>Prorate last invoice based on student’s end date (holidays don’t count toward proration)</strong> is on for the old program's plan and the child has an <strong>End Date</strong> in the old program. With the switch off, the last invoice is for the full plan amount.</li>
+<li><strong>Old program, invoice already created:</strong> an invoice created before the end date was entered keeps its full amount. Example: both plans bill on the 1st, the invoice for the month was created on the 1st, and the child moves on the 13th. The old program's invoice stays at the full amount until staff correct it.</li>
+<li><strong>New program, first invoice:</strong> it is prorated from the child's start date when <strong>Prorate first invoice based on student’s start date (holidays don’t count toward proration)</strong> is on for the new program's plan. With the switch off, the first invoice is for the full plan amount.</li>
+<li><strong>New program, when the invoice comes:</strong> with <strong>Immediately invoice students who join after the invoices have already gone out</strong> on, the first invoice is created right away. With it off, the first invoice comes on the plan's next invoice date.</li>
+<li><strong>New program, tuition plan:</strong> a move with <strong>Program Transition</strong> does not assign a plan. Until a plan is ticked for the child in the new program, no invoice is created there.</li>
+</ul>
+<p>To lower the old program's invoice that was already created:</p>
+<ol type="1">
+<li>Go to <strong>Tuition &amp; Billing</strong>.</li>
+<li>Click <strong>Invoices</strong>.</li>
+<li>Click the three-dot menu (⋮) at the end of the invoice's row, and click <strong>Edit</strong>.</li>
+<li>Click <strong>Add Prorated Discount</strong>, type the amount for the days not charged, and click <strong>OK</strong>.</li>
+<li>Click <strong>Save</strong>.</li>
+</ol>
+<p>End the old program with an <strong>End Date</strong> instead of removing the child from it. Removing the child deletes the enrollment, so no last day is kept for proration.</p>
 <h2 id="s20-how-tuition-plan-proration-connects-to-other-parts-of-illumine">How tuition plan proration connects to other parts of Illumine</h2>
 <p>These rules show how tuition plan proration works with other features.</p>
 <ul>
