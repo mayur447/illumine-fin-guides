@@ -87,7 +87,7 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <li><strong>"Our file has 60 lessons and only 57 arrived":</strong> some rows had the same title and became one lesson. The message counts them as "duplicate rows merged". Illumine does not list which rows were joined, so look for repeated titles in your file. Add the subject or the section to the title, for example "Introduction (Geometry)", and upload again. The joined lesson with the old title stays; delete it if you don't need it.</li>
 <li><strong>"There's a second Mathematics" or "a subject with a typo":</strong> a subject was spelled in two ways in the file, so the upload created a second area. Correct the file, upload it again, and delete the area with the typo when it has no lessons left.</li>
 <li><strong>"There are red marks everywhere":</strong> those boxes are empty. The upload still works if the title, the age band and the room are right.</li>
-<li><strong>"I uploaded a corrected file, will it double up?":</strong> it does not double up. A lesson with the same title in the same lesson set is updated, and the stages children have on it are kept. The message gives the number created and the number updated. A changed title creates a new lesson next to the old one.</li>
+<li><strong>"I uploaded a corrected file, will it double up?":</strong> at a school with the Montessori Framework it does not double up. A lesson with the same title in the same lesson set is updated, and the stages children have on it are kept. The message gives the number created and the number updated. A changed title creates a new lesson next to the old one.</li>
 <li><strong>"Will it overwrite the AMS or AMI lesson with the same name?":</strong> not when <strong>category</strong> holds the name of your own lesson set. The lesson is then added as a separate lesson in your set. If <strong>category</strong> holds the name of a library set, such as Primary (3-6), a library lesson with the same title in that set is overwritten with your text and section. Create your own lesson set first and use its name.</li>
 <li>"I used the same title and it made a duplicate": the name of the lesson set in category was not the set that the first lesson is in, or a character in the title was different. A dash such as – can turn into a question mark sign when the file is saved as .csv, and that is a new title. Save the file as .xlsx or as CSV UTF-8, check the titles in the Data Preview, and delete the extra lesson.</li>
 <li>"Will an upload take the lessons off our weekly plan?": no. A lesson that is updated by title and lesson set stays planned on its days.</li>
@@ -201,7 +201,7 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <li><strong>label, description, duration, classroom:</strong> these can stay empty.</li>
 </ul>
 <h2 id="what-a-second-upload-changes-on-lessons-you-already-uploaded">What a second upload changes on lessons you already uploaded</h2>
-<p>A second Bulk Upload updates the lessons that have the same title in the same lesson set, and children's stages on them are kept. These are the rules for what is in the second file:</p>
+<p>In a school with the Montessori Framework, a second Bulk Upload updates the lessons that have the same title in the same lesson set, and children's stages on them are kept. In a school without the Montessori Framework, Bulk Upload can't update lessons: each row creates a new lesson, so a second upload of the same file makes duplicates. That school changes a lesson with <strong>Edit</strong> on the lesson. These are the rules for what is in the second file:</p>
 <ul>
 <li><strong>A different subject or section:</strong> the lesson moves there.</li>
 <li><strong>A new description:</strong> replaces the old text. An empty description box keeps the old text.</li>
@@ -211,7 +211,7 @@ img{max-width:100%;height:auto;display:block;margin:12px 0;border:1px solid #ddd
 <li><strong>A lesson left out of the second file:</strong> stays in Illumine. Bulk Upload does not delete lessons.</li>
 </ul>
 <p>A second upload also keeps the plans. A lesson that is planned for a child on the <strong>Lesson Plan</strong> stays planned on the same day, and it shows the new description.</p>
-<p><strong>Rooms after a second upload:</strong> which rooms see an uploaded lesson is decided by its lesson set, the name in <strong>category</strong>. To add a room to lessons that are already in Illumine, or to take a room away, change the rooms of the lesson set. No new file is needed, and the other rooms of the set stay as they are:</p>
+<p><strong>Rooms after a second upload:</strong> leave the <strong>classroom</strong> column empty when you update lessons, because a room in this column replaces the rooms that the lesson has now. Which rooms see an uploaded lesson is decided by its lesson set, the name in <strong>category</strong>. To add a room to lessons that are already in Illumine, or to take a room away, change the rooms of the lesson set. No new file is needed, and the other rooms of the set stay as they are:</p>
 <ol>
 <li>Go to <strong>Learning &amp; Progress</strong>.</li>
 <li>Click <strong>Lesson Set Mapping</strong>.</li>

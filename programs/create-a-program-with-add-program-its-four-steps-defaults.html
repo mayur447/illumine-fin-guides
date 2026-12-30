@@ -29,7 +29,7 @@ Create a program with + Add Program, its four steps, defaults and
 limits</h1>
 <p>Region: US</p>
 <p>App version: web 7.3.20</p>
-<p>Verified: 2026-12-18</p>
+<p>Verified: 2026-12-30</p>
 <p>Owns: the four steps of the Add Program wizard, the default values of
 a new program, the limits and fixed values of a program, and
 adding programs from a file on Bulk Onboarding</p>
@@ -84,8 +84,7 @@ four steps at the top: <strong>Program</strong>, <strong>Tuition
 Plan</strong>, <strong>Students</strong> and
 <strong>Review</strong>.</li>
 <li>On step 1, type the <strong>Program Name</strong> and choose at
-least one room in <strong>Rooms</strong>. <strong>Continue</strong>
-stays disabled until the name and at least one room are set.</li>
+least one room in <strong>Rooms</strong>. <strong>Continue</strong> stays disabled until there is a name that no other program uses, at least one room and at least one day under <strong>Days</strong>.</li>
 <li>Click <strong>Continue</strong>.</li>
 <li>On step 2, create a tuition plan, use a template, or click
 <strong>Skip for now</strong>.</li>
@@ -130,8 +129,7 @@ Program".</p>
 <li><strong>Rooms</strong> is required. Rooms are chosen as multi-select
 chips, and the field is labelled "For capacity planning". Only rooms
 that already exist appear.</li>
-<li><strong>Continue</strong> stays disabled until the name and at least
-one room are set.</li>
+<li><strong>Continue</strong> stays disabled until there is a name that no other program uses, at least one room and at least one day under <strong>Days</strong>.</li>
 <li><strong>Age Range</strong>: a minimum and a maximum, each in years
 and months. The default is 0.</li>
 </ul>
@@ -437,8 +435,7 @@ a program works from start to finish</h2>
 same four steps each time.</p>
 <ol type="1">
 <li><strong>The school names the program and picks a room.</strong>
-<strong>Continue</strong> stays disabled until both are set, because a
-program needs a name and at least one room. A name that another program
+<strong>Continue</strong> stays disabled until both are set and at least one day is chosen under <strong>Days</strong>. A name that another program
 already uses is refused.</li>
 <li><strong>The school sets the schedule, or keeps the
 defaults.</strong> The defaults are Morning, Mo-Fr, Lifetime, and a
@@ -464,8 +461,7 @@ means</h2>
 the meaning and the fix.</p>
 <ul>
 <li><strong>"I can't go to the next step", "Continue is grey":</strong>
-the <strong>Program Name</strong> or the <strong>Rooms</strong> field is
-empty, or the name is already used.</li>
+the <strong>Program Name</strong> or the <strong>Rooms</strong> field is empty, no day is chosen under <strong>Days</strong>, or the name is already used.</li>
 <li><strong>"My room is not in the list":</strong> the Add Program
 wizard only offers rooms that already exist. Add the room first on the
 <strong>Rooms</strong> page in <strong>Center Management</strong>.</li>

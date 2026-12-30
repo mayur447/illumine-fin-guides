@@ -27,7 +27,7 @@
 Refunding a payment</h1>
 <p>Region: US</p>
 <p>App version: web 7.3.20</p>
-<p>Verified: 2026-12-23</p>
+<p>Verified: 2026-12-30</p>
 <p>Owns: the <strong>Refund</strong> dialog on a payment record (refund
 methods, partial refund, required fields) and the
 <strong>Refunds</strong> tab of <strong>Payments</strong> in
@@ -74,7 +74,7 @@ page.</p></li>
 (⋮) at the end of the payment.</p></li>
 <li><p>Click <strong>Refund</strong>.</p></li>
 </ol>
-<p>In the <strong>Refund</strong> dialog, choose <strong>Refund to payer’s credit balance</strong> or <strong>Record refund via other methods</strong> (a payment the parent made online also has a choice for the original card or bank, and only that choice makes Illumine send money to the parent), enter the amount to give back (or tick <strong>Partial Refund</strong> when the window has this box), fill <strong>Payment Mode</strong> (for other methods) and <strong>Reason</strong>, and click <strong>Record Refund</strong>. After the refund, the refunded amount is due again on the invoice, so edit or void the invoice if the family should not pay it again. Every refund is listed on the
+<p>In the <strong>Refund</strong> dialog, choose <strong>Refund to payer’s credit balance</strong> or <strong>Record refund via other methods</strong> (a payment the parent made online also has <strong>Refund back to source</strong>, and only that choice makes Illumine send money to the parent), enter the amount to give back (or tick <strong>Partial Refund</strong> when the window has this box), fill <strong>Payment Mode</strong> (for other methods) and, if you want, <strong>Reference Number</strong>, and click <strong>Record Refund</strong>. After the refund, the refunded amount is due again on the invoice, so edit or void the invoice if the family should not pay it again. Every refund is listed on the
 <strong>Refunds</strong> tab of <strong>Payments</strong> in
 <strong>Tuition &amp; Billing</strong>.</p>
 <h2 id="does-illumine-send-the-refund-to-the-parent">Does Illumine send the refund to the parent?</h2>
@@ -169,8 +169,7 @@ Refund</strong> starts with the invoice and its paid amount.
 <strong>Partial Refund</strong> opens <strong>Edit refund
 amounts:</strong>, showing <strong>Paid</strong> and
 <strong>Refundable</strong> and a box for the amount to refund.</p></li>
-<li><p><strong>Staff give a reason</strong> and click <strong>Record
-Refund.</strong> If <strong>Payment Mode</strong> (other methods) or
+<li><p><strong>Staff add a Reference Number or a Reason,</strong> whichever the form has, and click <strong>Record Refund.</strong> If <strong>Payment Mode</strong> (other methods) or
 <strong>Reason</strong> is empty, “Please select mode” or “Please enter
 a reason” shows and nothing is saved.</p></li>
 <li><p><strong>The refund is recorded.</strong> It is listed on
@@ -220,9 +219,10 @@ tab.</p></li>
 <li><p>Click the three-dot menu (⋮) next to <strong>Add Credit
 Balance</strong>.</p></li>
 <li><p>Click <strong>Refund credit amount</strong>.</p></li>
+<li><p>Tick each credit entry that you want to refund, and click <strong>Refund</strong>.</p></li>
+<li><p>Check <strong>Refund Amount</strong> and click <strong>Record Refund</strong>.</p></li>
 </ol>
-<p><strong>Refund credit amount</strong> only records the refund. It
-does not send money.</p></li>
+<p><strong>Refund credit amount</strong> only records the refund, unless the credit came from an online payment and staff choose the option that sends the money back to the parent. For every other credit the school gives the money back itself.</p></li>
 <li><p><strong>“Where are all the refunds?”:</strong> every refund is
 listed with its date and note on the <strong>Refunds</strong> tab of
 <strong>Payments</strong> in <strong>Tuition &amp;
@@ -308,7 +308,7 @@ open.</p>
 <ul>
 <li><p><strong>Refund Method (required):</strong> <strong>Record refund
 via other methods</strong> (default) or <strong>Refund to payer’s credit
-balance</strong>. A payment the parent made online also has a choice for the original card or bank, which sends the money back to the parent.</p></li>
+balance</strong>. A payment the parent made online also has <strong>Refund back to source</strong> (the original card or bank), which sends the money back to the parent.</p></li>
 <li><p><strong>Refund Date (required):</strong> the day the money was
 given back; default today.</p></li>
 <li><p><strong>Select Items to Refund (required):</strong> the invoice
@@ -323,7 +323,7 @@ refund amounts:</strong> with <strong>Paid</strong>,
 refunded.</p></li>
 <li><p><strong>Payment Mode (required for other methods):</strong> the
 modes in the school’s <strong>Billing Modes</strong> list (for example Cash, Check and Bank Transfer); hidden for the credit balance method.</p></li>
-<li><p><strong>Reason (required):</strong> why the money is given
+<li><p><strong>Reason (required in the long form):</strong> why the money is given
 back.</p></li>
 <li><p><strong>Cancel</strong> closes without a refund; <strong>Record
 Refund</strong> saves it.</p></li>
@@ -335,14 +335,14 @@ Refund</strong> saves it.</p></li>
 <li><p>Tick <strong>Partial Refund</strong> and type the amount if less
 than the whole payment is given back.</p></li>
 <li><p>Choose <strong>Payment Mode</strong> (for <strong>Record refund
-via other methods</strong>) and type a <strong>Reason</strong>.</p></li>
+via other methods</strong>) and, in the long form, type a <strong>Reason</strong>. The short form has <strong>Reference Number</strong> instead, which can stay empty.</p></li>
 <li><p>Click <strong>Record Refund</strong>. The refund appears on the
 <strong>Refunds</strong> tab of <strong>Payments</strong> in
 <strong>Tuition &amp; Billing</strong>.</p></li>
 </ol>
 <p>The <strong>Refund</strong> window has two forms, and the payment decides which one opens. The result is the same: the refund is recorded and the refunded amount is due again on the invoice.</p>
 <ul>
-<li>Short form: two round buttons, <strong>Refund to payer’s credit balance</strong> and <strong>Record refund via other methods</strong>, then <strong>Refund Amount</strong>, <strong>Payment Mode</strong>, <strong>Payment Date</strong> and <strong>Reference Number</strong> or <strong>Reason</strong>, which are optional. <strong>Refund Amount</strong> starts with the full payment. Type a smaller number to refund a part. The message is “Refund Successful”.</li>
+<li>Short form: two round buttons, <strong>Refund to payer’s credit balance</strong> and <strong>Record refund via other methods</strong>, then <strong>Refund Amount</strong>, <strong>Payment Mode</strong>, <strong>Payment Date</strong> and <strong>Reference Number</strong>. <strong>Reference Number</strong> is optional, and this form has no <strong>Reason</strong>. <strong>Refund Amount</strong> starts with the full payment. Type a smaller number to refund a part. The message is “Refund Successful”.</li>
 <li>Long form, for a payment that paid more than one invoice: <strong>Refund Method</strong>, <strong>Refund Date</strong>, <strong>Select Items to Refund</strong>, <strong>Partial Refund</strong>, <strong>Payment Mode</strong> and <strong>Reason</strong>, as listed above. The message is “Bulk refund processed successfully”.</li>
 </ul>
 <h3 id="r5-partial-refund-quickbooks">Why a school can’t refund only a part of a payment: QuickBooks is connected</h3>
