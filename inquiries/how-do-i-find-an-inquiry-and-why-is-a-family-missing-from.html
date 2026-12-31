@@ -100,7 +100,7 @@
 <p>Screenshot: This shows the date filter on the <strong>Inquiries</strong> page.</p>
 <ol>
 <li>Click <strong>This Month</strong> above the list.</li>
-<li>Choose <strong>Inquiry Created</strong> to filter by the day the inquiry came in, or <strong>Enrollment Date</strong> to filter by the enrollment date.</li>
+<li>Choose <strong>Inquiry Created</strong> to filter by the day the inquiry came in, or <strong>Enrollment Date</strong> to filter by the start date of children who are already admitted. A family that is not admitted yet does not show under <strong>Enrollment Date</strong>, even when its inquiry has an <strong>Expected Start Date</strong>.</li>
 <li>Choose <strong>Today</strong>, <strong>Yesterday</strong>, <strong>This Month</strong>, <strong>Last Month</strong>, <strong>This Year</strong>, <strong>Last 2 Years</strong> or <strong>Custom Date</strong>.</li>
 </ol>
 <h3>What the tiles above the list mean</h3>
@@ -176,11 +176,27 @@
 <li>Click <strong>Configure Column</strong> above the list.</li>
 <li>Tick the columns you want. Example: <strong>Created On</strong>, <strong>Last Activity</strong>, <strong>Age</strong>, <strong>Expected Start Date</strong> or your own custom fields.</li>
 <li>Drag a column by the icon at its left to change the order.</li>
-<li>Switch on <strong>Show as filter</strong> to add a column as a filter above the list. Up to 5 columns can be filters. Example: <strong>Program</strong>.</li>
+<li>Switch on <strong>Show as filter</strong> to use a column as a filter. The switch shows after you tick the column, for <strong>Gender</strong>, <strong>Form-source</strong> and your school's own fields. Up to 5 columns can be filters, and you find them under <strong>Filters</strong> above the list. <strong>Expected Start Date</strong>, <strong>DOB</strong>, <strong>Age</strong> and <strong>Created On</strong> don't have this switch.</li>
 <li>Click <strong>Apply for me</strong> to change only your own list, or <strong>Apply for all</strong> to change the list for the whole staff.</li>
 <li>To go back to the standard columns, click <strong>Reset to default</strong> in this window.</li>
 </ol>
 <p><strong>Apply for all</strong> needs the permission <strong>Add or update enquiry</strong>. The columns marked "Always shown" can't be removed. The tab <strong>UTM parameters</strong> adds columns for the ad or link that brought the family.</p>
+<h3>How to find the families who want to start in a certain month</h3>
+<p>The inquiries list can show the <strong>Expected Start Date</strong> of each family as a column, but it can't be filtered or sorted by it. To see the dates on the screen:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Inquiries</strong> in the list under it.</li>
+<li>Click <strong>Configure Column</strong>, tick <strong>Expected Start Date</strong>, and click <strong>Apply for me</strong>.</li>
+<li>Click <strong>This Month</strong> and choose a longer time, so that older inquiries are included.</li>
+<li>Scroll sideways to the column <strong>Expected Start Date</strong>.</li>
+</ol>
+<p>To get only the families of one start month, use the Excel file of the <strong>Inquiry Report</strong>, which has the expected start date too:</p>
+<ol>
+<li>On the <strong>Inquiries</strong> page, click <strong>Actions</strong> next to <strong>Add Inquiry</strong>, and click <strong>Export</strong>.</li>
+<li>Choose the <strong>Inquiry Creation Date</strong>, early enough to include older inquiries, and keep <strong>All Columns</strong>.</li>
+<li>Click <strong>Generate Report</strong>, and then <strong>Download</strong> next to the report.</li>
+<li>Open the file in Excel and filter or sort the column with the expected start date.</li>
+</ol>
+<p>The date filter <strong>Enrollment Date</strong> above the inquiries list is not the same: it shows only children who are already admitted, by their start date. Families who are still waiting are left out.</p>
 <h3>How to see which families nobody has contacted for a week</h3>
 <p>Illumine sends no alert when an inquiry goes quiet or a family was not contacted for a week. The column <strong>Last Activity</strong> shows how long each inquiry has been quiet. <strong>You add this column first with Configure Column:</strong></p>
 <p><img alt="Inquiries list with the column Last Activity showing No Activity Since 1 Day" src="https://mayur447.github.io/illumine-fin-guides/inquiries/screenshots/last-activity.png" /></p>
