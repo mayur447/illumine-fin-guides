@@ -27,7 +27,7 @@
 <p>Region: US</p>
 <p>App version: web 7.3.20</p>
 <p>Verified: 2026-12-24</p>
-<p>Owns: the Add Inquiry and Edit Inquiry pages, required fields, two parents, brothers and sisters, two birth dates or start dates on one inquiry</p>
+<p>Owns: the Add Inquiry and Edit Inquiry pages, required fields, two parents, brothers and sisters, two birth dates or start dates on one inquiry, and merging duplicate inquiries of the same child</p>
 <p>See also: Inquiries: How do I find an inquiry, and why is a family missing from my list?</p>
 <p>Use this article to add a family who called, walked in or wrote to you, to correct an inquiry, and to understand why an inquiry shows two birth dates or two start dates. It is for school staff in the US who work with inquiries on the Illumine website.</p>
 <h2>Customer questions about adding and editing inquiries</h2>
@@ -54,7 +54,7 @@
 <ol>
 <li><strong>The school opens Add Inquiry and fills in the form.</strong> The form has the standard fields and the school's own custom fields.</li>
 <li><strong>Save creates the inquiry.</strong> Illumine goes back to the page you came from. The inquiry starts in the stage you chose.</li>
-<li><strong>Illumine does not email the parent for an inquiry you add by hand,</strong> unless your school has an active automation in <strong>Marketing</strong> for the stage you chose.</li>
+<li><strong>Illumine does not email the parent for an inquiry you add by hand,</strong> unless your school has an active automation on <strong>Automations</strong> for the stage you chose.</li>
 <li><strong>Illumine compares the parent's details.</strong> When another inquiry has the same parent email, the two children are linked as brothers and sisters. While staff type, Illumine shows the yellow box "This inquiry may already exist" when the child's name and a parent's details match an open inquiry. Staff can still save.</li>
 <li><strong>The school works with the inquiry.</strong> Staff change the stage, book a tour, send forms and write down calls.</li>
 <li><strong>The details are used later.</strong> When the child is admitted, the name, gender, <strong>DOB</strong>, parents, allergies, emergency contacts and pickup people go to the new student profile.</li>
@@ -165,16 +165,45 @@
 <li><strong>The box is only a hint. Save still creates a second inquiry.</strong> It looks only at inquiries of the same center.</li>
 <li>The reason can be the same child and date of birth, the same parent phone or the same parent email.</li>
 <li>Admitted, archived and deleted inquiries do not start the warning, and neither does a brother or sister with another name. An inquiry that came in a few minutes ago may not be found yet.</li>
-<li>Families who fill in an inquiry form do not see this warning. Each submitted form creates a new inquiry, also when the family is there already.</li>
+<li>Families who fill in an inquiry form do not see this warning. Each submitted form creates a new inquiry, also when the family is there already. You can merge the two afterwards.</li>
 </ul>
-<h3>The same family is in the list two times: which inquiry to keep</h3>
-<p>Two inquiries can't be merged, so you keep one and archive the other:</p>
+<h2>How to merge duplicate inquiries of the same child into one</h2>
+<p>When the same child is in your inquiries two or more times, merge the inquiries on the Illumine website. One inquiry stays, called the primary inquiry, and it gets the activities, tasks, tours, forms and documents of the others:</p>
+<ol>
+<li>Click <strong>Inquiries</strong> in the left menu, and then <strong>Inquiries</strong> in the list under it.</li>
+<li>Click the button with the number of duplicates, for example "7 duplicates", next to <strong>Overdue Tasks</strong>. The page <strong>Possible duplicate inquiries</strong> opens. It counts the children with an inquiry in the dates chosen in the date filter, so choose a longer time if you don't see the button.</li>
+<li>Click <strong>Merge</strong> on the row of the child. The window <strong>Merge inquiries</strong> shows the inquiries next to each other.</li>
+<li>The inquiry marked <strong>Primary</strong> is the one that stays. To keep another one, click <strong>Make primary</strong> above it. The cross (✕) above an inquiry takes it out of the merge.</li>
+<li>For each detail that differs, such as the child's name, the source or the parent's email, choose the value to keep. <strong>Show details that already match</strong> lists the rest.</li>
+<li>Click <strong>Merge 2 inquiries</strong>. The button shows the number of inquiries.</li>
+<li>Read the question "Merge 2 inquiries into one?" and click <strong>Merge</strong>. Illumine shows "[child's name]'s 2 inquiries merged".</li>
+</ol>
+<p><strong>Another way to start a merge:</strong> on the <strong>Inquiries</strong> page, tick 2 to 8 inquiries, click <strong>Actions</strong> next to <strong>Configure Column</strong>, and choose <strong>Merge Inquiries</strong>. Use this way when Illumine did not find the duplicate by itself. With only one inquiry ticked, "Select 2 to 8 inquiries to merge." shows.</p>
+<h3>What happens to the inquiries after a merge</h3>
 <ul>
-<li><strong>Keep the inquiry that has the most on it:</strong> the booked tour, the paid invoice, the approved forms, the documents and the longest <strong>Activity</strong> list. These stay with the inquiry they are on and do not move to the other one.</li>
-<li>If both have the same, keep the older one, because it shows when the family first asked.</li>
-<li><strong>Check the second inquiry for a tour or an invoice before you archive it.</strong> When both have a form fee, void the invoice that the family should not pay.</li>
+<li><strong>The primary inquiry</strong> has the green tag <strong>Merged</strong> in the list. It keeps the earliest <strong>Created On</strong> date, the notes of all inquiries are combined, and a note in the <strong>Activity</strong> list names the inquiries that were merged.</li>
+<li><strong>The other inquiries</strong> are archived. They are on the page <strong>Archive Inquiries</strong> with the gray tag <strong>Merged</strong>, and they have no <strong>Unarchive</strong>. To bring them back, undo the merge.</li>
+<li><strong>Tours:</strong> all booked tours are kept. When the family now has two, cancel the extra one in <strong>Tour Management</strong>.</li>
+<li><strong>Deleting the primary inquiry also deletes the merged ones for good.</strong> The warning before the deletion names them.</li>
 </ul>
-<p>If the same child is there twice, keep one inquiry, copy what is missing into it, and archive the other one: click its three-dot menu (⋮) on the <strong>Inquiries</strong> page and choose <strong>Archive</strong>.</p>
+<h3>How to undo a merge of inquiries</h3>
+<p>A merge can be undone as long as the merged inquiry was not changed afterwards:</p>
+<ol>
+<li>Click <strong>Undo</strong> in the message right after the merge. The message disappears after a few seconds.</li>
+<li>Later, open the merged inquiry and click <strong>Undo</strong> next to <strong>Merged</strong>, beside the child's name.</li>
+<li>Click <strong>Undo</strong> in the question "Undo this merge?". Illumine shows "Merge undone", and each inquiry is back with its own details and records.</li>
+</ol>
+<h3>What does the tag "Possible duplicate" mean, and which families get it?</h3>
+<p>The tag <strong>Possible duplicate</strong> on an inquiry means that a parent's phone number or email is the same as on another inquiry, and the child's name is the same too. When a date of birth is missing, a similar name is enough. Brothers and sisters are not marked. The tag is in the inquiries list and at the top of the inquiry, where <strong>Review</strong> is next to it.</p>
+<p>If the two are not the same child, open <strong>Possible duplicate inquiries</strong>, click the cross (✕) at the end of the row, and click <strong>Ignore</strong>. Illumine shows "Marked as not a duplicate" and no longer suggests these inquiries as duplicates of each other.</p>
+<h3>Why can't I merge two inquiries? The button Merge is gray</h3>
+<ul>
+<li><strong>Both are students already:</strong> "2 of these inquiries are converted to students. Only one can be kept — remove the others to merge." Take one out with the cross (✕).</li>
+<li><strong>Invoices:</strong> invoices stay with their inquiry. An inquiry with invoices can't be merged into one that was converted to a student, and two inquiries that both have invoices can't be merged. Keep both, or archive the one you don't need after you checked its invoice.</li>
+<li><strong>More than 8:</strong> up to 8 inquiries can be merged at a time. Merge these first, then the rest.</li>
+<li><strong>"The child names don't match. Merge only if this is the same child."</strong> is only a warning. Check that it is not a brother or sister before you go on.</li>
+</ul>
+<p>Merging joins inquiries only. Two student profiles of the same child can't be merged. The staff app has no merge, so use the website.</p>
 <h2>How Illumine links brothers and sisters</h2>
 <p>Illumine links inquiries as brothers and sisters when they have the same parent email. A people icon with a number appears next to the child's name. Click it to see the other children, with their stage.</p>
 <h2>How adding an inquiry connects to other parts of Illumine</h2>
