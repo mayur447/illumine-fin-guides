@@ -61,7 +61,7 @@
 <li><strong>The school connects QuickBooks once for each center.</strong> Records from before that day are not sent by themselves.</li>
 <li><strong>Each child becomes a customer in QuickBooks.</strong> A child who isn't linked to a customer has no invoices in QuickBooks, because the invoice needs the customer first.</li>
 <li><strong>Staff create or change a record in Illumine.</strong> Illumine sends that one change, usually within a minute. There is no nightly run.</li>
-<li><strong>QuickBooks accepts or refuses it.</strong> An accepted record gets a green label. A refused record stays only in Illumine with a red label, and it is not sent again until somebody clicks <strong>Sync</strong>. If QuickBooks was only down or could not be reached for a short time, Illumine tries again by itself, so there is nothing to do unless a red label stays.</li>
+<li><strong>QuickBooks accepts or refuses it.</strong> An accepted record gets a green label. A refused record stays only in Illumine with a red label, and it is not sent again until somebody clicks <strong>Sync</strong>. If QuickBooks was only down, busy or could not be reached for a short time, Illumine tries again by itself, so there is nothing to do unless a red label stays. Illumine does not try again by itself when QuickBooks refuses the record, for example because of wrong data or an expired connection: fix the cause and click <strong>Sync</strong>.</li>
 <li><strong>Changes made in QuickBooks stay there.</strong> They never reach Illumine, and the next change in Illumine overwrites them. So correct invoices and payments in Illumine.</li>
 </ol>
 <h2 id="n26-quickbooks-account-empty">I can't create a charge because the list "QuickBooks Account" is empty</h2>
@@ -86,15 +86,16 @@
 <li>If the school charges tax, open the menu <strong>Actions</strong> and click <strong>Import Taxes</strong>.</li>
 <li>Open the menu <strong>Actions</strong> and click <strong>Import Payment Methods</strong>.</li>
 <li>Choose the <strong>Default income account</strong>.</li>
-<li>Choose the <strong>Default account for payments</strong>.</li>
-<li>Switch <strong>Sync invoice number</strong> on or off.</li>
+<li>Choose the <strong>Default account for payments</strong>. It is the "Deposit to" account in QuickBooks.</li>
+<li>If the page shows <strong>Default zero tax</strong>, choose it after <strong>Import Taxes</strong>. It is the tax for lines without tax.</li>
+<li>Switch <strong>Sync invoice number</strong> on to use the invoice numbers from Illumine in QuickBooks, or off to let QuickBooks number the invoices itself.</li>
 <li>If several centers share one QuickBooks company, choose the <strong>Branch location</strong>. "Track locations" must be switched on in QuickBooks first.</li>
 <li>Open the menu <strong>Actions</strong> and click <strong>Map students to contacts</strong>. Choose the QuickBooks customer of each child and click <strong>Save</strong>.</li>
 </ol>
 <h3 id="r4-quickbooks-payment-account">Which account payments go to in QuickBooks, and where to change it</h3>
 <p>Payments that Illumine sends to QuickBooks are booked in the account that is chosen as <strong>Default account for payments</strong>. This can be a bank account or Undeposited Funds. To change it, go to <strong>Tuition &amp; Billing</strong>, click <strong>Configure QuickBooks</strong> and choose another account in <strong>Default account for payments</strong>. For one single payment, staff can choose another account in <strong>Deposit to</strong> when they record it. This setting is only for the books in QuickBooks. It does not change the bank account that receives the payouts of online payments.</p>
 <h3 id="r4-quickbooks-invoice-numbers">Invoice numbers in QuickBooks are different from the invoice numbers in Illumine</h3>
-<p>The switch <strong>Sync invoice number</strong> on <strong>Configure QuickBooks</strong> decides which invoice number QuickBooks shows. When it is on, QuickBooks uses the invoice number from Illumine. When it is off, QuickBooks gives its own number. To make the numbers the same, go to <strong>Tuition &amp; Billing</strong>, click <strong>Configure QuickBooks</strong> and switch on <strong>Sync invoice number</strong>. The change is for invoices that are synced after it, so invoices that are already in QuickBooks keep their number. Changing <strong>Invoice Number Prefix</strong> or <strong>Invoice Counter</strong> in <strong>Settings</strong> does not make the numbers match while <strong>Sync invoice number</strong> is off.</p>
+<p>The switch <strong>Sync invoice number</strong> on <strong>Configure QuickBooks</strong> decides which invoice number QuickBooks shows. When it is on, QuickBooks uses the invoice number from Illumine. When it is off, QuickBooks gives its own number. To make the numbers the same, go to <strong>Tuition &amp; Billing</strong>, click <strong>Configure QuickBooks</strong> and switch on <strong>Sync invoice number</strong>. The change is for invoices that are synced after it, so invoices that are already in QuickBooks keep their number. <strong>Sync invoice number</strong> also applies to debit notes, and it is set for each center, so a school with several centers sets it in each one. Changing <strong>Invoice Number Prefix</strong> or <strong>Invoice Counter</strong> in <strong>Settings</strong> does not make the numbers match while <strong>Sync invoice number</strong> is off.</p>
 <h2>What each billing action does in QuickBooks</h2>
 <p>The table below shows what QuickBooks gets for each action in Illumine:</p>
 <table>
@@ -177,12 +178,12 @@
 <tr><th>Question</th><th>Logout</th><th>Disconnect</th></tr>
 <tr><td>Does it ask first?</td><td>No. It happens at once</td><td>Yes: "Disconnecting will unsync all the entities that are connected to QuickBooks". Click <strong>Yes</strong> to go on</td></tr>
 <tr><td>Links between Illumine and QuickBooks records</td><td>Kept</td><td>Removed for all children, invoices, payments, charges and taxes of this center</td></tr>
-<tr><td>QuickBooks settings in Illumine</td><td>Kept</td><td>Cleared</td></tr>
+<tr><td>QuickBooks settings in Illumine</td><td>Kept</td><td>Cleared: <strong>Default income account</strong>, <strong>Default zero tax</strong>, <strong>Default account for payments</strong>, the payment methods and <strong>Branch location</strong>. The switch <strong>Sync invoice number</strong> is not cleared</td></tr>
 <tr><td>Other centers on the same QuickBooks company</td><td>Signed out too. Each one has to connect again</td><td>Not affected</td></tr>
 <tr><td>When to use it</td><td>To sign in again</td><td>To stop using QuickBooks, or to change to another QuickBooks company</td></tr>
 </table>
 <h3 id="r4-quickbooks-after-logout">Invoices and payments made while QuickBooks was logged out</h3>
-<p>Invoices and payments that are created or changed while QuickBooks is logged out are not sent later by themselves, also not after you connect again. After <strong>Logout</strong>, send them like this:</p>
+<p>Invoices and payments that are created or changed while QuickBooks is logged out are not sent later by themselves, also not after you connect again. If several centers share one QuickBooks company, <strong>Logout</strong> in one center signs out the other centers too, so each of them has to connect again and send its own invoices. After <strong>Logout</strong>, send them like this:</p>
 <ol>
 <li>Go to <strong>Tuition &amp; Billing</strong>.</li>
 <li>Click <strong>Configure QuickBooks</strong>.</li>
@@ -198,7 +199,8 @@
 <li>Go to <strong>Tuition &amp; Billing</strong>.</li>
 <li>Click <strong>Configure QuickBooks</strong>.</li>
 <li>Click <strong>Connect to QuickBooks</strong> and choose the same company.</li>
-<li>Set up the accounts, the payment account and the invoice numbers again, because Disconnect cleared these settings.</li>
+<li>Open the menu <strong>Actions</strong> and click <strong>Import charges</strong>, <strong>Import Taxes</strong> (if the school charges tax) and <strong>Import Payment Methods</strong>, one after the other.</li>
+<li>Choose the <strong>Default income account</strong>, the <strong>Default account for payments</strong>, and the <strong>Default zero tax</strong> and <strong>Branch location</strong> if you used them before. <strong>Disconnect</strong> cleared these settings. The switch <strong>Sync invoice number</strong> stays as it was.</li>
 <li>Open the menu <strong>Actions</strong> and click <strong>Map students to contacts</strong>.</li>
 <li>Choose the customer that each child already has in QuickBooks and click <strong>Save</strong>. Don't click <strong>Sync</strong> on the profile of a child who is already a customer, because Illumine would then try to make a second customer.</li>
 <li>Don't click <strong>Sync</strong> on invoices that are already in QuickBooks, even if their label is <strong>Not synced</strong>, because they would be there twice.</li>
